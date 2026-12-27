@@ -26,14 +26,13 @@ ORCID: https://orcid.org/0009-0007-8052-390X
 - The external full proof build has not been replayed locally.
 - Full classical reconstruction is not complete.
 
-## Immediate next task — R1/S1–S3
+## Immediate next task — finish S3, then start S4
 
-1. Inspect Theorems/Thm_fermat_last_theorem.lean and FinalCheck.lean at the pinned external commit.
-2. Open the exact source declarations for exponent reduction and the Frey package.
-3. Record theorem types, hypotheses and source links in proof_audit/DECLARATION_MAP.md.
-4. Inspect residual irreducibility across p ≥ 17, p = 5, 7, 11, 13, and the special local branch.
-5. Update the source map only after each declaration has been opened and checked.
-
+1. Continue the full audit of P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean: inspect the entire 1,451-line proof and every imported theorem wrapper.
+2. Open the exact declaration and proof of WeierstrassCurve.mazurStepThree_not_inZeroComponentAt and trace its modular-curve / Néron-model dependencies.
+3. Complete the source audit of the stable-submodule fixed/cofixed dichotomy and the p=2 local inertia branch.
+4. Inspect the full flt_regular statement and the exact cyclotomic PID dependencies for p=7, 11, 13.
+5. Only after S3 is closed, move to S4: exact modularity definition, residual modularity, modularity-lifting hypotheses and the 3–5 switch.
 ## Important constraints
 
 - Do not claim this repository has proved FLT.
