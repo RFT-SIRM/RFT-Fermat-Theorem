@@ -49,3 +49,16 @@ A test of this registry validates the bookkeeping only. It is not evidence for t
 ## Recorded local verification
 
 The local statement bridge was checked on commit `6a5c252302f43c586bf27d3ae22b3af687befbdc` by [GitHub Actions run 52065505171](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52065505171). Python 3.11 and 3.13 integrity jobs passed; Lean 4.37.1 / Mathlib v4.37.1 built the local target; the local axiom audit reported `[propext]`. This verifies the local formulation bridge only.
+
+
+### Source-audit status
+
+| Status | Meaning |
+|---|---|
+| SOURCE_AUDITED | Exact pinned source declarations and selected proof files were opened and cross-referenced. This is not a local build or an independent proof. |
+
+| Claim ID | Claim | Status | Evidence boundary |
+|---|---|---|---|
+| FLT-SOURCE-001 | The exponent reduction and Frey-package construction are documented against immutable external source files. | SOURCE_AUDITED | S1 and S2 source-audited; S3 partially audited. The p ≥ 17 dependency graph and S4–S6 remain open. |
+
+The detailed record is [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md).
