@@ -2425,3 +2425,18 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_exists_ell_nsmul_eq_of_isAlgClosed_of_transcendental.lean | 0ec94dfbb2ffd5305f6427a1a3cc5ccb7b4f3dee | eventual linear growth identity for Riemann–Roch section dimensions (proof) |
 | Theorems/Thm_AlgebraicCurve_ell_sub_ell_le_degree_sub_degree.lean | e005be858a43870d29369a4c26eabf3f1ec6bf9b | Riemann–Roch dimension difference bounded by divisor degree difference (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_ell_sub_ell_le_degree_sub_degree.lean | 4fba50415e5e5ec19cd779ce742b17bc6608ed70 | Riemann–Roch dimension difference bounded by divisor degree difference (proof) |
+| Definitions/Def_AlgebraicCurve_CellDissection.lean | 79b8432d0f662a9c8c5faea5b537283b49ce585d | finite cell decomposition, radial regions, oriented edges and path-integral boundary data |
+| Theorems/Thm_exists_fundamentalCycles_of_spanningTree.lean | b70b2536af4906a970081e10eceec2bccbc8f0a9 | fundamental cycle basis associated to a spanning tree (theorem wrapper) |
+| P2M/Sol/S_exists_fundamentalCycles_of_spanningTree.lean | 7c3ade19319bfdf2c138f8a703c35701c7ff20a0 | fundamental cycle basis associated to a spanning tree (proof) |
+| Theorems/Thm_ZMod_chordMatrix_transpose_eq_neg.lean | c5c40d99b9bd2006129f24f89421edeb57df7205 | skew-symmetry of the chord intersection matrix over ZMod (theorem wrapper) |
+| P2M/Sol/S_ZMod_chordMatrix_transpose_eq_neg.lean | ef668805058cdbd50bd86aea9f50f58502040bfb | skew-symmetry of the chord intersection matrix over ZMod (proof) |
+| Theorems/Thm_AlgebraicCurve_span_real_pathPeriodLattice_eq_top.lean | ac13172bbc0a0fdc1a96969646b5b54bd4bb3ad4 | real span of the path-period lattice is the full period-coordinate space (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_span_real_pathPeriodLattice_eq_top.lean | 6222fb0b792951ab300968ec58cc08665fbde755 | real span of the path-period lattice is the full period-coordinate space (proof) |
+| Theorems/Thm_AlgebraicCurve_coeffIn_local_calculus.lean | c1e3ec462b3e25a53139e2b65319a269dda095bd | local differential coefficient calculus in a cell dissection (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_coeffIn_local_calculus.lean | 60cda7a2bcff31ada8a4bbc5d709efbf40e76e06 | local differential coefficient calculus in a cell dissection (proof) |
+| Theorems/Thm_AlgebraicCurve_exists_cellDissection.lean | 5f407ab3db4423b18a37bdb391a81d02c0ed5477 | existence of a compatible finite cell dissection of the complex place surface (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_exists_cellDissection.lean | 3a425a9fe3af428fe670d581bfdeadb4f177b910 | existence of a compatible finite cell dissection of the complex place surface (proof) |
+| Theorems/Thm_AlgebraicCurve_CellDissection_exists_tree_cotree.lean | 5bf16b9c16d23a165d6b18c380f608988075a9fa | tree-cotree decomposition of the cell-dissection graph (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_CellDissection_exists_tree_cotree.lean | 9936192a8a4e57e51457123cbf98a30fc5a62bb1 | tree-cotree decomposition of the cell-dissection graph (proof) |
+| Theorems/Thm_AlgebraicCurve_CellDissection_exists_polygonWord.lean | 0ebc2abf3c3de7af22093e58df0ecff75d905a30 | polygon-word representation of the cell-dissection surface (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_CellDissection_exists_polygonWord.lean | cff9d87963bb5fcc0c688018a1e5555a8994909f | polygon-word representation of the cell-dissection surface (proof) |

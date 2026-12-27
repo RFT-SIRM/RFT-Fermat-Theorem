@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.71 pins canonical local residue K, raw loop path-integral reciprocity, path primitives from nonnegative differential order, the local-chart primitive derivative identity, meromorphic linear-combination vanishing, eventual Riemann–Roch linear growth, and the ell-difference degree bound (fourteen exact pins). The remaining raw reciprocity proof imports a 17-module cell-dissection/topology chain (CellDissection definition, fundamental cycles, chord-matrix identity, span-real period lattice, local calculus, residue/jump/edge-integral identities, polygon-word and tree-cotree decompositions). The principal-divisor path-period proof also needs meromorphic-order/eventual-evaluation comparison. The ell-growth proof still needs curve-over/constant-field/Stichtenoth/Riemann-genus threshold identities. Continue with these explicit subgraphs; S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.72 pins the CellDissection structure, fundamental cycles, chord-matrix skew symmetry, real-span generation of the path-period lattice, local coefficient calculus, existence of a cell dissection, tree-cotree decomposition and polygon-word representation (fifteen exact pins). This closes several topological prerequisites of raw path-integral reciprocity. Two new direct imports remain in the pinned subgraph: `Place.readDifferential_eventuallyEq_div_add_of_ordDifferential` for local coefficient calculus and `exists_pairedCellFamily` for the cell-dissection existence theorem. The raw reciprocity proof still needs the remaining cell-dissection boundary, jump, residue and cycle identities. Continue recursively; S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2359,7 +2359,22 @@
         "Theorems/Thm_AlgebraicCurve_exists_ell_nsmul_eq_of_isAlgClosed_of_transcendental.lean",
         "P2M/Sol/S_AlgebraicCurve_exists_ell_nsmul_eq_of_isAlgClosed_of_transcendental.lean",
         "Theorems/Thm_AlgebraicCurve_ell_sub_ell_le_degree_sub_degree.lean",
-        "P2M/Sol/S_AlgebraicCurve_ell_sub_ell_le_degree_sub_degree.lean"
+        "P2M/Sol/S_AlgebraicCurve_ell_sub_ell_le_degree_sub_degree.lean",
+        "Definitions/Def_AlgebraicCurve_CellDissection.lean",
+        "Theorems/Thm_exists_fundamentalCycles_of_spanningTree.lean",
+        "P2M/Sol/S_exists_fundamentalCycles_of_spanningTree.lean",
+        "Theorems/Thm_ZMod_chordMatrix_transpose_eq_neg.lean",
+        "P2M/Sol/S_ZMod_chordMatrix_transpose_eq_neg.lean",
+        "Theorems/Thm_AlgebraicCurve_span_real_pathPeriodLattice_eq_top.lean",
+        "P2M/Sol/S_AlgebraicCurve_span_real_pathPeriodLattice_eq_top.lean",
+        "Theorems/Thm_AlgebraicCurve_coeffIn_local_calculus.lean",
+        "P2M/Sol/S_AlgebraicCurve_coeffIn_local_calculus.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_cellDissection.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_cellDissection.lean",
+        "Theorems/Thm_AlgebraicCurve_CellDissection_exists_tree_cotree.lean",
+        "P2M/Sol/S_AlgebraicCurve_CellDissection_exists_tree_cotree.lean",
+        "Theorems/Thm_AlgebraicCurve_CellDissection_exists_polygonWord.lean",
+        "P2M/Sol/S_AlgebraicCurve_CellDissection_exists_polygonWord.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

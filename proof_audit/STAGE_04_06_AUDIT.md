@@ -560,3 +560,8 @@ The analytic Abel–Jacobi branch now includes the local differential, path-inte
 ### S5 canonical local residue and path-integral reciprocity — §6.71
 
 The canonical local residue instance and the path-primitive, local-chart, Riemann–Roch dimension-bound and raw reciprocity theorem pairs are now pinned. The raw reciprocity proof's internal import graph is still open: it depends on the cell-dissection decomposition and the chain of period-lattice, residue and edge-integral identities. This is an important remaining source-audit block; no claim is made that the path-integral reciprocity theorem is fully audited or replayed. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 cell-dissection topology and period-lattice support — §6.72
+
+The cell-dissection structure and its graph/topology prerequisites are now source-pinned. This includes the fundamental cycle basis, chord-matrix skew symmetry, period-lattice real span, cell decomposition, tree-cotree and polygon-word data. Two direct imports under this layer remain open: the place differential readout/addition identity and paired-cell-family existence. The raw reciprocity proof still has further cell-boundary and residue/jump identities to audit. S5 remains **PARTIALLY_SOURCE_AUDITED**.

@@ -11586,6 +11586,81 @@
           "path": "P2M/Sol/S_AlgebraicCurve_ell_sub_ell_le_degree_sub_degree.lean",
           "blob_sha": "4fba50415e5e5ec19cd779ce742b17bc6608ed70",
           "role": "Riemann–Roch dimension difference bounded by divisor degree difference (proof)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_CellDissection.lean",
+          "blob_sha": "79b8432d0f662a9c8c5faea5b537283b49ce585d",
+          "role": "finite cell decomposition, radial regions, oriented edges and path-integral boundary data"
+        },
+        {
+          "path": "Theorems/Thm_exists_fundamentalCycles_of_spanningTree.lean",
+          "blob_sha": "b70b2536af4906a970081e10eceec2bccbc8f0a9",
+          "role": "fundamental cycle basis associated to a spanning tree (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_exists_fundamentalCycles_of_spanningTree.lean",
+          "blob_sha": "7c3ade19319bfdf2c138f8a703c35701c7ff20a0",
+          "role": "fundamental cycle basis associated to a spanning tree (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ZMod_chordMatrix_transpose_eq_neg.lean",
+          "blob_sha": "c5c40d99b9bd2006129f24f89421edeb57df7205",
+          "role": "skew-symmetry of the chord intersection matrix over ZMod (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ZMod_chordMatrix_transpose_eq_neg.lean",
+          "blob_sha": "ef668805058cdbd50bd86aea9f50f58502040bfb",
+          "role": "skew-symmetry of the chord intersection matrix over ZMod (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_span_real_pathPeriodLattice_eq_top.lean",
+          "blob_sha": "ac13172bbc0a0fdc1a96969646b5b54bd4bb3ad4",
+          "role": "real span of the path-period lattice is the full period-coordinate space (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_span_real_pathPeriodLattice_eq_top.lean",
+          "blob_sha": "6222fb0b792951ab300968ec58cc08665fbde755",
+          "role": "real span of the path-period lattice is the full period-coordinate space (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_coeffIn_local_calculus.lean",
+          "blob_sha": "c1e3ec462b3e25a53139e2b65319a269dda095bd",
+          "role": "local differential coefficient calculus in a cell dissection (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_coeffIn_local_calculus.lean",
+          "blob_sha": "60cda7a2bcff31ada8a4bbc5d709efbf40e76e06",
+          "role": "local differential coefficient calculus in a cell dissection (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_cellDissection.lean",
+          "blob_sha": "5f407ab3db4423b18a37bdb391a81d02c0ed5477",
+          "role": "existence of a compatible finite cell dissection of the complex place surface (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_cellDissection.lean",
+          "blob_sha": "3a425a9fe3af428fe670d581bfdeadb4f177b910",
+          "role": "existence of a compatible finite cell dissection of the complex place surface (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_CellDissection_exists_tree_cotree.lean",
+          "blob_sha": "5bf16b9c16d23a165d6b18c380f608988075a9fa",
+          "role": "tree-cotree decomposition of the cell-dissection graph (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_CellDissection_exists_tree_cotree.lean",
+          "blob_sha": "9936192a8a4e57e51457123cbf98a30fc5a62bb1",
+          "role": "tree-cotree decomposition of the cell-dissection graph (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_CellDissection_exists_polygonWord.lean",
+          "blob_sha": "0ebc2abf3c3de7af22093e58df0ecff75d905a30",
+          "role": "polygon-word representation of the cell-dissection surface (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_CellDissection_exists_polygonWord.lean",
+          "blob_sha": "cff9d87963bb5fcc0c688018a1e5555a8994909f",
+          "role": "polygon-word representation of the cell-dissection surface (proof)"
         }
       ]
     },
