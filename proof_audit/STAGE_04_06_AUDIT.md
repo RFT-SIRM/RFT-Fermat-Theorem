@@ -657,3 +657,34 @@ The external FLT source manifest pins Lean `leanprover/lean4:v4.33.1` and Mathli
 
 The file-level pin set now contains the direct imports of the ten core Mathlib modules in the PID/dual/determinant/cardinality path, plus 85 supporting modules covering the Smith-normal-form, quotient, Noetherian/Orzech/PID and matrix/basis dependency layer. Their entire repository revision is additionally fixed by the upstream `lake-manifest.json`; this is not a claim that every transitive Mathlib file was separately file-pinned. The project theorem and solution sources cited above were read at the immutable FLT commit. No upstream Lean 4.33.1 build or kernel replay was run here, and this audit does not independently prove the formalized statements. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
+## S5 component-group cardinality and Eisenstein numerator under the width-mass identity (§6.80)
+
+Section 6.80 pins two theorem-wrapper/solution pairs (four exact source files) completing the immediate custom-import chain from the previously established componentGroup–Kirchhoff cardinality identity to the Eisenstein numerator.
+
+The arithmetic input theorem `kirchhoffCount_eq_eisensteinNumerator_of_massFormula` assumes:
+- a finite index type (\iota) and a width function (e: \iota\to\mathbb N);
+- each width is (1), (2), or (3);
+- the width-(2) fibre and width-(3) fibre are each subsingletons, so their cardinalities (a,b) are each at most one;
+- the mass identity (\sum_x 1/e(x)=(p-1)/12).
+
+The 74-line solution sets (n=\#\{x:e(x)=1\}), (a=\#\{x:e(x)=2\}), (b=\#\{x:e(x)=3\}). It obtains
+[
+\sum_x 1/e(x)=n+a/2+b/3,
+\qquad p=12n+6a+4b+1,
+]
+and
+[
+\prod_x e(x)=2^a3^b.
+]
+The Kirchhoff count is then rewritten as the product of the widths times the reciprocal-width sum. Since (a,b\in\{0,1\}), the solution checks four cases and evaluates the corresponding gcd values in
+[
+\operatorname{eisensteinNumerator}(p)=(p-1)/\gcd(p-1,12).
+]
+The definition of `eisensteinNumerator` and the modular-unit series support are in the already-pinned `Def_ModularCurve_ModularUnit`.
+
+The outer theorem `natCard_componentGroup_eq_eisensteinNumerator` assumes (p>1) in addition to the same width and mass hypotheses. Its 26-line solution proves the index type is nonempty from the mass identity and (p>1), then composes the previously pinned `natCard_componentGroup_eq_kirchhoffCount` theorem with the just-pinned arithmetic result.
+
+All four wrapper/solution blob SHAs were re-fetched and matched against the immutable upstream revision. The new solution headers contain only already-pinned project modules: `Def_ModularCurve_ComponentGroupKirchhoff`, `Def_ModularCurve_ModularUnit`, and the existing `natCard_componentGroup_eq_kirchhoffCount` theorem; the latter's own custom import path was audited in earlier sections. Thus the direct source-import boundary is closed.
+
+**Evidence boundary:** the mass identity and the restrictions on the width-(2) and width-(3) fibres are theorem hypotheses. This source slice does not derive those hypotheses, establish the full arithmetic application, compare it independently with Ribet/Eisenstein primary literature, or replay the upstream Lean 4.33.1 project. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+

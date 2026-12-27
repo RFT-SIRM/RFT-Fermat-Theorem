@@ -69,3 +69,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Audited the component-group cardinality path from positive weighted Gram pairing through the dual-basis range matrix and the Smith-normal-form quotient-cardinality theorem to the absolute Gram determinant.
 - Audited the Kirchhoff determinant step as a rank-one update over `ℚ` followed by injective cast back to `ℤ`; S5 remains PARTIALLY_SOURCE_AUDITED and the external Lean 4.33.1 replay remains open.
 
+### S5 source-audit update — 27 December 2026
+
+- Added the component-group cardinality/Eisenstein-numerator wrapper/solution pair and the Kirchhoff-count mass-formula wrapper/solution pair (four exact source pins).
+- Audited the 74-line arithmetic reduction under the stated width and mass identity assumptions and confirmed its immediate project imports are already pinned.
+- Recorded that the mass identity and fibre-width restrictions remain theorem hypotheses; no independent arithmetic or literature claim is made. S5 remains PARTIALLY_SOURCE_AUDITED.
+

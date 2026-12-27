@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.79 maps the Mathlib PID/free-module, dual-basis, determinant and quotient-cardinality layer under the componentGroup/Kirchhoff chain. The Mathlib manifest is fixed at db584cd6d46c92f209a44c0f1c829460d327499d; the file-level registry now includes the ten core Mathlib modules used by ComponentGroupOrder/CardQuotient and 85 exact direct-support pins (including the Noetherian/Orzech/PID/Smith-normal-form path). The actual proof uses c.dualBasis to create Module.Free/Module.Finite instances, injectivity of gramMap from positive weights, the basis of its range, natAbs_det_basis_change, and determinant invariance under transpose. CardQuotient reduces a full-rank ℤ-lattice quotient to a product of ZMod groups using Smith normal form; the PID basis theorem and Noetherian/Orzech imports provide free finite module infrastructure. The Kirchhoff determinant identity is derived separately by a rank-one update over ℚ and cast injectivity back to ℤ. This is a source-level dependency audit, not an external Lean replay. Next inspect the remaining componentGroup-to-Eisenstein-numerator and mass-formula theorem pairs, then continue overlap, smooth/Henselian, associated-prime, Hartogs, generic-image, regular-local, fppf, Chebotarev/Eisenstein/Ribet and full upstream Lean 4.33.1 gates. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.80 pins the component-group-to-Eisenstein-numerator chain: the Kirchhoff-count formula under the width-mass identity and the component-group cardinality wrapper/solution. The 74-line arithmetic proof assumes e(x)∈{1,2,3}, at most one index of width 2 and at most one of width 3, and the explicit mass identity sum 1/e=(p−1)/12. It counts n,a,b, derives p=12n+6a+4b+1, rewrites the Kirchhoff count as 2^a3^b(n+a/2+b/3), and checks the four cases a,b∈{0,1} against eisensteinNumerator(p)=(p−1)/gcd(p−1,12). The outer theorem additionally assumes p>1 and uses the prior componentGroup=Kirchhoff count theorem. This closes the immediate source-import chain; the mass identity and width hypotheses remain explicit inputs, not proved here. Continue with overlap, smooth/Henselian, associated-prime, Hartogs, generic-image, regular-local and fppf descent obligations, then Chebotarev/Eisenstein/Ribet comparison and full external Lean 4.33.1 replay. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2476,7 +2476,11 @@
         "Theorems/Thm_Complex_integral_radial_loop_eq_two_mul_I_mul_setIntegral.lean",
         "P2M/Sol/S_Complex_integral_radial_loop_eq_two_mul_I_mul_setIntegral.lean",
         "Theorems/Thm_AlgebraicCurve_hasPrincipalDivisors_of_transcendental.lean",
-        "P2M/Sol/S_AlgebraicCurve_hasPrincipalDivisors_of_transcendental.lean"
+        "P2M/Sol/S_AlgebraicCurve_hasPrincipalDivisors_of_transcendental.lean",
+        "Theorems/Thm_ModularCurve_natCard_componentGroup_eq_eisensteinNumerator.lean",
+        "P2M/Sol/S_ModularCurve_natCard_componentGroup_eq_eisensteinNumerator.lean",
+        "Theorems/Thm_ModularCurve_kirchhoffCount_eq_eisensteinNumerator_of_massFormula.lean",
+        "P2M/Sol/S_ModularCurve_kirchhoffCount_eq_eisensteinNumerator_of_massFormula.lean"
       ],
       "remaining_obligations": [
         "Run the full upstream Lean 4.33.1 replay for the character-lattice/Gram-map/component-group/Kirchhoff-count chain; the source-level Mathlib PID/free-module/dual-basis/determinant/quotient-cardinality layer is now mapped and pinned but has not been independently compiled here.",

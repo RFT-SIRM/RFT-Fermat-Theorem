@@ -447,3 +447,7 @@ Section 6.79 audits the component-group cardinality proof against the locked Mat
 
 This closes the source-level dependency map for the relevant Mathlib modules; it is not a full transitive Mathlib pin set or upstream Lean 4.33.1 replay.
 
+## S5 component-group cardinality and Eisenstein numerator
+
+Section 6.80 adds the mass-formula arithmetic theorem-wrapper/solution pair and the component-group cardinality theorem-wrapper/solution pair (four exact pins). The arithmetic result is conditional on widths in `{1,2,3}`, subsingleton width-2 and width-3 fibres, and the mass identity `sum 1/e = (p-1)/12`. The proof counts the width-1/2/3 fibres, derives `p = 12n + 6a + 4b + 1`, rewrites the Kirchhoff count and checks the four cases (a,b\in\{0,1\}) against `(p-1)/gcd(p-1,12)`. The outer cardinality result composes that theorem with the prior componentGroup=Kirchhoff identity. All direct custom imports are now pinned. This is a source/import audit; it does not prove the mass identity or perform the independent Chebotarev/Eisenstein/Ribet comparison.
+

@@ -2953,3 +2953,14 @@ This is a separate source record from the 2,432-file external FLT tree. The 85 a
 | Mathlib/LinearAlgebra/Finsupp/Pi.lean | e7b6192a1346f11ae3cbb32d5cdf0e2db90935f2 | Finsupp/Pi module structure used by invariant basis number |
 | Mathlib/LinearAlgebra/Quotient/Basic.lean | d7616ee73dc6c99e9539f8ea2f8ad2b1e4f71729 | Quotient module and linear equivalence foundations |
 | Mathlib/LinearAlgebra/Matrix/Adjugate.lean | 6f4e185c30b71c0456eedc2ce671df792c615797 | Matrix adjugate identities underpinning nonsingular inverse/determinant support |
+
+## 56. File-level pins for S5 component-group and Eisenstein numerator dependencies (§6.80)
+
+All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_ModularCurve_natCard_componentGroup_eq_eisensteinNumerator.lean | ee074d348262bdbd22b6cd4738985bfe72c8cf00 | S5 modular component group: component-group cardinality from Kirchhoff count and Eisenstein numerator (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_natCard_componentGroup_eq_eisensteinNumerator.lean | f3dda7a9699f13861d25086d47190ec799e57689 | S5 modular component group: component-group cardinality from Kirchhoff count and Eisenstein numerator (proof) |
+| Theorems/Thm_ModularCurve_kirchhoffCount_eq_eisensteinNumerator_of_massFormula.lean | c94d93d108123ecc326874b97546008c7365fc51 | S5 modular component group: Kirchhoff count under the width-mass formula (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_kirchhoffCount_eq_eisensteinNumerator_of_massFormula.lean | be4f2231b8973508acca487e55ef538d87c08447 | S5 modular component group: Kirchhoff count under the width-mass formula (proof) |

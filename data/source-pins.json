@@ -12171,6 +12171,26 @@
           "path": "P2M/Sol/S_AlgebraicCurve_hasPrincipalDivisors_of_transcendental.lean",
           "blob_sha": "60f2531824c2d05c203acdb4d5fa138f0d3e4362",
           "role": "S5 paired-cell ramification correction: principal-divisor existence for a transcendental element (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_natCard_componentGroup_eq_eisensteinNumerator.lean",
+          "blob_sha": "ee074d348262bdbd22b6cd4738985bfe72c8cf00",
+          "role": "S5 modular component group: component-group cardinality from Kirchhoff count and Eisenstein numerator (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_natCard_componentGroup_eq_eisensteinNumerator.lean",
+          "blob_sha": "f3dda7a9699f13861d25086d47190ec799e57689",
+          "role": "S5 modular component group: component-group cardinality from Kirchhoff count and Eisenstein numerator (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_kirchhoffCount_eq_eisensteinNumerator_of_massFormula.lean",
+          "blob_sha": "c94d93d108123ecc326874b97546008c7365fc51",
+          "role": "S5 modular component group: Kirchhoff count under the width-mass formula (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_kirchhoffCount_eq_eisensteinNumerator_of_massFormula.lean",
+          "blob_sha": "be4f2231b8973508acca487e55ef538d87c08447",
+          "role": "S5 modular component group: Kirchhoff count under the width-mass formula (proof)"
         }
       ]
     },
