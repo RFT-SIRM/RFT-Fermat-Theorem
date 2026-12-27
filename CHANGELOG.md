@@ -57,3 +57,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Verified that all direct custom imports of its 800-line solution are already pinned.
 - Updated the consolidated pin reference, current status, changelog and continuation handoff; S5 remains PARTIALLY_SOURCE_AUDITED.
 
+### S5 source-audit update — 27 December 2026
+
+- Recorded a source-level content audit of raw reciprocity, including the positive radial residue sign, true/false edge orientation, jump/flow signs, the skew-matrix sign reversal, Riemann pairing and determinant-unit argument.
+- Recorded the exact input boundary (`hF`, function-field, canonical-divisor, compact/connected manifold and period-basis assumptions) and scanned the raw solution plus thirteen §6.76 helper solutions for `sorry`, `admit`, local `axiom` and `unsafe` tokens; none were found in those 14 files.
+- Kept external Lean 4.33.1 replay, independent proof verification and classical comparison as open gates. S5 remains PARTIALLY_SOURCE_AUDITED.
+

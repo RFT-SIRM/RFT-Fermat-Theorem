@@ -435,3 +435,9 @@ Section 6.76 adds thirteen theorem-wrapper/solution pairs (26 exact pins) beneat
 
 Section 6.77 pins the exact `hasPrincipalDivisors_of_transcendental` theorem-wrapper/solution pair imported by the finite ramification-index excess proof. It is distinct from the `_of_isSeparable` variant added earlier. All six direct custom imports of the 800-line solution are already pinned. This removes the final missing direct source-header import in the paired-cell-family finite ramification-sum branch; proof replay remains open.
 
+## S5 raw reciprocity source-level content and sign audit
+
+Section 6.78 reads the raw reciprocity theorem's actual statements and the central proof segments. The inspected signs are consistent: positive radial residue theorem; true-side `edgeInt` and negative false-side boundary integral; jump (J=Ψ_{true}-Ψ_{false}); flow conversion with a minus; and a second minus from the skew matrix when the double sum is transposed, giving the final positive (2πi) Abel–Jacobi term. The Riemann pairing is zero because regular differentials have no local residue contribution. The unimodularity argument uses real spanning plus cardinality to obtain linear independence, then an integer matrix inverse up to (-I), proving the determinant is a unit.
+
+The theorem's explicit assumptions, especially global meromorphic chart compatibility `hF`, compact/connected manifold structure on the place space, the function-field hypothesis and the finite regular-differential basis, remain application obligations. A textual scan of the raw solution and thirteen §6.76 helper solutions found no `sorry`, `admit`, local `axiom` or `unsafe` declaration. No external Lean 4.33.1 proof replay was performed. This closes the source-level content/sign review for the inspected chain only; it does not establish the full theorem independently.
+

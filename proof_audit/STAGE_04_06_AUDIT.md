@@ -609,3 +609,33 @@ The §6.75 dependency inventory had one omitted path: the 437-line `finsum_ramif
 
 This correction closes the remaining direct custom source import beneath the §6.75 paired-cell finite ramification-sum helper. It does not alter the open proof-body or external Lean replay gates. The next substantive review is the raw reciprocity identity chain: exact residue and edge-orientation hypotheses, jump/cycle sign conventions, and the period-plus-residue decomposition. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
+### S5 raw reciprocity content, hypotheses and sign audit — §6.78
+
+Section 6.78 records a source-level content audit of the 2,389-line `exists_loops_pathIntegral_reciprocity_raw` solution and the relevant residue, edge, jump, cycle, period-lattice and Riemann-pairing helpers. The inspected proof composition is internally sign-consistent at the source level:
+
+1. **Local residue sign.** The cell-local identity applies the positively parameterized radial loop `φ ∈ [0, 2π]`. The integrand is `Ψ(w) * coeffIn(ζ, θ, w)`. At a pole (p=ζ(v)), the coefficient has a simple-pole term with residue (r=\mathrm{evalAt}_v(v.dCoordFn\cdot v.differentialCoeff\,θ)), while (Ψ) is holomorphic with derivative prescribed by the regular differential. The product residue is (rΨ(p)). The local formula therefore has the positive factor (+2πi\sum_v r_vΨ(ζ(v))).
+
+2. **Edge orientation and jump.** `edgeInt(e)` is defined on the `true` side returned by `arcOf(e,true)). The boundary integral on the opposite `false` side is proved to be `-edgeInt(e)`. The jump is the true-side primitive value minus the false-side primitive value, (J_e=Ψ_{\mathrm{true}}-Ψ_{\mathrm{false}}). Summing cell boundaries therefore gives the positive global identity (2πi\sum_v r_vΨ(ζ(v))=\sum_e J_e\,edgeInt(e)). This orientation is tied to the source's chosen `side_bij` and is not an orientation-free statement.
+
+3. **Flow/jump conversion.** The `FlowDecomp`, Kirchhoff and `JumpFormula` lemmas give
+   [
+   \sum_e I_θ(e)J_e(i)
+   =-\sum_{j,l\notin T\cup T_s}
+        per_j(I_θ)\,P_{jl}\,zv_l(i).
+   ]
+   The minus is explicit in `sum_mul_jump_eq`; it is not dropped in the raw reciprocity proof.
+
+4. **Residue-to-Abel–Jacobi sign.** `recip_core` combines the positive local/global residue identity with the preceding negative flow/jump identity. In `recip_clause`, the matrix relation (P_{lj}=-P_{jl}) is used when transposing the double sum. That second sign change yields the final positive (+2πi) factor multiplying the Abel–Jacobi divisor term and an integral period correction. The correction coefficients are constructed from path primitives; the support condition (E(v)\ne0\Rightarrow v\in S) is used to identify the divisor sum with the finite sum over (S).
+
+5. **Riemann pairing.** For a regular differential, the local residue contribution vanishes because its differential order is nonnegative. The same flow/jump identity then gives zero for the double period pairing. Expansion in the chosen basis transfers this to the skew cycle matrix used in the final statement.
+
+6. **Unimodularity.** The internal lattice lemma uses two explicit inputs: the cycle vectors (z_l) span the real period-coordinate space, and their number equals its real dimension. Thus they are linearly independent. Since (J_j=-\sum_l P_{jl}z_l) and each (z_l) is an integer combination of the (J_j), an integer matrix (M) exists with (z=MJ). Substitution and linear independence give (I+MP=0); taking determinants yields (\det(M)\det(P)=\det(-I)=\pm1), hence (\det(P)) is a unit in (mathbb Z).
+
+7. **Regularity away from the residue support.** The proof uses the exact local lemma: if (-1\le v.ordDifferential(θ)) and `evalAt v (v.dCoordFn * v.differentialCoeff θ)=0`, then (v.ordDifferential(θ)\ge0). It follows from (ord(dCoordFn)=1), integrality of the product and nonvanishing of evaluation at order zero. In `recip_clause`, the divisor evaluation hypothesis and support condition force the residue to be zero outside (S), so the differential is regular there.
+
+**Explicit hypothesis boundary.** The raw theorem is conditional on the function-field hypothesis (F/\mathbb C(x)) finite for a transcendental (x), `IsCurveOver`, a canonical-divisor instance, a compact connected T2 complex manifold structure on the place space, its specified charted/manifold structure, and the global `hF` compatibility assumption: every nonzero (f\in F) must give a meromorphic chart-evaluation function at every place with meromorphic order equal to the algebraic place order. It also takes a finite basis of the regular-differential space, a base place (P₀), and a finite exceptional set (S). These are inputs to the theorem; this audit does not prove them for a new (F) or show that the final FLT application satisfies them.
+
+A bounded source scan of the raw solution and the thirteen §6.76 helper solutions (14 solution files total) found no `sorry`, `admit`, local `axiom` declaration or `unsafe` declaration. This is only a textual scan of those files. It does not establish that all imported definitions are axiom-free, independently verify the mathematics, or compile/replay the external project.
+
+**Conclusion of this pass:** no sign inconsistency was identified in the inspected composition of the local residue, oriented edge, jump, cycle, Riemann-pairing and Abel–Jacobi steps. This is a source-level proof-composition audit, not independent proof verification. The full external Lean 4.33.1 replay, the exact application of `hF), and the remaining classical/literature comparisons stay open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
