@@ -318,3 +318,7 @@ Section 6.47 adds eleven theorem-wrapper/solution pairs (22 file pins): five `Pl
 
 Section 6.48 adds the theorem/solution pair for `Place.ordDiff_eq_ord_diffCoeff` (two exact pins). It converts the order of a Kähler differential into the order of its local coefficient at a place with an order-one parameter, under the upstream characteristic-zero and finite-dimensionality hypotheses. Its eight direct custom imports, including the valuation-addition lemma, were already pinned. The wrapper and solution blob SHAs were verified against the immutable source revision. This closes the direct import boundary of the pair, not an upstream Lean replay.
 
+
+## S5 Tate commutator finite-dimensionality
+
+Section 6.49 adds the theorem-wrapper/solution pair for `KwF4gRRTateCommFinite` (two exact pins). The 1,258-line solution builds the Tate projector and pole-window framework, reduces finite-dimensionality of the commutator range to a DVR quotient-power/cotangent finiteness statement, and discharges the cotangent quotient using the finite residue-field hypothesis. Its fifteen direct custom definition imports, including completion, divisor, residue and DVR structures, are already pinned. The wrapper/solution mapping and both blob SHAs were checked against the immutable upstream revision. This records the theorem's source route and immediate imports only; the internal helper graph is not independently replayed. S5 remains partially source-audited.

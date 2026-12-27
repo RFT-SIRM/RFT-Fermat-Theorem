@@ -10596,6 +10596,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_ordDiff_eq_ord_diffCoeff.lean",
           "blob_sha": "d8fdbc6cfb9a07564d06dba7c6702d04e7f5e32a",
           "role": "S5 differential valuation dependency: order of a differential equals the order of its local differential coefficient at an order-one place (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_tateCommFinite.lean",
+          "blob_sha": "ad8a1e07d8e545d94f2b6ee1e0f4b641c2f8841c",
+          "role": "S5 Tate residue/completion dependency: finite-dimensional commutator range theorem (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_tateCommFinite.lean",
+          "blob_sha": "80ab88ad3a55fc859e63ee1501f844061b9239aa",
+          "role": "S5 Tate residue/completion dependency: finite-dimensional commutator range theorem (proof)"
         }
       ]
     },

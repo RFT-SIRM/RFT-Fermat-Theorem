@@ -445,3 +445,8 @@ Section 6.48 adds one theorem-wrapper/solution pair (two exact source pins) for 
 
 The solution writes a differential in the one-dimensional local differential basis at an order-one parameter, compares it with the alternate uniformizer, and uses the existing scaling and valuation-addition identities. All eight direct custom imports of the solution, including `Place.ord_add_eq_of_lt`, are already pinned in the registry. This closes this pair's direct custom-import boundary; it is not a replay of the upstream theorem or of its transitive graph. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
+
+
+### S5 Tate commutator finite-dimensionality — §6.49
+
+The `tateCommFinite` theorem is the finite-dimensionality input consumed by the Tate trace-compatibility and agreement statements. Its 1,258-line solution was inspected at the source level. It constructs the Tate projector and pole-window submodules, proves finite-dimensionality through the quotient by the integral part, reduces this to finite-dimensionality of powers of the completed-DVR maximal ideal quotient, and closes the cotangent quotient using the finite residue-field hypothesis. The wrapper and solution each import the relevant divisor, place, curve, canonical-divisor, residue and completion structures; all fifteen custom definition imports are already in the registry. The pair's upstream blob SHAs were verified. This does not amount to an external Lean replay or independent verification of all internal helper lemmas. S5 remains **PARTIALLY_SOURCE_AUDITED**.

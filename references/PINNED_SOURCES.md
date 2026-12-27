@@ -2227,3 +2227,5 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 |---|---|---|
 | Theorems/Thm_AlgebraicCurve_Place_ordDiff_eq_ord_diffCoeff.lean | cd317459364ca6386f1eb47b28f5392f15d6cd70 | Theorem wrapper: differential order equals the order of its local coefficient |
 | P2M/Sol/S_AlgebraicCurve_Place_ordDiff_eq_ord_diffCoeff.lean | d8fdbc6cfb9a07564d06dba7c6702d04e7f5e32a | Proof: differential order equals the order of its local coefficient |
+| Theorems/Thm_AlgebraicCurve_tateCommFinite.lean | ad8a1e07d8e545d94f2b6ee1e0f4b641c2f8841c | finite-dimensional Tate commutator range (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_tateCommFinite.lean | 80ab88ad3a55fc859e63ee1501f844061b9239aa | finite-dimensional Tate commutator range (proof) |
