@@ -1,0 +1,79 @@
+# S4–S6 source map: modularity, level lowering and contradiction
+
+**External repository:** `anthropics/fermats-last-theorem`  
+**Immutable source revision:** `6e837e75355538c7f80bab5b956861e86c4eacc2`  
+**Current local status:** `SOURCE_MAP_ONLY`
+
+## Status boundary
+
+This document records the source-path summary and the selected entry points exposed by the pinned upstream proof path. It is a navigation and audit plan, not a declaration-level proof audit. The accompanying [declaration snapshot](STAGE_04_06_DECLARATION_SNAPSHOT.md) records selected theorem headers, imports, line counts and blob hashes; it does not inspect complete proof bodies or every imported dependency.
+
+S4, S5 and S6 therefore remain `SOURCE_MAP_ONLY`. The upstream formalization has not been rebuilt or replayed by this repository. No local proof of Fermat's Last Theorem is claimed.
+
+## S4 — Modularity in the required semistable setting
+
+The target is the modularity statement for the Frey curve under the exact nonzero-discriminant and semistable-model hypotheses used by the pinned development.
+
+The mapped entry points include:
+
+- `FreyPackage.frey_isModular`;
+- `WeierstrassCurve.modularity_of_semistableModel`;
+- `WeierstrassCurve.modThreeOrFiveIrreducible`;
+- the Frey-specific residual modularity result with its inertia and discriminant conditions;
+- the two restricted modularity-lifting results at conductor level for p = 3 and p ∈ {3, 5};
+- `WeierstrassCurve.threeFiveSwitchCurve` and `WeierstrassCurve.isResiduallyModularOfLevel_of_switch`.
+
+The source path uses a residual modularity input, restricted modularity lifting, and a 3–5 switch for the case in which the mod-3 route is unavailable. These are tailored formal statements with level, inertia, irreducibility and divisibility hypotheses. They must not be replaced in the reconstruction by unrestricted textbook versions of Langlands–Tunnell or modularity lifting.
+
+In this formalization, `IsModular` is used through agreement of good-prime Frobenius traces with a normalized weight-two eigenform. This description is intentionally narrower than an unqualified claim about arbitrary modular parametrizations or L-functions.
+
+**Acceptance gate for S4:** record the complete types and proof bodies of the modularity theorem, residual modularity theorem, both lifting theorems and the switch construction; trace every required local hypothesis to the Frey model; compare the restricted conclusions with the corresponding primary-paper statements.
+
+## S5 — Level lowering to level two
+
+The mapped top-level declaration is `FreyPackage.level_lowering_to_two`. Its selected statement header takes modularity of the Frey curve and irreducibility of the residual representation, and concludes the existence of a nonzero weight-two cusp form on Γ₀(2):
+
+`∃ f : CuspForm (CongruenceSubgroup.Gamma0 2) 2, f ≠ 0`.
+
+The source path factors the argument through:
+
+- `FreyPackage.modularRepOfConductorLevel`;
+- `FreyPackage.level_lowering_to_two_of_conductorLevel`;
+- `FreyPackage.level_lowering_odd_prime_of_conductorLevel`;
+- `FreyPackage.level_lowering_at_p_of_conductorLevel`;
+- `FreyCurve.isPeuRamifieeAt_odd_of_integralForm`.
+
+The distinction between the odd-prime removal and the residual-prime step is material. The finite-flat / peu-ramifiée condition is part of the local hypothesis and must remain explicit. In the source's terminology, “arises from” is a congruence of Frobenius traces in the stated residue setting; it must not be rewritten as an isomorphism of Galois representations.
+
+**Acceptance gate for S5:** record the exact residual representation, conductor support, prime-by-prime hypotheses, trace-congruence modulus and coefficient field; inspect the finite-flat / peu-ramifiée input and verify that the final theorem's hypotheses are all supplied by S3 and S4.
+
+## S6 — Vanishing of the level-two cusp-form space
+
+The mapped declaration is `ModularForm.S2_Gamma0_2_eq_zero`. Its selected theorem header states that every element of `CuspForm (CongruenceSubgroup.Gamma0 2) 2` is zero. S5 supplies a nonzero element of exactly this space, so the two statements yield the final contradiction.
+
+The pinned proof file imports modular-form norm/trace and dimension-formula material, congruence-subgroup results, group-index results, and finite-field tactics. The declaration snapshot records the selected imports and headers, but the complete dependency and proof audit remains open.
+
+The adjacent level-one vanishing statement `ModularForm.S2_Gamma0_one_eq_zero` is also mapped in the declaration index. Its relation to the level-two argument must be established from the proof body, not inferred from its name.
+
+**Acceptance gate for S6:** inspect the complete level-two theorem proof and its exact supporting dimension/index lemmas; confirm that the cusp-form type and weight agree exactly with the nonzero form produced by S5; identify the actual contradiction step and any coercions or subgroup equalities it uses.
+
+## Pinned source files and known pin boundary
+
+The declaration snapshot covers selected S4, S5 and S6 theorem/proof files at the immutable source revision. All eight file headers currently represented in that snapshot have matching blob hashes in `data/source-pins.json`. The registry records source blobs, not a local build of the upstream project.
+
+Useful local records:
+
+- [External proof spine](PROOF_SPINE.md)
+- [Declaration index](DECLARATION_MAP.md)
+- [S1–S3 source audit](STAGE_01_03_AUDIT.md)
+- [S4–S6 declaration snapshot](STAGE_04_06_DECLARATION_SNAPSHOT.md)
+- [Pinned source registry](../references/PINNED_SOURCES.md)
+- [Machine-readable audit status](../data/audit-status.json)
+
+## Global evidence boundary
+
+- Fermat's Last Theorem is established; this repository does not claim a new proof.
+- S4–S6 are source maps, not completed declaration-level audits.
+- A pinned source hash confirms source identity, not the mathematical correctness of a proof body.
+- The external Lean formalization has not been rebuilt or replayed locally here.
+- The local Lean target checks statement equivalence only.

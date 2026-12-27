@@ -1,8 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="30" viewBox="0 0 150 30" role="img" aria-label="GALOIS REP: SOURCE MAP">
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#142536"/><stop offset="1" stop-color="#0B1520"/></linearGradient></defs>
-  <rect x="0.6" y="0.6" width="148.8" height="28.8" rx="6.5" fill="url(#bg)" stroke="#34495C" stroke-width="1.1"/>
-  <rect x="1.2" y="1.2" width="3.1" height="27.6" rx="1.5" fill="#9376D6"/>
-  <text x="11" y="10.7" fill="#9CB1C2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="6.8" font-weight="650" letter-spacing="0.65">GALOIS REP</text>
-  <text x="11" y="22.1" fill="#EEF4F8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9.1" font-weight="720" letter-spacing="0.18">SOURCE MAP</text>
-  <circle cx="137" cy="15" r="6" fill="#9376D6" opacity="0.14"/><circle cx="137" cy="15" r="2.5" fill="#9376D6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="34" viewBox="0 0 168 34" role="img" aria-label="Galois representation: source map">
+<defs>
+  <linearGradient id="badge-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EADFFF"/><stop offset="1" stop-color="#CDB9FF"/></linearGradient>
+  <linearGradient id="badge-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7856B8"/><stop offset=".5" stop-color="#FFFFFF"/><stop offset="1" stop-color="#7856B8"/></linearGradient>
+</defs>
+<rect x="1.2" y="1.2" width="165.6" height="31.6" rx="8" fill="none" stroke="#7856B8" stroke-opacity=".18" stroke-width="3"/>
+<rect x="1.2" y="1.2" width="165.6" height="31.6" rx="8" fill="url(#badge-bg)" stroke="url(#badge-rim)" stroke-width="1.35"/>
+<path d="M9 3.1H159" stroke="#FFFFFF" stroke-opacity=".88" stroke-width=".9" stroke-linecap="round"/>
+<circle cx="17" cy="17" r="10.1" fill="#FFFFFF" fill-opacity=".78" stroke="#7856B8" stroke-width="1"/>
+<circle cx="17" cy="17" r="7.6" fill="none" stroke="#7856B8" stroke-opacity=".32" stroke-width=".75"/>
+<g fill="none" stroke="#7856B8" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M17 12.5 L12 21 M17 12.5 L22 21"/><circle cx="17" cy="11.5" r="2"/><circle cx="11.5" cy="22" r="2"/><circle cx="22.5" cy="22" r="2"/></g>
+<text x="31" y="13" font-family="Arial,Helvetica,sans-serif" font-size="6" font-weight="700" letter-spacing=".55" fill="#7856B8">GALOIS REP</text>
+<text x="31" y="25.8" font-family="Arial,Helvetica,sans-serif" font-size="8.25" font-weight="700" letter-spacing=".02" fill="#44336C">Source map</text>
+<circle cx="155.5" cy="17" r="4.5" fill="#CDB9FF" stroke="#7856B8" stroke-width=".9"/>
+<circle cx="155.5" cy="17" r="1.35" fill="#7856B8"/>
 </svg>

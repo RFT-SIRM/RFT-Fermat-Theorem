@@ -276,6 +276,16 @@
           "path": "Theorems/Thm_FreyPackage_modularRepOfConductorLevel.lean",
           "blob_sha": "2902b2532b3d1e60b5bff50d8de4b928b425e987",
           "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_modularity_of_semistableModel.lean",
+          "blob_sha": "cf9263491f5a4c437773e6261b74c0e5fea58390",
+          "role": "S4-S6 declaration header; source identity checked at the pinned upstream commit"
+        },
+        {
+          "path": "Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean",
+          "blob_sha": "308964318e901e3f9395f40e4b9b389b4a0320c7",
+          "role": "S4-S6 declaration header; source identity checked at the pinned upstream commit"
         }
       ]
     },

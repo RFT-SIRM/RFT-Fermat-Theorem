@@ -3,19 +3,19 @@
 <p align="center"><sub>EXACT STATEMENT / SOURCE-PINNED AUDIT / CLASSICAL RECONSTRUCTION / LEAN VERIFICATION</sub></p>
 
 <p align="center">
-  <a href="FLT_STATEMENT.md"><img src="docs/badges/flt-target.svg" width="150" height="30" alt="FLT target statement fixed"></a>&nbsp;
-  <a href="proof_audit/PROOF_SPINE.md"><img src="docs/badges/frey-route.svg" width="150" height="30" alt="Six-stage Frey route mapped"></a>&nbsp;
-  <a href="proof_audit/DECLARATION_MAP.md"><img src="docs/badges/galois-audit.svg" width="150" height="30" alt="Galois representation source map"></a>&nbsp;
-  <a href="proof_audit/DECLARATION_MAP.md"><img src="docs/badges/modularity.svg" width="150" height="30" alt="Modularity source map"></a>&nbsp;
-  <a href="proof_audit/DECLARATION_MAP.md"><img src="docs/badges/level-lowering.svg" width="150" height="30" alt="Level lowering source map"></a>
+  <a href="FLT_STATEMENT.md"><img src="docs/badges/flt-target.svg?v=20261227-light" width="151" height="31" alt="FLT target: statement and conventions fixed"></a>&nbsp;&nbsp;
+  <a href="proof_audit/PROOF_SPINE.md"><img src="docs/badges/frey-route.svg?v=20261227-light" width="151" height="31" alt="Frey route: six stages mapped"></a>&nbsp;&nbsp;
+  <a href="proof_audit/DECLARATION_MAP.md"><img src="docs/badges/galois-audit.svg?v=20261227-light" width="151" height="31" alt="Galois representation: source map"></a>&nbsp;&nbsp;
+  <a href="proof_audit/STAGE_04_06_SOURCE_MAP.md"><img src="docs/badges/modularity.svg?v=20261227-light" width="151" height="31" alt="Modularity: source map"></a>&nbsp;&nbsp;
+  <a href="proof_audit/STAGE_04_06_SOURCE_MAP.md"><img src="docs/badges/level-lowering.svg?v=20261227-light" width="151" height="31" alt="Level lowering: source map"></a>
 </p>
 
 <p align="center">
-  <a href="RFTFermat/Target.lean"><img src="docs/badges/lean-bridge.svg" width="150" height="30" alt="Lean 4 statement bridge checked"></a>&nbsp;
-  <a href="references/PINNED_SOURCES.md"><img src="docs/badges/pinned-source.svg" width="150" height="30" alt="Upstream formalization commit pinned"></a>&nbsp;
-  <a href="proof_audit/CLASSICAL_RECONSTRUCTION.md"><img src="docs/badges/classical-audit.svg" width="150" height="30" alt="Classical reconstruction in progress"></a>&nbsp;
-  <a href="CLAIMS_AND_EVIDENCE.md"><img src="docs/badges/evidence-ledger.svg" width="150" height="30" alt="Claims and evidence register"></a>&nbsp;
-  <a href="https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/workflows/ci.yml"><img src="https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/workflows/ci.yml/badge.svg?branch=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9" width="150" height="30" alt="GitHub Actions CI status"></a>
+  <a href="RFTFermat/Target.lean"><img src="docs/badges/lean-bridge.svg?v=20261227-light" width="151" height="31" alt="Lean 4: local statement bridge checked"></a>&nbsp;&nbsp;
+  <a href="references/PINNED_SOURCES.md"><img src="docs/badges/pinned-source.svg?v=20261227-light" width="151" height="31" alt="Upstream FLT source: immutable commit pinned"></a>&nbsp;&nbsp;
+  <a href="proof_audit/CLASSICAL_RECONSTRUCTION.md"><img src="docs/badges/classical-audit.svg?v=20261227-light" width="151" height="31" alt="Classical proof reconstruction: audit in progress"></a>&nbsp;&nbsp;
+  <a href="CLAIMS_AND_EVIDENCE.md"><img src="docs/badges/evidence-ledger.svg?v=20261227-light" width="151" height="31" alt="Evidence: claims and status register"></a>&nbsp;&nbsp;
+  <a href="https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/workflows/ci.yml"><img src="docs/badges/ci-workflow.svg?v=20261227-light" width="151" height="31" alt="Project integrity: open workflow and checks"></a>
 </p>
 
 <p align="center"><sub>RESEARCH SNAPSHOT · 27 DECEMBER 2026 · LOCAL STATEMENT BRIDGE CHECKED · CLASSICAL RECONSTRUCTION IN PROGRESS</sub></p>
@@ -41,6 +41,7 @@ The local Lean target is aligned with Mathlib's `FermatLastTheorem` formulation 
 | [External proof audit](proof_audit/EXTERNAL_FORMALIZATION.md) | Pin the published Lean source, record its theorem statement, proof route, axiom boundary and reported verification. |
 | [Proof spine](proof_audit/PROOF_SPINE.md) | Explain the six main mathematical stages from exponent reduction to the level-two cusp-form contradiction. |
 | [Declaration map](proof_audit/DECLARATION_MAP.md) | Index exact upstream theorem entry points and their audit status. |
+| [S4–S6 source map](proof_audit/STAGE_04_06_SOURCE_MAP.md) | Map modularity, level lowering and the final contradiction without overstating the unfinished declaration audit. |
 | [Session plan](docs/SESSION_PLAN.md) | Define acceptance-gated research sessions and required outputs. |
 | [Current status](CURRENT_STATUS.md) | Record the evidence boundary and latest verified local CI state. |
 | [Classical reconstruction](proof_audit/CLASSICAL_RECONSTRUCTION.md) | Rewrite each implication with its hypotheses, definitions, source references and unresolved reader obligations. |

@@ -134,6 +134,69 @@ class ProjectIntegrityTests(unittest.TestCase):
         self.assertEqual(root.attrib.get("height"), "460")
         self.assertTrue(root.attrib.get("aria-labelledby"))
 
+    def test_badge_family_matches_light_rh_geometry(self) -> None:
+        import xml.etree.ElementTree as ET
+
+        badge_names = (
+            "flt-target.svg", "frey-route.svg", "galois-audit.svg",
+            "modularity.svg", "level-lowering.svg", "lean-bridge.svg",
+            "pinned-source.svg", "classical-audit.svg", "evidence-ledger.svg",
+            "ci-workflow.svg",
+        )
+        ns = {"svg": "http://www.w3.org/2000/svg"}
+
+        def luminance(hex_color: str) -> float:
+            rgb = [int(hex_color[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+            linear = [
+                channel / 12.92 if channel <= 0.04045
+                else ((channel + 0.055) / 1.055) ** 2.4
+                for channel in rgb
+            ]
+            return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2]
+
+        for name in badge_names:
+            root = ET.parse(ROOT / "docs/badges" / name).getroot()
+            self.assertEqual(root.attrib.get("width"), "168", name)
+            self.assertEqual(root.attrib.get("height"), "34", name)
+            self.assertEqual(root.attrib.get("viewBox"), "0 0 168 34", name)
+            self.assertIsNotNone(root.find("svg:rect[@rx='8']", ns), name)
+            gradient = root.find("svg:defs/svg:linearGradient[@id='badge-bg']", ns)
+            self.assertIsNotNone(gradient, name)
+            stops = gradient.findall("svg:stop", ns)
+            self.assertEqual(len(stops), 2, name)
+            for stop in stops:
+                color = stop.attrib.get("stop-color", "")
+                self.assertRegex(color, r"^#[0-9A-Fa-f]{6}$", name)
+                self.assertGreaterEqual(luminance(color), 0.68, name)
+
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        badge_lines = [line for line in readme.splitlines() if '<img src="docs/badges/' in line]
+        self.assertEqual(len(badge_lines), 10)
+        self.assertTrue(all('width="151" height="31"' in line for line in badge_lines))
+        badge_names_in_readme = [
+            line.split('src="docs/badges/', 1)[1].split('"', 1)[0].split("?", 1)[0]
+            for line in badge_lines
+        ]
+        self.assertEqual(len(set(badge_names_in_readme)), 10)
+
+    def test_s4_s6_declaration_snapshot_blob_hashes_match_registry(self) -> None:
+        snapshot = (ROOT / "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md").read_text(encoding="utf-8")
+        pins = json.loads((ROOT / "data/source-pins.json").read_text(encoding="utf-8"))
+        source = next(item for item in pins["sources"] if item["id"] == "anthropic-flt-lean")
+        registered = {item["path"]: item["blob_sha"] for item in source["files"]}
+        blocks = snapshot.split("\n### ")[1:]
+        self.assertEqual(len(blocks), 8)
+        for block in blocks:
+            lines = block.splitlines()
+            path_line = next(line for line in lines if line.startswith("**File:**"))
+            blob_line = next(line for line in lines if line.startswith("**Blob SHA:**"))
+            registry_line = next(line for line in lines if line.startswith("**Registry pin:**"))
+            path = path_line.split("`")[1]
+            blob = blob_line.split("`")[1]
+            registry_pin = registry_line.split("`")[1]
+            self.assertEqual(blob, registry_pin)
+            self.assertEqual(registered.get(path), blob)
+
 
 if __name__ == "__main__":
     unittest.main()

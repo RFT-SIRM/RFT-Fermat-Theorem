@@ -105,8 +105,8 @@ theorem not_dvd_c₄Int (P : FreyPackage) {q : ℤ} (hq : Prime q)
 
 **File:** `Theorems/Thm_WeierstrassCurve_modularity_of_semistableModel.lean`  
 **Blob SHA:** `cf9263491f5a4c437773e6261b74c0e5fea58390`  
-**Registry pin:** `not present`  
-**Pin match:** no  
+**Registry pin:** `cf9263491f5a4c437773e6261b74c0e5fea58390`  
+**Pin match:** yes  
 **Lines:** 132
 
 **Direct imports**
@@ -288,8 +288,8 @@ theorem solution (P : FreyPackage) (hmod : P.freyCurve.IsModular)
 
 **File:** `Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean`  
 **Blob SHA:** `308964318e901e3f9395f40e4b9b389b4a0320c7`  
-**Registry pin:** `not present`  
-**Pin match:** no  
+**Registry pin:** `308964318e901e3f9395f40e4b9b389b4a0320c7`  
+**Pin match:** yes  
 **Lines:** 14
 
 **Direct imports**
