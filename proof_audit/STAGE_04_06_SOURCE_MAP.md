@@ -97,3 +97,8 @@ Section 7 of the S5 dependency map tracks the finite component-indexed open char
 ## S5 local Néron-mapping criterion
 
 Section 8 of the S5 dependency map records the Henselian local extension mechanism: DVR stalks and integral neighbourhoods, dense sections over the algebraically closed residue field, open-neighbourhood extension, regular-local/Cohen-Macaulay dimension control for the diagonal difference, and fppf descent. The detailed transitive proof trees below the named theorems remain open; S5 remains partial.
+
+
+## S5 Henselian and Hartogs foundations
+
+Section 9 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the concrete Henselian root-lifting route, graph scheme-theoretic image and birational stalk argument, and the affine Hartogs criterion for morphisms to affine targets. The codimension-one normality criterion also explains the rational-map obstruction used to extend the diagonal difference. The transitive Hensel, associated-prime and scheme-image proof trees remain open.

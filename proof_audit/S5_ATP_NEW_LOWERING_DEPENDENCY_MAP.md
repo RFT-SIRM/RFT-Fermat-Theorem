@@ -248,3 +248,56 @@ The proof checks equality of the two pullbacks of this candidate to Z×_T Z. It 
 ### 8.5 Remaining boundary
 
 This pass maps the central proof mechanisms for the local section-density argument, the finite irreducible-component open cover, the regular-local/Cohen-Macaulay dimension estimate, and the fppf descent step. It does not close all transitive imports below the smooth-stalk, Henselian-density, rational-map, regular-local and Cohen-Macaulay theorems; the original Jacobian chart model and the earlier finite-flat, abq-fibre and Chebotarev/Eisenstein branches also remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 9. Henselian lifting, graph-image extension and Hartogs continuation
+
+### 9.1 The density input is reduced to closed points and Hensel lifting
+
+For a locally finite-type scheme over an algebraically closed field, the set of closed points is dense because the scheme is Jacobson. Every closed point is the image of a rational point over the algebraically closed field. In the application, the closed fibre of a smooth scheme over the Henselian valuation ring is first treated as a smooth scheme over the algebraically closed residue field. A point of this closed fibre gives a residue-field section; the Henselian lifting theorem then lifts that section to a section over the valuation ring.
+
+The ring-level Henselian lifting proof is explicit. For a standard-etale presentation over a multivariable polynomial algebra, lift the polynomial variables arbitrarily through the surjective residue map, then use the Hensel root-lifting theorem at a simple root: the defining polynomial vanishes modulo the maximal ideal and its derivative is a unit there. For a general smooth finitely presented algebra, localize at an element outside the prime kernel to obtain a standard-etale presentation; the chosen residue-field homomorphism extends to that localization because the inverted element maps to a unit. An etale algebra is reduced to the standard-etale case by the etale-local presentation theorem. The smooth algebra is treated by the standard smooth local presentation and a tensor-product etale algebra.
+
+Thus the density of integral sections used in Section 8 is the combination of a Jacobson closed-point theorem and a concrete Henselian algebra-lifting argument; it is not an unrestricted assertion that every closed-fibre point automatically lifts without the smoothness and Henselian hypotheses.
+
+### 9.2 Pointwise graph lifting and scheme-theoretic image
+
+The pointwise-to-open extension theorem forms the graph of the generic-fibre morphism inside the pullback of source and target over the generic field. For each point of the dense set D, a valuation-ring point in the pullback supplies a map whose generic point lies in the range of this graph. Because the source is integral and the graph map is quasi-compact, its scheme-theoretic image is a closed integral subscheme. If the source of the pointwise map is reduced, kernel containment proves that the map factors through the scheme-theoretic image. A specialization/closure theorem then shows that the selected closed-fibre point lies in the image of the graph projection.
+
+The resulting point in the graph image is the input for the local extension theorem. This separates two tasks: first prove that the graph image contains the special point; then extend the generic-fibre morphism near that point.
+
+### 9.3 The graph-image extension is a birational local argument
+
+The graph-image extension theorem uses:
+1. The generic-fibre graph is an immersion and quasi-compact, so its scheme-theoretic image is integral.
+2. The projection of that image to the integral source has the same generic point and induces an isomorphism on the generic-point stalk. This is the birational input.
+3. At the selected special point, the source stalk is a DVR. The generic-point stalk isomorphism propagates to this DVR stalk: fraction-field comparison gives injectivity, while the DVR valuation argument gives surjectivity.
+4. The inverse stalk map defines a morphism from the spectrum of the source stalk into the graph image. The fromSpecStalk spreading-out theorem extends that stalk morphism to an open neighbourhood.
+5. The resulting local morphism projects to the identity on the source and therefore gives the desired extension of the original generic-fibre map over that open neighbourhood.
+
+This is the local bridge used after pointwise image membership in Section 8. It is not a global extension theorem by itself.
+
+### 9.4 The affine Hartogs theorem behind rational-map continuation
+
+For an integral locally Noetherian scheme X with integrally closed stalks and an affine target Y, the repository proves:
+if an open V contains every point x for which the stalk Krull dimension is at most one, then every morphism V→Y extends uniquely to X.
+
+On an affine X, the proof reduces to the following ring statement. A section on V gives an element of the function field. For every height-one prime p, the corresponding point lies in V, so the element has a denominator representation with denominator outside p. In a Noetherian integrally closed domain, such a fraction belongs to the domain if it is regular at every height-one prime. The formal proof selects an associated prime of the principal denominator quotient; normality makes its localization a DVR, hence this associated prime has height one. The assumed local representation then contradicts the denominator being non-divisible. Thus the section extends over the affine whole.
+
+For a general X, the proof constructs integral affine neighbourhoods using the domain property of the stalks, proves the affine result on each piece, and glues the unique extensions. Uniqueness on intersections follows from agreement on a nonempty dense open in an integral scheme.
+
+### 9.5 The rational-map obstruction uses the contrapositive
+
+The rational-map lemma starts from a point x outside the domain of a rational map on an integral, locally Noetherian scheme with integrally closed stalks. If every point outside the domain specializing to x had stalk dimension greater than one, the complement of the rational-map domain would avoid the entire codimension-one locus on a suitable open neighbourhood of x. The affine Hartogs theorem would then extend the rational map across that neighbourhood, contradicting x being outside its domain. The proof makes this reduction precise by choosing a minimal prime of the closed complement in an affine neighbourhood and removing the finitely many other minimal components. It therefore produces a specialization z outside the domain with stalk Krull dimension at most one.
+
+This is the dimension-theoretic input used in Section 8 to prove that the diagonal lies in the open locus where the relative group-law difference extends.
+
+### 9.6 Remaining transitive boundary
+
+The mechanisms above are now mapped through their immediate theorem wrappers and proof files. The remaining unclosed imports include:
+- the deeper Hensel lemma for etale algebras and its reduction from smooth presentations;
+- the full associated-prime/normal-localization proof tree below the height-one criterion;
+- the detailed scheme-theoretic image and fromSpecStalk spreading-out infrastructure;
+- the full local-to-global patching of affine-target morphisms and the underlying noetherian/normal-scheme facts.
+
+The component-group, Néron chart, finite-flat Hopf, abq-fibre/degeneracy and Chebotarev/Eisenstein branches remain as previously listed. S5 remains **PARTIALLY_SOURCE_AUDITED**.

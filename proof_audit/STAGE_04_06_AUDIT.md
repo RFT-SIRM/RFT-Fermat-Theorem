@@ -140,3 +140,8 @@ The audit distinguishes generic-fibre surjectivity supplied by exists_neronGlue 
 ## S5 fifth-pass Henselian local-extension audit
 
 Section 8 of the S5 dependency map traces the local extension argument through the DVR stalk at a unique closed-fibre specialization, an integral compact neighbourhood, density of Henselian sections, pointwise extension on a dense set and passage to an open neighbourhood. It then follows the local-to-open gluing, the regular-local/Cohen-Macaulay dimension argument for extending the diagonal difference, and fppf descent of the corrected morphism. The full transitive imports below these named algebraic-geometric lemmas remain open; S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 sixth-pass Henselian/Hartogs dependency audit
+
+Section 9 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) traces the algebraic foundations below the Henselian local-extension argument: closed-point density over an algebraically closed residue field; Henselian lifting through standard-etale presentations; factorization through a scheme-theoretic image; local graph-image extension from a generic-point stalk isomorphism to a DVR stalk; and affine Hartogs extension using normality and height-one primes. The rational-map obstruction is recorded as the contrapositive of this Hartogs extension mechanism. Deeper transitive imports remain open; S5 remains PARTIALLY_SOURCE_AUDITED.

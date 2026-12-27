@@ -228,9 +228,19 @@
           "role": "inspected source"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean",
+          "blob_sha": "579a228e97f5ff626f9814eacd58427f6e18864f",
+          "role": "S5 proof using Jacobson-space closed points"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean",
           "blob_sha": "a83294b35bbef33ae7308ceec4e9e39860043971",
           "role": "S5 proof of valuative criterion"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_existsUnique_extension_to_affine_of_isIntegrallyClosed_stalk.lean",
+          "blob_sha": "2ac51fa5c34ca853af8b25388f864821fa9e22b5",
+          "role": "S5 proof by normal stalks and height-one extension on affine opens"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_existsUnique_specMap_quotient_mk_comp_eq_of_completeOrthogonalIdempotents.lean",
@@ -263,6 +273,16 @@
           "role": "S5 proof of scheme chart gluing"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_opens_extension_of_fromSpecStalk.lean",
+          "blob_sha": "012057ebb58b406ced4f771116c7423cea709c20",
+          "role": "S5 proof using germ-injectivity and finite presentation"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_opens_extension_of_mem_image_graph.lean",
+          "blob_sha": "3e1646116e6bbfba1af1ea2f1f8bfce61984e244",
+          "role": "S5 proof by birational graph, local DVR stalk and chart gluing"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_opens_extension_of_pointwise_extension_dense.lean",
           "blob_sha": "a6b03695149b80682690e1a894f1828261deeae2",
           "role": "S5 proof of dense pointwise-to-open extension"
@@ -278,6 +298,31 @@
           "role": "S5 proof of fixed-field descent"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isDomain.lean",
+          "blob_sha": "ecae5d94f283ce3db48b0d570212cebfa09060c2",
+          "role": "S5 proof from reduced-source image factorization"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isReduced.lean",
+          "blob_sha": "5f9d4be04d0a1c0541b538a805cdf39b5d741a83",
+          "role": "S5 proof via kernel containment and closed immersion"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isIntegral_image_and_isIso_stalkMap_toImage_genericPoint.lean",
+          "blob_sha": "11ed97a9e5841da1e92ceefcb4cf6e7ede1f3252",
+          "role": "S5 proof of integral scheme-theoretic image"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isIso_stalkMap_of_isIso_stalkMap_genericPoint.lean",
+          "blob_sha": "5775dff5a0fb334e8d07b782de5d031e4dd90861",
+          "role": "S5 proof of DVR stalk-map isomorphism by fraction field comparison"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_mem_range_of_specializes_of_mem_closure.lean",
+          "blob_sha": "9f27705470884e39c0aaf48f2ae387c40b6a0074",
+          "role": "S5 proof via generic points of irreducible components"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_isClosed_range_of_not_exists_section_comp_eq.lean",
           "blob_sha": "6179009ca3e4b28328eee6c50705f9fc1e2ebaae",
           "role": "S5 proof of closedness obstruction to extension"
@@ -291,6 +336,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_dense_setOf_exists_section_of_henselianLocalRing_of_isAlgClosed.lean",
           "blob_sha": "2b1dafacf42ef0d4200f77d7d56797a64402b121",
           "role": "S5 proof of density of Henselian sections"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_exists_comp_eq_id_and_specMap_comp_eq_of_henselianLocalRing.lean",
+          "blob_sha": "7c1e4e94fdba13ff7e9a8dca0fb2de7b0793ac19",
+          "role": "S5 proof of smooth section lifting"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_isDiscreteValuationRing_stalk_of_forall_specializes.lean",
@@ -548,6 +598,11 @@
           "role": "S5 proof of overlap closed immersion criterion"
         },
         {
+          "path": "P2M/Sol/S_HenselianLocalRing_exists_algHom_lift_of_etale.lean",
+          "blob_sha": "253afcdc10f78890cf09bcdb93441f7ec6d94a0b",
+          "role": "S5 proof by standard-etale presentation and Hensel root lifting"
+        },
+        {
           "path": "P2M/Sol/S_HenselianLocalRing_exists_completeOrthogonalIdempotents_forall_isLocalRing_quotient_of_moduleFinite.lean",
           "blob_sha": "7f3381f71956823f877646cfd85244ebc4b95318",
           "role": "S5 proof of idempotent decomposition"
@@ -593,6 +648,11 @@
           "role": "S5 proof of point-count/rank equality"
         },
         {
+          "path": "P2M/Sol/S_Ideal_height_eq_one_of_isDiscreteValuationRing_localization_atPrime.lean",
+          "blob_sha": "05b5bdfc1adf99ab4887756974b3c750f703e7b0",
+          "role": "S5 proof by the one-dimensional local principal ideal ring theorem"
+        },
+        {
           "path": "P2M/Sol/S_IsCyclotomicExtension_Rat_eleven_pid.lean",
           "blob_sha": "be79549cdd96ce13f78acea493c4bba8c387a22f",
           "role": "S3 source-level dependency audit"
@@ -606,6 +666,21 @@
           "path": "P2M/Sol/S_IsCyclotomicExtension_Rat_thirteen_pid.lean",
           "blob_sha": "2cc8aa1c356010d80e139ed6216d47a8c31d2148",
           "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_IsIntegrallyClosed_exists_algebraMap_eq_of_forall_height_eq_one.lean",
+          "blob_sha": "8a2687dd8a2e526bc9de622273a8e3c8e030ab21",
+          "role": "S5 proof from associated primes of the denominator ideal"
+        },
+        {
+          "path": "P2M/Sol/S_IsIntegrallyClosed_height_eq_one_of_mem_associatedPrimes.lean",
+          "blob_sha": "70f0222c316b002a269f5c6ebcc37083001fb128",
+          "role": "S5 proof via DVR localization"
+        },
+        {
+          "path": "P2M/Sol/S_IsIntegrallyClosed_isDiscreteValuationRing_localization_of_mem_associatedPrimes.lean",
+          "blob_sha": "2fc6e940f7f729015fae57e668f9da00e966229c",
+          "role": "S5 proof of DVR localization using the colon ideal"
         },
         {
           "path": "P2M/Sol/S_IsLocalRing_IsCohenMacaulayOfDim_ringKrullDim_quotient_add_height.lean",
@@ -963,9 +1038,19 @@
           "role": "inspected source"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean",
+          "blob_sha": "715b03c4ce15babef46efc971b8d6a6b9793af1d",
+          "role": "S5 closed-point density for locally finite-type schemes over algebraically closed fields"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean",
           "blob_sha": "e33099d0b7aa38f4227a9000733d8d652d906f5d",
           "role": "S5 valuative lifting through universally closed finite morphisms"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_existsUnique_extension_to_affine_of_isIntegrallyClosed_stalk.lean",
+          "blob_sha": "b253c79eda96b37638caad76891e3cf1f9bd60e3",
+          "role": "S5 Hartogs extension of affine-target morphisms from a codimension-one containing open"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_existsUnique_specMap_quotient_mk_comp_eq_of_completeOrthogonalIdempotents.lean",
@@ -998,6 +1083,16 @@
           "role": "S5 gluing open scheme charts along a transition cocycle"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_opens_extension_of_fromSpecStalk.lean",
+          "blob_sha": "424df512a43549f2363ba1707902204874177d8a",
+          "role": "S5 spreading out a morphism from a point stalk to an open neighbourhood"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_opens_extension_of_mem_image_graph.lean",
+          "blob_sha": "71e05228411b61ff0ac12e39845023e235f54066",
+          "role": "S5 extension near a point from the scheme-theoretic image of a generic-fibre graph"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_opens_extension_of_pointwise_extension_dense.lean",
           "blob_sha": "7d952ebae1c68f631036d2a84235c3499a54e04d",
           "role": "S5 local extension from pointwise extension on a dense set"
@@ -1018,6 +1113,31 @@
           "role": "S5 descent of invariant scheme points to fixed field"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isDomain.lean",
+          "blob_sha": "f501620247379e2f24dc0ebef9f874b309dae1da",
+          "role": "S5 lifting through scheme-theoretic image for integral source"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isReduced.lean",
+          "blob_sha": "8182de97e3ea9a181d9365ee8d775138d900fce6",
+          "role": "S5 lifting a map through its scheme-theoretic image for reduced source"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_isIntegral_image_and_isIso_stalkMap_toImage_genericPoint.lean",
+          "blob_sha": "4a68edd9df1d4397abf681a185fbc570f15d2bd6",
+          "role": "S5 integrality and generic-point stalk isomorphism for quasi-compact immersions"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_isIso_stalkMap_of_isIso_stalkMap_genericPoint.lean",
+          "blob_sha": "6370c924547a727967c0fd789da5a38734a7c1da",
+          "role": "S5 stalk-map isomorphism propagates from the generic point to a DVR stalk"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_mem_range_of_specializes_of_mem_closure.lean",
+          "blob_sha": "9ebb8c7307330464aab96abf1186d697cc956b12",
+          "role": "S5 closure and specialization criterion for landing in an image"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_isClosed_range_of_not_exists_section_comp_eq.lean",
           "blob_sha": "e134a898a443e9c378453889600f094bffed1d2c",
           "role": "S5 closed generic-point image when no valuation-ring extension exists"
@@ -1031,6 +1151,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Smooth_dense_setOf_exists_section_of_henselianLocalRing_of_isAlgClosed.lean",
           "blob_sha": "b06c661f2eff69802343f68330629244d1776567",
           "role": "S5 density of sections through the closed fibre over a Henselian local ring"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Smooth_exists_comp_eq_id_and_specMap_comp_eq_of_henselianLocalRing.lean",
+          "blob_sha": "80047361c1371320ecad220e62b8c266650037f3",
+          "role": "S5 smooth sections over Henselian local rings"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Smooth_isDiscreteValuationRing_stalk_of_forall_specializes.lean",
@@ -1238,6 +1363,11 @@
           "role": "S5 non-extension criterion for overlap closed immersion"
         },
         {
+          "path": "Theorems/Thm_HenselianLocalRing_exists_algHom_lift_of_etale.lean",
+          "blob_sha": "1d85f111d37aaf4215601bfc4aeddf19696c646f",
+          "role": "S5 Henselian lifting of residue-field algebra maps through etale algebras"
+        },
+        {
           "path": "Theorems/Thm_HenselianLocalRing_exists_completeOrthogonalIdempotents_forall_isLocalRing_quotient_of_moduleFinite.lean",
           "blob_sha": "e82fd9bf018ad902e8db3be942beb08ade81e973",
           "role": "S5 Henselian decomposition into complete orthogonal idempotents"
@@ -1283,6 +1413,11 @@
           "role": "S5 count of algebra-valued points equals Hopf rank"
         },
         {
+          "path": "Theorems/Thm_Ideal_height_eq_one_of_isDiscreteValuationRing_localization_atPrime.lean",
+          "blob_sha": "a03713c943179af95c57d05f947a803c8f185e2a",
+          "role": "S5 height-one dimension of primes with DVR localization"
+        },
+        {
           "path": "Theorems/Thm_IsCyclotomicExtension_Rat_eleven_pid.lean",
           "blob_sha": "5a551a2d4bcfd29289e0b86e662f3b214748c225",
           "role": "S3 source-level dependency audit"
@@ -1296,6 +1431,21 @@
           "path": "Theorems/Thm_IsCyclotomicExtension_Rat_thirteen_pid.lean",
           "blob_sha": "6955c7861fd5c2997115da7da5395a692e5f0d5b",
           "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_IsIntegrallyClosed_exists_algebraMap_eq_of_forall_height_eq_one.lean",
+          "blob_sha": "8b6d9cd0773b952038c7a7213fcf03f57311ad70",
+          "role": "S5 integrally closed domain fraction-field element criterion at height-one primes"
+        },
+        {
+          "path": "Theorems/Thm_IsIntegrallyClosed_height_eq_one_of_mem_associatedPrimes.lean",
+          "blob_sha": "caa17d1748ac1cac4cf1a85a1a25fe2ca8bedfbf",
+          "role": "S5 height-one property for associated primes in normal Noetherian domains"
+        },
+        {
+          "path": "Theorems/Thm_IsIntegrallyClosed_isDiscreteValuationRing_localization_of_mem_associatedPrimes.lean",
+          "blob_sha": "e915c76185d709af70879bc8a5ca1c819598466f",
+          "role": "S5 DVR localization at associated primes of a principal quotient"
         },
         {
           "path": "Theorems/Thm_IsLocalRing_IsCohenMacaulayOfDim_ringKrullDim_quotient_add_height.lean",
