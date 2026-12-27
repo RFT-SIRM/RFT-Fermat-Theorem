@@ -5,9 +5,9 @@ Every session is an acceptance gate. A session is complete only when its recorde
 | Session | Focus | Required output | Acceptance |
 |---|---|---|---|
 | S0 | Foundation | Exact FLT target, source pins, evidence ledger, CI and Lean statement bridge | COMPLETE |
-| S1 | Target and exponent reduction | Full theorem type, Mathlib bridge, exponent-four/three/prime reduction map | Exact types and all exponent cases recorded |
-| S2 | Frey package | Normalization, curve equation, discriminant, conductor and semistability map | Every arithmetic hypothesis traced to the counterexample |
-| S3 | Residual irreducibility | p ≥ 17 argument, small-prime cases and local branch | Every prime range and dependency identified |
+| S1 | Target and exponent reduction | Full theorem type, Mathlib bridge, exponent-four/three/prime reduction map | COMPLETE — exact target, divisor split and p >= 5 hand-off recorded |
+| S2 | Frey package | Normalization, curve equation, discriminant, c4 and semistability map | COMPLETE — package constructor, integral model, Δ/c4 and semistability criterion source-audited; conductor map remains in S4/S5 |
+| S3 | Residual irreducibility | p >= 17 argument, small-prime cases and local branch | IN PROGRESS — exact predicates, cofixed-line reduction, special mod-8 and small-prime branches audited; full p >= 17 dependency graph open |
 | S4 | Modularity | Semistable modularity, residual modularity, modularity lifting and 3–5 switch | Restricted hypotheses and exact statements recorded |
 | S5 | Level lowering | Conductor-level representation, odd-prime step, p-step and S₂(Γ₀(2)) vanishing | Full implication chain recorded |
 | S6 | Formal audit | Imports, axiom output, source tree and final-check bridge | Reproducible external source audit complete |
