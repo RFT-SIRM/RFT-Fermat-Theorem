@@ -62,3 +62,13 @@ Detailed record: [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDI
 - File-level hashes for the opened external Lean and Mathlib files are recorded in data/source-pins.json and references/PINNED_SOURCES.md.
 
 This is source inspection, not a local rebuild of the external proof and not a new proof of FLT.
+
+## S1–S3 source-audit progress
+
+Detailed record: [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md).
+
+- **S1 source-audited:** exact theorem type, Mathlib divisor reduction, separate exponent-three/four branches, and the p ≥ 5 hand-off.
+- **S2 source-audited:** Frey package fields, constructor normalization, integral Weierstrass model, discriminant, c₄ and exact semistability predicate.
+- **S3 partially source-audited:** irreducibility predicate, cofixed-line conversion, special a mod 8 branch and small-prime dispatch. The 1,451-line p ≥ 17 proof and its complete dependency graph remain open.
+
+These statuses describe static source inspection. They do not mean the external formalization was rebuilt locally.
