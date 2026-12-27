@@ -70,3 +70,12 @@ Any new number-theoretic contribution must begin with an exact proposition, lite
 ## Verified local baseline — 27 December 2026
 
 [GitHub Actions run 52065505171](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52065505171) passed on commit `6a5c252302f43c586bf27d3ae22b3af687befbdc`: Python 3.11, Python 3.13, the Lean 4.37.1 / Mathlib v4.37.1 local target build, and the axiom audit. The external full FLT proof was not rebuilt by this workflow.
+
+
+## S1–S3 source-audit progress
+
+- [x] S1: exact target, divisor reduction, exponent 3/4 branches and prime-exponent hand-off inspected.
+- [x] S2: Frey package normalization, integral model, Δ, c₄ and semistability criterion inspected.
+- [ ] S3: complete the p ≥ 17 cofixed-line dependency audit. The representation definition, fixed/cofixed reduction, special mod-8 branch and small-prime cases have been inspected; the large-prime proof's complete imported dependency graph remains open.
+
+See [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md) and [references/PINNED_SOURCES.md](references/PINNED_SOURCES.md).
