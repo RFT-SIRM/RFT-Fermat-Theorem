@@ -10446,6 +10446,36 @@
           "path": "Theorems/Thm_WeierstrassCurve_variableChange_smul_eq_self_iff_of_tateNormalForm.lean",
           "blob_sha": "d379dd17a62b3bff80a46b5fe39796ed04f08d1e",
           "role": "Tate normal-form stabilizer criterion (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_isAlgebraic_adjoin_of_transcendental.lean",
+          "blob_sha": "c053b2178eb78dc871a1b22841a74a17dabb13b9",
+          "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve isAlgebraic adjoin of transcendental (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_isAlgebraic_adjoin_of_transcendental.lean",
+          "blob_sha": "703f81b8feb8f4fda3cdf95c802f5d738a33466e",
+          "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve isAlgebraic adjoin of transcendental (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_transcendental_of_ord_ne_zero.lean",
+          "blob_sha": "2637e1511c844d35414c7ed88f6122ad02bf038a",
+          "role": "S5 Abel–Jacobi recursive dependency: Place nonzero order implies transcendence (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_transcendental_of_ord_ne_zero.lean",
+          "blob_sha": "d3711f0f2d86a3f868682cc23b5d27e6fed719c0",
+          "role": "S5 Abel–Jacobi recursive dependency: Place nonzero order implies transcendence (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_isSeparable_adjoin_of_ord_eq_one.lean",
+          "blob_sha": "e693e4799ff464d53f5e6776bdfd87ce9e7d46aa",
+          "role": "S5 Abel–Jacobi recursive dependency: Place order-one separability (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_isSeparable_adjoin_of_ord_eq_one.lean",
+          "blob_sha": "d228d1b6028f9764a74fc34c53da6c5997c0f189",
+          "role": "S5 Abel–Jacobi recursive dependency: Place order-one separability (proof)"
         }
       ]
     },

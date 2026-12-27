@@ -19,3 +19,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Audited the level-two cusp-form vanishing proof at declaration/proof level.
 - Updated evidence-status checks and the project handoff.
 - S4/S5 remain partial where transitive dependencies and literature comparisons are open; the external formalization has not been rebuilt locally.
+
+### S5 source-audit update — 27 December 2026
+
+- Traversed the direct imports of the 39 theorem solutions and ten supporting definitions introduced in §6.45; re-fetched and matched all 88 upstream blob SHAs.
+- Added three place-transcendence/separability theorem-proof pairs (six exact pins) as §6.46, with the remaining recursive import branches explicitly left open.
+- Preserved S5 as PARTIALLY_SOURCE_AUDITED and kept full external Lean replay as a separate acceptance gate.
+

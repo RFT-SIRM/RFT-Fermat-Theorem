@@ -305,3 +305,8 @@ Section 6.44 adds 26 theorem-wrapper/solution pairs (52 pins) and nine supportin
 ## S5 Abel–Jacobi converse valuation and Petersson descendants
 
 Section 6.45 adds 39 theorem-wrapper/solution pairs (78 pins) and ten supporting definitions (88 pins). The slice covers residue-trace and rational-function residue theorems, Weierstrass ramification, place/differential valuation, j-bar and Dedekind-psi identities, q-expansion analytic bounds, Gamma0 realization, rational-place descent, Hecke coefficient identities and Petersson period corrections. All paths and SHAs were checked against the upstream tree; the new proof bodies and definitions still require recursive import audit.
+
+## S5 place-transcendence and separability dependencies
+
+Section 6.46 adds three theorem-wrapper/solution pairs (six file pins) directly below the §6.45 valuation branch. The algebraicity-transfer theorem replaces one transcendental generator with another in a finite-transcendence-degree-one function-field extension; the place theorem proves that nonzero valuation order forces transcendence; and the order-one-place theorem proves separability over a perfect base. Their wrapper/solution mappings and all six blob SHAs were verified against the fixed upstream commit. The direct custom imports of this six-file slice are already pinned or lie inside the slice itself. This does not close the rest of the §6.45 recursive frontier: divisor evaluation/pushforward, place evaluation and differential order, Tate trace, Hahn-series ramification, modular-polynomial/Vélu/degeneracy, and Petersson/q-expansion imports remain open. S5 remains partially source-audited, and full upstream Lean replay remains separate.
+

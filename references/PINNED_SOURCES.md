@@ -2176,3 +2176,17 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Definitions/Def_ModularCurve_EigenformIdeal.lean | 0d68eeadc152ccfecf07111127a8ca1b0f617c06 | S5 Abel–Jacobi recursive supporting definition: Def ModularCurve EigenformIdeal |
 | Definitions/Def_CuspForm_IntegralStructure.lean | 1046f8d98b56d6d0c7f28a110f37274ca47e885e | S5 Abel–Jacobi recursive supporting definition: Def CuspForm IntegralStructure |
 | Definitions/Def_AutomorphicForm_EisensteinScattering.lean | d2dd9ce9e3e044bb378df4b33b3f997fb694d7f6 | S5 Abel–Jacobi recursive supporting definition: Def AutomorphicForm EisensteinScattering |
+
+## 49. File-level pins for the S5 place-transcendence and separability dependencies
+
+All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicCurve_isAlgebraic_adjoin_of_transcendental.lean | c053b2178eb78dc871a1b22841a74a17dabb13b9 | Theorem wrapper: algebraicity transfer to a transcendental generator |
+| P2M/Sol/S_AlgebraicCurve_isAlgebraic_adjoin_of_transcendental.lean | 703f81b8feb8f4fda3cdf95c802f5d738a33466e | Proof: algebraicity transfer to a transcendental generator |
+| Theorems/Thm_AlgebraicCurve_Place_transcendental_of_ord_ne_zero.lean | 2637e1511c844d35414c7ed88f6122ad02bf038a | Theorem wrapper: nonzero place order implies transcendence |
+| P2M/Sol/S_AlgebraicCurve_Place_transcendental_of_ord_ne_zero.lean | d3711f0f2d86a3f868682cc23b5d27e6fed719c0 | Proof: nonzero place order implies transcendence |
+| Theorems/Thm_AlgebraicCurve_Place_isSeparable_adjoin_of_ord_eq_one.lean | e693e4799ff464d53f5e6776bdfd87ce9e7d46aa | Theorem wrapper: order-one place gives a separable simple extension |
+| P2M/Sol/S_AlgebraicCurve_Place_isSeparable_adjoin_of_ord_eq_one.lean | d228d1b6028f9764a74fc34c53da6c5997c0f189 | Proof: order-one place gives a separable simple extension |
+
