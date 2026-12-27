@@ -58,6 +58,51 @@
           "role": "S5 positive squarefree conductor support definition"
         },
         {
+          "path": "Definitions/Def_HeckeGalois_EichlerShimura.lean",
+          "blob_sha": "fd4787e3f8f4b817dcea45a1ea3c5a6381d52d4f",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_AtkinLehner.lean",
+          "blob_sha": "2388ea8e65b0b038aa87afc72b7f8a2c9c6aee8b",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_CuspidalClass.lean",
+          "blob_sha": "7d9cf43200edbbe1745b1d203e26eed9ebbc2cbe",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_Eisenstein.lean",
+          "blob_sha": "f03fadab758a0a44effa77557b26549a85a9bf34",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_HeckeModule.lean",
+          "blob_sha": "1df2d7bac37814bef58f30b1b70166452372199a",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_HeckeOperator.lean",
+          "blob_sha": "7e99a779ff9c11f5493251d03f3d8ab04fb752c7",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_HeckeOperatorTotal.lean",
+          "blob_sha": "fbfd972115aa3ce3274d1683b03ea874f8ba9011",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_MazurStepThree.lean",
+          "blob_sha": "e26a2139b498f18b1485aa67cd8b31a7aff4b603",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_MazurStepThreeInputs.lean",
+          "blob_sha": "6859433392cc607365b24fb5f227b529f2889c7a",
+          "role": "S3 source-level dependency audit"
+        },
+        {
           "path": "Definitions/Def_WeierstrassCurve_Mlc1RowStatement.lean",
           "blob_sha": "b4e590512c8d2f8d6008ce1be126288a80782edc",
           "role": "S4 exact squarefree conductor-level target"
@@ -73,6 +118,11 @@
           "role": "S4 residual modularity, mod-3/mod-5 irreducibility and switch predicates"
         },
         {
+          "path": "Definitions/Def_WeierstrassCurve_OddOrderSummingSet.lean",
+          "blob_sha": "079bafd85fefdbff508c30fbbcd9e50593e8a448",
+          "role": "S3 source-level dependency audit"
+        },
+        {
           "path": "Definitions/Def_WeierstrassCurve_PeuRamifiee.lean",
           "blob_sha": "f34f7580a3a22aa09cdc3a5ef869bb48ba7c44e4",
           "role": "S5 finite-flat peu-ramifiee local predicate"
@@ -83,6 +133,11 @@
           "role": "S4 conditioned 3-5 switch predicate"
         },
         {
+          "path": "Definitions/Def_WeierstrassCurve_Velu.lean",
+          "blob_sha": "35bd154a52a4e83267a2930da2438ece8cc64a54",
+          "role": "S3 source-level dependency audit"
+        },
+        {
           "path": "FinalCheck.lean",
           "blob_sha": "3ffbd60b8f9736f5569e4dd4774701a114d18266",
           "role": "inspected source"
@@ -91,6 +146,26 @@
           "path": "P2M/Sol/S_fermat_last_theorem.lean",
           "blob_sha": "76bccdf9203deebfb2fa6e3608eb2966f42abaa7",
           "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_fermatLastTheoremEleven.lean",
+          "blob_sha": "7712b238b2b6aed1b8a156f133ae878e10e7320f",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_fermatLastTheoremFive.lean",
+          "blob_sha": "f1b6dbf5390f9d37b27dcc096991af1a511d057e",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_fermatLastTheoremSeven.lean",
+          "blob_sha": "ddf4a956efe6b44a52991a4355767e215904a3a2",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_fermatLastTheoremThirteen.lean",
+          "blob_sha": "87fb8ce99af828acc57eacf59bf9f54fa8877e49",
+          "role": "S3 source-level dependency audit"
         },
         {
           "path": "P2M/Sol/S_FLT_fermatLastTheorem.lean",
@@ -111,6 +186,16 @@
           "path": "P2M/Sol/S_FreyPackage_fermatLastTheoremFor_of_five_le.lean",
           "blob_sha": "74e13c0e326dbce3fe9f6678486d0d9fae696d47",
           "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_exists_decomposition_branch_swap_of_a_mod_eight.lean",
+          "blob_sha": "adf56ea854af039815cd489721136765c4bed9df",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_exists_inertia_not_fixed_at_two.lean",
+          "blob_sha": "0bf3da9c6ecf37f2fc6f2fc97bd8c6b888d856f2",
+          "role": "S3 source-level dependency audit"
         },
         {
           "path": "P2M/Sol/S_FreyPackage_frey_isModular.lean",
@@ -208,6 +293,71 @@
           "role": "inspected source"
         },
         {
+          "path": "P2M/Sol/S_IsCyclotomicExtension_Rat_eleven_pid.lean",
+          "blob_sha": "be79549cdd96ce13f78acea493c4bba8c387a22f",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_IsCyclotomicExtension_Rat_seven_pid.lean",
+          "blob_sha": "070f401891f7ffa37f5da56901ea1cae5e1c9751",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_IsCyclotomicExtension_Rat_thirteen_pid.lean",
+          "blob_sha": "2cc8aa1c356010d80e139ed6216d47a8c31d2148",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_arithmeticGalois_smul_cuspInftyBar.lean",
+          "blob_sha": "3ead6d3683eed64ce8fc41c14c62662deccb02e0",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_arithmeticGalois_smul_cuspZeroBar.lean",
+          "blob_sha": "1d9308789d1252b74cbb060c443bc4fcab220e15",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_cuspidalClassSurvives_heckeModuleBar.lean",
+          "blob_sha": "bbb63e7a99e806b6226f5e250df6e61b3fd3e064",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_deg_cuspInftyBar.lean",
+          "blob_sha": "9073b58e82612d0ae98626db44ffd122ed67c411",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_deg_cuspZeroBar.lean",
+          "blob_sha": "f3c8f80cd92ca81876ea993f87d005920ab3ec5c",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_eisensteinQuotientInvariantsFiniteAt_heckeModuleBar.lean",
+          "blob_sha": "8f163735661463017a38fa4ae7ee093ea2d250e3",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_heckeOperatorsCommuteBar.lean",
+          "blob_sha": "d0545ad3659e8b56461374e34c5dec1042523d8f",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_mazurQuotientSpecialization_heckeModuleBar.lean",
+          "blob_sha": "21cb9bb83b3f4261fdd510074a819b1a72e9069e",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
+          "blob_sha": "e9e776579e5cd983151c88a29bc0d3d151caa68a",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_tateCuspCriterion_jQuotVelu.lean",
+          "blob_sha": "91733f5f4ed8e1e28cb8d3ba6cbbe59de2d8e335",
+          "role": "S3 source-level dependency audit"
+        },
+        {
           "path": "P2M/Sol/S_ModularForm_S2_Gamma0_2_eq_zero.lean",
           "blob_sha": "883075bd8ea836b04dd889fb018b17d7d2b0c9b1",
           "role": "S4-S6 proof-path entry point; declaration-level audit pending"
@@ -216,6 +366,11 @@
           "path": "P2M/Sol/S_ModularForm_S2_Gamma0_one_eq_zero.lean",
           "blob_sha": "8e37a6f918132864c87f8094571d64ec0650d584",
           "role": "S6 level-one auxiliary vanishing proof"
+        },
+        {
+          "path": "P2M/Sol/S_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean",
+          "blob_sha": "ddbf26fccbe3616cd3d0adeb665850984d47a921",
+          "role": "S3 source-level dependency audit"
         },
         {
           "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModular_three_and_noInertiaFixedTorsion_and_not_cube_dvd_of_isSemistableModel.lean",
@@ -298,6 +453,11 @@
           "role": "inspected source"
         },
         {
+          "path": "Theorems/Thm_flt_regular.lean",
+          "blob_sha": "07ab5cba78608f61022fe563d4808fbe9630f133",
+          "role": "S3 source-level dependency audit"
+        },
+        {
           "path": "Theorems/Thm_FreyCurve_isPeuRamifieeAt_odd_of_integralForm.lean",
           "blob_sha": "4d299958be071bc62a9757a1bf57a8200558b8c5",
           "role": "S5 odd-prime peu-ramifiee input"
@@ -311,6 +471,16 @@
           "path": "Theorems/Thm_FreyPackage_fermatLastTheoremFor_of_five_le.lean",
           "blob_sha": "359a03a8a93f5d09f2815233fcfb64569bbcff9d",
           "role": "inspected source"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_frey_exists_decomposition_branch_swap_of_a_mod_eight.lean",
+          "blob_sha": "edba84e3667007a18ab4f1a7124eb809c2c1b092",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_frey_exists_inertia_not_fixed_at_two.lean",
+          "blob_sha": "22ec06150dfa405c0aaaa322adef5dbc004b7569",
+          "role": "S3 source-level dependency audit"
         },
         {
           "path": "Theorems/Thm_FreyPackage_frey_isModular.lean",
@@ -353,6 +523,71 @@
           "role": "S5 conductor-level modular representation theorem"
         },
         {
+          "path": "Theorems/Thm_IsCyclotomicExtension_Rat_eleven_pid.lean",
+          "blob_sha": "5a551a2d4bcfd29289e0b86e662f3b214748c225",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_IsCyclotomicExtension_Rat_seven_pid.lean",
+          "blob_sha": "c33798fa9d338e2fff3661fdf5be09802475bfff",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_IsCyclotomicExtension_Rat_thirteen_pid.lean",
+          "blob_sha": "6955c7861fd5c2997115da7da5395a692e5f0d5b",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_arithmeticGalois_smul_cuspInftyBar.lean",
+          "blob_sha": "7453fdeeceb4558fd9ee6707baa420bdd70b7ee9",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_arithmeticGalois_smul_cuspZeroBar.lean",
+          "blob_sha": "beff0b3c975d37bca14ee79597ccff8f9bd6e234",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_cuspidalClassSurvives_heckeModuleBar.lean",
+          "blob_sha": "db6df619ca89addb4100fd5a72df794960ae01d7",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_deg_cuspInftyBar.lean",
+          "blob_sha": "7d03aca7de4173c207284671dc94f29730437212",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_deg_cuspZeroBar.lean",
+          "blob_sha": "b254b710a00fc79bf24e6b506d7a00c771ef4572",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_eisensteinQuotientInvariantsFiniteAt_heckeModuleBar.lean",
+          "blob_sha": "0da4d9bcea36d1cbb3a576bc10fd8e3a2a2a7574",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_heckeOperatorsCommuteBar.lean",
+          "blob_sha": "b4fd7a0ae68d3185ad79d4fb75528374ed36849e",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_mazurQuotientSpecialization_heckeModuleBar.lean",
+          "blob_sha": "8c44403252eb7f7d6a6b0319600238cebf4be1d8",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
+          "blob_sha": "fb10d2f9caca49fd2e816757bf92393ebc70f701",
+          "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_tateCuspCriterion_jQuotVelu.lean",
+          "blob_sha": "9f6a2d7ebcb65b6e4ad594d224fe9d347c29edbb",
+          "role": "S3 source-level dependency audit"
+        },
+        {
           "path": "Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean",
           "blob_sha": "308964318e901e3f9395f40e4b9b389b4a0320c7",
           "role": "S4-S6 declaration header; source identity checked at the pinned upstream commit"
@@ -361,6 +596,11 @@
           "path": "Theorems/Thm_ModularForm_S2_Gamma0_one_eq_zero.lean",
           "blob_sha": "10aa8a952ecf3510db2a779c5dc4891ad43e719b",
           "role": "S6 level-one weight-two vanishing"
+        },
+        {
+          "path": "Theorems/Thm_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean",
+          "blob_sha": "2ff0d1dcabb7635c19f3b78547f99df635e1894a",
+          "role": "S3 source-level dependency audit"
         },
         {
           "path": "Theorems/Thm_WeierstrassCurve_apOfModel_congr_of_torsionGaloisCongruent.lean",

@@ -153,3 +153,8 @@ This establishes the role of the theorem in the large-prime branch; it does not 
 |---|---|---|
 | `Theorems/Thm_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean` | `e2907ace6e782134912a095b84f4d5f9ba9ec1fd` | S3 specialized Mazur/Eisenstein theorem wrapper: exclusion from the identity component at the residual prime |
 | `P2M/Sol/S_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean` | `487cb23e86902f431d7cebdd9211b5c40653f0a7` | S3 proof of the specialized Mazur/Eisenstein step via J0(p), cuspidal class, Eisenstein quotient and Tate cusp criterion |
+
+
+## S3 second-pass dependency map
+
+The dedicated [S3 dependency map](S3_MAZUR_EISENSTEIN_DEPENDENCY_MAP.md) records the inspected custom modules beneath the specialised Mazur/Eisenstein theorem, the inertia/branch-swap argument at 2, and the exceptional-prime dispatch. It distinguishes inspected theorem interfaces from the still-open transitive proof graphs; S3 remains partially source-audited.

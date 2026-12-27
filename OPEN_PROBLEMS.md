@@ -4,10 +4,12 @@ The theorem is established in the literature. The open items below concern this 
 
 ## S3 — residual irreducibility
 
-1. Finish the complete p≥17 dependency graph beneath P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean.
-2. Trace WeierstrassCurve.mazurStepThree_not_inZeroComponentAt through modular-curve, Jacobian, Eisenstein quotient, Néron-model and component-group dependencies.
-3. Complete the stable-submodule fixed/cofixed dichotomy and local inertia argument at 2.
-4. Verify the p=7, 11, 13 regular-prime/Kummer and cyclotomic PID prerequisites.
+1. Continue below the four inputs to the specialised Mazur/Eisenstein theorem: finite-generation/torsion, cuspidal-class disjointness, door-v2 specialization, and the Vélu valuation lemmas.
+2. Close the imported valuation/critical-centre chain beneath the Frey inertia and decomposition-branch-swap proofs at 2.
+3. Cross-check the regular-prime proof and cyclotomic PID arguments for 7, 11 and 13, and the separate exponent-5 descent.
+4. Compare the exact residual-irreducibility statement and all prime-range/local hypotheses with primary literature.
+
+The current source-level map and its limits are recorded in [S3 dependency map](proof_audit/S3_MAZUR_EISENSTEIN_DEPENDENCY_MAP.md). S3 remains partially source-audited.
 
 ## S4 — semistable modularity
 
