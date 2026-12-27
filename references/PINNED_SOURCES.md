@@ -2348,3 +2348,9 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_exists_finset_forall_not_mem_ramificationIndex_eq_one.lean | 4fc99bf741e49d5b22368bffe61295467bd0960e | finite exceptional set outside which ramification index is one (proof) |
 | Theorems/Thm_AlgebraicCurve_Place_inertiaDeg_eq_one_of_isRational.lean | 123673df04dda26243330e5fd3e1226d6c6747ed | inertia degree equals one for rational places in an integral extension (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_Place_inertiaDeg_eq_one_of_isRational.lean | 524a16b96d9524385340e118b80b7e076d343557 | inertia degree equals one for rational places in an integral extension (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_exists_natCast_dvd_ord_sub_single_sub_single.lean | 2a5315faa67c31041d613efa650470c7fe9a55d9 | divisor difference of two places is divisible by any positive integer in the place-order group (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_exists_natCast_dvd_ord_sub_single_sub_single.lean | e38cb05c1d43529953ad11764ef147b4fb711e3d | divisor difference of two places is divisible by any positive integer in the place-order group (proof) |
+| Theorems/Thm_AlgebraicCurve_Pic0_exists_nsmul_eq.lean | 2e4ff5f6e7f192215e2541b1aca3a8c43a61ff28 | multiplication-by-n surjectivity on Pic0 over an algebraically closed characteristic-zero base (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Pic0_exists_nsmul_eq.lean | 1e25f735edcd54d05e08dd4b224e7a6c62c50e8c | multiplication-by-n surjectivity on Pic0 over an algebraically closed characteristic-zero base (proof) |
+| Theorems/Thm_ModularCurve_jZero_zsmul_surjective.lean | 2f38251a38c641b3e425aa050c11b61574c44d46 | integer multiplication is surjective on the modular Jacobian JZero (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_jZero_zsmul_surjective.lean | 01d08ede4d749d066c335455ea508cd975552b13 | integer multiplication is surjective on the modular Jacobian JZero (proof) |

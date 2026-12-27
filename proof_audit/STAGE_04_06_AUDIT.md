@@ -525,3 +525,8 @@ The characteristic-nonzero version of the Kummer genus-scaling theorem is now so
 ### S5 Kummer splitting-field genus lower bound — §6.64
 
 The Kummer genus lower-bound theorem controls the genus of a splitting field of `X^n − C` by the base genus plus a finite sum of gcd-weighted local ramification deficits. The proof isolates the finitely many ramified places and estimates each fibre using the ramification-index sum and the local fibre-center ideal index. Four direct support theorem pairs were added for the fibre degree sum, ramification-index identification, finite exceptional set, and rational-place inertia degree. The direct custom import boundary is now pinned. This is still source auditing; no external Lean replay has been performed. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 Pic0 divisibility and abq Hecke-generator surjectivity — §6.65
+
+The integer-multiplication surjectivity required by the abq Hecke-generator comparison is now pinned through the chain `JZero` → `Pic0` → divisibility of a difference of two place divisors. The 268-line place-divisibility proof still relies on constant-field descent/extension, valuation-subring place lifting, the complex Abel–Jacobi path-period theorem, and divisor divisibility descent. Those six helpers are the next audit targets. S5 remains **PARTIALLY_SOURCE_AUDITED**.

@@ -11201,6 +11201,36 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_inertiaDeg_eq_one_of_isRational.lean",
           "blob_sha": "524a16b96d9524385340e118b80b7e076d343557",
           "role": "inertia degree equals one for rational places in an integral extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_natCast_dvd_ord_sub_single_sub_single.lean",
+          "blob_sha": "2a5315faa67c31041d613efa650470c7fe9a55d9",
+          "role": "divisor difference of two places is divisible by any positive integer in the place-order group (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_natCast_dvd_ord_sub_single_sub_single.lean",
+          "blob_sha": "e38cb05c1d43529953ad11764ef147b4fb711e3d",
+          "role": "divisor difference of two places is divisible by any positive integer in the place-order group (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Pic0_exists_nsmul_eq.lean",
+          "blob_sha": "2e4ff5f6e7f192215e2541b1aca3a8c43a61ff28",
+          "role": "multiplication-by-n surjectivity on Pic0 over an algebraically closed characteristic-zero base (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Pic0_exists_nsmul_eq.lean",
+          "blob_sha": "1e25f735edcd54d05e08dd4b224e7a6c62c50e8c",
+          "role": "multiplication-by-n surjectivity on Pic0 over an algebraically closed characteristic-zero base (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_jZero_zsmul_surjective.lean",
+          "blob_sha": "2f38251a38c641b3e425aa050c11b61574c44d46",
+          "role": "integer multiplication is surjective on the modular Jacobian JZero (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_jZero_zsmul_surjective.lean",
+          "blob_sha": "01d08ede4d749d066c335455ea508cd975552b13",
+          "role": "integer multiplication is surjective on the modular Jacobian JZero (proof)"
         }
       ]
     },
