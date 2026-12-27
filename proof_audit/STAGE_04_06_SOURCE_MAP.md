@@ -6,7 +6,7 @@
 
 ## Status boundary
 
-This document records the source-path summary and the selected entry points exposed by the pinned upstream proof path. It is a navigation and audit plan, not a declaration-level proof audit. The accompanying [declaration snapshot](STAGE_04_06_DECLARATION_SNAPSHOT.md) records selected theorem headers, imports, line counts and blob hashes; it does not inspect complete proof bodies or every imported dependency.
+This is an upstream source-path summary only; declaration-level audit remains open. It is not a local replay of the upstream proof. The selected entry points exposed by the pinned upstream proof path are a navigation aid, not a declaration-level proof audit. The accompanying [declaration snapshot](STAGE_04_06_DECLARATION_SNAPSHOT.md) records selected theorem headers, imports, line counts and blob hashes; it does not inspect complete proof bodies or every imported dependency.
 
 S4, S5 and S6 therefore remain `SOURCE_MAP_ONLY`. The upstream formalization has not been rebuilt or replayed by this repository. No local proof of Fermat's Last Theorem is claimed.
 

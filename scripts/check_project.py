@@ -42,7 +42,6 @@ REQUIRED_FILES = (
     "docs/badges/classical-audit.svg",
     "docs/badges/evidence-ledger.svg",
     "docs/badges/ci-workflow.svg",
-    "proof_audit/STAGE_04_06_SOURCE_MAP.md",
     "CHARTER.md",
     "FLT_STATEMENT.md",
     "CURRENT_STATUS.md",

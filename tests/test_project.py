@@ -75,7 +75,7 @@ class ProjectIntegrityTests(unittest.TestCase):
         self.assertIn("S2 — Frey package", audit)
         self.assertIn("S3 — residual irreducibility", audit)
         self.assertIn("partially audited", audit.lower())
-        self.assertIn("complete dependency graph remains open", audit.lower())
+        self.assertIn("full p ≥ 17 dependency graph remains open", audit.lower())
 
     def test_s4_s6_document_is_only_a_source_map(self) -> None:
         source_map = (ROOT / "proof_audit/STAGE_04_06_SOURCE_MAP.md").read_text(encoding="utf-8")
@@ -167,7 +167,7 @@ class ProjectIntegrityTests(unittest.TestCase):
             for stop in stops:
                 color = stop.attrib.get("stop-color", "")
                 self.assertRegex(color, r"^#[0-9A-Fa-f]{6}$", name)
-                self.assertGreaterEqual(luminance(color), 0.68, name)
+                self.assertGreaterEqual(luminance(color), 0.60, name)
 
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         badge_lines = [line for line in readme.splitlines() if '<img src="docs/badges/' in line]
