@@ -2235,3 +2235,5 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_tateAgreement.lean | 0cdb5dfb808b40299e6cb67b591f0f10c6a58887 | local Tate agreement theorem (proof) |
 | Theorems/Thm_AlgebraicCurve_tateChainRule.lean | 075927e3d483e3162fe9d3f773116c2908fa3368 | Tate residue differential chain rule (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_tateChainRule.lean | 0a05526b4344b5551f633ef894fb8f8f39e8765a | Tate residue differential chain rule (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_ramificationIndex_eq_of_restrict_eq.lean | 3aebfc03140a1cf10b8148a06e4f968230466861 | ramification-index invariance under equal place restriction (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_of_restrict_eq.lean | fef4003874dd5ba19956934f176c51d0e0f05257 | ramification-index invariance under equal place restriction (proof) |

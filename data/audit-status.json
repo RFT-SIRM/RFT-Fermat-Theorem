@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.52 pins tateChainRule (two exact pins). Its 2,833-line solution derives the residue chain rule from the previously pinned Tate commutator-finiteness statement and the local derivation-factor identity; all fourteen direct custom definition imports were already pinned. The four immediate Tate theorem pairs introduced across §§6.49–6.52 are now source-pinned, but their internal helper proofs and transitive completion/trace foundations still require audit. Continue with the local helper dependencies and then Hahn-series ramification, modular-polynomial/Vélu/orbit/degeneracy, Petersson/q-expansion, Hecke divisor action, prime-level norm/finiteness/separability, constant-field, Frobenius, abq-fibre/degeneracy and Chebotarev/Eisenstein/Ribet branches. Keep S5 PARTIALLY_SOURCE_AUDITED; full upstream Lean replay and literature comparison remain separate acceptance gates.",
+      "next_action": "Section 6.53 pins Place.ramificationIndex_eq_of_restrict_eq (two exact pins), the one missing direct theorem import in the pinned Hahn-series divisibility proof. Its solution reduces equal restriction to a Galois automorphism carrying one place to the other, then applies the ramification-index invariance under the induced semilinear action. Its two direct theorem dependencies are already pinned; continue with the remaining unpinned SemilinearAut.ramificationIndex_smul pair, then re-audit the full Hahn-series divisibility slice. S5 remains PARTIALLY_SOURCE_AUDITED; full upstream Lean replay and literature comparison remain separate gates.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2169,7 +2169,9 @@
         "Theorems/Thm_AlgebraicCurve_tateAgreement.lean",
         "P2M/Sol/S_AlgebraicCurve_tateAgreement.lean",
         "Theorems/Thm_AlgebraicCurve_tateChainRule.lean",
-        "P2M/Sol/S_AlgebraicCurve_tateChainRule.lean"
+        "P2M/Sol/S_AlgebraicCurve_tateChainRule.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_ramificationIndex_eq_of_restrict_eq.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_of_restrict_eq.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

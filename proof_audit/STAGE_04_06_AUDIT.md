@@ -465,3 +465,8 @@ The `tateAgreement` theorem assumes that the function-field extension is a curve
 ### S5 Tate residue differential chain rule — §6.52
 
 The `tateChainRule` theorem assumes an integral field extension, canonical local residue structures for the base and upper fields, finite residue at places of the upper field, and the `tateCommFinite` hypothesis. Its 2,833-line solution applies the Tate residue derivation-factor identity to obtain the differential chain rule. All fourteen direct custom definition imports were already pinned. The wrapper and solution blob SHAs were checked against the fixed upstream source revision. The four immediate Tate theorem pairs in §§6.49–6.52 are now source-pinned; this does not close their internal helper proof trees or constitute an external Lean replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 Hahn-series ramification-index invariance — §6.53
+
+The `Place.ramificationIndex_eq_of_restrict_eq` theorem assumes a finite Galois extension and two places whose restrictions to the intermediate field agree. Its 45-line solution uses the place-extension automorphism theorem to obtain an automorphism over the intermediate field and then applies semilinear invariance of ramification index. The direct import boundary is not yet closed: `SemilinearAut.ramificationIndex_smul` is the remaining unpinned theorem dependency and is the next audit target. The pair's blob SHAs were verified against the immutable upstream revision. S5 remains **PARTIALLY_SOURCE_AUDITED**.

@@ -10636,6 +10636,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_tateChainRule.lean",
           "blob_sha": "0a05526b4344b5551f633ef894fb8f8f39e8765a",
           "role": "S5 Tate residue/completion dependency: differential chain rule for Tate residue (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ramificationIndex_eq_of_restrict_eq.lean",
+          "blob_sha": "3aebfc03140a1cf10b8148a06e4f968230466861",
+          "role": "S5 Hahn-series ramification dependency: ramification-index invariance for places with equal restriction (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_of_restrict_eq.lean",
+          "blob_sha": "fef4003874dd5ba19956934f176c51d0e0f05257",
+          "role": "S5 Hahn-series ramification dependency: ramification-index invariance for places with equal restriction (proof)"
         }
       ]
     },
