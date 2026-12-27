@@ -69,5 +69,20 @@ class ProjectIntegrityTests(unittest.TestCase):
         self.assertTrue(all(len(item["blob_sha"]) == 40 for item in source["files"]))
 
 
+    def test_s1_s3_source_audit_is_present_and_bounded(self) -> None:
+        audit = (ROOT / "proof_audit/STAGE_01_03_AUDIT.md").read_text(encoding="utf-8")
+        self.assertIn("S1 — target and exponent reduction", audit)
+        self.assertIn("S2 — Frey package", audit)
+        self.assertIn("S3 — residual irreducibility", audit)
+        self.assertIn("partially audited", audit.lower())
+        self.assertIn("complete dependency graph remains open", audit.lower())
+
+    def test_s4_s6_document_is_only_a_source_map(self) -> None:
+        source_map = (ROOT / "proof_audit/STAGE_04_06_SOURCE_MAP.md").read_text(encoding="utf-8")
+        self.assertIn("upstream source-path summary only", source_map)
+        self.assertIn("declaration-level audit remains open", source_map)
+        self.assertIn("not a local replay", source_map)
+
+
 if __name__ == "__main__":
     unittest.main()
