@@ -431,3 +431,7 @@ Section 6.75 adds 22 theorem-wrapper/solution pairs (44 exact pins): the seven Â
 
 Section 6.76 adds thirteen theorem-wrapper/solution pairs (26 exact pins) beneath `exists_loops_pathIntegral_reciprocity_raw`: radial-loop residue evaluation, radial set-integral representation, star-convex primitives, finite-sum/scalar linearity of path integration, boundary-to-edge orientation, cell jump formulas, cycle/edge representation, period-plus-residue decomposition, dual-tree zero-jump primitives, and Kirchhoff/polygon-word identities. The raw reciprocity solution's nine direct custom theorem imports now resolve, and the radial-loop residue helper's one additional set-integral theorem import is included. These pairs close the selected source-header import graph only; complete proof-body review and external Lean replay remain open.
 
+## S5 exact principal-divisor import correction
+
+Section 6.77 pins the exact `hasPrincipalDivisors_of_transcendental` theorem-wrapper/solution pair imported by the finite ramification-index excess proof. It is distinct from the `_of_isSeparable` variant added earlier. All six direct custom imports of the 800-line solution are already pinned. This removes the final missing direct source-header import in the paired-cell-family finite ramification-sum branch; proof replay remains open.
+

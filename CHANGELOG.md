@@ -51,3 +51,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Closed the nine direct custom theorem imports of `exists_loops_pathIntegral_reciprocity_raw` and the four recursively required support pairs at source-header level.
 - Updated the source map, audit status, complete pin reference, current status and continuation handoff. S5 remains PARTIALLY_SOURCE_AUDITED; proof-body review and upstream Lean replay remain open.
 
+### S5 source-audit correction — 27 December 2026
+
+- Added the exact `hasPrincipalDivisors_of_transcendental` wrapper/solution pair imported by `finsum_ramificationIndexAlong_sub_one_eq`; this is distinct from the `_of_isSeparable` variant.
+- Verified that all direct custom imports of its 800-line solution are already pinned.
+- Updated the consolidated pin reference, current status, changelog and continuation handoff; S5 remains PARTIALLY_SOURCE_AUDITED.
+

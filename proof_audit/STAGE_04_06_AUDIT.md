@@ -602,3 +602,10 @@ Section 6.76 adds thirteen theorem-wrapper/solution pairs (26 exact source pins)
 The raw reciprocity solution's imports now resolve against the existing registry or this §6.76 set. The residue-loop proof's additional radial set-integral theorem is included; the star-convex primitive and arc-value Kirchhoff helpers have no further custom theorem imports. All 26 blob SHAs match the immutable upstream revision `6e837e75355538c7f80bab5b956861e86c4eacc2`.
 
 This closes the direct custom-import-header graph of the raw reciprocity theorem and the selected 13 helper pairs, but it is not a Lean replay or a mathematical verification of the 2,389-line proof body. The next audit must read the precise theorem statements and proof arguments for the residue, jump, edge-orientation, cycle and period identities, then check the final combination of period-lattice and residue terms. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+### S5 exact principal-divisor import correction — §6.77
+
+The §6.75 dependency inventory had one omitted path: the 437-line `finsum_ramificationIndexAlong_sub_one_eq` solution imports `AlgebraicCurve.hasPrincipalDivisors_of_transcendental`. The registry contained a different theorem, `hasPrincipalDivisors_of_transcendental_of_isSeparable`, which does not satisfy this import. Section 6.77 adds the exact wrapper/solution pair (two source pins). Its 800-line solution imports `PlacesOverDVR`, the three place valuation-subring/order lemmas, and the two RationalFunctionField finite-support/degree-zero divisor lemmas; each project-specific path is already pinned. Both blob SHAs match the immutable upstream revision `6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+This correction closes the remaining direct custom source import beneath the §6.75 paired-cell finite ramification-sum helper. It does not alter the open proof-body or external Lean replay gates. The next substantive review is the raw reciprocity identity chain: exact residue and edge-orientation hypotheses, jump/cycle sign conventions, and the period-plus-residue decomposition. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+

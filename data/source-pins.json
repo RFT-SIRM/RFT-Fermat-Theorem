@@ -12161,6 +12161,16 @@
           "path": "P2M/Sol/S_Complex_integral_radial_loop_eq_two_mul_I_mul_setIntegral.lean",
           "blob_sha": "18019b5d80c7d3edd0e55e5bd469c1b324e96566",
           "role": "S5 raw reciprocity: radial loop integral as twice-i times the radial set integral (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_hasPrincipalDivisors_of_transcendental.lean",
+          "blob_sha": "fe0a745c795c0c9dc87c63898e0f54d4e5be0cee",
+          "role": "S5 paired-cell ramification correction: principal-divisor existence for a transcendental element (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_hasPrincipalDivisors_of_transcendental.lean",
+          "blob_sha": "60f2531824c2d05c203acdb4d5fa138f0d3e4362",
+          "role": "S5 paired-cell ramification correction: principal-divisor existence for a transcendental element (proof)"
         }
       ]
     },

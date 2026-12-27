@@ -2850,3 +2850,13 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | P2M/Sol/S_AlgebraicCurve_CellDissection_kirchhoff_and_jump_formula_of_arc_values.lean | 4c24e28f3a2983bf08e4d940bcb448bc06e7eff3 | S5 raw reciprocity: Kirchhoff and jump formula from prescribed arc values (proof) |
 | Theorems/Thm_Complex_integral_radial_loop_eq_two_mul_I_mul_setIntegral.lean | 50fb7dba26942e14090edf6c51f23b6d91f8a02d | S5 raw reciprocity: radial loop integral as twice-i times the radial set integral (theorem wrapper) |
 | P2M/Sol/S_Complex_integral_radial_loop_eq_two_mul_I_mul_setIntegral.lean | 18019b5d80c7d3edd0e55e5bd469c1b324e96566 | S5 raw reciprocity: radial loop integral as twice-i times the radial set integral (proof) |
+
+## 54. File-level pins for the exact paired-cell principal-divisor dependency (§6.77)
+
+Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicCurve_hasPrincipalDivisors_of_transcendental.lean | fe0a745c795c0c9dc87c63898e0f54d4e5be0cee | Exact principal-divisor existence theorem for a transcendental element (wrapper) |
+| P2M/Sol/S_AlgebraicCurve_hasPrincipalDivisors_of_transcendental.lean | 60f2531824c2d05c203acdb4d5fa138f0d3e4362 | Exact principal-divisor existence proof for a transcendental element |
+
