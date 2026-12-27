@@ -81,3 +81,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Extracted all direct custom imports from the new solution headers and recorded the remaining recursive helper frontier.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or independent proof verification is claimed.
 
+### S5 source-audit update — 27 December 2026
+
+- Added fourteen theorem-wrapper/solution pairs (28 exact pins) for diagonal-difference/open extension, valuation-ring rational-map specialization, component-subgroup, associated-prime/smooth-curve, standard-smooth regular-local and proper-flat fibre-bijectivity dependencies.
+- Extracted the direct custom imports of all fourteen solution headers and recorded the remaining recursive frontier.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; the external Lean 4.33.1 replay remains separate.
+

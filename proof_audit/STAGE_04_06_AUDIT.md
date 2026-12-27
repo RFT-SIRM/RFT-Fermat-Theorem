@@ -716,3 +716,18 @@ The following project-specific helper theorem pairs are still missing from the p
 
 Some direct imports of these helpers were already present in earlier source layers (for example, smooth-stalk integrality and scheme-hom extension); the list above is the residual frontier identified by the current source headers. The overlap and gluing proofs still require their own recursive review, and no full upstream Lean 4.33.1 replay was run. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
+## S5 overlap, regular-local, and proper-flat fibre dependency layer (§6.82)
+
+Section 6.82 adds fourteen theorem-wrapper/solution pairs (28 exact source files) beneath the local-to-global relative group law and scheme-bijectivity layer. The newly pinned statements cover:
+- diagonal-difference extension on a dense open and the subsequent relative-group-law extension;
+- extension of a partial map at a valuation-ring stalk to its rational map;
+- pullback projection bijectivity on global sections;
+- finite-index irreducible-component subgroup construction and geometric irreducibility over an algebraically closed field;
+- associated-prime existence with one-dimensional quotient and construction of a smooth proper curve from a one-dimensional ring;
+- regularity of standard-smooth localizations;
+- proper/flat/local-finite-presentation global-section bijectivity and the four supporting fibre/maximal/affine-open/restriction criteria.
+
+All 28 blob SHA values match the immutable upstream revision. The direct custom imports of the fourteen solution headers were extracted. This is a source-level dependency pinning layer: it does not certify the recursive proofs, the underlying Mathlib algebraic-geometry results, or a full upstream Lean 4.33.1 replay.
+
+The direct import frontier after this slice is recorded in `data/audit-status.json` and includes the greatest-open diagonal-difference lemma, irreducible-component openness from domain stalks, regular-local/Cohen–Macaulay dimension identities, rational-map specialization, reduced-scheme vanishing-ideal criteria, equality of group laws on components, prime ideals in radicals of principal ideals, curve-model and finite-dimensional-adjoin existence, standard-smooth algebra definitions/étale/localization lemmas, subalgebra-stage compactness and proper-flat pullback helpers. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
