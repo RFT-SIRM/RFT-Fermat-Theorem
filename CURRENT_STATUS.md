@@ -22,7 +22,7 @@ An external MIT verification record reports successful checks of three equivalen
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.35 include q-expansion/Hecke/PhiGen, dual-number/Ribet-matrix, Frobenius norm-pushforward, Igusa/generic-fibre, JZero period-map/Hecke-stable lattice and complex-place dictionary construction. Section 6.35 adds eight theorem/proof pairs plus one supporting definition. Point-place identification, Abel–Jacobi/Hecke divisor action, prime-level Hecke norm/integrality, constant-field genus/Riemann–Roch/valuation, Frobenius/decomposition, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet comparison and full replay remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.36 include q-expansion/Hecke/PhiGen, dual-number/Ribet-matrix, Frobenius norm-pushforward, Igusa/generic-fibre, JZero period-map/Hecke-stable lattice and complex-place dictionary construction plus point-place identification. Section 6.36 adds nine theorem/proof pairs and two supporting definitions (20 pins). Abel–Jacobi/principal-divisor equivalence, Hecke divisor action, prime-level Hecke norm/integrality/finiteness, constant-field genus/Riemann–Roch/valuation, Frobenius/decomposition, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet comparison and full replay remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
 Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- The last verified green `main` baseline entering this JZero complex-place dictionary construction pass is commit `42f31a2b0f435234c851bb470fdd71664815bee9`, verified by [Actions run 52112241468](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52112241468). This pass is evaluated separately on its own exact HEAD.
+- The last verified green `main` baseline entering this point-place identification pass is commit `ee01f549eed7c9c5f3eccb6fb517ebd362c899c5`, verified by [Actions run 52113314270](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52113314270). The point-identification changes are evaluated separately on their exact HEAD.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates
