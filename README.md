@@ -100,3 +100,7 @@ Original repository material is licensed under Apache-2.0. External papers, form
 ---
 
 **Exact statements. Explicit dependencies. No promotion of an unchecked step.**
+
+## S1–S3 source audit
+
+The first three stages now have a source-level audit record: [STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md). S1 and S2 are source-audited; S3 is partial, with the large-prime p ≥ 17 dependency graph still open. Exact external source blob hashes are recorded in the pinned-source registry.
