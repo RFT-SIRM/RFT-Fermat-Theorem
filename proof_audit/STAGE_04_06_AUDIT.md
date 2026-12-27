@@ -555,3 +555,8 @@ The local-parameter construction now has its power-series growth estimate and de
 ### S5 Abel–Jacobi differential and path-period support — §6.70
 
 The analytic Abel–Jacobi branch now includes the local differential, path-integral interpolation, chart evaluation, and path primitive theorem pairs. This closes six direct support imports. The remaining path-period and local residue identities are explicitly left open; no principal-divisor theorem is promoted to a completed proof until those dependencies and the upstream Lean replay are checked. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 canonical local residue and path-integral reciprocity — §6.71
+
+The canonical local residue instance and the path-primitive, local-chart, Riemann–Roch dimension-bound and raw reciprocity theorem pairs are now pinned. The raw reciprocity proof's internal import graph is still open: it depends on the cell-dissection decomposition and the chain of period-lattice, residue and edge-integral identities. This is an important remaining source-audit block; no claim is made that the path-integral reciprocity theorem is fully audited or replayed. S5 remains **PARTIALLY_SOURCE_AUDITED**.
