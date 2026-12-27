@@ -470,3 +470,8 @@ The `tateChainRule` theorem assumes an integral field extension, canonical local
 ### S5 Hahn-series ramification-index invariance — §6.53
 
 The `Place.ramificationIndex_eq_of_restrict_eq` theorem assumes a finite Galois extension and two places whose restrictions to the intermediate field agree. Its 45-line solution uses the place-extension automorphism theorem to obtain an automorphism over the intermediate field and then applies semilinear invariance of ramification index. The direct import boundary is not yet closed: `SemilinearAut.ramificationIndex_smul` is the remaining unpinned theorem dependency and is the next audit target. The pair's blob SHAs were verified against the immutable upstream revision. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 semilinear valuation transport — §6.54
+
+The `SemilinearAut.ord_algebraMap_smul` theorem expresses how a place valuation changes under an upper semilinear automorphism intertwining a lower automorphism through the field embedding. The short solution uses the correspondence structure and the intertwining identity to rewrite the embedded element as an automorphism action, then applies the existing order-action lemma. The wrapper and proof blob SHAs were verified against the immutable upstream revision. This closes the direct custom-import boundary of `SemilinearAut.ramificationIndex_smul`, but the larger Hahn-series divisibility proof still has its own transitive and mathematical hypotheses to audit. S5 remains **PARTIALLY_SOURCE_AUDITED**.

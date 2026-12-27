@@ -10646,6 +10646,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_of_restrict_eq.lean",
           "blob_sha": "fef4003874dd5ba19956934f176c51d0e0f05257",
           "role": "S5 Hahn-series ramification dependency: ramification-index invariance for places with equal restriction (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_SemilinearAut_ord_algebraMap_smul.lean",
+          "blob_sha": "e91c0b1f7fa80531cb90623b4641d34dcadd4153",
+          "role": "S5 Hahn-series ramification dependency: valuation equivariance under intertwined semilinear action (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_SemilinearAut_ord_algebraMap_smul.lean",
+          "blob_sha": "897594e804e314ceb32c3d905baa2784c6f0fae4",
+          "role": "S5 Hahn-series ramification dependency: valuation equivariance under intertwined semilinear action (proof)"
         }
       ]
     },
