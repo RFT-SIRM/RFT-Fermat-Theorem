@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.56 pins Place.ord_dvd_of_hahnSeries_embedding_of_isGalois (two exact pins), completing the previously missing direct theorem import of the already-pinned `ord_dvd_of_forall_hahnSeries_embedding_hasRamBound` solution. The 239-line proof constructs an auxiliary finite Galois extension, extends the Hahn-series embedding, applies the ramification-bound theorem, and compares the original and auxiliary places using the now-pinned ramification-index invariance chain §§6.53–6.55. Its nine direct custom imports are now all pinned. Re-audit the parent bounded-ramification proof and then proceed to the outstanding Hecke divisor-map, prime-level norm/finiteness/separability, constant-field, Frobenius, abq-fibre/degeneracy and Chebotarev/Eisenstein/Ribet branches. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.57 pins the Hecke divisor-map period-compatibility theorem, its single-place Hecke divisor formula, and the alpha/beta place-restriction and ramification identities (four theorem-wrapper/solution pairs, eight exact pins). The top proof's direct custom imports are now all pinned; the single-place formula's direct imports are pinned, including the complex-place restriction and point-place identities. Next inspect `heckeInputsAlong_of_prime`, whose six Hecke-integrality/finiteness/norm outputs feed the Hecke-equivariant Pic0/period-lattice theorem. Continue with its direct dependencies, then constant-field, Frobenius, abq-fibre/degeneracy and Chebotarev/Eisenstein/Ribet branches. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2177,7 +2177,15 @@
         "Theorems/Thm_AlgebraicCurve_SemilinearAut_ramificationIndex_smul.lean",
         "P2M/Sol/S_AlgebraicCurve_SemilinearAut_ramificationIndex_smul.lean",
         "Theorems/Thm_AlgebraicCurve_Place_ord_dvd_of_hahnSeries_embedding_of_isGalois.lean",
-        "P2M/Sol/S_AlgebraicCurve_Place_ord_dvd_of_hahnSeries_embedding_of_isGalois.lean"
+        "P2M/Sol/S_AlgebraicCurve_Place_ord_dvd_of_hahnSeries_embedding_of_isGalois.lean",
+        "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_mapDomain_eq_heckeDivBar_abelJacobi_sub_mem_periodLattice.lean",
+        "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_mapDomain_eq_heckeDivBar_abelJacobi_sub_mem_periodLattice.lean",
+        "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_heckeDivBar_single_pt.lean",
+        "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_heckeDivBar_single_pt.lean",
+        "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeAlphaBar.lean",
+        "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeAlphaBar.lean",
+        "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeBetaBar.lean",
+        "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeBetaBar.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

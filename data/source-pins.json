@@ -10676,6 +10676,46 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_dvd_of_hahnSeries_embedding_of_isGalois.lean",
           "blob_sha": "cc8f0db191e1508afacc98e2346e5b99e01d853a",
           "role": "S5 Hahn-series ramification dependency: valuation order divides the ramification bound in a finite Galois extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_mapDomain_eq_heckeDivBar_abelJacobi_sub_mem_periodLattice.lean",
+          "blob_sha": "d0ce3a3679bc6f7d55973a4f7529ae96feeb8d2a",
+          "role": "S5 Hecke divisor-map dependency: Hecke correspondence action on Abel–Jacobi period classes (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_mapDomain_eq_heckeDivBar_abelJacobi_sub_mem_periodLattice.lean",
+          "blob_sha": "85777987e1dd70e1662947218f2290885e0b1fa1",
+          "role": "S5 Hecke divisor-map dependency: Hecke correspondence action on Abel–Jacobi period classes (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_heckeDivBar_single_pt.lean",
+          "blob_sha": "75d310c069f6a78631c4260d43820453708e2c51",
+          "role": "S5 Hecke divisor-map dependency: Hecke divisor action on a single complex place (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_heckeDivBar_single_pt.lean",
+          "blob_sha": "b044faf7d1c2cb6fc052745b294a8bb9921479e2",
+          "role": "S5 Hecke divisor-map dependency: Hecke divisor action on a single complex place (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeAlphaBar.lean",
+          "blob_sha": "1ca424284633be64c28c64a639c047e83bd948d5",
+          "role": "S5 Hecke divisor-map dependency: alpha degeneracy restriction of complex places (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeAlphaBar.lean",
+          "blob_sha": "b4a0da0b5100a49ae09054f95148f38df2a53ad3",
+          "role": "S5 Hecke divisor-map dependency: alpha degeneracy restriction of complex places (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeBetaBar.lean",
+          "blob_sha": "a0c77b7eca8b2bae5742f69d3b4f4dc0780ff903",
+          "role": "S5 Hecke divisor-map dependency: beta degeneracy restriction and ramification identity (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeBetaBar.lean",
+          "blob_sha": "31b65034b3ea594130d054fbfab99d7afd48d6c9",
+          "role": "S5 Hecke divisor-map dependency: beta degeneracy restriction and ramification identity (proof)"
         }
       ]
     },
