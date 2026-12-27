@@ -2318,3 +2318,15 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_Divisor_pushforwardNormFormula.lean | a0548ffe835f38a42d225ad3153d094e22958287 | divisor pushforward norm formula (proof) |
 | Theorems/Thm_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver.lean | 40600960b7226816fa5390734dbf74c28403bb52 | place order of a field norm as the inertia-weighted fibre sum (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver.lean | 48654acb5e7b2f49f8406721a3c7c392a8a9f3b8 | place order of a field norm as the inertia-weighted fibre sum (proof) |
+| Theorems/Thm_AlgebraicCurve_RationalFunctionField_stichtenothGenusExists.lean | c9dc6afcc7c9ad56bcbdfe98a62eed3bede798d8 | Stichtenoth genus existence for a rational-function-field extension (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_RationalFunctionField_stichtenothGenusExists.lean | 161b284f962d2d66dbd9c37ef4402243b3518d10 | Stichtenoth genus existence for a rational-function-field extension (proof) |
+| Theorems/Thm_AlgebraicCurve_indexOfSpecialty_eq_of_genusReached.lean | d5b0e167fa9ff34b521cb0e1b95a19070d785c1b | adelic index-of-specialty formula once genus is reached (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_indexOfSpecialty_eq_of_genusReached.lean | 5d639f78d055e2ec0d9e394c79ac6afe67597396 | adelic index-of-specialty formula once genus is reached (proof) |
+| Theorems/Thm_AlgebraicCurve_ell_eq_zero_of_degree_neg.lean | 9a4cb9ccb8ac585f475bb12a51ea30cc3e5fa3c8 | vanishing of Riemann–Roch section dimension for negative-degree divisors (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_ell_eq_zero_of_degree_neg.lean | 9aa91435dfb830de1b39fd4936641dab80ec6e8a | vanishing of Riemann–Roch section dimension for negative-degree divisors (proof) |
+| Theorems/Thm_AlgebraicCurve_indexOfSpecialty_eq_finrank_H1.lean | d425c9c0a8c14833e9a7d0128e181a9fa031a7aa | adelic index of specialty equals the H1 dimension (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_indexOfSpecialty_eq_finrank_H1.lean | c96010d4538b8b725622e32d4f707cc6e7d8a851 | adelic index of specialty equals the H1 dimension (proof) |
+| Theorems/Thm_AlgebraicCurve_ell_canonicalDivisor_eq_genus_of_riemannRoch.lean | f3ee5384369888f3dc329f94499bdbf0fadc5a13 | canonical-divisor Riemann–Roch dimension equals genus (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_ell_canonicalDivisor_eq_genus_of_riemannRoch.lean | 33b6ceee290807bbdd9891ce677db39b40fd2b7b | canonical-divisor Riemann–Roch dimension equals genus (proof) |
+| Theorems/Thm_AlgebraicCurve_exists_mem_D_eq_smul_D_of_isCurveOver.lean | 0656a907ac18182257a6f12d6debd5e6c39aad17 | local differential is a valuation-ring multiple of a uniformizer differential (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_exists_mem_D_eq_smul_D_of_isCurveOver.lean | 116cf36f984b2615dc315050026c380fd054cf07 | local differential is a valuation-ring multiple of a uniformizer differential (proof) |

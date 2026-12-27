@@ -11051,6 +11051,66 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver.lean",
           "blob_sha": "48654acb5e7b2f49f8406721a3c7c392a8a9f3b8",
           "role": "place order of a field norm as the inertia-weighted fibre sum (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RationalFunctionField_stichtenothGenusExists.lean",
+          "blob_sha": "c9dc6afcc7c9ad56bcbdfe98a62eed3bede798d8",
+          "role": "Stichtenoth genus existence for a rational-function-field extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RationalFunctionField_stichtenothGenusExists.lean",
+          "blob_sha": "161b284f962d2d66dbd9c37ef4402243b3518d10",
+          "role": "Stichtenoth genus existence for a rational-function-field extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_indexOfSpecialty_eq_of_genusReached.lean",
+          "blob_sha": "d5b0e167fa9ff34b521cb0e1b95a19070d785c1b",
+          "role": "adelic index-of-specialty formula once genus is reached (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_indexOfSpecialty_eq_of_genusReached.lean",
+          "blob_sha": "5d639f78d055e2ec0d9e394c79ac6afe67597396",
+          "role": "adelic index-of-specialty formula once genus is reached (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_ell_eq_zero_of_degree_neg.lean",
+          "blob_sha": "9a4cb9ccb8ac585f475bb12a51ea30cc3e5fa3c8",
+          "role": "vanishing of Riemann–Roch section dimension for negative-degree divisors (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_ell_eq_zero_of_degree_neg.lean",
+          "blob_sha": "9aa91435dfb830de1b39fd4936641dab80ec6e8a",
+          "role": "vanishing of Riemann–Roch section dimension for negative-degree divisors (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_indexOfSpecialty_eq_finrank_H1.lean",
+          "blob_sha": "d425c9c0a8c14833e9a7d0128e181a9fa031a7aa",
+          "role": "adelic index of specialty equals the H1 dimension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_indexOfSpecialty_eq_finrank_H1.lean",
+          "blob_sha": "c96010d4538b8b725622e32d4f707cc6e7d8a851",
+          "role": "adelic index of specialty equals the H1 dimension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_ell_canonicalDivisor_eq_genus_of_riemannRoch.lean",
+          "blob_sha": "f3ee5384369888f3dc329f94499bdbf0fadc5a13",
+          "role": "canonical-divisor Riemann–Roch dimension equals genus (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_ell_canonicalDivisor_eq_genus_of_riemannRoch.lean",
+          "blob_sha": "33b6ceee290807bbdd9891ce677db39b40fd2b7b",
+          "role": "canonical-divisor Riemann–Roch dimension equals genus (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_mem_D_eq_smul_D_of_isCurveOver.lean",
+          "blob_sha": "0656a907ac18182257a6f12d6debd5e6c39aad17",
+          "role": "local differential is a valuation-ring multiple of a uniformizer differential (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_mem_D_eq_smul_D_of_isCurveOver.lean",
+          "blob_sha": "116cf36f984b2615dc315050026c380fd054cf07",
+          "role": "local differential is a valuation-ring multiple of a uniformizer differential (proof)"
         }
       ]
     },

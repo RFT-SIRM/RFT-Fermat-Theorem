@@ -510,3 +510,8 @@ The four missing direct imports of `CharLFrobeniusGeomLevel` are now pinned: `Fr
 ### S5 constant-field and Kummer genus scaling — §6.61
 
 The Kummer genus theorem relates the function-field genus of a splitting field of `X^q − C` to the base genus when q is prime, C is not a q-th power, and every place order of C is divisible by q. Its proof constructs a function-field curve package and applies a Riemann–Hurwitz calculation through canonical divisors and tame differential pullback. It also requires constants to equal the algebraically closed base, existence of a Stichtenoth genus, adelic Weil duality from Riemann–Roch, and equality of geometric and function-field genus. Fourteen theorem-wrapper/solution pairs (28 pins) now cover this selected immediate support layer, including the place ramification/inertia sum and norm formulas. The next transitive theorem imports remain open and are enumerated in the source-map next-action. This is source inspection, not a Lean replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 constant-field genus-scaling: Riemann–Roch and adelic closure — §6.62
+
+The remaining six custom theorem imports of the Kummer genus-scaling proof are now pinned. They supply the rational-function-field Stichtenoth genus, adelic index-of-specialty, negative-degree section vanishing, H1 dimension, canonical-divisor genus identity, and the local differential expansion in a place. Their direct custom imports are already present in the registry. This closes the selected theorem-specific source graph through two import levels, but does not certify the transitive Mathlib proof foundations or replay the upstream Lean project. S5 remains **PARTIALLY_SOURCE_AUDITED**.

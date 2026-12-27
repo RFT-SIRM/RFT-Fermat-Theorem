@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.61 pins the Kummer splitting-field genus-scaling theorem and ten direct support theorem pairs, plus the ramification/inertia sum, divisor pushforward norm formula and place-order norm formula (fourteen pairs, twenty-eight exact pins). This covers curve-over/separability, constant-field equality, Stichtenoth genus existence, adelic Weil duality, geometric/function-field genus comparison, canonical-divisor degree, local differential regularity, tame differential pullback, Riemann–Hurwitz and ramification-index-one. The remaining direct imports from these newly pinned proof bodies are the RationalFunctionField Stichtenoth genus theorem; the index-of-specialty/genus and negative-degree ell lemmas; the H1 index formula and canonical-divisor ell/genus identity; the local divisor-multiple lemma; and the deeper valuation norm chain. Continue recursively; S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.62 pins the six remaining direct theorem imports beneath the §6.61 Kummer genus-scaling proof: rational-function-field Stichtenoth genus, the genus-reached adelic index formula, negative-degree ell vanishing, H1 index identification, canonical-divisor ell/genus identity, and the local differential-multiple lemma (twelve exact pins). Together §§6.61–6.62 close the selected direct custom theorem-import graph of the Kummer genus-scaling theorem. Continue with the adjacent constant-field genus/degree comparison and ramification-valuation lemmas, then trace Frobenius/decomposition and the geometric abq-fibre/degeneracy branch. Chebotarev/Eisenstein/Ribet comparison and full upstream Lean replay remain separate acceptance gates; S5 stays PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2252,7 +2252,19 @@
         "Theorems/Thm_AlgebraicCurve_Divisor_pushforwardNormFormula.lean",
         "P2M/Sol/S_AlgebraicCurve_Divisor_pushforwardNormFormula.lean",
         "Theorems/Thm_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver.lean",
-        "P2M/Sol/S_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver.lean"
+        "P2M/Sol/S_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver.lean",
+        "Theorems/Thm_AlgebraicCurve_RationalFunctionField_stichtenothGenusExists.lean",
+        "P2M/Sol/S_AlgebraicCurve_RationalFunctionField_stichtenothGenusExists.lean",
+        "Theorems/Thm_AlgebraicCurve_indexOfSpecialty_eq_of_genusReached.lean",
+        "P2M/Sol/S_AlgebraicCurve_indexOfSpecialty_eq_of_genusReached.lean",
+        "Theorems/Thm_AlgebraicCurve_ell_eq_zero_of_degree_neg.lean",
+        "P2M/Sol/S_AlgebraicCurve_ell_eq_zero_of_degree_neg.lean",
+        "Theorems/Thm_AlgebraicCurve_indexOfSpecialty_eq_finrank_H1.lean",
+        "P2M/Sol/S_AlgebraicCurve_indexOfSpecialty_eq_finrank_H1.lean",
+        "Theorems/Thm_AlgebraicCurve_ell_canonicalDivisor_eq_genus_of_riemannRoch.lean",
+        "P2M/Sol/S_AlgebraicCurve_ell_canonicalDivisor_eq_genus_of_riemannRoch.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_mem_D_eq_smul_D_of_isCurveOver.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_mem_D_eq_smul_D_of_isCurveOver.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",
