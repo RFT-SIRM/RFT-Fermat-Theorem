@@ -10606,6 +10606,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_tateCommFinite.lean",
           "blob_sha": "80ab88ad3a55fc859e63ee1501f844061b9239aa",
           "role": "S5 Tate residue/completion dependency: finite-dimensional commutator range theorem (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_tateTraceCompat_of_isSeparable.lean",
+          "blob_sha": "1f64429da9cb4a86615a92c7928a3312a513fa77",
+          "role": "S5 Tate residue/completion dependency: trace compatibility under integral separable extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_tateTraceCompat_of_isSeparable.lean",
+          "blob_sha": "7015bbcb92a62f15e4d8d684912378a9c84a8337",
+          "role": "S5 Tate residue/completion dependency: trace compatibility under integral separable extension (proof)"
         }
       ]
     },

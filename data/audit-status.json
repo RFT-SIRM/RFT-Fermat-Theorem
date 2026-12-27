@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.49 pins the tateCommFinite theorem-wrapper/solution pair (two exact pins). The 1,258-line solution was inspected: it derives finite-dimensionality of the Tate commutator range from the finite-dimensional cotangent quotient of the completed DVR; all fifteen direct custom definition imports are already pinned. Continue one at a time with tateTraceCompat_of_isSeparable, tateAgreement and tateChainRule, recording exact hypotheses and transitive imports. Then continue Hahn-series ramification, modular-polynomial/Vélu/orbit/degeneracy, Petersson/q-expansion, Hecke divisor, prime-level norm/finiteness/separability, constant-field, Frobenius, abq-fibre/degeneracy and Chebotarev/Eisenstein/Ribet branches. S5 remains PARTIALLY_SOURCE_AUDITED; full upstream Lean replay is a separate acceptance gate.",
+      "next_action": "Section 6.50 pins tateTraceCompat_of_isSeparable (two exact pins). The 4,419-line proof constructs compatible integral bases in completions for an integral separable extension and derives the trace-compatibility block sum from finite-dimensional Tate commutator data in both fields; its fifteen direct custom imports are already pinned, including the §6.49 tateCommFinite pair. Continue one at a time with tateAgreement and tateChainRule, then audit their transitive imports before proceeding to Hahn-series ramification and the remaining S5 branches. S5 remains PARTIALLY_SOURCE_AUDITED; full upstream Lean replay and literature comparison remain separate acceptance gates.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2163,7 +2163,9 @@
         "Theorems/Thm_AlgebraicCurve_Place_ordDiff_eq_ord_diffCoeff.lean",
         "P2M/Sol/S_AlgebraicCurve_Place_ordDiff_eq_ord_diffCoeff.lean",
         "Theorems/Thm_AlgebraicCurve_tateCommFinite.lean",
-        "P2M/Sol/S_AlgebraicCurve_tateCommFinite.lean"
+        "P2M/Sol/S_AlgebraicCurve_tateCommFinite.lean",
+        "Theorems/Thm_AlgebraicCurve_tateTraceCompat_of_isSeparable.lean",
+        "P2M/Sol/S_AlgebraicCurve_tateTraceCompat_of_isSeparable.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",
