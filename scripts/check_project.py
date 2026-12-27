@@ -31,6 +31,7 @@ SHA_RE = re.compile(r"^[0-9a-f]{40}$")
 LINK_RE = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 REQUIRED_FILES = (
     "README.md",
+    "docs/assets/fermat-research-banner.svg",
     "CHARTER.md",
     "FLT_STATEMENT.md",
     "CURRENT_STATUS.md",
