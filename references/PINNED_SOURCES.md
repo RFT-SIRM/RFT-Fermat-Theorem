@@ -2239,3 +2239,5 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_of_restrict_eq.lean | fef4003874dd5ba19956934f176c51d0e0f05257 | ramification-index invariance under equal place restriction (proof) |
 | Theorems/Thm_AlgebraicCurve_SemilinearAut_ord_algebraMap_smul.lean | e91c0b1f7fa80531cb90623b4641d34dcadd4153 | valuation transport under intertwined semilinear action (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_SemilinearAut_ord_algebraMap_smul.lean | 897594e804e314ceb32c3d905baa2784c6f0fae4 | valuation transport under intertwined semilinear action (proof) |
+| Theorems/Thm_AlgebraicCurve_SemilinearAut_ramificationIndex_smul.lean | 535b8e9b10721c0053d5bf319b22b46083e0250a | ramification-index invariance under semilinear place action (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_SemilinearAut_ramificationIndex_smul.lean | c45f1ad2987d81977981d8686dc57d17d67edd39 | ramification-index invariance under semilinear place action (proof) |

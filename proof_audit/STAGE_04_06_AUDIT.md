@@ -475,3 +475,8 @@ The `Place.ramificationIndex_eq_of_restrict_eq` theorem assumes a finite Galois 
 ### S5 semilinear valuation transport — §6.54
 
 The `SemilinearAut.ord_algebraMap_smul` theorem expresses how a place valuation changes under an upper semilinear automorphism intertwining a lower automorphism through the field embedding. The short solution uses the correspondence structure and the intertwining identity to rewrite the embedded element as an automorphism action, then applies the existing order-action lemma. The wrapper and proof blob SHAs were verified against the immutable upstream revision. This closes the direct custom-import boundary of `SemilinearAut.ramificationIndex_smul`, but the larger Hahn-series divisibility proof still has its own transitive and mathematical hypotheses to audit. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 semilinear ramification-index invariance — §6.55
+
+The `SemilinearAut.ramificationIndex_smul` theorem proves that the ramification index of a place is invariant under a semilinear automorphism compatible with the field embedding. Its short solution unfolds the ramification-index condition and maps order witnesses forward and backward with the semilinear action; it relies on `SemilinearAut.ord_algebraMap_smul`, added in §6.54. The theorem wrapper and proof blob SHAs were verified against the immutable upstream revision. Together §§6.53–6.55 close the direct custom imports beneath the selected Hahn-series ramification-index/divisibility route. This is still source auditing, not external Lean replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.

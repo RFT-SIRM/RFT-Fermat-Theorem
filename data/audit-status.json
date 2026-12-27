@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.54 pins SemilinearAut.ord_algebraMap_smul (two exact pins), the remaining direct theorem import of SemilinearAut.ramificationIndex_smul. Its solution uses only the correspondence definition and the intertwining identity to transport algebraMap values under the inverse automorphism, then applies the place-order action law. All direct custom imports are now pinned. Re-audit the full Place.ord_dvd_of_hahnSeries_embedding_of_isGalois dependency slice and its parent `ord_dvd_of_forall_hahnSeries_embedding_hasRamBound`, then continue to Tate internal helpers, modular-polynomial/Vélu/orbit/degeneracy, Petersson/q-expansion and the remaining arithmetic branches. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.55 pins SemilinearAut.ramificationIndex_smul (two exact pins), completing the direct dependency chain for Place.ramificationIndex_eq_of_restrict_eq and the pinned Hahn-series divisibility proof. Its solution uses the already-pinned SemilinearAut.ord_algebraMap_smul lemma to transport valuation-order witnesses in both directions under the inverse automorphism. Re-audit the parent ord_dvd_of_forall_hahnSeries_embedding_hasRamBound proof and then continue the remaining S5 branches: Tate internal helper/transitive foundations, modular-polynomial/Vélu/orbit/degeneracy, Petersson/q-expansion, Hecke divisor action, prime-level norm/finiteness/separability, constant-field, Frobenius, abq-fibre/degeneracy, and Chebotarev/Eisenstein/Ribet. Keep S5 PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2173,7 +2173,9 @@
         "Theorems/Thm_AlgebraicCurve_Place_ramificationIndex_eq_of_restrict_eq.lean",
         "P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_of_restrict_eq.lean",
         "Theorems/Thm_AlgebraicCurve_SemilinearAut_ord_algebraMap_smul.lean",
-        "P2M/Sol/S_AlgebraicCurve_SemilinearAut_ord_algebraMap_smul.lean"
+        "P2M/Sol/S_AlgebraicCurve_SemilinearAut_ord_algebraMap_smul.lean",
+        "Theorems/Thm_AlgebraicCurve_SemilinearAut_ramificationIndex_smul.lean",
+        "P2M/Sol/S_AlgebraicCurve_SemilinearAut_ramificationIndex_smul.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

@@ -342,3 +342,7 @@ Section 6.53 adds the theorem-wrapper/solution pair for `Place.ramificationIndex
 ## S5 semilinear valuation transport
 
 Section 6.54 adds the theorem-wrapper/solution pair for `SemilinearAut.ord_algebraMap_smul` (two exact pins). Given an intertwining relation between semilinear automorphisms over a field extension, the 17-line solution rewrites the algebra-map value as the action of the upper automorphism on the image of the inverse lower action, then applies the place-order action law. Its only direct custom import is the correspondence definition, already pinned. This closes the last direct theorem import of `SemilinearAut.ramificationIndex_smul`; the wrapper/solution SHAs were checked against the fixed upstream revision.
+
+## S5 semilinear ramification-index invariance
+
+Section 6.55 adds the theorem-wrapper/solution pair for `SemilinearAut.ramificationIndex_smul` (two exact pins). The 24-line solution unfolds the ramification-index predicate and transports its order witnesses in both directions using the inverse and forward semilinear actions; the key valuation transport is `SemilinearAut.ord_algebraMap_smul`, pinned in §6.54. Its only custom definition import is the correspondence structure, already pinned. This closes the direct custom-import chain below `Place.ramificationIndex_eq_of_restrict_eq` and the selected Hahn-series divisibility proof.
