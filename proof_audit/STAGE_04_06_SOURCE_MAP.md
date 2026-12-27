@@ -301,3 +301,7 @@ Section 6.43 adds 17 theorem-wrapper/solution pairs (34 pins) and six supporting
 ## S5 Abel–Jacobi converse residue and q-expansion dependency layer
 
 Section 6.44 adds 26 theorem-wrapper/solution pairs (52 pins) and nine supporting definitions (61 pins). The slice covers residue theorem/Riemann–Roch, cusp-space normal forms, j-bar valuation, differential integrality, q-expansion bounds and Gamma0 realization, rational-place descent, and Petersson multiplier correction. All SHAs and unique proof mappings were verified against the upstream tree. Their recursive imports yield a new open frontier of 26 theorem modules and nine definitions.
+
+## S5 Abel–Jacobi converse valuation and Petersson descendants
+
+Section 6.45 adds 39 theorem-wrapper/solution pairs (78 pins) and ten supporting definitions (88 pins). The slice covers residue-trace and rational-function residue theorems, Weierstrass ramification, place/differential valuation, j-bar and Dedekind-psi identities, q-expansion analytic bounds, Gamma0 realization, rational-place descent, Hecke coefficient identities and Petersson period corrections. All paths and SHAs were checked against the upstream tree; the new proof bodies and definitions still require recursive import audit.

@@ -1164,6 +1164,16 @@ This pass adds 26 theorem-wrapper/solution pairs and nine supporting definitions
 
 All 61 file paths were resolved against the fixed upstream source tree at commit 6e837e75355538c7f80bab5b956861e86c4eacc2; theorem wrappers have unique matching solution files. Previously pinned paths were removed before insertion. Direct custom imports from the 26 new solution bodies and nine definition bodies yield a new frontier of 26 theorem modules and nine definitions. Their exact names are stored in data/audit-status.json. This section closes only the selected import layer, not the entire Abel–Jacobi converse graph or S5. S5 remains PARTIALLY_SOURCE_AUDITED.
 
+## 6.45 Recursive valuation, q-expansion and Petersson descendants of the Abel–Jacobi converse
+
+Section 6.44 exposed a further group of direct imports from its proof bodies and definitions. This section pins 39 theorem-wrapper/solution pairs and ten supporting definitions (88 source pins).
+
+The new theorem pairs cover the residue-trace completion and rational-function residue theorem; rational-point and elliptic cyclic-subgroup orbit criteria; Weierstrass discriminant, c4/c6 and ramification bounds; local place valuation and differential-coefficient identities; j-bar valuation and Dedekind-psi sums; regular-differential membership and q-expansion coefficients; analytic-order and slash-norm bounds for coefficient-field adjunctions; Gamma0 level-one q-expansion realization; Hecke T2 on omega and rankin-Cohen q-expansion identities; rational-place/constant-field degree and divisor-evaluation criteria; and the period/Petersson chain correction for norm-one multipliers.
+
+The ten new definitions provide inline Dedekind adic valuation, Tate residue currency, canonical local residue instance, EMD data, j-line places, regular differentials, the omega basis, the eigenform ideal, integral cusp-form structure and Eisenstein scattering data.
+
+The 39 wrappers each have a unique solution file, and the 88 source SHAs were resolved from the upstream trees at commit 6e837e75355538c7f80bab5b956861e86c4eacc2. The newly pinned proofs and definitions must now be traversed recursively. This section does not close the Abel–Jacobi converse graph or S5. S5 remains PARTIALLY_SOURCE_AUDITED.
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite
