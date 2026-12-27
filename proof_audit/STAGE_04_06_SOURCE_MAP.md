@@ -2,13 +2,13 @@
 
 **External repository:** `anthropics/fermats-last-theorem`  
 **Immutable source revision:** `6e837e75355538c7f80bab5b956861e86c4eacc2`  
-**Current local status:** `SOURCE_MAP_ONLY`
+**Current local status:** see [the S4–S6 declaration audit](STAGE_04_06_AUDIT.md): S4/S5 are partial, S6 is source-audited.
 
 ## Status boundary
 
-This is an upstream source-path summary only; declaration-level audit remains open. It is not a local replay of the upstream proof. The selected entry points exposed by the pinned upstream proof path are a navigation aid, not a declaration-level proof audit. The accompanying [declaration snapshot](STAGE_04_06_DECLARATION_SNAPSHOT.md) records selected theorem headers, imports, line counts and blob hashes; it does not inspect complete proof bodies or every imported dependency.
+This file remains the navigation summary. Declaration/proof inspection is recorded in [STAGE_04_06_AUDIT.md](STAGE_04_06_AUDIT.md). That audit marks S4 and S5 partial and S6 source-audited; the partial statuses preserve unreviewed imported dependency graphs and primary-paper comparisons. The accompanying [declaration snapshot](STAGE_04_06_DECLARATION_SNAPSHOT.md) records selected theorem headers, imports, line counts and blob hashes; it does not inspect complete proof bodies or every imported dependency.
 
-S4, S5 and S6 therefore remain `SOURCE_MAP_ONLY`. The upstream formalization has not been rebuilt or replayed by this repository. No local proof of Fermat's Last Theorem is claimed.
+S4 and S5 remain `PARTIALLY_SOURCE_AUDITED`; S6 is `SOURCE_AUDITED` at the source-inspection level. The upstream formalization has not been rebuilt or replayed by this repository. No local proof of Fermat's Last Theorem is claimed.
 
 ## S4 — Modularity in the required semistable setting
 
@@ -73,7 +73,7 @@ Useful local records:
 ## Global evidence boundary
 
 - Fermat's Last Theorem is established; this repository does not claim a new proof.
-- S4–S6 are source maps, not completed declaration-level audits.
+- S4 and S5 are partial source audits; S6 is a source-audited final contradiction.
 - A pinned source hash confirms source identity, not the mathematical correctness of a proof body.
 - The external Lean formalization has not been rebuilt or replayed locally here.
 - The local Lean target checks statement equivalence only.

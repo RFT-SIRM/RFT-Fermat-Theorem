@@ -68,32 +68,91 @@
     {
       "id": "S4",
       "title": "Semistable modularity",
-      "status": "SOURCE_MAP_ONLY",
-      "document": "proof_audit/STAGE_04_06_SOURCE_MAP.md",
+      "status": "PARTIALLY_SOURCE_AUDITED",
+      "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Audit exact residual modularity, two restricted modularity-lifting theorems and the 3-5 switch; preserve all level and inertia hypotheses."
+      "next_action": "Continue the transitive modularity-lifting audit and literature comparison; do not promote S4 until both are complete.",
+      "source_paths": [
+        "Definitions/Def_FLTPrelim_Modularity.lean",
+        "Definitions/Def_FLTPrelim_ModularRep.lean",
+        "Definitions/Def_WeierstrassCurve_ModularityProps.lean",
+        "Definitions/Def_WeierstrassCurve_ModularityLiftingConductor.lean",
+        "Definitions/Def_WeierstrassCurve_Mlc1RowStatement.lean",
+        "Theorems/Thm_WeierstrassCurve_modularity_of_semistableModel.lean",
+        "Theorems/Thm_WeierstrassCurve_modThreeOrFiveIrreducible.lean",
+        "Theorems/Thm_WeierstrassCurve_isResiduallyModular_three_and_noInertiaFixedTorsion_and_not_cube_dvd_of_isSemistableModel.lean",
+        "Theorems/Thm_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_inertia_moves_torsion_of_eq_three_of_not_cube_dvd.lean",
+        "Theorems/Thm_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_not_sq_dvd_of_not_cube_dvd.lean",
+        "Theorems/Thm_WeierstrassCurve_threeFiveSwitchCurve.lean",
+        "P2M/Sol/S_WeierstrassCurve_modularity_of_semistableModel.lean",
+        "P2M/Sol/S_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_inertia_moves_torsion_of_eq_three_of_not_cube_dvd.lean",
+        "P2M/Sol/S_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_not_sq_dvd_of_not_cube_dvd.lean"
+      ],
+      "remaining_obligations": [
+        "Trace the complete imported deformation-ring, Hecke/Galois representation and patching dependency graph beneath both restricted modularity-lifting proofs.",
+        "Compare the exact restricted modularity and residual-modularity hypotheses with the corresponding primary-paper statements.",
+        "Confirm the boundary between the separate ThreeFiveSwitchCurve predicate and the public threeFiveSwitchCurve theorem wherever later declarations consume either one."
+      ]
     },
     {
       "id": "S5",
       "title": "Level lowering",
-      "status": "SOURCE_MAP_ONLY",
-      "document": "proof_audit/STAGE_04_06_SOURCE_MAP.md",
+      "status": "PARTIALLY_SOURCE_AUDITED",
+      "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Audit squarefree conductor support, odd-prime removal, p-removal and the finite-flat / peu-ramifiee condition. Preserve trace-congruence rather than representation-isomorphism semantics."
+      "next_action": "Finish AtPNewLowering and newform bad-prime coefficient dependencies, then complete the Ribet hypothesis comparison.",
+      "source_paths": [
+        "Definitions/Def_FLTPrelim_ModularRep.lean",
+        "Definitions/Def_FreyPackage_IsConductorLevel.lean",
+        "Definitions/Def_WeierstrassCurve_PeuRamifiee.lean",
+        "Definitions/Def_FreyPackage_AtPNewLowering.lean",
+        "Definitions/Def_CuspForm_Newforms.lean",
+        "Theorems/Thm_FreyPackage_modularRepOfConductorLevel.lean",
+        "Theorems/Thm_FreyPackage_level_lowering_to_two_of_conductorLevel.lean",
+        "Theorems/Thm_FreyPackage_level_lowering_odd_prime_of_conductorLevel.lean",
+        "Theorems/Thm_FreyPackage_level_lowering_at_p_of_conductorLevel.lean",
+        "Theorems/Thm_FreyPackage_freyGaloisRep_isUnramifiedAt.lean",
+        "Theorems/Thm_FreyCurve_isPeuRamifieeAt_odd_of_integralForm.lean",
+        "Theorems/Thm_FreyPackage_level_lowering_to_two.lean",
+        "P2M/Sol/S_FreyPackage_modularRepOfConductorLevel.lean",
+        "P2M/Sol/S_FreyPackage_level_lowering_to_two_of_conductorLevel.lean",
+        "P2M/Sol/S_FreyPackage_level_lowering_odd_prime_of_conductorLevel.lean",
+        "P2M/Sol/S_FreyPackage_level_lowering_at_p_of_conductorLevel.lean",
+        "P2M/Sol/S_FreyPackage_freyGaloisRep_isUnramifiedAt.lean",
+        "P2M/Sol/S_FreyCurve_isPeuRamifieeAt_odd_of_integralForm.lean",
+        "P2M/Sol/S_FreyPackage_level_lowering_to_two.lean"
+      ],
+      "remaining_obligations": [
+        "Audit the complete AtPNewLowering proof and the newform bad-prime coefficient proof with their transitive imports.",
+        "Compare the formal odd-prime and residual-characteristic level-lowering statements with the applicable hypotheses in Ribet's 1990 paper.",
+        "Trace every assumption supplied by S3/S4 into the final level-lowering theorem without strengthening trace congruence to representation isomorphism."
+      ]
     },
     {
       "id": "S6",
       "title": "Level-two cusp-form contradiction",
-      "status": "SOURCE_MAP_ONLY",
-      "document": "proof_audit/STAGE_04_06_SOURCE_MAP.md",
+      "status": "SOURCE_AUDITED",
+      "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Inspect the exact theorem and type of S2(Gamma0(2)) = 0 and the nonzero form produced by S5."
+      "next_action": "Keep the S5 output type aligned with the exact level-two weight-two cusp-form type; revisit if the upstream pin changes.",
+      "source_paths": [
+        "Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean",
+        "P2M/Sol/S_ModularForm_S2_Gamma0_2_eq_zero.lean",
+        "Theorems/Thm_ModularForm_S2_Gamma0_one_eq_zero.lean",
+        "P2M/Sol/S_ModularForm_S2_Gamma0_one_eq_zero.lean",
+        "Mathlib/NumberTheory/ModularForms/NormTrace.lean",
+        "Mathlib/NumberTheory/ModularForms/DimensionFormulas/LevelOne.lean",
+        "Mathlib/NumberTheory/ModularForms/LevelOne/DimensionFormula.lean"
+      ],
+      "remaining_obligations": []
     }
   ],
   "global_boundaries": [
     "The classical Fermat Last Theorem is established; no new proof is claimed here.",
     "The external Lean formalization has not been rebuilt or replayed locally by this repository.",
     "The local Lean package checks statement equivalence only.",
-    "SOURCE_AUDITED describes static source inspection, not a local kernel build."
+    "SOURCE_AUDITED describes static source inspection, not a local kernel build.",
+    "S4 and S5 are partially source-audited; their deep imported theorem graphs and primary-paper comparisons remain open.",
+    "S6 is source-audited at the declaration/proof level, including the exact index-3 and weight-6 norm calculation; this is not an upstream rebuild."
   ]
 }

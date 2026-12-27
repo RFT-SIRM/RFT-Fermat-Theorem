@@ -2,7 +2,7 @@
 
 **Source:** anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2  
 **Navigation source:** upstream PROOF-PATH.md  
-**Status:** S1 and S2 source-audited; S3 partially source-audited; S4–S6 remain entry-point maps. Detailed record: [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
+**Status:** S1/S2 source-audited; S3 partial; S4/S5 partial; S6 source-audited. See [STAGE_04_06_AUDIT.md](STAGE_04_06_AUDIT.md). Detailed record: [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
 
 This index records pinned upstream declaration names and the current source-audit depth. A name in this file is not an audit of its full type. Completed and partial source checks are distinguished in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
 
@@ -125,3 +125,14 @@ The regular-prime source is not just incidental bibliography. The upstream metad
 - **S4–S6:** proof-path entry points are mapped but their detailed declaration-level dependency audits remain open.
 
 The external formalization has not been rebuilt by this repository. The declaration map records static source inspection and does not promote that evidence to local kernel verification.
+
+
+## S4–S6 source inspection update — 27 December 2026
+
+The exact modularity predicates, restricted lifting interfaces, residual modularity conditions, 3–5 switch route, conductor-level representation, separate odd-prime and residual-characteristic level-removal steps, and level-two vanishing proof have been opened and cross-referenced. The detailed record is [STAGE_04_06_AUDIT.md](STAGE_04_06_AUDIT.md).
+
+- S4: partial; transitive patching/deformation dependencies and primary-paper comparison remain open.
+- S5: partial; AtPNewLowering and newform bad-prime coefficient dependencies plus Ribet comparison remain open.
+- S6: source-audited; index-3 coset computation, norm weight 2 to 6, level-one rank-zero theorem and zero-norm implication inspected.
+
+These are source-inspection statuses, not a local rebuild.

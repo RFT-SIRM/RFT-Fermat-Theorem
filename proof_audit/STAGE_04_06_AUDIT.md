@@ -1,0 +1,112 @@
+# S4–S6 source audit: modularity, level lowering, final contradiction
+
+**External source:** anthropics/fermats-last-theorem  
+**Immutable commit:** 6e837e75355538c7f80bab5b956861e86c4eacc2  
+**External Mathlib commit:** db584cd6d46c92f209a44c0f1c829460d327499d  
+**Snapshot:** 27 December 2026
+
+## Status
+
+| Stage | Status | Evidence and boundary |
+|---|---|---|
+| S4 — semistable modularity | PARTIALLY_SOURCE_AUDITED | Exact modularity predicates, residual modularity output, restricted lifting hypotheses, and the 3–5 switch route inspected. Transitive patching/deformation dependencies and primary-paper comparison remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Trace-congruence representation, conductor support, odd-prime removal, separate p-step, and reduction to levels 1 or 2 inspected. Full AtPNewLowering dependency chain and primary-paper comparison remain open. |
+| S6 — level-two contradiction | SOURCE_AUDITED | Exact level-two vanishing proof, index calculation, weight-6 norm argument, and Mathlib rank/zero-detection inputs inspected. |
+
+These are static source-audit statuses. The external project has not been rebuilt or replayed by this repository. The local Lean package checks statement equivalence only.
+
+## S4 — semistable modularity
+
+WeierstrassCurve.IsSemistableModel W means that for every prime q, if q divides Delta(W), then q does not divide c4(W). This is the exact integral-model condition consumed by the formal modularity theorem.
+
+The modularity predicate is trace-based:
+- IsModularModelOfLevel W N supplies a normalized weight-two eigenform on Gamma0 N.
+- At every prime q of good reduction outside N, its q-th Fourier coefficient equals the Frobenius trace W.apOfModel q.
+- IsModular E means an integral Weierstrass model has such a modular level.
+
+This predicate is not, by definition alone, a claim about an arbitrary modular parametrization, Galois representation isomorphism, or equality of L-functions.
+
+Residual modularity is a congruence statement: a normalized eigenform and a maximal ideal of the integral closure of Z in C containing p are supplied; for good q outside the residual level and q different from p, the Fourier coefficient is congruent to the Frobenius trace modulo that ideal.
+
+The exact conductor-level target supplies positive squarefree N, identifies its prime support exactly with the prime support of the discriminant, and supplies a modular model at N.
+
+The inspected theorem interfaces are:
+1. WeierstrassCurve.modularity_of_semistableModel: nonzero discriminant and the exact semistable-model predicate imply modularity of the rational curve from the integral model.
+2. WeierstrassCurve.modThreeOrFiveIrreducible: under the same hypotheses, the mod-3 or mod-5 representation is irreducible.
+3. The Frey-specific residual-modularity theorem at p=3 produces a positive residual-modular level M, ensures no q different from 3 has q^3 dividing M, and when 9 divides M supplies absence of nonzero inertia-fixed 3-torsion.
+4. The restricted p=3 lifting theorem requires residual modularity, an inertia condition when p² divides the starting level, and cube-free support away from p.
+5. The restricted p in {3,5} lifting theorem requires p² not dividing the starting level and q³ not dividing the level for every q different from p.
+
+The lifting outputs the exact squarefree conductor-level modularity target. They are not unrestricted modularity-lifting statements.
+
+### 3–5 switch
+
+The inspected semistable modularity proof has two cases.
+
+- If the mod-3 representation is irreducible, construct residual mod-3 data and apply the restricted p=3 lifting theorem.
+- Otherwise mod-5 irreducibility follows. An auxiliary semistable curve W' with mod-3 irreducibility is constructed. Its 5-torsion is Galois-equivariantly linearly equivalent to that of W; a separate Frobenius-trace theorem converts this into congruence modulo 5 at primes good for both curves and distinct from 5.
+- Obtain an exact-conductor modular model for W', transfer residual modularity to W at 5, prove 25 does not divide N and the required cube-free conditions, then apply restricted p=5 lifting.
+
+The separate abstract predicate ThreeFiveSwitchCurve contains additional unipotence and local-at-3 data. It must not be conflated with the public threeFiveSwitchCurve theorem, whose inspected output is the auxiliary curve and mod-5 trace congruence.
+
+### Why S4 remains partial
+
+The two lifting proofs are substantial (385 and 376 lines) and import deformation-ring, Hecke/Galois representation, patching and Taylor–Wiles-related results. Their complete transitive dependency graphs and page-by-page comparison with primary-paper hypotheses have not been completed.
+
+## S5 — level lowering to level two
+
+FreyPackage.IsConductorLevel P N contains positivity, squarefreeness, and the property that every prime divisor of N divides a*b*c.
+
+FreyPackage.ModularRepOfLevel P N is not an assertion that two Galois representations are isomorphic. It supplies a normalized weight-two eigenform, an integral model, a maximal ideal containing p, and congruence of Fourier coefficients with Frobenius traces at good primes outside the level and different from p.
+
+The public FreyPackage.level_lowering_to_two theorem takes trace-based modularity of the Frey curve and irreducibility of its residual representation at p. It concludes that a nonzero weight-two cusp form on Gamma0(2) exists.
+
+For a prime q different from 2 and p, the odd-prime lowering theorem requires q to divide N, the squarefree conductor data, residual irreducibility, a modular representation at N, and residual unramifiedness at q. It outputs a divisor level M of N with q not dividing M.
+
+The Frey-specific unramifiedness proof splits:
+- q not dividing abc: good reduction, hence unramifiedness;
+- q dividing abc: bad multiplicative reduction. For odd q the proof establishes:
+
+    v_q(Delta_Frey_integral) = 2*p*v_q(a*b*c).
+
+The factor 2^8 in the discriminant identity has zero q-valuation for odd q, so p divides the valuation. Together with q|Delta and q not dividing c4, this supplies the multiplicative-reduction criterion. Squarefreeness gives q² not dividing N, so replacing N by N/q removes q.
+
+The residual-characteristic p step is separate. AtPNewLowering assumes positive N0 with p not dividing N0, irreducibility, local IsPeuRamifieeAt p p, and a newform at level N0*p new at p; it yields a modular representation at level N0. Squarefreeness gives p² not dividing N. The Frey peu-ramifiée input says p divides the p-adic valuation of the discriminant and is derived from the same valuation identity because the Frey exponent is odd and p≥5.
+
+AtPNewLowering is a separate imported theorem package, not a consequence of squarefreeness alone. Its complete proof and the newform bad-prime coefficient dependency chain remain open.
+
+The conductor-level reduction uses strong induction:
+1. remove q different from 2 and p;
+2. otherwise remove p;
+3. if neither applies, every prime divisor is 2, and squarefreeness gives N|2;
+4. the positive remaining levels are 1 or 2;
+5. both weight-two cusp-form spaces vanish, contradicting the normalized eigenform.
+
+The exact trace-congruence meaning is preserved; it is not promoted to a representation isomorphism.
+
+### Why S5 remains partial
+
+The induction and both prime-removal interfaces have been inspected. The p-step depends on the substantial AtPNewLowering package, finite-flat/newform and level-raising machinery. The full imported dependency chain and comparison with Ribet's 1990 hypotheses remain open.
+
+## S6 — vanishing at level two
+
+ModularForm.S2_Gamma0_2_eq_zero says every form in CuspForm (Gamma0 2) 2 is zero. The proof:
+
+1. Proves the index of Gamma0(2) in SL(2,Z) is 3 by identifying its left cosets with the three nonzero first-column vectors in F2².
+2. Applies the norm from Gamma0(2) to level one. The norm multiplies weight by the subgroup index, so weight 2 becomes weight 6.
+3. Uses Mathlib CuspForm.rank_eq_zero_of_weight_lt_twelve: the level-one cusp-form space has rank zero below weight 12.
+4. Uses the local CuspForm.norm_eq_zero_iff and Mathlib ModularForm.norm_eq_zero_iff to turn zero norm into the zero function, hence f=0.
+
+The auxiliary level-one theorem S2_Gamma0_one_eq_zero follows from the same dimension result and is used when the level-reduction induction leaves level 1.
+
+S5 supplies a nonzero form of exactly CuspForm (Gamma0 2) 2; S6 proves every form of that exact type is zero. Level and weight match.
+
+S6 is source-audited at declaration/proof level for the final contradiction. This is not a local replay of the external project.
+
+## Remaining work
+
+- S3: finish the full p≥17 dependency audit, including stable-submodule/inertia and specialized Mazur/Eisenstein inputs.
+- S4: trace imported modularity-lifting, deformation-ring and patching dependencies; compare exact restrictions with Wiles/Taylor–Wiles and the relevant residual modularity source.
+- S5: audit complete AtPNewLowering and newform bad-prime coefficient proofs; compare formal hypotheses with Ribet's level-lowering statement.
+- S7: write the self-contained classical reconstruction with every hypothesis and cited source page.
+- Rerun local CI after each source update. The external full proof build remains outside ordinary CI.

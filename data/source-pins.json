@@ -13,48 +13,13 @@
       "local_replay": "NOT_RUN",
       "files": [
         {
-          "path": "PROOF-PATH.md",
-          "blob_sha": "5a5d69b8f946ddc7587e300632cf924d6bf3373c",
-          "role": "inspected source"
+          "path": "Definitions/Def_CuspForm_Newforms.lean",
+          "blob_sha": "45cea497ee702b6a8c261beabdd9faab201264d7",
+          "role": "S5 newform and bad-prime coefficient definitions"
         },
         {
-          "path": "FinalCheck.lean",
-          "blob_sha": "3ffbd60b8f9736f5569e4dd4774701a114d18266",
-          "role": "inspected source"
-        },
-        {
-          "path": "Theorems/Thm_fermat_last_theorem.lean",
-          "blob_sha": "607108da0ddca3236e7704b6b152ae895a51df32",
-          "role": "inspected source"
-        },
-        {
-          "path": "P2M/Sol/S_fermat_last_theorem.lean",
-          "blob_sha": "76bccdf9203deebfb2fa6e3608eb2966f42abaa7",
-          "role": "inspected source"
-        },
-        {
-          "path": "Theorems/Thm_FLT_fermatLastTheorem.lean",
-          "blob_sha": "7812cd61951c94e51093a5eb14f650cb8929d004",
-          "role": "inspected source"
-        },
-        {
-          "path": "P2M/Sol/S_FLT_fermatLastTheorem.lean",
-          "blob_sha": "9bf962373a85e232a90a003ba60ed8a9a1bdf7b5",
-          "role": "inspected source"
-        },
-        {
-          "path": "Theorems/Thm_FreyPackage_fermatLastTheoremFor_of_five_le.lean",
-          "blob_sha": "359a03a8a93f5d09f2815233fcfb64569bbcff9d",
-          "role": "inspected source"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_fermatLastTheoremFor_of_five_le.lean",
-          "blob_sha": "74e13c0e326dbce3fe9f6678486d0d9fae696d47",
-          "role": "inspected source"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_of_counterexample.lean",
-          "blob_sha": "2edb80666d3cfc3015c61690df854f0697b34a1c",
+          "path": "Definitions/Def_FLTPrelim_CofixedLine.lean",
+          "blob_sha": "fb7f0fd0c9d06132e09cbda96cb78f9b01142cba",
           "role": "inspected source"
         },
         {
@@ -63,8 +28,123 @@
           "role": "inspected source"
         },
         {
-          "path": "P2M/Sol/S_FreyPackage_no_frey_package.lean",
-          "blob_sha": "285ecf230276505ab9ddbb0ba025665b68196891",
+          "path": "Definitions/Def_FLTPrelim_GaloisRep.lean",
+          "blob_sha": "998083d1f0de2d0271a04e7e099cb0e3092d0b3e",
+          "role": "inspected source"
+        },
+        {
+          "path": "Definitions/Def_FLTPrelim_Modularity.lean",
+          "blob_sha": "9f2ad60d351dbc01aba577f418e2642524c7b997",
+          "role": "inspected source"
+        },
+        {
+          "path": "Definitions/Def_FLTPrelim_ModularRep.lean",
+          "blob_sha": "a5d3ac59296b51d65e1834af835084c94557aab2",
+          "role": "S4/S5 residual and trace-congruence modularity definition"
+        },
+        {
+          "path": "Definitions/Def_FLTPrelim_Ramification.lean",
+          "blob_sha": "718a9af252c4f10631ff70d4152977f046dccd0b",
+          "role": "S5 inertia and unramified Galois representation predicates"
+        },
+        {
+          "path": "Definitions/Def_FreyPackage_AtPNewLowering.lean",
+          "blob_sha": "4c10282c311b74beef80a2a53691ed02fd0bb643",
+          "role": "S5 residual-characteristic lowering hypothesis"
+        },
+        {
+          "path": "Definitions/Def_FreyPackage_IsConductorLevel.lean",
+          "blob_sha": "06604803cff4e4d099641459c1dfb40c0ae8f470",
+          "role": "S5 positive squarefree conductor support definition"
+        },
+        {
+          "path": "Definitions/Def_WeierstrassCurve_Mlc1RowStatement.lean",
+          "blob_sha": "b4e590512c8d2f8d6008ce1be126288a80782edc",
+          "role": "S4 exact squarefree conductor-level target"
+        },
+        {
+          "path": "Definitions/Def_WeierstrassCurve_ModularityLiftingConductor.lean",
+          "blob_sha": "139d1df165627ace502077dc6ff9d1c7beffe35b",
+          "role": "S4 conductor-level modularity lifting definition"
+        },
+        {
+          "path": "Definitions/Def_WeierstrassCurve_ModularityProps.lean",
+          "blob_sha": "cb72e8272e284c08a75bec74c2967e905773d9b5",
+          "role": "S4 residual modularity, mod-3/mod-5 irreducibility and switch predicates"
+        },
+        {
+          "path": "Definitions/Def_WeierstrassCurve_PeuRamifiee.lean",
+          "blob_sha": "f34f7580a3a22aa09cdc3a5ef869bb48ba7c44e4",
+          "role": "S5 finite-flat peu-ramifiee local predicate"
+        },
+        {
+          "path": "Definitions/Def_WeierstrassCurve_ThreeFiveSwitchConditioned.lean",
+          "blob_sha": "61766dbbd4a15f0a315d34d30fec73d74047c81c",
+          "role": "S4 conditioned 3-5 switch predicate"
+        },
+        {
+          "path": "FinalCheck.lean",
+          "blob_sha": "3ffbd60b8f9736f5569e4dd4774701a114d18266",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_fermat_last_theorem.lean",
+          "blob_sha": "76bccdf9203deebfb2fa6e3608eb2966f42abaa7",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FLT_fermatLastTheorem.lean",
+          "blob_sha": "9bf962373a85e232a90a003ba60ed8a9a1bdf7b5",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_flt_regular.lean",
+          "blob_sha": "f47730f496b45af69f5bfec5e065a1ee1816316b",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyCurve_isPeuRamifieeAt_odd_of_integralForm.lean",
+          "blob_sha": "95f9c4f1ee4e8faa98b93d7da07390007e3752e8",
+          "role": "S5 valuation-divisibility proof"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_fermatLastTheoremFor_of_five_le.lean",
+          "blob_sha": "74e13c0e326dbce3fe9f6678486d0d9fae696d47",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_isModular.lean",
+          "blob_sha": "8a17cf24346037e3901d7bc0ec75f0694e8fe944",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_isSemistableModel.lean",
+          "blob_sha": "347a799673d383dac97d59e77c8071eac9e72723",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_eleven.lean",
+          "blob_sha": "7c2499ced2925be2a6f7f16374a890a067a04d98",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean",
+          "blob_sha": "16f282e721fd66e1593db1149266834bfd99af1a",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_of_a_mod_eight.lean",
+          "blob_sha": "ae957068bc982922786cc449eead6514b2de00e2",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_small.lean",
+          "blob_sha": "c06d14fe8fa7effc233e0343fbbd6810b672fd68",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_reducible_hasCofixedLine.lean",
+          "blob_sha": "18a39aa93bf3be48e2ddbebcc1bebd440cd40447",
           "role": "inspected source"
         },
         {
@@ -78,18 +158,33 @@
           "role": "inspected source"
         },
         {
-          "path": "Definitions/Def_FLTPrelim_Modularity.lean",
-          "blob_sha": "9f2ad60d351dbc01aba577f418e2642524c7b997",
-          "role": "inspected source"
+          "path": "P2M/Sol/S_FreyPackage_freyGaloisRep_isUnramifiedAt.lean",
+          "blob_sha": "4db5218f902ba98cfb2863276bc39e0160503090",
+          "role": "S5 local good/multiplicative unramifiedness proof"
         },
         {
-          "path": "P2M/Sol/S_FreyPackage_frey_isSemistableModel.lean",
-          "blob_sha": "347a799673d383dac97d59e77c8071eac9e72723",
-          "role": "inspected source"
+          "path": "P2M/Sol/S_FreyPackage_level_lowering_at_p_of_conductorLevel.lean",
+          "blob_sha": "fa782521b86875598f9f707dbc43f85de34001f0",
+          "role": "S5 p-step proof; AtPNewLowering dependency remains deep"
         },
         {
-          "path": "P2M/Sol/S_FreyPackage_frey_isModular.lean",
-          "blob_sha": "8a17cf24346037e3901d7bc0ec75f0694e8fe944",
+          "path": "P2M/Sol/S_FreyPackage_level_lowering_odd_prime_of_conductorLevel.lean",
+          "blob_sha": "27e1e73b5bf4a5a069d7b02a13bcc59f41ef948d",
+          "role": "S5 odd-prime lowering proof"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_level_lowering_to_two_of_conductorLevel.lean",
+          "blob_sha": "4de6d343e14cd4f7c12cd5a6d221010b9bca150a",
+          "role": "S5 strong induction to level 1 or 2"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_level_lowering_to_two.lean",
+          "blob_sha": "2122a495a2dae849dc3d6e53d5d7e54bd1aaadf8",
+          "role": "S5 final level-two assembly"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_Mazur_Frey_of_a_mod_eight.lean",
+          "blob_sha": "9fecc0a1cf12ad969110dc83f2af3c5b5b3041dd",
           "role": "inspected source"
         },
         {
@@ -98,48 +193,83 @@
           "role": "inspected source"
         },
         {
-          "path": "Theorems/Thm_FreyPackage_Mazur_Frey.lean",
-          "blob_sha": "6616e476a9bf5209d709c3c35e87b209b1d25f2a",
+          "path": "P2M/Sol/S_FreyPackage_modularRepOfConductorLevel.lean",
+          "blob_sha": "4bb9b0ba45106d3195d208cc4706fb3f2a44a26f",
+          "role": "S5 conductor-level trace-congruence construction"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_no_frey_package.lean",
+          "blob_sha": "285ecf230276505ab9ddbb0ba025665b68196891",
           "role": "inspected source"
         },
         {
-          "path": "P2M/Sol/S_FreyPackage_Mazur_Frey_of_a_mod_eight.lean",
-          "blob_sha": "9fecc0a1cf12ad969110dc83f2af3c5b5b3041dd",
+          "path": "P2M/Sol/S_FreyPackage_of_counterexample.lean",
+          "blob_sha": "2edb80666d3cfc3015c61690df854f0697b34a1c",
           "role": "inspected source"
         },
         {
-          "path": "P2M/Sol/S_FreyPackage_frey_reducible_hasCofixedLine.lean",
-          "blob_sha": "18a39aa93bf3be48e2ddbebcc1bebd440cd40447",
+          "path": "P2M/Sol/S_ModularForm_S2_Gamma0_2_eq_zero.lean",
+          "blob_sha": "883075bd8ea836b04dd889fb018b17d7d2b0c9b1",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_ModularForm_S2_Gamma0_one_eq_zero.lean",
+          "blob_sha": "8e37a6f918132864c87f8094571d64ec0650d584",
+          "role": "S6 level-one auxiliary vanishing proof"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModular_three_and_noInertiaFixedTorsion_and_not_cube_dvd_of_isSemistableModel.lean",
+          "blob_sha": "11b61893921a0c8c9bdbb3700c51efa394efa209",
+          "role": "S4 residual modular form and local conditions proof"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_of_switch.lean",
+          "blob_sha": "c7d279ccd5752146eb192a34b11c8bf8903af72b",
+          "role": "S4 residual modularity transfer proof"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_modThreeOrFiveIrreducible.lean",
+          "blob_sha": "efa75f1580e605fd4911423fdb5420a2375492ef",
+          "role": "S4 15-isogeny irreducibility proof"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_modularity_of_semistableModel.lean",
+          "blob_sha": "10050373d3d09a3e30124be553113772d70d799f",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_inertia_moves_torsion_of_eq_three_of_not_cube_dvd.lean",
+          "blob_sha": "45452012c1e7c0f98639bedf39abf85eeb0c8b04",
+          "role": "S4 p=3 lift proof; transitive deps open"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_not_sq_dvd_of_not_cube_dvd.lean",
+          "blob_sha": "4b4a2776329c5050b9dce78bf9ae8dfdd6a98a90",
+          "role": "S4 p=3-or-5 lift proof; transitive deps open"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_threeFiveSwitchCurve.lean",
+          "blob_sha": "d2c79ef1b12d8647a65bead10b813d84ce7c90d0",
+          "role": "S4 auxiliary curve and trace transfer proof"
+        },
+        {
+          "path": "PROOF-PATH.md",
+          "blob_sha": "5a5d69b8f946ddc7587e300632cf924d6bf3373c",
           "role": "inspected source"
         },
         {
-          "path": "Definitions/Def_FLTPrelim_GaloisRep.lean",
-          "blob_sha": "998083d1f0de2d0271a04e7e099cb0e3092d0b3e",
+          "path": "Theorems/Thm_CuspForm_newformBadPrimeCoeff.lean",
+          "blob_sha": "8eb4467e7a013ba2d83e50fd8989718872d39608",
+          "role": "S5 newform bad-prime coefficient theorem"
+        },
+        {
+          "path": "Theorems/Thm_fermat_last_theorem.lean",
+          "blob_sha": "607108da0ddca3236e7704b6b152ae895a51df32",
           "role": "inspected source"
         },
         {
-          "path": "Definitions/Def_FLTPrelim_CofixedLine.lean",
-          "blob_sha": "fb7f0fd0c9d06132e09cbda96cb78f9b01142cba",
-          "role": "inspected source"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_of_a_mod_eight.lean",
-          "blob_sha": "ae957068bc982922786cc449eead6514b2de00e2",
-          "role": "inspected source"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean",
-          "blob_sha": "16f282e721fd66e1593db1149266834bfd99af1a",
-          "role": "inspected source"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_small.lean",
-          "blob_sha": "c06d14fe8fa7effc233e0343fbbd6810b672fd68",
-          "role": "inspected source"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_eleven.lean",
-          "blob_sha": "7c2499ced2925be2a6f7f16374a890a067a04d98",
+          "path": "Theorems/Thm_fermatLastTheoremEleven.lean",
+          "blob_sha": "fad28f566fb50aafe87f82b2b2b9ef75df0f64b8",
           "role": "inspected source"
         },
         {
@@ -153,99 +283,29 @@
           "role": "inspected source"
         },
         {
-          "path": "Theorems/Thm_fermatLastTheoremEleven.lean",
-          "blob_sha": "fad28f566fb50aafe87f82b2b2b9ef75df0f64b8",
-          "role": "inspected source"
-        },
-        {
           "path": "Theorems/Thm_fermatLastTheoremThirteen.lean",
           "blob_sha": "a668c5630f777324b413ed072ff2b34dbfdd6678",
           "role": "inspected source"
         },
         {
-          "path": "P2M/Sol/S_flt_regular.lean",
-          "blob_sha": "f47730f496b45af69f5bfec5e065a1ee1816316b",
+          "path": "Theorems/Thm_FLT_fermatLastTheorem.lean",
+          "blob_sha": "7812cd61951c94e51093a5eb14f650cb8929d004",
           "role": "inspected source"
-        },
-        {
-          "path": "P2M/Sol/S_FreyCurve_isPeuRamifieeAt_odd_of_integralForm.lean",
-          "blob_sha": "95f9c4f1ee4e8faa98b93d7da07390007e3752e8",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_level_lowering_at_p_of_conductorLevel.lean",
-          "blob_sha": "fa782521b86875598f9f707dbc43f85de34001f0",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_level_lowering_odd_prime_of_conductorLevel.lean",
-          "blob_sha": "27e1e73b5bf4a5a069d7b02a13bcc59f41ef948d",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_level_lowering_to_two.lean",
-          "blob_sha": "2122a495a2dae849dc3d6e53d5d7e54bd1aaadf8",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_level_lowering_to_two_of_conductorLevel.lean",
-          "blob_sha": "4de6d343e14cd4f7c12cd5a6d221010b9bca150a",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_modularRepOfConductorLevel.lean",
-          "blob_sha": "4bb9b0ba45106d3195d208cc4706fb3f2a44a26f",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_ModularForm_S2_Gamma0_2_eq_zero.lean",
-          "blob_sha": "883075bd8ea836b04dd889fb018b17d7d2b0c9b1",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_ModularForm_S2_Gamma0_one_eq_zero.lean",
-          "blob_sha": "8e37a6f918132864c87f8094571d64ec0650d584",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_of_switch.lean",
-          "blob_sha": "c7d279ccd5752146eb192a34b11c8bf8903af72b",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModular_three_and_noInertiaFixedTorsion_and_not_cube_dvd_of_isSemistableModel.lean",
-          "blob_sha": "11b61893921a0c8c9bdbb3700c51efa394efa209",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_modThreeOrFiveIrreducible.lean",
-          "blob_sha": "efa75f1580e605fd4911423fdb5420a2375492ef",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_inertia_moves_torsion_of_eq_three_of_not_cube_dvd.lean",
-          "blob_sha": "45452012c1e7c0f98639bedf39abf85eeb0c8b04",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_not_sq_dvd_of_not_cube_dvd.lean",
-          "blob_sha": "4b4a2776329c5050b9dce78bf9ae8dfdd6a98a90",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_modularity_of_semistableModel.lean",
-          "blob_sha": "10050373d3d09a3e30124be553113772d70d799f",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_threeFiveSwitchCurve.lean",
-          "blob_sha": "d2c79ef1b12d8647a65bead10b813d84ce7c90d0",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
         },
         {
           "path": "Theorems/Thm_FreyCurve_isPeuRamifieeAt_odd_of_integralForm.lean",
           "blob_sha": "4d299958be071bc62a9757a1bf57a8200558b8c5",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+          "role": "S5 odd-prime peu-ramifiee input"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_atPNewLowering.lean",
+          "blob_sha": "077d19eada8d9a516ee71ad4dcdb2195d7c44755",
+          "role": "S5 packaged p-step theorem"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_fermatLastTheoremFor_of_five_le.lean",
+          "blob_sha": "359a03a8a93f5d09f2815233fcfb64569bbcff9d",
+          "role": "inspected source"
         },
         {
           "path": "Theorems/Thm_FreyPackage_frey_isModular.lean",
@@ -253,29 +313,74 @@
           "role": "S4-S6 proof-path entry point; declaration-level audit pending"
         },
         {
+          "path": "Theorems/Thm_FreyPackage_freyGaloisRep_isUnramifiedAt.lean",
+          "blob_sha": "33da1e8296dce284733bbbf9f8cce3fa4d027061",
+          "role": "S5 Frey representation unramified outside 2 and p"
+        },
+        {
           "path": "Theorems/Thm_FreyPackage_level_lowering_at_p_of_conductorLevel.lean",
           "blob_sha": "80e5c6a6efe77c725110a0eb6e303d53107fa241",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+          "role": "S5 residual-characteristic p level removal"
         },
         {
           "path": "Theorems/Thm_FreyPackage_level_lowering_odd_prime_of_conductorLevel.lean",
           "blob_sha": "082b4706760d898157647a449a02b75b7d09a54f",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
-        },
-        {
-          "path": "Theorems/Thm_FreyPackage_level_lowering_to_two.lean",
-          "blob_sha": "c4612f847f4ed77c205d994a41d81ab189b97cb5",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+          "role": "S5 removal of odd q distinct from 2 and p"
         },
         {
           "path": "Theorems/Thm_FreyPackage_level_lowering_to_two_of_conductorLevel.lean",
           "blob_sha": "6c374ba72de5002dcdf0f8aa697e946bb3d29f59",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+          "role": "S5 level reduction to 2"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_level_lowering_to_two.lean",
+          "blob_sha": "c4612f847f4ed77c205d994a41d81ab189b97cb5",
+          "role": "S5 top-level nonzero level-2 cusp form"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_Mazur_Frey.lean",
+          "blob_sha": "6616e476a9bf5209d709c3c35e87b209b1d25f2a",
+          "role": "inspected source"
         },
         {
           "path": "Theorems/Thm_FreyPackage_modularRepOfConductorLevel.lean",
           "blob_sha": "2902b2532b3d1e60b5bff50d8de4b928b425e987",
-          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+          "role": "S5 conductor-level modular representation theorem"
+        },
+        {
+          "path": "Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean",
+          "blob_sha": "308964318e901e3f9395f40e4b9b389b4a0320c7",
+          "role": "S4-S6 declaration header; source identity checked at the pinned upstream commit"
+        },
+        {
+          "path": "Theorems/Thm_ModularForm_S2_Gamma0_one_eq_zero.lean",
+          "blob_sha": "10aa8a952ecf3510db2a779c5dc4891ad43e719b",
+          "role": "S6 level-one weight-two vanishing"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_apOfModel_congr_of_torsionGaloisCongruent.lean",
+          "blob_sha": "0b251a5f195b842021a981b48e6dec28ada80ee8",
+          "role": "S4 trace congruence from equivariant torsion"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_fifteenIsogenyClassification.lean",
+          "blob_sha": "34a6c0d3db44168d720f92d3f51ebdb79259de51",
+          "role": "S4 15-isogeny classification"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_isResiduallyModular_three_and_noInertiaFixedTorsion_and_not_cube_dvd_of_isSemistableModel.lean",
+          "blob_sha": "744bd32a2ceb13ef38a9ee75c670a3d608105225",
+          "role": "S4 exact residual modularity and inertia condition"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_of_switch.lean",
+          "blob_sha": "ae4625e1e906011dfd7875c92039c2e337a4ab0c",
+          "role": "S4 residual modularity transfer across the switch"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_modThreeOrFiveIrreducible.lean",
+          "blob_sha": "164e803da65c88f5205a26df194af3e2437783aa",
+          "role": "S4 mod-3 or mod-5 irreducibility declaration"
         },
         {
           "path": "Theorems/Thm_WeierstrassCurve_modularity_of_semistableModel.lean",
@@ -283,9 +388,24 @@
           "role": "S4-S6 declaration header; source identity checked at the pinned upstream commit"
         },
         {
-          "path": "Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean",
-          "blob_sha": "308964318e901e3f9395f40e4b9b389b4a0320c7",
-          "role": "S4-S6 declaration header; source identity checked at the pinned upstream commit"
+          "path": "Theorems/Thm_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_inertia_moves_torsion_of_eq_three_of_not_cube_dvd.lean",
+          "blob_sha": "4c4ffc60af6cb6d6d64ff091efac38e41b96e587",
+          "role": "S4 restricted p=3 modularity-lifting declaration"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_not_sq_dvd_of_not_cube_dvd.lean",
+          "blob_sha": "6906f56e25808e6652aa7d78fe78d5d10aaa71cc",
+          "role": "S4 restricted p in {3,5} lifting declaration"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_threeFiveAuxiliaryCurveExists.lean",
+          "blob_sha": "5886a56f9215c88564b5d3e4ce21fe09a05a625",
+          "role": "S4 auxiliary curve and equivariant 5-torsion equivalence"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_threeFiveSwitchCurve.lean",
+          "blob_sha": "f8c33240bfdc94e742a44b1fb55fbd5ffc66711a",
+          "role": "S4 auxiliary-curve switch theorem"
         }
       ]
     },
@@ -363,6 +483,21 @@
           "path": "Mathlib/NumberTheory/FLT/Three.lean",
           "blob_sha": "272b0dff8b0449a629b19886770d2e87af1f4c56",
           "role": "exponent-three theorem"
+        },
+        {
+          "path": "Mathlib/NumberTheory/ModularForms/DimensionFormulas/LevelOne.lean",
+          "blob_sha": "4beb412013a4e238463dff38723d589f07d81bb4",
+          "role": "Import layer for level-one dimension formula"
+        },
+        {
+          "path": "Mathlib/NumberTheory/ModularForms/LevelOne/DimensionFormula.lean",
+          "blob_sha": "d64e0c83bf96cb7f2b9d49267b5bd4ba8115312b",
+          "role": "Rank-zero theorem for level-one cusp forms below weight 12"
+        },
+        {
+          "path": "Mathlib/NumberTheory/ModularForms/NormTrace.lean",
+          "blob_sha": "004dfc2499da3c0c17db2b51f14e8a04756aaba5",
+          "role": "Norm transfer and zero-detection for modular forms"
         }
       ]
     }
