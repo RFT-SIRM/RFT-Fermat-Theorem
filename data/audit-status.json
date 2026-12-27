@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.69 pins the algebraic-power-series coefficient bound and the degree-one place-to-Laurent-series homomorphism (four exact pins). These close the four direct imports of the local-parameter construction when combined with the already pinned finite-dimensionality and nonzero-order transcendence lemmas. The complex charted-order branch is now direct-import closed through its local-parameter construction. Next close the remaining Abel–Jacobi path-period imports (regular differential and path integral) and the constant-reduction/genus-bound imports; then return to the abq fibre/degeneracy branch. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.70 pins six theorem pairs (twelve exact pins) for the differential with prescribed evaluation, regular path-integral interpolation from Abel–Jacobi periods, the principal-divisor criterion from integral path periods, analytic place evaluation in charts, the local differential chart-readout identity, and path primitives of regular differentials. These close several direct imports of the Abel–Jacobi path-period proofs. Remaining direct imports are the canonical local residue K theorem; loop path-integral reciprocity and real-span generation of the period lattice; and meromorphic-order/eventual-evaluation comparison for path-integral principal divisors. Continue recursively through these, then the constant-reduction/genus-bound and abq fibre/degeneracy branches. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2333,7 +2333,19 @@
         "Theorems/Thm_PowerSeries_exists_norm_coeff_le_mul_pow_of_isAlgebraic_complex.lean",
         "P2M/Sol/S_PowerSeries_exists_norm_coeff_le_mul_pow_of_isAlgebraic_complex.lean",
         "Theorems/Thm_AlgebraicCurve_Place_exists_algHom_laurentSeries_of_deg_eq_one.lean",
-        "P2M/Sol/S_AlgebraicCurve_Place_exists_algHom_laurentSeries_of_deg_eq_one.lean"
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_algHom_laurentSeries_of_deg_eq_one.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_ordDifferential_ge_neg_one_and_evalAt_eq_of_degree_eq_zero.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_ordDifferential_ge_neg_one_and_evalAt_eq_of_degree_eq_zero.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_regular_pathIntegral_sub_eq_of_abelJacobiDiv_mem_pathPeriodLattice.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_regular_pathIntegral_sub_eq_of_abelJacobiDiv_mem_pathPeriodLattice.lean",
+        "Theorems/Thm_AlgebraicCurve_Divisor_isPrincipal_of_forall_pathIntegral_eq_two_pi_I_mul.lean",
+        "P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_forall_pathIntegral_eq_two_pi_I_mul.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_analyticAt_evalAt_extChartAt_symm_of_mem.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_analyticAt_evalAt_extChartAt_symm_of_mem.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_readDifferential_smul_D_eventuallyEq_chartRead_mul_deriv.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_readDifferential_smul_D_eventuallyEq_chartRead_mul_deriv.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_isPrimitiveAlong_of_mem_regularDifferentials.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_isPrimitiveAlong_of_mem_regularDifferentials.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

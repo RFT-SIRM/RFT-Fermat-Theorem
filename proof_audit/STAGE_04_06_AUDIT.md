@@ -550,3 +550,8 @@ The charted-space meromorphic-order theorem's immediate helper graph is now pinn
 ### S5 local-parameter power-series and Laurent-series foundations — §6.69
 
 The local-parameter construction now has its power-series growth estimate and degree-one Laurent-series realization pinned. Its other direct imports were already represented. This closes the selected complex charted-order dependency branch at the direct custom-import level; the analytic path-period and constant-reduction branches remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 Abel–Jacobi differential and path-period support — §6.70
+
+The analytic Abel–Jacobi branch now includes the local differential, path-integral interpolation, chart evaluation, and path primitive theorem pairs. This closes six direct support imports. The remaining path-period and local residue identities are explicitly left open; no principal-divisor theorem is promoted to a completed proof until those dependencies and the upstream Lean replay are checked. S5 remains **PARTIALLY_SOURCE_AUDITED**.

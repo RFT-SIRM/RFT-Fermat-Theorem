@@ -11456,6 +11456,66 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_algHom_laurentSeries_of_deg_eq_one.lean",
           "blob_sha": "6fc79f8414d1d4b8aad9a9f2a12a33ac417ddf44",
           "role": "degree-one place induces a Laurent-series algebra homomorphism with prescribed uniformizer (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_ordDifferential_ge_neg_one_and_evalAt_eq_of_degree_eq_zero.lean",
+          "blob_sha": "2b630ed751c4c296d7b8130c19e21a96e06381eb",
+          "role": "differential with controlled order and prescribed evaluation for a degree-zero divisor (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_ordDifferential_ge_neg_one_and_evalAt_eq_of_degree_eq_zero.lean",
+          "blob_sha": "377be5a7dec83eda54a6f0320215323a2bd764ce",
+          "role": "differential with controlled order and prescribed evaluation for a degree-zero divisor (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_regular_pathIntegral_sub_eq_of_abelJacobiDiv_mem_pathPeriodLattice.lean",
+          "blob_sha": "a84d8b24aa4a6b9acae8a5a63d33dba290cfe9c2",
+          "role": "regular differential with prescribed path-integral difference from Abel–Jacobi period-lattice membership (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_regular_pathIntegral_sub_eq_of_abelJacobiDiv_mem_pathPeriodLattice.lean",
+          "blob_sha": "cd29479a1634968f3a396afb233015432fc74742",
+          "role": "regular differential with prescribed path-integral difference from Abel–Jacobi period-lattice membership (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_isPrincipal_of_forall_pathIntegral_eq_two_pi_I_mul.lean",
+          "blob_sha": "afaba3c9166ce1a9461217f59a52b5d72116029a",
+          "role": "principal divisor criterion from integral path periods in 2πiℤ (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_forall_pathIntegral_eq_two_pi_I_mul.lean",
+          "blob_sha": "95a7597af7518033ff8b46f12853d9e72e7436b6",
+          "role": "principal divisor criterion from integral path periods in 2πiℤ (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_analyticAt_evalAt_extChartAt_symm_of_mem.lean",
+          "blob_sha": "3e8cfd4c664294101298759c264eda84883bb184",
+          "role": "analyticity of place evaluation in a local manifold chart (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_analyticAt_evalAt_extChartAt_symm_of_mem.lean",
+          "blob_sha": "5c3be198a89af365532eb3124dbcb35586eefb74",
+          "role": "analyticity of place evaluation in a local manifold chart (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_readDifferential_smul_D_eventuallyEq_chartRead_mul_deriv.lean",
+          "blob_sha": "9379c5b80a121d4c7f51488d0b73c3a6a72a1c72",
+          "role": "local differential readout equals divisor-scaled chart readout times derivative (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_readDifferential_smul_D_eventuallyEq_chartRead_mul_deriv.lean",
+          "blob_sha": "de87f8730724adadd740e53ffda07f314cf5d03e",
+          "role": "local differential readout equals divisor-scaled chart readout times derivative (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_isPrimitiveAlong_of_mem_regularDifferentials.lean",
+          "blob_sha": "6b0813715bcb3e678c3961f5f23e38e8d8cf18d5",
+          "role": "existence of a primitive along a path for a regular differential (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_isPrimitiveAlong_of_mem_regularDifferentials.lean",
+          "blob_sha": "75ab49b2e6afca9bd27fa4aa5bcf2aff1fa22c60",
+          "role": "existence of a primitive along a path for a regular differential (proof)"
         }
       ]
     },

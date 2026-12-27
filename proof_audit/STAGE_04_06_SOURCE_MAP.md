@@ -402,3 +402,7 @@ Section 6.68 adds five theorem-wrapper/solution pairs (ten exact pins): local pa
 ## S5 local-parameter power-series and Laurent-series foundations
 
 Section 6.69 adds the algebraic-power-series coefficient bound and the degree-one place-to-Laurent-series algebra homomorphism (four exact pins). The former supplies exponential coefficient growth for algebraic complex power series; the latter realizes a degree-one place as an order-preserving Laurent-series embedding sending a chosen order-one element to the standard uniformizer. Together with the already pinned finite-dimensionality and nonzero-order transcendence results, these close the four direct imports of the local-parameter construction. The complex charted-order branch is now direct-import closed through its local-parameter stage.
+
+## S5 Abel–Jacobi differential and path-period support
+
+Section 6.70 adds six theorem-wrapper/solution pairs (twelve exact pins) for differential construction with prescribed evaluation, regular path-integral interpolation from Abel–Jacobi period-lattice membership, the principal-divisor criterion from path periods in `2πiℤ`, chartwise analyticity of place evaluation, the local differential readout identity, and primitives along paths for regular differentials. These close several direct imports of the Abel–Jacobi path-period proofs. The remaining direct imports are canonical local residue K, loop path-integral reciprocity, real-span generation of the period lattice, and meromorphic-order/eventual-evaluation comparison.
