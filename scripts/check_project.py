@@ -27,7 +27,7 @@ VALID_STATUSES = {
     "REFUTED",
 }
 SHA_RE = re.compile(r"^[0-9a-f]{40}$")
-LINK_RE = re.compile(r"(?<!!)\\[[^\\]]+\\]\\(([^)]+)\\)")
+LINK_RE = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 REQUIRED_FILES = (
     "README.md",
     "CHARTER.md",
