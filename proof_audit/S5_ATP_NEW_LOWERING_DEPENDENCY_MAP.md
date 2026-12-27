@@ -885,6 +885,29 @@ This pass adds **12 theorem-wrapper/solution pairs (24 exact source pins) and on
 S5 remains **PARTIALLY_SOURCE_AUDITED**. Still open are the JZero Hecke/period-lattice and constant-field divisor/place branch; Frobenius separability and decomposition; the both-pushforwards-zero abq-fibre, reduction-surjectivity and degeneracy-map case; Riemann–Roch/adelic and general Place/valuation foundations; Chebotarev/Eisenstein and the line-by-line Ribet Theorem 6.1/Neron-model comparison; and full upstream Lean replay.
 
 
+## 6.34 Period-map primitives, Hecke-stable lattice and cusp-form finite dimensionality
+
+The JZero divisibility proof uses a Hecke-equivariant identification of the Pic0 group with a complex quotient by the period lattice. Before reaching the complex-place dictionary and Abel–Jacobi argument, its period-map layer requires three foundational results: an equivariant primitive for each weight-two cusp form; fullness of the additive closure of the period-map range; and Hecke stability of the period lattice.
+
+The finite-dimensionality input for the period-range closure is now pinned as an explicit proof chain. Cusp forms on Gamma0 reduce to modular forms on an arithmetic subgroup. The latter are finite-dimensional because arithmeticity gives a positive strict period after conjugation, and a q-expansion with order above the dimension bound forces the form to vanish. That vanishing argument uses the upper-half-plane q-expansion product identity and the level-one dimension/vanishing criterion.
+
+This pass adds **nine theorem-wrapper/solution pairs (18 exact source pins)**:
+
+1. `exists_hasEquivariantPrimitive`: constructs a primitive of a weight-two cusp form with the required equivariance and cusp limits.
+2. `addSubgroupClosure_range_periodAlong_eq_top`: proves that the additive closure of the period-map image is the full dual cusp-form space using continuity of path integrals and finite dimensionality.
+3. `periodLatticeHeckeStable`: proves invariance of the period lattice under the Hecke action by comparing period functionals with the Hecke matrix families.
+4. `CuspForm_finiteDimensional_Gamma0` and `ModularForm_finiteDimensional_of_isArithmetic`: supply the finite-dimensionality input used in the period-range proof.
+5. `Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj` and `ModularForm_eq_zero_of_lt_order_qExpansion_of_isArithmetic`: give the positive strict period and q-expansion vanishing criterion for arithmetic subgroups.
+6. `UpperHalfPlane_qExpansion_prod` and `ModularForm_levelOne_eq_zero_of_lt_order_qExpansion`: supply the product identity and the level-one order bound.
+
+Two definitions are also pinned (two exact definition pins): `Def_ModularCurve_PeriodMap` defines equivariant primitives and their period homomorphism; `Def_ModularCurve_PeriodMapBundled` packages cusp-form primitives and the canonical period map. The bundled definition imports the period-map definition just added. The existing `PeriodLattice` and `HeckeOperator` definitions were already pinned.
+
+All custom theorem imports in the selected nine solution modules close inside this nine-pair set. The dependency chain is explicit: period-range closure uses the primitive and CuspForm finite-dimensionality; the latter uses modular-form finite-dimensionality; that proof uses the strict-period and order-vanishing lemmas; the vanishing lemma uses the q-expansion product and level-one vanishing pairs. The primitive and Hecke-stability modules themselves add no custom theorem imports.
+
+This closes only the period-map/finite-dimensionality foundation. The parent Hecke-equivariant Pic0/complex-period-lattice theorem still has open complex-place dictionary, Abel–Jacobi/principal-divisor, Hecke divisor-action and place-existence dependencies. The prime-level `heckeInputsAlong_of_prime` theorem still has separate integrality/finiteness and norm/separability dependencies. The constant-field divisor/place branch still needs its genus/Riemann–Roch, constant-reduction and valuation support.
+
+S5 remains **PARTIALLY_SOURCE_AUDITED**. No full upstream Lean replay is claimed.
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

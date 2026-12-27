@@ -8541,6 +8541,106 @@
           "path": "Definitions/Def_ModularCurve_DegeneracyTower.lean",
           "blob_sha": "24e22ccdfea6817e8adf39b46a9df9a9c87e65eb",
           "role": "S5 curve-over Laurent/Kähler supporting definition: defines the Laurent-base-changed Hecke tower inclusion/substitution maps and the induced divisor-exchange predicate"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_hasEquivariantPrimitive.lean",
+          "blob_sha": "114a7422011212dce8139eba361be0a82eb23ebb",
+          "role": "S5 JZero period-map foundation: equivariant primitive for a weight-two cusp form with cusp limits (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_hasEquivariantPrimitive.lean",
+          "blob_sha": "ce6d4675ca9bde12ff65a7a0e9a6b5a564c58f6f",
+          "role": "S5 JZero period-map foundation: constructs the primitive using periodicity and the equivariance cocycle (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_addSubgroupClosure_range_periodAlong_eq_top.lean",
+          "blob_sha": "6e3bd64fe18df2ef0a642f79a3b776eadc9b2cc3",
+          "role": "S5 JZero period-map foundation: additive closure of the period-map range is the full dual cusp-form space (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_addSubgroupClosure_range_periodAlong_eq_top.lean",
+          "blob_sha": "05a42188060ecbf5fd282d8a3f633c4656f629f2",
+          "role": "S5 JZero period-map foundation: uses primitive existence and finite-dimensional cusp forms with path-integral continuity (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_periodLatticeHeckeStable.lean",
+          "blob_sha": "a41a06cbddd99e0180c09898f8a06eb9f3064e34",
+          "role": "S5 JZero period-map foundation: Hecke stability of the period lattice (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_periodLatticeHeckeStable.lean",
+          "blob_sha": "3dbd89d006493191ce1c4f19bb7fe3af9bbac3e0",
+          "role": "S5 JZero period-map foundation: compares period functionals with the Hecke matrix families (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_CuspForm_finiteDimensional_Gamma0.lean",
+          "blob_sha": "c459ac9c8b1bb810bb37c84e53b42d6c0ceadf95",
+          "role": "S5 JZero period-map foundation: finite-dimensionality of cusp forms for Gamma0 (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_CuspForm_finiteDimensional_Gamma0.lean",
+          "blob_sha": "5c35b27149e5c2a2d7f2a66a062f5d4d360af3c1",
+          "role": "S5 JZero period-map foundation: reduces to finite-dimensionality of modular forms on arithmetic subgroups (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularForm_finiteDimensional_of_isArithmetic.lean",
+          "blob_sha": "e427cb16c4f2eb6ac47d846bd511bc3559f8ef8e",
+          "role": "S5 JZero period-map foundation: finite-dimensionality of modular forms on an arithmetic subgroup (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularForm_finiteDimensional_of_isArithmetic.lean",
+          "blob_sha": "7bd847d5af80fc0295927e70e468621b19e6e087",
+          "role": "S5 JZero period-map foundation: uses a positive strict period and the q-expansion order-vanishing criterion (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean",
+          "blob_sha": "090d038c033da8d283997e13bcf41d4d0946ab4e",
+          "role": "S5 JZero period-map foundation: positive integer in the strict-period subgroup after conjugation (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean",
+          "blob_sha": "cbe1725f40c61fc989c5cb33cc30149187c2401d",
+          "role": "S5 JZero period-map foundation: deduces a common positive period from arithmeticity (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularForm_eq_zero_of_lt_order_qExpansion_of_isArithmetic.lean",
+          "blob_sha": "74d24b5b994836a530daac80a9f27a2d567439c7",
+          "role": "S5 JZero period-map foundation: q-expansion order criterion for vanishing of arithmetic modular forms (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularForm_eq_zero_of_lt_order_qExpansion_of_isArithmetic.lean",
+          "blob_sha": "5d79affe0208918f897ee1c7a2af64d2bdc19775",
+          "role": "S5 JZero period-map foundation: uses the q-expansion product and level-one vanishing bound (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_UpperHalfPlane_qExpansion_prod.lean",
+          "blob_sha": "ecf2a09c24f7bd7da6a9af51154a5c3b47389d51",
+          "role": "S5 JZero period-map foundation: upper-half-plane q-expansion product identity (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_UpperHalfPlane_qExpansion_prod.lean",
+          "blob_sha": "9f0f2ea852474620c7dd2f89a8a70fff6a867c65",
+          "role": "S5 JZero period-map foundation: proves the standard q-expansion product formula (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularForm_levelOne_eq_zero_of_lt_order_qExpansion.lean",
+          "blob_sha": "842af80816d6205516dca21e99bb24db044f4ad2",
+          "role": "S5 JZero period-map foundation: level-one modular-form vanishing above the dimension/order bound (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularForm_levelOne_eq_zero_of_lt_order_qExpansion.lean",
+          "blob_sha": "34c60c8b1e5abc786bce9b85cd7993f6f7771076",
+          "role": "S5 JZero period-map foundation: uses the level-one dimension formula and q-expansion order comparison (proof module)"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_PeriodMap.lean",
+          "blob_sha": "6c3b9e6eebd4ecf8942433264c5c7c6dc61e305f",
+          "role": "S5 JZero period-map supporting definition: defines equivariant primitives, parabolic homomorphisms and the period homomorphism"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_PeriodMapBundled.lean",
+          "blob_sha": "09af41969f0f444f7a02842453394b421e24406b",
+          "role": "S5 JZero period-map supporting definition: bundles cusp-form primitives and the canonical period-map selection"
         }
       ]
     },

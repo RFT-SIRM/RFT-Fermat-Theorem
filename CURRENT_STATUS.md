@@ -22,7 +22,7 @@ An external MIT verification record reports successful checks of three equivalen
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.33 cover q-expansion/Hecke/PhiGen, sheaf/frame/norm/Cech/K0, supersingular/genus/norm-rank/DVR, dual-number/Ribet-matrix reduced pullback, Frobenius norm-pushforward, Poincare ideal-sheaf, Igusa geometry, Place/curve-over, and both parent generic-fibre branches (curve-over Laurent/Kähler and jBar/jNBar essential finite type). Section 6.33 adds 12 theorem/proof pairs plus one supporting definition. Remaining gates are JZero Hecke/period-lattice, Frobenius separability/decomposition, the both-pushforwards-zero abq-fibre/degeneracy case, adelic/valuation foundations, Chebotarev/Eisenstein/Ribet comparison and full upstream Lean replay. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.34 include q-expansion/Hecke/PhiGen, sheaf/frame/norm/Cech/K0, supersingular/genus/norm-rank/DVR, dual-number/Ribet-matrix, Frobenius norm-pushforward, Igusa/generic-fibre curve-over, and the JZero period-map/Hecke-stable lattice finite-dimensionality foundation (nine theorem/proof pairs plus two definitions). Complex-place/Abel–Jacobi, prime Hecke integral/finite norm inputs, constant-field divisor/genus/Riemann–Roch/valuation, Frobenius/decomposition, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet comparison and full replay remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
 Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- The verified green `main` baseline entering this curve-over Laurent/Kähler audit pass is commit `2fb195baecbfe0eebe2399ddadb0c67032c024a9`, verified by [Actions run 52110043176](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52110043176). This pass is evaluated separately on its own exact HEAD.
+- The last verified green main baseline entering this JZero period-map/Hecke foundation pass is commit `08a27ecbf1e9863a286841c3d8aa37dac34dc38d`, verified by [Actions run 52110910871](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52110910871). This pass is evaluated separately on its own exact HEAD.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates

@@ -255,3 +255,8 @@ Section 6.32 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) r
 ## S5 Laurent-base-change principal divisors and Kähler curve-over subtree
 
 Section 6.33 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) closes the direct `isCurveOver_modularFunctionFieldBar` proof inputs: unconditional principal divisors after Laurent base change to the full modular function field, the Laurent-base-change/adjoin tower, and the two Kähler differential results. Twelve theorem-wrapper/solution pairs (24 pins) plus the `DegeneracyTower` definition (25 pins total) cover their recursive custom theorem imports. The seven theorem imports of the long adjoin-pair solution were all matched to proof-body use-sites; its other four definitions were already pinned. Together with §6.32 the selected parent generic-fibre custom theorem graph is now source-pinned, while wider S5 arithmetic and full replay obligations remain open.
+
+
+## S5 period-map and Hecke-stable lattice foundation
+
+Section 6.34 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the period-map prerequisite layer for JZero divisibility: equivariant primitives, fullness of the period-map range, Hecke stability of the period lattice, and finite-dimensionality of cusp forms on Gamma0. Nine theorem-wrapper/solution pairs (18 file pins) and two period-map definitions (20 pins total) were added. The custom theorem imports close within this set. The complex-place dictionary, Abel–Jacobi/principal-divisor, Hecke divisor-action and prime-level norm/finiteness branches remain open.

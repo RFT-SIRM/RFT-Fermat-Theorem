@@ -1733,3 +1733,29 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Theorems/Thm_ModularCurve_ModularPolynomialData_eval_jqNModC_mul_eq_zero.lean | 9a8685d91ca7b50bbd4d25e2d36d46d7505ed5d0 | S5 curve-over Laurent/Kähler dependency: modular polynomial vanishes at jqN and its level-product transform |
 | P2M/Sol/S_ModularCurve_ModularPolynomialData_eval_jqNModC_mul_eq_zero.lean | e74d7f944952dae34a67719ef3d03724769d03f8 | S5 curve-over Laurent/Kähler dependency: transports the modular-polynomial evaluation identity through the q-expansion coefficient map |
 | Definitions/Def_ModularCurve_DegeneracyTower.lean | 24e22ccdfea6817e8adf39b46a9df9a9c87e65eb | S5 curve-over Laurent/Kähler dependency: defines the Laurent-base-changed Hecke tower inclusion/substitution maps and induced divisor-exchange predicate |
+
+
+## 36. File-level pins for the S5 period-map and Hecke-stable lattice foundation
+
+| Path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_ModularCurve_exists_hasEquivariantPrimitive.lean | 114a7422011212dce8139eba361be0a82eb23ebb | S5 JZero period-map foundation: equivariant primitive for a weight-two cusp form with cusp limits |
+| P2M/Sol/S_ModularCurve_exists_hasEquivariantPrimitive.lean | ce6d4675ca9bde12ff65a7a0e9a6b5a564c58f6f | S5 JZero period-map foundation: constructs the primitive using periodicity and the equivariance cocycle |
+| Theorems/Thm_ModularCurve_addSubgroupClosure_range_periodAlong_eq_top.lean | 6e3bd64fe18df2ef0a642f79a3b776eadc9b2cc3 | S5 JZero period-map foundation: additive closure of the period-map range is the full dual cusp-form space |
+| P2M/Sol/S_ModularCurve_addSubgroupClosure_range_periodAlong_eq_top.lean | 05a42188060ecbf5fd282d8a3f633c4656f629f2 | S5 JZero period-map foundation: uses primitive existence and finite-dimensional cusp forms with path-integral continuity |
+| Theorems/Thm_ModularCurve_periodLatticeHeckeStable.lean | a41a06cbddd99e0180c09898f8a06eb9f3064e34 | S5 JZero period-map foundation: Hecke stability of the period lattice |
+| P2M/Sol/S_ModularCurve_periodLatticeHeckeStable.lean | 3dbd89d006493191ce1c4f19bb7fe3af9bbac3e0 | S5 JZero period-map foundation: compares period functionals with the Hecke matrix families |
+| Theorems/Thm_CuspForm_finiteDimensional_Gamma0.lean | c459ac9c8b1bb810bb37c84e53b42d6c0ceadf95 | S5 JZero period-map foundation: finite-dimensionality of cusp forms for Gamma0 |
+| P2M/Sol/S_CuspForm_finiteDimensional_Gamma0.lean | 5c35b27149e5c2a2d7f2a66a062f5d4d360af3c1 | S5 JZero period-map foundation: reduces to finite-dimensionality of modular forms on arithmetic subgroups |
+| Theorems/Thm_ModularForm_finiteDimensional_of_isArithmetic.lean | e427cb16c4f2eb6ac47d846bd511bc3559f8ef8e | S5 JZero period-map foundation: finite-dimensionality of modular forms on an arithmetic subgroup |
+| P2M/Sol/S_ModularForm_finiteDimensional_of_isArithmetic.lean | 7bd847d5af80fc0295927e70e468621b19e6e087 | S5 JZero period-map foundation: uses a positive strict period and the q-expansion order-vanishing criterion |
+| Theorems/Thm_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean | 090d038c033da8d283997e13bcf41d4d0946ab4e | S5 JZero period-map foundation: positive integer in the strict-period subgroup after conjugation |
+| P2M/Sol/S_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean | cbe1725f40c61fc989c5cb33cc30149187c2401d | S5 JZero period-map foundation: deduces a common positive period from arithmeticity |
+| Theorems/Thm_ModularForm_eq_zero_of_lt_order_qExpansion_of_isArithmetic.lean | 74d24b5b994836a530daac80a9f27a2d567439c7 | S5 JZero period-map foundation: q-expansion order criterion for vanishing of arithmetic modular forms |
+| P2M/Sol/S_ModularForm_eq_zero_of_lt_order_qExpansion_of_isArithmetic.lean | 5d79affe0208918f897ee1c7a2af64d2bdc19775 | S5 JZero period-map foundation: uses the q-expansion product and level-one vanishing bound |
+| Theorems/Thm_UpperHalfPlane_qExpansion_prod.lean | ecf2a09c24f7bd7da6a9af51154a5c3b47389d51 | S5 JZero period-map foundation: upper-half-plane q-expansion product identity |
+| P2M/Sol/S_UpperHalfPlane_qExpansion_prod.lean | 9f0f2ea852474620c7dd2f89a8a70fff6a867c65 | S5 JZero period-map foundation: proves the standard q-expansion product formula |
+| Theorems/Thm_ModularForm_levelOne_eq_zero_of_lt_order_qExpansion.lean | 842af80816d6205516dca21e99bb24db044f4ad2 | S5 JZero period-map foundation: level-one modular-form vanishing above the dimension/order bound |
+| P2M/Sol/S_ModularForm_levelOne_eq_zero_of_lt_order_qExpansion.lean | 34c60c8b1e5abc786bce9b85cd7993f6f7771076 | S5 JZero period-map foundation: uses the level-one dimension formula and q-expansion order comparison |
+| Definitions/Def_ModularCurve_PeriodMap.lean | 6c3b9e6eebd4ecf8942433264c5c7c6dc61e305f | S5 JZero period-map supporting definition: equivariant primitives, parabolic homomorphisms and period homomorphisms |
+| Definitions/Def_ModularCurve_PeriodMapBundled.lean | 09af41969f0f444f7a02842453394b421e24406b | S5 JZero period-map supporting definition: bundled cusp-form primitives and canonical period-map selection |
