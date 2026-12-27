@@ -77,3 +77,8 @@ These statuses describe static source inspection. They do not mean the external 
 ## S3 large-prime proof inventory
 
 A mechanical identifier inventory has been extracted from the pinned 1,451-line source file [P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean](https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean). The local navigation record is [S3_LARGE_PRIME_CALL_INVENTORY.md](proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md). It is explicitly an extracted call inventory, not a completed audit of the imported theorem types or proofs. S3 remains partial.
+
+
+## Machine-readable six-stage status
+
+The authoritative stage-by-stage evidence boundary is stored in [data/audit-status.json](data/audit-status.json). S1/S2 are source-audited, S3 is partial, and S4–S6 remain source maps pending declaration-level review.
