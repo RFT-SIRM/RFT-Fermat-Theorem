@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.63 pins the characteristic-nonzero variant of the Kummer genus-scaling theorem, the separable ramification-index-one theorem, the separable place norm formula and the relative ideal-norm theorem (eight exact pins). This closes the variant theorem's direct import chain through the Kummer norm calculation. Next inspect `two_mul_genusFF_sub_one_ge_of_isSplittingField_X_pow_sub_C`, whose remaining direct imports include the ramification-degree sum, ramification-index/fibre-center comparison and a finite-set avoidance lemma; then continue the constant-field and Frobenius decomposition branches. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.64 pins the Kummer splitting-field genus lower-bound theorem and four ramification/fibre support pairs (ten exact pins): fibre ramification-degree sum, ramification index as the local fibre-center ideal index, finiteness of the exceptional ramification set, and inertia degree one for rational places. This closes the lower-bound theorem's direct custom import boundary. Next audit the constant-field/Frobenius decomposition and geometric abq-fibre/degeneracy constructions; Chebotarev/Eisenstein/Ribet comparison and full upstream Lean replay remain separate gates. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2272,7 +2272,17 @@
         "Theorems/Thm_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver_of_isSeparable.lean",
         "P2M/Sol/S_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver_of_isSeparable.lean",
         "Theorems/Thm_AlgebraicCurve_relNorm_eq_pow_of_isMaximal_of_isSeparable.lean",
-        "P2M/Sol/S_AlgebraicCurve_relNorm_eq_pow_of_isMaximal_of_isSeparable.lean"
+        "P2M/Sol/S_AlgebraicCurve_relNorm_eq_pow_of_isMaximal_of_isSeparable.lean",
+        "Theorems/Thm_AlgebraicCurve_two_mul_genusFF_sub_one_ge_of_isSplittingField_X_pow_sub_C.lean",
+        "P2M/Sol/S_AlgebraicCurve_two_mul_genusFF_sub_one_ge_of_isSplittingField_X_pow_sub_C.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_sum_ramificationIndex_eq_finrank.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_sum_ramificationIndex_eq_finrank.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_ramificationIndex_eq_ramificationIdx_fiberCenter.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_ramificationIdx_fiberCenter.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_finset_forall_not_mem_ramificationIndex_eq_one.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_finset_forall_not_mem_ramificationIndex_eq_one.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_inertiaDeg_eq_one_of_isRational.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_inertiaDeg_eq_one_of_isRational.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

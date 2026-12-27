@@ -520,3 +520,8 @@ The remaining six custom theorem imports of the Kummer genus-scaling proof are n
 ### S5 characteristic-nonzero Kummer genus and separable norm support — §6.63
 
 The characteristic-nonzero version of the Kummer genus-scaling theorem is now source-pinned with its separable ramification and norm prerequisites. The ramification-index proof uses a separable place norm formula, which in turn reduces to a relative ideal norm identity for a maximal prime. This supplies the alternate characteristic hypothesis needed by later arithmetic arguments. It does not close the separate finite-set ramification inequality or any Chebotarev/Eisenstein/Ribet comparison. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 Kummer splitting-field genus lower bound — §6.64
+
+The Kummer genus lower-bound theorem controls the genus of a splitting field of `X^n − C` by the base genus plus a finite sum of gcd-weighted local ramification deficits. The proof isolates the finitely many ramified places and estimates each fibre using the ramification-index sum and the local fibre-center ideal index. Four direct support theorem pairs were added for the fibre degree sum, ramification-index identification, finite exceptional set, and rational-place inertia degree. The direct custom import boundary is now pinned. This is still source auditing; no external Lean replay has been performed. S5 remains **PARTIALLY_SOURCE_AUDITED**.

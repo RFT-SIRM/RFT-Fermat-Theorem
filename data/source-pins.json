@@ -11151,6 +11151,56 @@
           "path": "P2M/Sol/S_AlgebraicCurve_relNorm_eq_pow_of_isMaximal_of_isSeparable.lean",
           "blob_sha": "769f8ab6bd6bab1f200b5353eccf51520c87c512",
           "role": "relative ideal norm of a maximal prime as a ramification-free inertia-degree power (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_two_mul_genusFF_sub_one_ge_of_isSplittingField_X_pow_sub_C.lean",
+          "blob_sha": "df9594ca5a629e3711d9e6930bc157ada1afe769",
+          "role": "Kummer splitting-field genus lower bound with gcd-weighted ramification contribution (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_two_mul_genusFF_sub_one_ge_of_isSplittingField_X_pow_sub_C.lean",
+          "blob_sha": "5cd4d77bbfd885341afa4b8e13f2358977e31ac4",
+          "role": "Kummer splitting-field genus lower bound with gcd-weighted ramification contribution (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_sum_ramificationIndex_eq_finrank.lean",
+          "blob_sha": "3f26cffad82cb86ffb9b20daf61b5b67fa2f004d",
+          "role": "sum of ramification indices over a rational place fibre equals extension degree (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_sum_ramificationIndex_eq_finrank.lean",
+          "blob_sha": "510462b89e98e015d8f02d3005b300f895168758",
+          "role": "sum of ramification indices over a rational place fibre equals extension degree (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ramificationIndex_eq_ramificationIdx_fiberCenter.lean",
+          "blob_sha": "77e138dda0fc26fd5ca9cd583723ca6498ff6220",
+          "role": "ramification index equals the local ramification index of the fibre-center ideal (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_ramificationIdx_fiberCenter.lean",
+          "blob_sha": "82ddc8ffbd4531f5faa758ce2c79a738941b17eb",
+          "role": "ramification index equals the local ramification index of the fibre-center ideal (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_finset_forall_not_mem_ramificationIndex_eq_one.lean",
+          "blob_sha": "5fa8dc4d577a90d92689ae6d3ef8216c785ef780",
+          "role": "finite exceptional set outside which ramification index is one (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_finset_forall_not_mem_ramificationIndex_eq_one.lean",
+          "blob_sha": "4fc99bf741e49d5b22368bffe61295467bd0960e",
+          "role": "finite exceptional set outside which ramification index is one (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_inertiaDeg_eq_one_of_isRational.lean",
+          "blob_sha": "123673df04dda26243330e5fd3e1226d6c6747ed",
+          "role": "inertia degree equals one for rational places in an integral extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_inertiaDeg_eq_one_of_isRational.lean",
+          "blob_sha": "524a16b96d9524385340e118b80b7e076d343557",
+          "role": "inertia degree equals one for rational places in an integral extension (proof)"
         }
       ]
     },
