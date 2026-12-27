@@ -7566,6 +7566,226 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_rigidify_iso_of_nonempty_pullback_iso_unit.lean",
           "blob_sha": "751adb504843aee0707012aab5d6d25e02e921ae",
           "role": "S5 dual-number/Ribet-matrix reducedness: proof module; derives the rigidified isomorphism from duality and pullback monoidality"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_LevelModel_ptsSp_symm_schemeHomOverComp_resPt_eq_reductionModL.lean",
+          "blob_sha": "1004c1f9c598582d07d03e3a52f8121b71cf9b1a",
+          "role": "S5 Frobenius norm-pushforward dependency: specialization-point identity with reduction map (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_LevelModel_ptsSp_symm_schemeHomOverComp_resPt_eq_reductionModL.lean",
+          "blob_sha": "c864b155c094bb5fb018c2444f51cc73b166fa37",
+          "role": "S5 Frobenius norm-pushforward dependency: properness/dominance argument identifying the specialization point (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_reductionModL_smul_of_isFrobeniusAt.lean",
+          "blob_sha": "36e81c6891a3a0771f63d1a2ab816117dae4a4a5",
+          "role": "S5 Frobenius norm-pushforward dependency: Galois action on reduction equals Frobenius pushforward (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_reductionModL_smul_of_isFrobeniusAt.lean",
+          "blob_sha": "8309cbfe0c8d45419d95616c6bbf392929acfdcf",
+          "role": "S5 Frobenius norm-pushforward dependency: constructs q-adic place and coefficient semilinear automorphism (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_exists_isFrobeniusAt_of_liesOverPrime.lean",
+          "blob_sha": "184dff899a7542c2eadb0acfa6d77215e17e38ff",
+          "role": "S5 Frobenius norm-pushforward dependency: decomposition-group Frobenius existence at a prime (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_exists_isFrobeniusAt_of_liesOverPrime.lean",
+          "blob_sha": "bd12adb9f848a63454efd82d8e4797dd594826c3",
+          "role": "S5 Frobenius norm-pushforward dependency: valuation-ring decomposition and residue-field Frobenius construction (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Pic0_mem_closure_mk_single_sub_single.lean",
+          "blob_sha": "bb3b007e589977cccd69f7e2df3758fe2932c38a",
+          "role": "S5 Frobenius norm-pushforward dependency: Pic0 generation by differences of rational places (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Pic0_mem_closure_mk_single_sub_single.lean",
+          "blob_sha": "5a000ff5113f4de80ff30c2f5e938f021cf181ae",
+          "role": "S5 Frobenius norm-pushforward dependency: degree-zero divisor decomposition into place differences (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_isRational_place_modularFunctionFieldBar.lean",
+          "blob_sha": "a7ac9fd60b6dcfe78deb1bc25c2bab4a525477e2",
+          "role": "S5 Frobenius norm-pushforward dependency: rationality of modular-function-field places over algebraically closed constants (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_isRational_place_modularFunctionFieldBar.lean",
+          "blob_sha": "e7965ec063908036d1bb1fa6a0c512bb7212515f",
+          "role": "S5 Frobenius norm-pushforward dependency: finite residue extension over algebraically closed constant field (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_of_charP.lean",
+          "blob_sha": "cbf6d5ce64bcb2193afcce8450e967c7ba7c12b7",
+          "role": "S5 Frobenius norm-pushforward dependency: relative-dimension-one smoothness of the Igusa fibre pullback (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_of_charP.lean",
+          "blob_sha": "f4f0202b3b947e5181c0844c46d882b1604eea3c",
+          "role": "S5 Frobenius norm-pushforward dependency: smooth descent along a surjective flat quasi-compact base change (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_schemeHomOver_barPt_comp_eq_of_isProper.lean",
+          "blob_sha": "8cb18c7cc60feefebccfd62931df82fbc0eaebf5",
+          "role": "S5 Frobenius norm-pushforward dependency: valuative extension of a point along a proper model (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_schemeHomOver_barPt_comp_eq_of_isProper.lean",
+          "blob_sha": "1baa423e3a202f78372dd15129ef9be7fad7c549",
+          "role": "S5 Frobenius norm-pushforward dependency: valuative criterion for universally closed morphisms (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_LevelModel_nonempty_poincare_pullbackAlong_ajZero_baseChange_iso_ofPoint.lean",
+          "blob_sha": "815e853f3849bb2f4b87a868a5204b3e9958eaf7",
+          "role": "S5 Frobenius norm-pushforward dependency: Poincare line-bundle pullback isomorphism at a point (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_LevelModel_nonempty_poincare_pullbackAlong_ajZero_baseChange_iso_ofPoint.lean",
+          "blob_sha": "36c53580c1db518b08ae361605773cab16b9cc93",
+          "role": "S5 Frobenius norm-pushforward dependency: base-change and invertible-kernel pullback argument (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_LevelModel_fibrePt_eq_fibrePt_comp_frobenius_of_isFrobeniusAt.lean",
+          "blob_sha": "5448e9dd17d8df7dd76f70a3a7b5e437fac4d082",
+          "role": "S5 Frobenius norm-pushforward dependency: fibre-point compatibility with residue Frobenius (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_LevelModel_fibrePt_eq_fibrePt_comp_frobenius_of_isFrobeniusAt.lean",
+          "blob_sha": "1831a19745c1cd428d1c6bbba7057b271bfcafcf",
+          "role": "S5 Frobenius norm-pushforward dependency: DR-level point/place equivalence and separatedness argument (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_IsSeparated_eq_of_spec_map_subtype_comp_eq.lean",
+          "blob_sha": "f963606c2683dd031a4c84ef45be26ff123d0cf0",
+          "role": "S5 Frobenius norm-pushforward dependency: uniqueness of maps from a valuation ring into a separated scheme (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_IsSeparated_eq_of_spec_map_subtype_comp_eq.lean",
+          "blob_sha": "2e2970c943ef890daccfcdd37ba43cfd321da1af",
+          "role": "S5 Frobenius norm-pushforward dependency: uniqueness of valuative lifts from separatedness (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_isInvertible_ker_of_comp_eq_id.lean",
+          "blob_sha": "498891aba58b2e821d31582c1620fd8d9890039b",
+          "role": "S5 Frobenius norm-pushforward dependency: invertibility of section kernel for a smooth relative curve (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isInvertible_ker_of_comp_eq_id.lean",
+          "blob_sha": "b9b931abd74955fb8b5260340176a7242ead4f5d",
+          "role": "S5 Frobenius norm-pushforward dependency: local equation of a section and invertible Cartier kernel (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_nonempty_pullback_ker_pow_invModule_iso_of_isIso.lean",
+          "blob_sha": "ea88e39f6bcc0f95e9dbf65480a4213291b486e2",
+          "role": "S5 Frobenius norm-pushforward dependency: pullback of powers of section-kernel inverse modules (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_nonempty_pullback_ker_pow_invModule_iso_of_isIso.lean",
+          "blob_sha": "5ffc748287c4b0af5f10f65133ad769bac6df199",
+          "role": "S5 Frobenius norm-pushforward dependency: kernel/comap, powers and pullback-module comparison (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothOfRelativeDimension_descendsAlong_surjective_inf_flat_inf_quasiCompact.lean",
+          "blob_sha": "e00ed21f30588409bdc487584cbdecf6797e022e",
+          "role": "S5 Frobenius norm-pushforward dependency: descent of relative-dimension smoothness (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothOfRelativeDimension_descendsAlong_surjective_inf_flat_inf_quasiCompact.lean",
+          "blob_sha": "b80c597660af0417b9420fae80b6bb7ff4ffbba6",
+          "role": "S5 Frobenius norm-pushforward dependency: standard-smooth/flat descent proof (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRLevel_pointEquivPlace_comp_inv_of_fst_eq_frobenius_comp_eq_arithFrobC_smul.lean",
+          "blob_sha": "882521c1b0acd4037a3efc234af58ae4af8a73bf",
+          "role": "S5 Frobenius norm-pushforward dependency: DR-level point/place equivalence under Frobenius twist (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRLevel_pointEquivPlace_comp_inv_of_fst_eq_frobenius_comp_eq_arithFrobC_smul.lean",
+          "blob_sha": "2501df208af4dcaba7edc77fc7c4cdeea9a6846d",
+          "role": "S5 Frobenius norm-pushforward dependency: chart pin, function-field map and Frobenius twist identification (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_isProper_and_smooth_and_geometricallyIntegral.lean",
+          "blob_sha": "179a8d5b66ca15660b68f03366c04aa77f11ad29",
+          "role": "S5 Frobenius norm-pushforward dependency: proper, smooth and geometrically integral Igusa morphism (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isProper_and_smooth_and_geometricallyIntegral.lean",
+          "blob_sha": "be24d6ebd1610225b725e753b50c5d42730d442c",
+          "role": "S5 Frobenius norm-pushforward dependency: two-chart geometric and smoothness package (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZero_divisible.lean",
+          "blob_sha": "b4b8207d4a9ba123cfa162f7bdf9e0bcb9a2f0de",
+          "role": "S5 Frobenius norm-pushforward dependency: divisibility of the JZero group (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZero_divisible.lean",
+          "blob_sha": "f9f85760148e243fa22f1e1c5865adcf7deef091",
+          "role": "S5 Frobenius norm-pushforward dependency: Pic0/Hecke/period-lattice route to divisibility (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_transcendental_finiteDimensional_modularFunctionFieldBar.lean",
+          "blob_sha": "5d6b82aeeacdfd4ce96671c0fe2bf3de83c9ea22",
+          "role": "S5 Frobenius norm-pushforward dependency: transcendental finite-dimensional generator for modular function field (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_transcendental_finiteDimensional_modularFunctionFieldBar.lean",
+          "blob_sha": "25371d580a9745391cdd958c82bdcdec668e838f",
+          "role": "S5 Frobenius norm-pushforward dependency: cuspidal-class and q-expansion generator construction (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_frobeniusInputsModL.lean",
+          "blob_sha": "f16f293a41d4fba7929e6927c4b705feb5e65f0e",
+          "role": "S5 Frobenius norm-pushforward dependency: finite Frobenius input package (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_frobeniusInputsModL.lean",
+          "blob_sha": "35073981a6cc1e4f8b467133ffc55967b03fb7b8",
+          "role": "S5 Frobenius norm-pushforward dependency: function-field generation and norm/Frobenius identities (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_isCurveOver_modularFunctionFieldBar.lean",
+          "blob_sha": "c30c5dc4878b97b41cb01d285588d9980d5b146d",
+          "role": "S5 Frobenius norm-pushforward dependency: curve-over property of the algebraically closed modular function field (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_isCurveOver_modularFunctionFieldBar.lean",
+          "blob_sha": "7022a588bec023206a613f2653d24be5fd212609",
+          "role": "S5 Frobenius norm-pushforward dependency: Laurent-base-change and Kahler-differential argument (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_exists_integral_mul_eq_of_liesOverPrime.lean",
+          "blob_sha": "1e563aefd3a6f5fe4038771e3418195a6ece3088",
+          "role": "S5 Frobenius norm-pushforward dependency: integral multiple criterion in a valuation ring over a prime (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_exists_integral_mul_eq_of_liesOverPrime.lean",
+          "blob_sha": "0e4b40373ee1732eb099a5a74be8c29f1433bb97",
+          "role": "S5 Frobenius norm-pushforward dependency: Dedekind/DVR denominator-clearing argument (proof module)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_PlaceEvaluation.lean",
+          "blob_sha": "9e428bd69d7182dce8b516b96190cd29668faf97",
+          "role": "S5 Frobenius norm-pushforward supporting definition: place residue evaluation and divisor evaluation definitions"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_RatFuncPlaces.lean",
+          "blob_sha": "e11aba22c4abb3f66a4eac887ba8b870a5663cda",
+          "role": "S5 Frobenius norm-pushforward supporting definition: rational-function-field place dictionary and valuation structure"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_RelCartier.lean",
+          "blob_sha": "464989b5a3a316a0b24022c820a26cbf16134fe7",
+          "role": "S5 Frobenius norm-pushforward supporting definition: relative Cartier-divisor and section-kernel infrastructure"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_IdealSheafModuleMaps.lean",
+          "blob_sha": "8fc72773f72a4b313a23fc0a97a5923323421d99",
+          "role": "S5 Frobenius norm-pushforward supporting definition: ideal-sheaf module pullback and comparison maps"
         }
       ]
     },

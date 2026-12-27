@@ -215,3 +215,8 @@ Section 6.24 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) r
 ## S5 dual-number/Ribet-matrix tangent criterion and reduced pullback
 
 Section 6.25 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the direct proof bodies for the relative-group-law dual-number tangent criterion under the Ribet-matrix kernel condition, split-torus reducedness of the paired pullback, Poincare pullback trivialization and the rigidification isomorphism. Four theorem-wrapper/solution pairs (eight file pins) were added. The immediate custom imports and definition pins were checked; the deeper Frobenius/decomposition and Picard norm/trace imports remain open.
+
+
+## S5 Frobenius norm-pushforward and residue-Frobenius dependency slice
+
+Section 6.26 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the proof chain identifying the symmetric Neron-fibre norm map with Frobenius pushforward. The pass adds 20 theorem-wrapper/solution pairs (40 file pins) and four supporting definitions (44 pins total), covering the target proof's nine direct theorem dependencies and the eleven unique immediate theorem imports below them. Recursive helper trees remain open and are enumerated in section 6.26; this does not constitute full transitive closure or an upstream Lean replay.

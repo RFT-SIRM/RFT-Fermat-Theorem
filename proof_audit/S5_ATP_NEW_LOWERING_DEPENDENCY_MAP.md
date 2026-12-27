@@ -748,6 +748,21 @@ The Picard support is also explicit. The Poincare pullback theorem reduces the p
 This pass adds **four theorem-wrapper/solution pairs (eight exact source pins)**. The direct custom proof edges of the reduced-pullback slice are now represented in the registry. This is not a complete audit of the larger Frobenius theorem: the separate `schemeHomOverComp_frob_eq_of_dualNumber` proof still has open Picard norm/trace, chart-separation and dimension inputs, while the Frobenius pushforward module has further open residue-point, Frobenius-at-place, rational-place and specialization dependencies. Those remain explicit next gates. S5 stays **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.26 Frobenius norm-pushforward, residue Frobenius and specialization dependency slice
+
+The target proof is `ModularCurve.JZeroNeronObjectAtP.LevelModel.symm_fibreMap_frobeniusNormHom_eq_frobeniusPushforwardModL_symm`. Its 375-line solution identifies the symmetric fibre map induced by the norm homomorphism with Frobenius pushforward. The proof combines the norm-module/Picard group-law identities, specialization of the Neron point, reduction of the Galois action, the decomposition-group Frobenius at the chosen valuation, and the point/place comparison on the Igusa/DR model.
+
+This pass resolves the **nine previously unpinned theorem imports used directly by that solution**: (1) the specialization-point/reduction identity; (2) Galois action on reduction as Frobenius pushforward; (3) existence of a residue-field Frobenius lift in a valuation ring over a prime; (4) the Pic0 generation statement for degree-zero divisor classes by rational-place differences; (5) rationality of places of the modular function field over algebraically closed constants; (6) relative-dimension-one smoothness of the Igusa fibre; (7) proper valuative extension of the Neron point; (8) the Poincare pullback/base-change isomorphism; and (9) compatibility of the DR fibre point with residue Frobenius.
+
+The proof bodies of these nine modules expose **eleven unique immediate theorem imports**. Those pairs are also pinned: separatedness uniqueness for valuation-ring lifts; invertibility of the kernel of a section; pullback of powers of section-kernel inverse modules; descent of relative-dimension smoothness; the DR point/place equivalence under Frobenius twist; the combined Igusa proper/smooth/geometrically-integral package; divisibility of the JZero group; the transcendental finite-dimensional function-field generator; the Frobenius input package; the curve-over property of the algebraically closed modular function field; and the integral-multiple criterion for a valuation ring over a prime.
+
+Four directly used supporting definitions were not yet in the registry and are now pinned: PlaceEvaluation, RatFuncPlaces, RelCartier, and IdealSheafModuleMaps. Altogether this pass adds **20 theorem-wrapper/solution pairs (40 files) and four supporting definitions (44 immutable source pins)** from upstream commit `6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+The new pins close the selected two-hop custom-import layer from the Frobenius norm-pushforward proof through its immediate support proofs. They do **not** close the recursive imports below those support modules. The next residual proof trees are: the four ideal-sheaf comparison/pullback helpers beneath the Poincare-kernel argument; the smooth-fibre, flatness, integrality and generic-fibre curve-model branch beneath the Igusa package; the Hecke/period-lattice and constant-field divisor/place branch beneath JZero divisibility; the Laurent-base-change, principal-divisor and Kähler-differential branch beneath the function-field curve theorem; the q-expansion/transcendental-generator and finite-dimensionality branch; and the separability/curve-over input beneath the Frobenius package.
+
+The separate both-pushforwards-zero abq-fibre, reduction-surjectivity and degeneracy-map case is still open, as are the remaining Riemann–Roch/adelic and Place/valuation foundations, Chebotarev/Eisenstein prime selection, the line-by-line Ribet Theorem 6.1/Neron-model hypothesis comparison, and full upstream Lean replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite
