@@ -32,3 +32,8 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Completed the direct custom-import inventory of the pinned rational-function-field degree-one proof file while keeping its full proof replay and transitive graph open.
 - Updated the live source map, audit status and continuation handoff; S5 remains PARTIALLY_SOURCE_AUDITED.
 
+### S5 source-audit update — 27 December 2026
+
+- Added the `Place.ordDiff_eq_ord_diffCoeff` theorem-wrapper/solution pair (two exact pins).
+- Verified that all eight direct custom imports of the solution were already pinned; no duplicate valuation dependencies were added.
+- Recorded the four outstanding direct Tate residue/completion helper pairs as the next source-audit frontier. S5 remains PARTIALLY_SOURCE_AUDITED.

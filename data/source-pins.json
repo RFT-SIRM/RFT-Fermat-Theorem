@@ -10586,6 +10586,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_single_sub_single.lean",
           "blob_sha": "ea2bf87bcffeb8500049e8ac497193c45d2fa6a6",
           "role": "S5 divisor evaluation dependency: evaluation of a difference of two single-place divisors (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ordDiff_eq_ord_diffCoeff.lean",
+          "blob_sha": "cd317459364ca6386f1eb47b28f5392f15d6cd70",
+          "role": "S5 differential valuation dependency: order of a differential equals the order of its local differential coefficient at an order-one place (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ordDiff_eq_ord_diffCoeff.lean",
+          "blob_sha": "d8fdbc6cfb9a07564d06dba7c6702d04e7f5e32a",
+          "role": "S5 differential valuation dependency: order of a differential equals the order of its local differential coefficient at an order-one place (proof)"
         }
       ]
     },

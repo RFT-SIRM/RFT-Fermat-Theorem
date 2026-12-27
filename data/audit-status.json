@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.47 adds eleven theorem-wrapper/solution pairs (22 pins): five Place.evalAt identities and six Divisor.evalFun laws. The congruence proof reuses the previously pinned Place.mem_maximalIdeal_iff_adicValuation_lt_one pair; it is not duplicated. All 22 new blob SHAs match the fixed upstream revision, wrapper/solution mappings are one-to-one, and the direct custom imports of this slice resolve within the current registry or within the slice. These additions cover all previously unpinned direct custom imports of the pinned RationalFunctionField.deg_eq_one_of_isAlgClosed solution. The 1,264-line theorem proof itself and its transitive graph have not been replayed. Continue with the Place.ordDiff/valuation layer (including Place.ord_add_eq_of_lt), then Tate residue-trace/finite transport, Hahn-series ramification, modular-polynomial/Vélu/orbit/degeneracy, and Petersson/q-expansion branches. Follow with Hecke divisor action, prime-level norm/finiteness/separability, constant-field, Frobenius, abq-fibre/degeneracy and Chebotarev/Eisenstein/Ribet comparisons. Keep S5 PARTIALLY_SOURCE_AUDITED; full upstream Lean replay remains a separate acceptance gate.",
+      "next_action": "Section 6.48 adds the Place.ordDiff_eq_ord_diffCoeff theorem-wrapper/solution pair (two exact pins). Its eight direct custom theorem/definition imports are all already source-pinned; the proof expresses a differential through the local diffCoeff and order-one parameter, then compares valuations using the existing order-addition and differential-scaling lemmas. The next direct frontier is the Tate residue/completion chain: tateCommFinite, tateTraceCompat_of_isSeparable, tateAgreement and tateChainRule are four unpinned theorem-wrapper/solution pairs directly imported by residueTraceCompletionCommute. Their solution bodies are large (1,258; 4,419; 4,817; and 2,833 lines), so inspect one at a time and record further transitive imports. Continue afterward through Hahn-series ramification, modular-polynomial/Vélu/orbit/degeneracy, Petersson/q-expansion, Hecke divisor action, prime-level norm/finiteness/separability, constant-field, Frobenius, abq-fibre/degeneracy and Chebotarev/Eisenstein/Ribet comparisons. Keep S5 PARTIALLY_SOURCE_AUDITED; the external Lean 4.33.1 replay remains a separate acceptance gate.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2159,7 +2159,9 @@
         "Theorems/Thm_AlgebraicCurve_Divisor_evalFun_zpow_left.lean",
         "P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_zpow_left.lean",
         "Theorems/Thm_AlgebraicCurve_Divisor_evalFun_single_sub_single.lean",
-        "P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_single_sub_single.lean"
+        "P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_single_sub_single.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_ordDiff_eq_ord_diffCoeff.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_ordDiff_eq_ord_diffCoeff.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

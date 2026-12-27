@@ -2218,3 +2218,12 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_zpow_left.lean | 628a6eaff74706c52a54b0120148762e1441da93 | integer powers in the function argument (proof) |
 | Theorems/Thm_AlgebraicCurve_Divisor_evalFun_single_sub_single.lean | d797daa3657f8c32694ad7e68d10b1d617c28e46 | evaluation of a difference of two single-place divisors (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_single_sub_single.lean | ea2bf87bcffeb8500049e8ac497193c45d2fa6a6 | evaluation of a difference of two single-place divisors (proof) |
+
+## 51. File-level pins for the S5 differential-order valuation identity
+
+Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicCurve_Place_ordDiff_eq_ord_diffCoeff.lean | cd317459364ca6386f1eb47b28f5392f15d6cd70 | Theorem wrapper: differential order equals the order of its local coefficient |
+| P2M/Sol/S_AlgebraicCurve_Place_ordDiff_eq_ord_diffCoeff.lean | d8fdbc6cfb9a07564d06dba7c6702d04e7f5e32a | Proof: differential order equals the order of its local coefficient |
