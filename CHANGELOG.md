@@ -130,3 +130,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Closed the twenty remaining project files exposed by the §6.89 import scan (with the ProjSpace foundation already pinned from an earlier slice).
 - Recorded nine new theorem-wrapper imports revealed recursively by the §6.90 proof bodies.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; this source-text audit is not an external Lean replay or a claim of a new FLT proof.
+
+
+### S5 source-audit update — 28 December 2026
+
+- Added the two previously unpinned ProjSpaceCech Twist and GradedModule definitions plus eleven theorem-wrapper/solution pairs (24 exact pins) for ordered-cover augmentation exactness, graded-module presentations, product cohomology, twist comparison and finite cohomology (§6.91).
+- Corrected the §6.90 recursive frontier from nine to eleven wrappers after inspecting the `finite_cohomology_pi_FD` proof imports.
+- Confirmed the eleven solution bodies have no further unpinned custom imports within this audited branch.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or FLT proof claim is made.

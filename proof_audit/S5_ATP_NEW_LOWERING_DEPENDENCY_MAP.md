@@ -1506,3 +1506,20 @@ The source slice includes a local nilpotence/annihilation bound for sufficiently
 The Leray theorem contracts cover vertical-differential compatibility with the bi-augmentation, exactness of horizontal rows, a degree-zero relative-presheaf identification, and affine-open objectwise equivalences with preimage Cech cohomology. The projective Cech graded-module theorem gives finite cohomology under a finitely generated graded-module hypothesis over a Noetherian ring. These are theorem-level interfaces with their explicit assumptions; this source audit does not extend them to an assumption-free finiteness claim.
 
 The 17 paired solution files were inspected; no `sorry`, `admit` or local `axiom` tokens were found by source-text scan. Their source headers expose nine further theorem wrappers: two ordered-cover augmentation exactness lemmas and seven projective-Cech graded-module/cohomology results. The next audit must inspect those paired solution bodies and then recurse. The 37 source blob SHAs in this section were checked against the immutable source trees. No external Lean build was performed; S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 14. Projective Cech twist and graded-module closure (§6.91)
+
+### 14.1 Definitions
+
+`ProjSpaceCech.Twist` defines integer exponent vectors, negative-coordinate support, monomial sections, restrictions, Cech differentials and twist cohomology. `ProjSpaceCech.GradedModule` defines a graded module with commuting polynomial-variable actions, graded sections, monomial multiplication, the projective Cech complex, cohomology, morphisms and finite presentations. The graded-module definition imports the twist foundation; the twist definition itself imports Mathlib only.
+
+### 14.2 Ordered-cover augmentation and graded-module finite generation
+
+For an ordered affine cover of an open subscheme, the augmentation is injective and its image equals the kernel of the degree-zero Cech differential under the stated separatedness and affine-cover assumptions. For graded modules, the Cech differential squares to zero. A finite presentation reduces finite generation of cohomology to the finite free term and the next-degree cohomology of the presentation kernel; the kernel is finitely generated over the Noetherian polynomial ring. Product cohomology is equivalent to the product of cohomologies, yielding the finite-generation statement for finite products of graded-free modules.
+
+### 14.3 Twist comparison and import closure
+
+The twist Cech complex is linearly equivalent in cohomology to the corresponding graded-free module model. Its differential squares to zero and its cohomology is finite under the stated Noetherian assumptions. The eleven theorem wrappers and their paired solution bodies were recursively inspected. Their custom imports reduce to the eleven wrappers themselves, the two definitions above, and previously pinned OrderedAffineCoverOf, OModulePresheaf/utility and Cech modules. No further unpinned custom import was identified within these solution bodies. This closes the inspected Cech/Leray/Proj import branch, not the whole S5 audit; broader Hecke/norm/Frobenius, Hartogs/fppf, literature comparison and external Lean replay remain acceptance obligations.
+
+All 24 source blob IDs were checked against the immutable upstream trees. The source-text scan found no `sorry`, `admit` or local `axiom` tokens in the checked wrappers, solutions and definitions. No external Lean build or kernel replay was performed; S5 remains **PARTIALLY_SOURCE_AUDITED**.

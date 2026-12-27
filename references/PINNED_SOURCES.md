@@ -3312,3 +3312,35 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | P2M/Sol/S_AlgebraicGeometry_Scheme_isIntegral_subscheme_vanishingIdeal.lean | e5e010b53afa631610820e20c6a43043634b7c1a | S5 proof that irreducible closed support has an integral vanishing-ideal subscheme |
 | P2M/Sol/S_Module_Finite_of_ker_le_range_of_isNoetherianRing.lean | c2fb2ab93a80817d9c4dac4749a9791f9aa58532 | S5 proof of finite generation from a kernel/range criterion over a Noetherian ring |
 | P2M/Sol/S_ProjSpaceCech_GradedModule_finite_cohomology_of_isFG.lean | f1efbba83b537f6dd2b50dbe687d91604b09a18f | S5 proof of finite generation of projective-space Cech cohomology for finitely generated graded modules |
+
+
+## 68. File-level pins for S5 projective-Cech twist and graded-module closure (§6.91)
+
+All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Definitions/Def_AlgebraicGeometry_ProjSpaceCechTwist.lean | 18a463605b9a3cf4c4b5d4ee9ee8cb9a443f9bc5 | S5 projective-space Cech twist monomial exponents, negative supports, sections, restrictions and cohomology |
+| Definitions/Def_AlgebraicGeometry_ProjSpaceCechGradedModule.lean | 1b17ef18bb63d9e8a2c4c442e4dd54d6272ebeef | S5 graded modules, polynomial-variable actions, graded sections, projective Cech complexes, cohomology and presentations |
+| Theorems/Thm_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_ker_d_zero_eq_range_aug.lean | 4f4b855a2a5ec199e875a509a7c23556d2314ef0 | S5 equality of the degree-zero Cech differential kernel and the augmentation range for an ordered affine cover |
+| Theorems/Thm_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_aug_injective.lean | c3720c74332a3ea5cf401727e80a7e9d4f6d7691 | S5 injectivity of the ordered affine-cover Cech augmentation |
+| Theorems/Thm_ProjSpaceCech_GradedModule_d_sq.lean | f349de80c434eda0233054c5be731d0faf0cf373 | S5 square-zero identity for the projective Cech differential on graded modules |
+| Theorems/Thm_ProjSpaceCech_GradedModule_Presentation_finite_H_of_ses.lean | 07020afc12fc661b6dbff5507020e17496d6ce58 | S5 finite generation of graded-module Cech cohomology from the finite free and presentation-kernel terms of a short exact sequence |
+| Theorems/Thm_ProjSpaceCech_GradedModule_Presentation_ker_isFG.lean | 1f7a5458dc81219869f3d1eac28ad7d1b90867dc | S5 finite generation of the kernel in a graded-module presentation over a Noetherian polynomial ring |
+| Theorems/Thm_ProjSpaceCech_GradedModule_finite_cohomology_pi_FD.lean | 4fcbc613b9ccde3a115c81d15eb027b98260cc21 | S5 finite generation of Cech cohomology for a finite product of graded free modules |
+| Theorems/Thm_ProjSpaceCech_GradedModule_nonempty_HEquiv_pi.lean | 15672549fc556dbb7c7b559aae4458cd491f7276 | S5 linear equivalence between cohomology of a finite product and the product of cohomologies |
+| Theorems/Thm_ProjSpaceCech_GradedModule_finite_cohomology_FD.lean | 22e5d296cb3bd8ef9a787697c55f662a6a4380ce | S5 finite generation of projective Cech cohomology for a graded free module |
+| Theorems/Thm_ProjSpaceCech_GradedModule_nonempty_HEquiv_FD.lean | a33d2feaedb05d3d39609db87446d3786155fbc7 | S5 linear equivalence between the Cech cohomology of a twist and its graded free-module model |
+| Theorems/Thm_ProjSpaceCech_Twist_finite_cohomology.lean | 195e0cafe39f4c9330b43672e030fb7ff6b8f647 | S5 finite generation of projective-space Cech cohomology for a fixed twist |
+| Theorems/Thm_ProjSpaceCech_Twist_d_sq.lean | 9aebddf1f8797d45a33869ee6044c8032cce6742 | S5 square-zero identity for the projective-space twist Cech differential |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_ker_d_zero_eq_range_aug.lean | 407b2760b83aceebb2563d3e01fcc5105127d81f | S5 proof of degree-zero ordered-cover Cech exactness at the augmentation |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_aug_injective.lean | 94c366ddee5a29545e677b5a0eb93914f37536e7 | S5 proof of injectivity of the ordered affine-cover augmentation |
+| P2M/Sol/S_ProjSpaceCech_GradedModule_d_sq.lean | ec5e8d2b1360cfcbbb9b450ba2cc010afe9cabe2 | S5 proof of square-zero for the graded-module projective Cech differential |
+| P2M/Sol/S_ProjSpaceCech_GradedModule_Presentation_finite_H_of_ses.lean | e529a83af51840c4888514eeb89c0df2aed0ff4b | S5 proof of finite generation for Cech cohomology from a graded-module presentation exact sequence |
+| P2M/Sol/S_ProjSpaceCech_GradedModule_Presentation_ker_isFG.lean | aec0c3bc35be0231daa6a1ebb3f7457ded558a21 | S5 proof of finite generation of the kernel graded module in a finite presentation |
+| P2M/Sol/S_ProjSpaceCech_GradedModule_finite_cohomology_pi_FD.lean | 9a92eaf029d274e5679ab48b4a900c6d85059d17 | S5 proof of finite cohomology for a finite product of graded free modules |
+| P2M/Sol/S_ProjSpaceCech_GradedModule_nonempty_HEquiv_pi.lean | 46be5190bbe532e6dbd9cf3430b2a70a6cb95eb7 | S5 proof of the cohomology/product linear equivalence for graded modules |
+| P2M/Sol/S_ProjSpaceCech_GradedModule_finite_cohomology_FD.lean | 40b74e70738a66e84e075be2a30eb1aaed607604 | S5 proof of finite cohomology for a fixed graded free module by comparison with the twist |
+| P2M/Sol/S_ProjSpaceCech_GradedModule_nonempty_HEquiv_FD.lean | 69abb65e6ab1a889328b148111703b3b536d7a3d | S5 proof of the twist/graded-free-module cohomology equivalence |
+| P2M/Sol/S_ProjSpaceCech_Twist_finite_cohomology.lean | b613c7f93f49a22c6692353bc96bf8c41c977db9 | S5 proof of finite generation for projective-space twist Cech cohomology |
+| P2M/Sol/S_ProjSpaceCech_Twist_d_sq.lean | d23a13a26f1bca69743b6314580fb43457294773 | S5 proof of square-zero for the projective twist Cech differential |

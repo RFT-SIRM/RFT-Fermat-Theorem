@@ -495,3 +495,8 @@ Section 6.89 adds 20 theorem-wrapper/solution pairs and three supporting definit
 ## S5 Leray, ordered affine-cover and projective Cech foundations (§6.90)
 
 Section 6.90 adds three definitions and seventeen theorem-wrapper/solution pairs (37 pins), closing the 21 imports recorded after §6.89. It supplies the bounded double complex, Leray bicomplex, ordered affine covers of opens, affine-SES cohomology exactness, Cech differential square-zero, ideal-power annihilation, proper-integral basic-open generic freeness, cokernel coherence/quasicoherence, integral vanishing-ideal subschemes, Proj base-change and Cech finite-generation interfaces. The checked solution headers expose nine more theorem wrappers whose paired solution trees remain open. S5 remains PARTIALLY_SOURCE_AUDITED; no upstream Lean replay is claimed.
+
+
+## S5 projective-Cech twist and graded-module closure (§6.91)
+
+Section 6.91 adds two ProjSpaceCech definitions and eleven theorem-wrapper/solution pairs (24 exact pins). This corrects and closes the recursively inspected imports from §6.90: two ordered-cover augmentation exactness theorems, the graded-module differential square-zero, presentation kernel/cohomology finite generation, finite-product cohomology equivalences, twist/graded-free comparison and twist cohomology finiteness. The eleven solution headers reveal no further unpinned custom module imports after including the two previously missing definitions. This closes the inspected Cech/Leray/Proj subgraph only; S5 remains PARTIALLY_SOURCE_AUDITED.
