@@ -1,19 +1,20 @@
 # Research session plan
 
-Every session is an acceptance gate. A session is complete only when its recorded outputs are inspected and its acceptance criteria pass.
+Every session is acceptance-gated. A stage is complete only when the corresponding source, proof dependencies and output type have been inspected.
 
-| Session | Focus | Required output | Acceptance |
+| Stage | Focus | Current status | Remaining acceptance gate |
 |---|---|---|---|
-| S0 | Foundation | Exact FLT target, source pins, evidence ledger, CI and Lean statement bridge | COMPLETE |
-| S1 | Target and exponent reduction | Full theorem type, Mathlib bridge, exponent-four/three/prime reduction map | COMPLETE — exact target, divisor split and p >= 5 hand-off recorded |
-| S2 | Frey package | Normalization, curve equation, discriminant, c4 and semistability map | COMPLETE — package constructor, integral model, Δ/c4 and semistability criterion source-audited; conductor map remains in S4/S5 |
-| S3 | Residual irreducibility | p >= 17 argument, small-prime cases and local branch | IN PROGRESS — exact predicates, cofixed-line reduction, special mod-8 and small-prime branches audited; full p >= 17 dependency graph open |
-| S4 | Modularity | Semistable modularity, residual modularity, modularity lifting and 3–5 switch | Restricted hypotheses and exact statements recorded |
-| S5 | Level lowering | Conductor-level representation, odd-prime step, p-step and S₂(Γ₀(2)) vanishing | Full implication chain recorded |
-| S6 | Formal audit | Imports, axiom output, source tree and final-check bridge | Reproducible external source audit complete |
-| S7 | Classical reconstruction | Self-contained written proof with citations and no hidden theorem-strength upgrades | Every implication and hypothesis checked |
-| S8 | Pre-release review | Clean checkout, CI, claims, citations, license, metadata and visual header | No stale status or overstated claim |
+| S0 | Research foundation and local target | COMPLETE | None. |
+| S1 | Target and exponent reduction | SOURCE_AUDITED | Reopen only if source pins change. |
+| S2 | Frey package | SOURCE_AUDITED | Do not extend this status to conductor/lifting claims. |
+| S3 | Residual irreducibility | PARTIALLY_SOURCE_AUDITED | Finish p≥17 imports, local inertia branch and exceptional-prime Kummer/cyclotomic dependencies. |
+| S4 | Semistable modularity | PARTIALLY_SOURCE_AUDITED | Finish transitive restricted lifting dependencies and primary-paper comparison. |
+| S5 | Level lowering | PARTIALLY_SOURCE_AUDITED | Finish AtPNewLowering/newform dependency chain and Ribet comparison. |
+| S6 | Level-two contradiction | SOURCE_AUDITED | Preserve exact level/weight match with S5. |
+| S7 | Primary-literature comparison | NOT_STARTED | Compare all restricted formal statements with corresponding papers. |
+| S8 | Classical reconstruction | NOT_STARTED | Write the complete proof with every hypothesis and citation. |
+| S9 | Pre-release review | NOT_STARTED | Clean checkout, CI, claims, license, metadata and citations. |
 
 ## Working rule
 
-Open the source before writing about it. Use exact theorem declarations rather than inference from names. Keep the external source read-only. Local formalization may contain independently authored bridges and auxiliary lemmas, but must never silently inherit the external proof's status.
+Open the source before writing about it. Use exact theorem declarations rather than inference from names. Keep the external source read-only. Local formalization must never silently inherit the external proof's status.

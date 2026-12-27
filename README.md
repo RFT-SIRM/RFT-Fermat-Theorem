@@ -41,7 +41,8 @@ The local Lean target is aligned with Mathlib's `FermatLastTheorem` formulation 
 | [External proof audit](proof_audit/EXTERNAL_FORMALIZATION.md) | Pin the published Lean source, record its theorem statement, proof route, axiom boundary and reported verification. |
 | [Proof spine](proof_audit/PROOF_SPINE.md) | Explain the six main mathematical stages from exponent reduction to the level-two cusp-form contradiction. |
 | [Declaration map](proof_audit/DECLARATION_MAP.md) | Index exact upstream theorem entry points and their audit status. |
-| [S4–S6 source map](proof_audit/STAGE_04_06_SOURCE_MAP.md) | Map modularity, level lowering and the final contradiction without overstating the unfinished declaration audit. |
+| [S4–S6 source map](proof_audit/STAGE_04_06_SOURCE_MAP.md) | Navigation index for modularity, level lowering and the final contradiction. |
+| [S4–S6 declaration audit](proof_audit/STAGE_04_06_AUDIT.md) | Exact modularity predicates, restricted 3–5 lifting, level-lowering interfaces, valuation identity and level-two vanishing proof; S4/S5 partial, S6 source-audited. |
 | [Session plan](docs/SESSION_PLAN.md) | Define acceptance-gated research sessions and required outputs. |
 | [Current status](CURRENT_STATUS.md) | Record the evidence boundary and latest verified local CI state. |
 | [Classical reconstruction](proof_audit/CLASSICAL_RECONSTRUCTION.md) | Rewrite each implication with its hypotheses, definitions, source references and unresolved reader obligations. |
@@ -108,4 +109,15 @@ The first three stages now have a source-level audit record: [STAGE_01_03_AUDIT.
 
 ## Evidence-status registry
 
-The six-stage source-inspection state is machine-readable in [data/audit-status.json](data/audit-status.json). It distinguishes locally kernel-checked statement equivalence, source-audited stages, partial source inspection and proof-path-only maps. A static source audit is not a local Lean build, and neither is a new proof of Fermat's Last Theorem.
+The six-stage source-inspection state is machine-readable in [data/audit-status.json](data/audit-status.json). S1/S2 and S6 are source-audited; S3/S4/S5 remain partial. The exact S4–S6 record is [STAGE_04_06_AUDIT.md](proof_audit/STAGE_04_06_AUDIT.md). Static source inspection is not a local Lean build, and neither is a new proof of Fermat's Last Theorem.
+
+
+## S4–S6 declaration audit
+
+The pinned-source audit has moved beyond a proof-path map:
+
+- **S4 — modularity:** the trace-based modularity and residual-modularity predicates, restricted p=3 and p=3-or-5 lifting interfaces, and 3–5 switch route have been inspected. The transitive patching/deformation graph and primary-paper comparison remain open.
+- **S5 — level lowering:** the conductor-level representation, odd-prime lowering, separate residual-characteristic p-step, valuation identity, and strong-induction reduction to levels 1 or 2 have been inspected. The complete AtPNewLowering and newform bad-prime dependency chain and Ribet comparison remain open.
+- **S6 — contradiction:** the index-three computation for Gamma0(2), norm weight change 2 to 6, level-one rank-zero input, and zero-norm argument have been source-audited.
+
+This is not a local rebuild of the external Lean project. See [the detailed S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md).

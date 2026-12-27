@@ -2,83 +2,44 @@
 
 **Snapshot: 27 December 2026**
 
-This is a dated research snapshot. Update it only when the underlying source revision or local evidence changes.
+Fermat's Last Theorem is established in the literature. This repository audits the published proof and maintains a separate local statement-verification record; it does not claim a new proof.
 
-## 1. Mathematical status
-
-Fermat's Last Theorem is an established theorem. The classical proof route is due to the work of Frey, Serre, Ribet, Wiles and Taylor–Wiles. The primary papers are listed in references/PRIMARY_SOURCES.md.
-
-## 2. External Lean formalization
-
-A complete Lean 4 formalization is published at:
+## External Lean formalization
 
 - Repository: https://github.com/anthropics/fermats-last-theorem
 - Pinned commit: 6e837e75355538c7f80bab5b956861e86c4eacc2
 - Lean: leanprover/lean4:v4.33.1
 - Mathlib: db584cd6d46c92f209a44c0f1c829460d327499d
 - Main declaration: fermat_last_theorem
-- Final bridge target: Mathlib's FermatLastTheorem
 
-The external source reports zero sorry declarations in its proof package and an axiom boundary consisting of Lean's three standard axioms: propext, Classical.choice and Quot.sound.
+An external MIT verification record reports successful checks of three equivalent statement forms. This repository has not rerun the external build, Comparator or independent-kernel sequence.
 
-## 3. Independent verification record
+## Local stage status
 
-Andrew V. Sutherland's MIT verification page, last updated 14 December 2026, reports that the pinned commit was checked in three theorem forms: integers, positive naturals and Mathlib's own FLT statement. It reports successful builds and successful checker runs, including Lean-kernel replay, Comparator and independent checker tooling.
+| Stage | Status | Evidence boundary |
+|---|---|---|
+| S1 — target and exponent reduction | SOURCE_AUDITED | Exact target, exponent 3/4 branches and prime-exponent hand-off inspected. |
+| S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
+| S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Cofixed-line route and special/small-prime branches inspected; full p≥17 graph remains open. |
+| S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Odd-prime and p-step interfaces, valuation calculation and induction to levels 1 or 2 inspected; AtPNewLowering graph and Ribet comparison remain open. |
+| S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
-This is an external verification record. RFT-Fermat-Theorem has not rerun those resource-intensive checks.
+Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
 
-## 4. Local RFT-Fermat-Theorem status
+## Local verification
 
-- Repository foundation and source pins: established.
-- Exact mathematical target: recorded.
-- External six-stage proof spine: mapped from the pinned source documentation.
-- Declaration-level source map: records the upstream theorem route and source-reported entry points; the full elaborated-type audit remains open.
-- Upstream provenance includes the regular-prime formalization used for p = 7, 11, 13.
-- Classical reconstruction: outline only; not complete.
-- Local Lean statement bridge: kernel-checked locally; it proves only equivalence of formulations, not FLT.
-- Local Lean toolchain: Lean 4.37.1; Mathlib v4.37.1 at the pinned commit.
-- Local axiom audit: RFTFermat.positiveNat_iff_target reports [propext].
-- Verified CI baseline for this status snapshot: [run 52070958921](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52070958921) passed on commit `7864dcfad1fbf9ae6e4f5c708885b7f12553bead` (Python 3.11 and 3.13: 16 tests each; Lean build: 2,887 jobs; local axiom output: `[propext]`).
-- Independent full proof of FLT by this repository: not claimed.
+- Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
+- The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
+- The latest confirmed green baseline before the source-audit commits is [Actions run 52072233845](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52072233845) on commit 833c237dd0a0c43cb1f8e80956cb2acf0b702d53. New commits must be evaluated on their own exact HEAD.
+- Local CI does not download or rebuild the external FLT proof.
 
-## 5. Resource boundary
+## Remaining acceptance gates
 
-The external README reports a from-scratch build of 60,475 modules and 13,499,329 lines. It reports a peak memory use of approximately 153 GB for the build and approximately 230 GB for the Comparator sequence. Those figures are upstream-reported resource observations, not measurements made by this repository.
+1. Complete S3's p≥17 and exceptional-prime dependency graph.
+2. Trace both S4 lifting proofs through their deformation, Hecke/Galois and patching imports; compare exact hypotheses with primary sources.
+3. Audit AtPNewLowering and newform bad-prime coefficients; compare the level-lowering hypotheses with Ribet.
+4. Write the complete classical reconstruction with every hypothesis and reference.
+5. Run final clean-checkout CI and review citations, licensing, metadata and claims.
 
-The ordinary GitHub-hosted CI checks this repository's small local Lean target, documentation, source-pin registry and tests. It does not download or rebuild the full external proof tree.
-
-## 6. Next acceptance gate
-
-Complete the declaration-level audit of exponent reduction, Frey-package construction and residual irreducibility. The exact entry points are collected in proof_audit/DECLARATION_MAP.md; the next-session handoff is docs/NEXT_SESSION.md.
-
-
-## S1–S3 source audit
-
-Detailed record: [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md).
-
-- **S1 complete at source-inspection level:** theorem type, Mathlib divisor reduction, exponent 3 and 4 exceptions, and p ≥ 5 hand-off were inspected.
-- **S2 complete at source-inspection level:** Frey package fields, constructor normalization, Weierstrass models, discriminant, c₄ and the exact semistability predicate were inspected.
-- **S3 partially audited:** F_p irreducibility predicate, cofixed-line conversion, special a mod 8 branch and small-prime exceptions were inspected. The 1,451-line p ≥ 17 proof and its imported dependency graph remain open.
-- File-level hashes for the opened external Lean and Mathlib files are recorded in data/source-pins.json and references/PINNED_SOURCES.md.
-
-This is source inspection, not a local rebuild of the external proof and not a new proof of FLT.
-
-## S1–S3 source-audit progress
-
-Detailed record: [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md).
-
-- **S1 source-audited:** exact theorem type, Mathlib divisor reduction, separate exponent-three/four branches, and the p ≥ 5 hand-off.
-- **S2 source-audited:** Frey package fields, constructor normalization, integral Weierstrass model, discriminant, c₄ and exact semistability predicate.
-- **S3 partially source-audited:** irreducibility predicate, cofixed-line conversion, special a mod 8 branch and small-prime dispatch. The 1,451-line p ≥ 17 proof and its complete dependency graph remain open.
-
-These statuses describe static source inspection. They do not mean the external formalization was rebuilt locally.
-
-
-## S3 large-prime proof inventory
-
-A mechanical identifier inventory has been extracted from the pinned 1,451-line source file [P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean](https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean). The local navigation record is [S3_LARGE_PRIME_CALL_INVENTORY.md](proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md). It is explicitly an extracted call inventory, not a completed audit of the imported theorem types or proofs. S3 remains partial.
-
-
-## Machine-readable six-stage status
-
-The authoritative stage-by-stage evidence boundary is stored in [data/audit-status.json](data/audit-status.json). S1/S2 are source-audited, S3 is partial, and S4–S6 remain source maps pending declaration-level review.
+The external source reports resource requirements well beyond an ordinary hosted runner. Those are upstream-reported observations, not measurements made here. No independent RFT-SIRM proof of FLT is claimed.

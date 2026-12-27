@@ -10,3 +10,12 @@
 - Add citation and Zenodo pre-release metadata.
 
 This is a pre-release research foundation. The full external FLT proof is not locally reproduced, and this repository does not claim a new proof.
+
+
+### Source-audit update — 27 December 2026
+
+- Added declaration-level S4–S6 source audit and corresponding immutable source pins.
+- Recorded restricted modularity-lifting and level-lowering hypotheses without promoting them to broader statements.
+- Audited the level-two cusp-form vanishing proof at declaration/proof level.
+- Updated evidence-status checks and the project handoff.
+- S4/S5 remain partial where transitive dependencies and literature comparisons are open; the external formalization has not been rebuilt locally.

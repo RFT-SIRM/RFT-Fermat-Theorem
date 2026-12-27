@@ -95,9 +95,9 @@
     },
     {
       "id": "FLT-SOURCE-001",
-      "title": "The source-level crosswalk for exponent reduction and Frey-package construction is recorded against immutable external files.",
+      "title": "The six-stage source crosswalk is recorded against immutable external source files.",
       "status": "SOURCE_AUDITED",
-      "scope": "S1 and S2 are source-audited. S3 is partial: representation/cofixed-line definitions, special branch and small-prime dispatch are inspected; the complete p >= 17 proof dependency graph remains open.",
+      "scope": "S1 and S2 are source-audited. S3 is partial: the p >= 17 dependency graph remains open, and exceptional-prime dependencies remain open. S4 and S5 are partial: restricted lifting dependency graphs and primary-paper comparisons remain open. S6 is source-audited at declaration/proof level. All statuses describe static source inspection, not a local rebuild.",
       "sources": [
         "anthropic-flt-lean",
         "mathlib-external-flt",
@@ -105,11 +105,12 @@
       ],
       "revision": "6e837e75355538c7f80bab5b956861e86c4eacc2",
       "remaining_obligations": [
-        "Finish the 1,451-line p >= 17 cofixed-line proof and its imported dependencies.",
-        "Complete the full source audit of modularity, the 3-5 switch, level lowering and the level-two contradiction.",
-        "Write and check the complete independent classical reconstruction."
+        "Finish the p >= 17 and exceptional-prime dependency audit in S3.",
+        "Complete the transitive modularity-lifting dependency audit and primary-paper comparison in S4.",
+        "Complete AtPNewLowering and newform bad-prime dependency audits and the Ribet comparison in S5.",
+        "Write and verify the complete independent classical reconstruction."
       ],
-      "next_step": "Continue S3 by auditing the stable-submodule fixed/cofixed dichotomy and the exact dependencies of WeierstrassCurve.mazurStepThree_not_inZeroComponentAt."
+      "next_step": "Continue S3 large-prime and exceptional-prime dependency audit, then close the remaining S4/S5 dependencies and literature comparisons."
     }
   ]
 }

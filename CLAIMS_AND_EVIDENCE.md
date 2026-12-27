@@ -66,3 +66,10 @@ The detailed record is [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_0
 ### Machine-readable stage boundary
 
 The six-stage status is maintained in [data/audit-status.json](data/audit-status.json). It deliberately separates local kernel verification from external source inspection and proof-path navigation.
+
+
+## S4–S6 audit evidence
+
+The declaration-level record is [proof_audit/STAGE_04_06_AUDIT.md](proof_audit/STAGE_04_06_AUDIT.md). It records the exact trace-based modularity predicate, the restricted 3–5 lifting conditions, both level-removal paths, the valuation identity used for odd-prime local reduction, and the level-two cusp-form contradiction.
+
+S4 and S5 remain partial because the transitive lifting dependencies and primary-paper comparisons are not complete. S6 is source-audited at the static declaration/proof level. None of these statuses represents a local rebuild of the external FLT project.
