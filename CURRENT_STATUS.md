@@ -38,7 +38,7 @@ This is an external verification record. RFT-Fermat-Theorem has not rerun those 
 - Local Lean statement bridge: kernel-checked locally; it proves only equivalence of formulations, not FLT.
 - Local Lean toolchain: Lean 4.37.1; Mathlib v4.37.1 at the pinned commit.
 - Local axiom audit: RFTFermat.positiveNat_iff_target reports [propext].
-- CI baseline: [run 52065505171](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52065505171) passed on commit 6a5c252302f43c586bf27d3ae22b3af687befbdc (Python 3.11, Python 3.13, Lean build and axiom audit; local axiom output: [propext]).
+- Verified CI baseline for this status snapshot: [run 52070958921](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52070958921) passed on commit `7864dcfad1fbf9ae6e4f5c708885b7f12553bead` (Python 3.11 and 3.13: 16 tests each; Lean build: 2,887 jobs; local axiom output: `[propext]`).
 - Independent full proof of FLT by this repository: not claimed.
 
 ## 5. Resource boundary
