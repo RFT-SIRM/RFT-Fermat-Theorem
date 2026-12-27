@@ -175,3 +175,8 @@ Section 6.17 records the direct theorem/proof interfaces and definitions beneath
 ## S5 recursive Picard/norm-module and Frobenius source layer
 
 Section 6.16 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) traces the direct source chain from represented Picard transforms through norm-module invertibility, pullback/unit/tensor identities, curve-change and relative group-law base change, and the norm-homomorphism expression involving Frobenius. Thirty-seven additional file pins—three definitions and 17 theorem/proof pairs—are recorded in `data/source-pins.json`. The next open boundary is the deeper frame/sheafification and affine-cover/K0 support, followed by Igusa charts, supersingular divisors, finite-flat rank/DVR, dual-number/Ribet-matrix and Frobenius/decomposition imports. S5 remains partial.
+
+
+## S5 Igusa properness and two-chart smoothness layer
+
+Section 6.18 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) follows the two-chart valuative criterion, finite-type proof for the finite and inverse chart algebras, residue-field chart-ring equivalences, dimension-one local regularity and glued relative smoothness. The characteristic-zero integrality and geometrically-connected pullback entry points, together with the separate characteristic-`p` domain-tensor route, are also source-pinned. Forty-six additional file pins (23 theorem/proof pairs) are recorded in `data/source-pins.json`; the chart integral-closedness, Subalgebra/Krull-dimension, valuation-root, smooth-stalk, connected-Cech and chart-ring-equivalence imports remain transitive open obligations.

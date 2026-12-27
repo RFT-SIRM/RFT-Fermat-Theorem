@@ -509,6 +509,40 @@ The frame-kit proof path now has explicit wrappers for the local frame condition
 The solution modules still import a further theorem layer that is not included in this pass. The norm-module frame-kit path still needs the sheafification-adjunction/frame-dual/frame-norm identities, pullback-local-section compatibility and the norm-product identity. The affine-module base-change path still needs the two-affine-cover flat-section and H0 comparison lemmas, locally-trivial section base change, tilde-pullback top-unit compatibility, and the pullback criteria for base-change homomorphisms. The Mumford Cech path still needs the finite-K0, flat-K0 and kernel/cokernel base-change wrappers. These are explicit next tasks, not assumed consequences of the pinned consumer modules. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.18 Igusa properness, two-chart finite type and residue-field regularity
+
+This pass follows the proof bodies underlying the Igusa-to-level-model morphism and the two affine chart algebras at the immutable upstream revision. The result is a source audit of the selected theorem/proof modules and their immediate chart-local support, not a claim that every transitive import has been audited or replayed.
+
+### 6.18.1 Properness is the valuative criterion on the two charts
+
+The proof of `isProper_igusaTo` is not just a declaration wrapper. Its existence argument separates the closed point of a valuation spectrum according to whether it lies in the finite chart image or the infinite chart image. In each branch it lifts through the corresponding open immersion. When the generic point is represented through the two charts, the maps are glued using the overlap relation between the finite coordinate `jChartFin` and the inverse coordinate `jInvChartInf`; the product relation forces the two chart lifts to agree on the generic point. A separate uniqueness proof handles the four possible combinations of finite-chart and infinite-chart membership at the closed point, using the impossibility of a cross-chart lift when the relevant range conditions conflict. The final theorem applies `IsProper.of_valuativeCriterion` to the existence and uniqueness pair.
+
+The theorem has finite-type typeclass hypotheses for both `chartAlgFin` and `chartAlgInf`; the next subsection supplies those finite-type instances rather than treating them as implicit consequences of properness.
+
+### 6.18.2 Finite type of both chart algebras
+
+The proof sets the base to the localized coefficient ring `ratLocalizedAt ℓ` and the ambient field to the full modular function field. It proves `jFull` transcendental from the already established `jq` transcendence by mapping a hypothetical polynomial relation into Laurent series. The inverse coordinate generates the same intermediate field as `jFull`, so the same finite-dimensionality input applies to both charts.
+
+For a transcendental generator `s`, the proof identifies the polynomial subalgebra generated over the localized coefficient ring with a polynomial ring by injectivity of evaluation. That subalgebra is finitely generated; the chart algebra is an integral closure in a finite-dimensional separable field extension, hence finite as a module over the polynomial subalgebra. The composition gives finite type for the finite and inverse charts. The inspected body explicitly uses the fraction-ring and PID structure of the localized coefficient ring and the finite-dimensionality of the modular function field over the `jFull` intermediate field.
+
+### 6.18.3 Regular local rings on the finite and infinite charts
+
+The two chart proofs are parallel, not one theorem reused by a definitional rewrite. Each chooses a valuation subring of an algebraic closure of `ℚ` lying over `ℓ`, identifies the residue characteristic and algebraic closedness, and constructs the residue-field map from the residue field of that valuation ring into the target algebraically closed field. The chart-ring equivalence then identifies the tensor product of the residue field with the finite chart algebra (respectively inverse chart algebra) with the corresponding curve-model chart ring.
+
+The chart-ring side supplies a domain and an integrally closed ring. The localization-at-maximal-ideal dimension calculation gives Krull dimension one; the one-dimensional integrally-closed local criterion then yields a regular local ring. Finally, cancellation of the residue-field base change and the algebraically-closed residue-field localization theorem transfer regularity to the requested localizations over the original target field.
+
+### 6.18.4 Relative smoothness and the integrality branches
+
+The finite and infinite chart residue theorems establish `SmoothOfRelativeDimension 1` on the respective chart opens from the chart-local regularity result and finite type. The combined proof uses the two-chart cover to obtain relative smoothness on the full Igusa scheme.
+
+The source layer also includes the characteristic-zero integrality route and the geometrically-connected pullback route, together with the separate `not_dvd` characteristic-`p` domain-tensor branch. The characteristic-zero solution combines smoothness, geometric connectedness, non-emptiness and finite type; the characteristic-`p` non-divisibility branch uses the tensor-product domain criterion for the two chart algebras. These are pinned interfaces and inspected proof bodies; their own transitive supporting theorems are not all closed by this pass.
+
+This pass adds **46 file-level pins**, comprising 23 theorem-wrapper/solution pairs: the finite/infinite chart regular-locality results, the two residue-chart smoothness results, their combined two-chart smoothness theorem, characteristic-zero integrality and geometric-connectedness branches, the `j` transcendence and function-field finite-dimensionality inputs, valuation/residue-field lemmas, chart-local Krull-dimension lemmas, residue-field chart-ring equivalence, and the algebraic-geometric regular-local criterion. The source pins all refer to the same immutable upstream revision.
+
+### Remaining transitive imports below this layer
+
+Still open are the chart-algebra integral-closedness proofs and the `Subalgebra` tensor/Krull-dimension criterion; the localization/PID and irreducibility support below those arguments; the valuation-subring root-lifting and integral-multiple lemmas; the smooth-stalk/regular-local and cotangent-space criteria; the connected Cech overlap and chart-membership algebra lemmas; the chart-ring algebra-equivalence, cusp-chart and modular-function-field residue comparison; and the characteristic-specific smooth descent/integrality chain. Supersingular-place divisor finiteness, finite-flat norm-map rank/DVR, dual-number/Ribet-matrix reducedness and deeper Frobenius/decomposition imports remain separate open branches. The both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy case and Chebotarev/Eisenstein/Ribet comparison also remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite
