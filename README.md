@@ -1,6 +1,24 @@
-# RFT-Fermat-Theorem
+<h1 align="center">RFT-Fermat-Theorem</h1>
 
 <p align="center"><sub>EXACT STATEMENT / SOURCE-PINNED AUDIT / CLASSICAL RECONSTRUCTION / LEAN VERIFICATION</sub></p>
+
+<p align="center">
+  <a href="FLT_STATEMENT.md"><img src="docs/badges/flt-target.svg" width="150" height="30" alt="FLT target statement fixed"></a>&nbsp;
+  <a href="proof_audit/PROOF_SPINE.md"><img src="docs/badges/frey-route.svg" width="150" height="30" alt="Six-stage Frey route mapped"></a>&nbsp;
+  <a href="proof_audit/DECLARATION_MAP.md"><img src="docs/badges/galois-audit.svg" width="150" height="30" alt="Galois representation source map"></a>&nbsp;
+  <a href="proof_audit/DECLARATION_MAP.md"><img src="docs/badges/modularity.svg" width="150" height="30" alt="Modularity source map"></a>&nbsp;
+  <a href="proof_audit/DECLARATION_MAP.md"><img src="docs/badges/level-lowering.svg" width="150" height="30" alt="Level lowering source map"></a>
+</p>
+
+<p align="center">
+  <a href="RFTFermat/Target.lean"><img src="docs/badges/lean-bridge.svg" width="150" height="30" alt="Lean 4 statement bridge checked"></a>&nbsp;
+  <a href="references/PINNED_SOURCES.md"><img src="docs/badges/pinned-source.svg" width="150" height="30" alt="Upstream formalization commit pinned"></a>&nbsp;
+  <a href="proof_audit/CLASSICAL_RECONSTRUCTION.md"><img src="docs/badges/classical-audit.svg" width="150" height="30" alt="Classical reconstruction in progress"></a>&nbsp;
+  <a href="CLAIMS_AND_EVIDENCE.md"><img src="docs/badges/evidence-ledger.svg" width="150" height="30" alt="Claims and evidence register"></a>&nbsp;
+  <a href="https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/workflows/ci.yml"><img src="https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/workflows/ci.yml/badge.svg?branch=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9" width="150" height="30" alt="GitHub Actions CI status"></a>
+</p>
+
+<p align="center"><sub>RESEARCH SNAPSHOT · 27 DECEMBER 2026 · LOCAL STATEMENT BRIDGE CHECKED · CLASSICAL RECONSTRUCTION IN PROGRESS</sub></p>
 
 **Research snapshot: 27 December 2026** · **Status: foundation established; proof audit in progress**
 
@@ -22,6 +40,9 @@ The local Lean target is aligned with Mathlib's `FermatLastTheorem` formulation 
 |---|---|
 | [External proof audit](proof_audit/EXTERNAL_FORMALIZATION.md) | Pin the published Lean source, record its theorem statement, proof route, axiom boundary and reported verification. |
 | [Proof spine](proof_audit/PROOF_SPINE.md) | Explain the six main mathematical stages from exponent reduction to the level-two cusp-form contradiction. |
+| [Declaration map](proof_audit/DECLARATION_MAP.md) | Index exact upstream theorem entry points and their audit status. |
+| [Session plan](docs/SESSION_PLAN.md) | Define acceptance-gated research sessions and required outputs. |
+| [Current status](CURRENT_STATUS.md) | Record the evidence boundary and latest verified local CI state. |
 | [Classical reconstruction](proof_audit/CLASSICAL_RECONSTRUCTION.md) | Rewrite each implication with its hypotheses, definitions, source references and unresolved reader obligations. |
 | [Statement comparison](proof_audit/STATEMENT_COMPARISON.md) | Compare the integer, positive-natural and Mathlib formulations without hiding domain changes. |
 | [Claims and evidence](CLAIMS_AND_EVIDENCE.md) | Track what is externally formalized, locally checked, reconstructed, merely proposed or still open. |
