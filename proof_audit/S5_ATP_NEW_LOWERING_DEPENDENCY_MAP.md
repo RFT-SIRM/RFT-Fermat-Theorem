@@ -1485,3 +1485,24 @@ The source slice pins existence of Chow data for a proper integral scheme and pa
 The double-complex layer pins boundedness and the finite-generation theorem for the q=0 E2 row under finite-generation assumptions on the abutment and positive-q E2 terms. These remain formal inputs with the hypotheses in their wrappers; the source map does not assert a global spectral-sequence convergence theorem beyond those contracts.
 
 This section adds 43 exact pins: 20 theorem-wrapper/solution pairs and three definitions. Their direct imports expose 21 further custom modules; `Def_AlgebraicGeometry_ProjSpace` is already pinned, while the other twenty modules remain open. Their exact paths and blob SHAs are listed in `docs/NEXT_SESSION.md`. These are direct import headers only, not a transitive-closure claim. No Lean replay was performed; S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 13. Ordered affine-cover, Leray and projective Cech foundations (§6.90)
+
+### 13.1 Bicomplex and restricted ordered covers
+
+The new `DoubleComplex.Bounded` structure packages a first-quadrant double complex with horizontal and vertical differentials, each square-zero, commuting with one another and vanishing outside a finite bound. `OModulePresheafLerayBicomplex` builds the Leray bicomplex, the degree-indexed relative cohomology presheaf and the restriction-to-preimage ordered cover interface. `OrderedAffineCoverOf` is a finite linearly ordered affine cover of a specified open subset and supplies its Cech cochains, differentials and augmentation.
+
+### 13.2 Cech and affine short exact sequence layer
+
+The theorem layer establishes the Cech differential square-zero identity; existence of connecting homomorphisms with the expected kernel/range exactness relations for affine short exact sequences; and Cech finiteness of the right term from finiteness of the first two terms over a Noetherian base. It also proves the local affine-open exactness kernel/range criterion for the ordered-cover Cech complex. The hypotheses are retained in the wrappers, including separatedness, Noetherianity, properness, integrality and coherence where applicable.
+
+### 13.3 Ideal-power, integral-support and Proj interfaces
+
+The source slice includes a local nilpotence/annihilation bound for sufficiently high powers of the vanishing ideal acting on a coherent, quasicoherent presheaf supported on a closed subset, generic freeness on a basic open in the integral proper support case, coherent/quasicoherent cokernel lemmas, and the implication from irreducible closed support to an integral vanishing-ideal subscheme. The projective-space maps are shown to form a pullback square under base change, with the coordinate basic-open preimage formula.
+
+### 13.4 Leray and projective Cech finite generation
+
+The Leray theorem contracts cover vertical-differential compatibility with the bi-augmentation, exactness of horizontal rows, a degree-zero relative-presheaf identification, and affine-open objectwise equivalences with preimage Cech cohomology. The projective Cech graded-module theorem gives finite cohomology under a finitely generated graded-module hypothesis over a Noetherian ring. These are theorem-level interfaces with their explicit assumptions; this source audit does not extend them to an assumption-free finiteness claim.
+
+The 17 paired solution files were inspected; no `sorry`, `admit` or local `axiom` tokens were found by source-text scan. Their source headers expose nine further theorem wrappers: two ordered-cover augmentation exactness lemmas and seven projective-Cech graded-module/cohomology results. The next audit must inspect those paired solution bodies and then recurse. The 37 source blob SHAs in this section were checked against the immutable source trees. No external Lean build was performed; S5 remains **PARTIALLY_SOURCE_AUDITED**.

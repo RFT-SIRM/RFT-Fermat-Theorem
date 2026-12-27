@@ -122,3 +122,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Closed the 23 direct custom imports exposed by the §6.88 helper solution headers.
 - Recorded the next 21 direct imports from the §6.89 solution/definition headers; the ProjSpace definition was already pinned, leaving twenty additional source files to inspect.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or FLT proof claim is made.
+
+
+### S5 source-audit update — 28 December 2026
+
+- Added seventeen theorem-wrapper/solution pairs and three supporting definitions (37 exact pins) for ordered affine-cover Cech cohomology, affine short exact sequences, ideal-power annihilation, integral-support generic freeness, Leray bicomplex maps and projective Cech finite-generation inputs (§6.90).
+- Closed the twenty remaining project files exposed by the §6.89 import scan (with the ProjSpace foundation already pinned from an earlier slice).
+- Recorded nine new theorem-wrapper imports revealed recursively by the §6.90 proof bodies.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; this source-text audit is not an external Lean replay or a claim of a new FLT proof.

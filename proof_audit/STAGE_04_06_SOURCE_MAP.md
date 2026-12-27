@@ -490,3 +490,8 @@ The four helper solution headers expose 23 next project-specific imports (8 idea
 ## S5 ideal-power quotient, Chow/Leray and spectral-sequence layer (§6.89)
 
 Section 6.89 adds 20 theorem-wrapper/solution pairs and three supporting definitions (43 exact pins) for ideal-power quotient devissage, coherence/quasicoherence/support, affine short-exact-sequence Cech finiteness, cochain-equivalence transport, Chow/projective-Chow data, projective closed-immersion Cech finiteness, Leray relative cohomology and bounded double-complex spectral-sequence support. This closes the 23 direct imports exposed by the §6.88 helper solutions. The new solution headers expose 21 further imports; one ProjSpace definition is already pinned and twenty additional files remain to be audited. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 Leray, ordered affine-cover and projective Cech foundations (§6.90)
+
+Section 6.90 adds three definitions and seventeen theorem-wrapper/solution pairs (37 pins), closing the 21 imports recorded after §6.89. It supplies the bounded double complex, Leray bicomplex, ordered affine covers of opens, affine-SES cohomology exactness, Cech differential square-zero, ideal-power annihilation, proper-integral basic-open generic freeness, cokernel coherence/quasicoherence, integral vanishing-ideal subschemes, Proj base-change and Cech finite-generation interfaces. The checked solution headers expose nine more theorem wrappers whose paired solution trees remain open. S5 remains PARTIALLY_SOURCE_AUDITED; no upstream Lean replay is claimed.

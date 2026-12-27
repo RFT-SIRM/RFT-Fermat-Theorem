@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.89 is `e8736fec4c62cbd3078b1cee93fedfcbfed03dad`; Actions run [52181363934](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52181363934) completed successfully on that exact SHA. Verify the §6.89 run against its exact published HEAD; the repository CI is not the external Lean 4.33.1 replay.
+- Last verified green baseline before §6.90 is `79f068d50ec173b929c8ca84baa376c86610769b`; Actions run [52181905220](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52181905220) completed successfully on that exact SHA. Verify the §6.90 run against its exact published HEAD; the repository CI is not the external Lean 4.33.1 replay.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -31,7 +31,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 | S2 | SOURCE_AUDITED | Do not extend to conductor or lifting claims. |
 | S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs and the p=2 valuation/critical-centre graph. The p=5 and p=7,11,13 proof bodies and their main descent/PID certificates are mapped; finish the literature/hypothesis comparison. See the S3 dependency map. |
 | S4 | PARTIALLY_SOURCE_AUDITED | Trace both restricted modularity-lifting proofs through deformation, Hecke/Galois and patching dependencies; compare primary hypotheses. |
-| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.89 cover Abel–Jacobi/Hecke, valuation/residue, Tate/Frobenius, component-group/Eisenstein, overlap, proper-flat, generic-image/Hartogs, ideal-power Cech devissage, Chow/Leray and double-complex interfaces. §6.89 adds 20 theorem/solution pairs and three definitions (43 pins), closing the 23 imports from §6.88. Its helper solutions reveal 21 more custom imports; one definition (ProjSpace) is already pinned, while 20 additional project files are next. Broad Hartogs/fppf, Hecke/norm/Frobenius, primary literature comparison and external Lean replay remain open. |
+| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.90 cover Abel–Jacobi/Hecke, local algebra, ideal-power Cech devissage, Chow/Leray and projective Cech finite-generation. §6.90 adds 17 theorem/solution pairs and three definitions (37 pins), closing the §6.89 imports. Its solution files expose nine further theorem wrappers (two ordered-cover augment exactness lemmas and seven projective-Cech graded-module/cohomology lemmas). Broader Hartogs/fppf, Hecke/norm/Frobenius, primary literature comparison and full external Lean replay remain open. |
 | S6 | SOURCE_AUDITED | Keep the exact level-two weight-two type aligned with S5 output. |
 
 Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call inventory](../proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md), [S4–S6 audit](../proof_audit/STAGE_04_06_AUDIT.md), [source pins](../references/PINNED_SOURCES.md).
@@ -58,28 +58,14 @@ Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call
 
 ## Immediate next S5 imports
 
-The §6.89 solution/definition import headers expose these 21 custom dependencies. The ProjSpace definition is already pinned; the other 20 source files remain open:
+The §6.90 proof bodies reveal these nine theorem-wrapper imports. Their wrapper blob SHAs were checked against the immutable upstream tree; audit the paired solution bodies and their own imports before pinning:
 
-- Definitions/Def_AlgebraicGeometry_DoubleComplex.lean — not pinned; upstream blob 4c4ddbdc52687c1d986c4f50cf24b3ae070fa7fc
-- Definitions/Def_AlgebraicGeometry_OModulePresheafLerayBicomplex.lean — not pinned; upstream blob b2d553630d66e94666ece5ec8e0e64086bea3f78
-- Definitions/Def_AlgebraicGeometry_OrderedAffineCoverOf.lean — not pinned; upstream blob 3b49083cff710cabc65c2daf4af2af1ac8876100
-- Definitions/Def_AlgebraicGeometry_ProjSpace.lean — already pinned; upstream blob 61587d9d7e498e5ca026f0531ca368b4d3c5cc6b
-- Theorems/Thm_AlgebraicGeometry_OModulePresheaf_AffSES_exists_connectingHom.lean — not pinned; upstream blob f077f7371b1e3b86b0b124fbeac3592e35014bb7
-- Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_dV_comp_biAug.lean — not pinned; upstream blob 243b9d32732b3f1b8ef7fc8b795c9607a6c6d4b6
-- Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_exists_hom_relHPresheaf_zero.lean — not pinned; upstream blob 7d626b0575c3d8ee60c8891d850bd5e13631c7ee
-- Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_nonempty_relHPresheaf_obj_equiv_of_isAffineOpen.lean — not pinned; upstream blob 863a70142b104b1b6b5d6d489bf9dfc386ec8084
-- Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_rows_exact.lean — not pinned; upstream blob 7641123c7b3eb7ddcf70bad40af269b6e56c7f45
-- Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_right.lean — not pinned; upstream blob 37442d32c181c9cabcf21a72ca17fcc637298ca1
-- Theorems/Thm_AlgebraicGeometry_OModulePresheaf_d_comp_d.lean — not pinned; upstream blob 6a0ee6b9ff965d4b9548982d25df07288eec93d3
-- Theorems/Thm_AlgebraicGeometry_OModulePresheaf_exists_basicOpen_sections_free_of_isIntegral.lean — not pinned; upstream blob 26a65e67be6b9de45001194d392e5c60deca1391
-- Theorems/Thm_AlgebraicGeometry_OModulePresheaf_exists_idealPowSub_eq_bot.lean — not pinned; upstream blob c8602d2523d9d58d07088fed113a0aa4dcb5f83a
-- Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isCoherent_coker.lean — not pinned; upstream blob d79b80b9140e1caf94f03877076b7a2b1f955485
-- Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_coker.lean — not pinned; upstream blob daec37617255a774f80da2861fd78b84fad286c5
-- Theorems/Thm_AlgebraicGeometry_ProjSpace_isPullback_map.lean — not pinned; upstream blob 07dfca36c6435dc0c7d61f88e01687b41d07ff3e
-- Theorems/Thm_AlgebraicGeometry_ProjSpace_map_preimage_basicOpen_X.lean — not pinned; upstream blob 6f51109019a60e3cd630418dedc3ad6069280c89
-- Theorems/Thm_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_ker_d_succ_le_range_d_of_isAffineOpen.lean — not pinned; upstream blob cbabfbdb0d481438312014a3ede5d397888c7f0d
-- Theorems/Thm_AlgebraicGeometry_Scheme_isIntegral_subscheme_vanishingIdeal.lean — not pinned; upstream blob de242fa47e2db15511cf914d34e51f2864636d87
-- Theorems/Thm_Module_Finite_of_ker_le_range_of_isNoetherianRing.lean — not pinned; upstream blob 8e30526d63ea6f4f5c97e6a744b07ceef89fa8f4
-- Theorems/Thm_ProjSpaceCech_GradedModule_finite_cohomology_of_isFG.lean — not pinned; upstream blob a388e8b5a0de0f8a50711020a74f5575bb1a26c4
-
-These are direct imports only, not yet a complete transitive closure. Inspect each theorem contract and its paired solution before extending the registry.
+- Theorems/Thm_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_ker_d_zero_eq_range_aug.lean — upstream blob 4f4b855a2a5ec199e875a509a7c23556d2314ef0
+- Theorems/Thm_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_aug_injective.lean — upstream blob c3720c74332a3ea5cf401727e80a7e9d4f6d7691
+- Theorems/Thm_ProjSpaceCech_GradedModule_d_sq.lean — upstream blob f349de80c434eda0233054c5be731d0faf0cf373
+- Theorems/Thm_ProjSpaceCech_GradedModule_Presentation_finite_H_of_ses.lean — upstream blob 07020afc12fc661b6dbff5507020e17496d6ce58
+- Theorems/Thm_ProjSpaceCech_GradedModule_Presentation_ker_isFG.lean — upstream blob 1f7a5458dc81219869f3d1eac28ad7d1b90867dc
+- Theorems/Thm_ProjSpaceCech_GradedModule_finite_cohomology_pi_FD.lean — upstream blob 4fcbc613b9ccde3a115c81d15eb027b98260cc21
+- Theorems/Thm_ProjSpaceCech_GradedModule_nonempty_HEquiv_FD.lean — upstream blob a33d2feaedb05d3d39609db87446d3786155fbc7
+- Theorems/Thm_ProjSpaceCech_Twist_finite_cohomology.lean — upstream blob 195e0cafe39f4c9330b43672e030fb7ff6b8f647
+- Theorems/Thm_ProjSpaceCech_Twist_d_sq.lean — upstream blob 9aebddf1f8797d45a33869ee6044c8032cce6742

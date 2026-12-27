@@ -3267,3 +3267,48 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | P2M/Sol/S_DoubleComplex_Convergence_finite_E2_q0.lean | 3485f752e1f298a7d06af3edc3710ce42d9161ea | S5 proof that finite convergence and finite higher rows imply finite q=0 E2 terms |
 | P2M/Sol/S_DoubleComplex_boundedSpectralSequence.lean | ae48b6a4c080fa66341b0fe9afcea87ae0317ced | S5 proof of the bounded double-complex spectral-sequence interface |
 | P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_left.lean | 42d4fe3dc3f9f30a368ba426e3b5c519ebbe025a | S5 proof of the left-term Cech finiteness criterion for an affine short exact sequence |
+
+
+## 67. File-level pins for S5 Leray, ordered-cover and projective Cech foundations (§6.90)
+
+All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Definitions/Def_AlgebraicGeometry_DoubleComplex.lean | 4c4ddbdc52687c1d986c4f50cf24b3ae070fa7fc | S5 bounded double-complex structure with horizontal/vertical differentials, square-zero and commutation laws |
+| Definitions/Def_AlgebraicGeometry_OModulePresheafLerayBicomplex.lean | b2d553630d66e94666ece5ec8e0e64086bea3f78 | S5 Leray double complex, relative cohomology presheaf and restriction-to-preimage constructions |
+| Definitions/Def_AlgebraicGeometry_OrderedAffineCoverOf.lean | 3b49083cff710cabc65c2daf4af2af1ac8876100 | S5 finite ordered affine cover of an open subscheme and its Cech cochain structures |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_AffSES_exists_connectingHom.lean | f077f7371b1e3b86b0b124fbeac3592e35014bb7 | S5 connecting homomorphisms and kernel/range exactness for affine short exact sequences of O-module presheaves |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_dV_comp_biAug.lean | 243b9d32732b3f1b8ef7fc8b795c9607a6c6d4b6 | S5 compatibility of the Leray vertical differential with the bi-augmentation map |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_exists_hom_relHPresheaf_zero.lean | 7d626b0575c3d8ee60c8891d850bd5e13631c7ee | S5 degree-zero relative Leray cohomology presheaf isomorphism to the pulled-open presheaf |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_nonempty_relHPresheaf_obj_equiv_of_isAffineOpen.lean | 863a70142b104b1b6b5d6d489bf9dfc386ec8084 | S5 affine-open objectwise equivalences between relative Leray cohomology and preimage Cech cohomology |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_rows_exact.lean | 7641123c7b3eb7ddcf70bad40af269b6e56c7f45 | S5 exactness of horizontal Leray rows and injectivity of the bi-augmentation |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_right.lean | 37442d32c181c9cabcf21a72ca17fcc637298ca1 | S5 Cech finiteness of the quotient term in an affine short exact sequence over a Noetherian base |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_d_comp_d.lean | 6a0ee6b9ff965d4b9548982d25df07288eec93d3 | S5 proof that the O-module presheaf Cech differential squares to zero |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_exists_basicOpen_sections_free_of_isIntegral.lean | 26a65e67be6b9de45001194d392e5c60deca1391 | S5 generic freeness of sections on a basic open over an integral proper closed subscheme |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_exists_idealPowSub_eq_bot.lean | c8602d2523d9d58d07088fed113a0aa4dcb5f83a | S5 nilpotence of a sufficiently high ideal power on a coherent quasicoherent presheaf supported on a closed subset |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isCoherent_coker.lean | d79b80b9140e1caf94f03877076b7a2b1f955485 | S5 coherence of the cokernel of an O-module presheaf morphism under a coherent target hypothesis |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_coker.lean | daec37617255a774f80da2861fd78b84fad286c5 | S5 quasicoherence of the cokernel of a morphism between quasicoherent O-module presheaves |
+| Theorems/Thm_AlgebraicGeometry_ProjSpace_isPullback_map.lean | 07dfca36c6435dc0c7d61f88e01687b41d07ff3e | S5 pullback square for the base-change map on projective space |
+| Theorems/Thm_AlgebraicGeometry_ProjSpace_map_preimage_basicOpen_X.lean | 6f51109019a60e3cd630418dedc3ad6069280c89 | S5 formula for preimages of projective-space coordinate basic opens under base change |
+| Theorems/Thm_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_ker_d_succ_le_range_d_of_isAffineOpen.lean | cbabfbdb0d481438312014a3ede5d397888c7f0d | S5 local exactness of the Cech differential complex on affine-open intersections |
+| Theorems/Thm_AlgebraicGeometry_Scheme_isIntegral_subscheme_vanishingIdeal.lean | de242fa47e2db15511cf914d34e51f2864636d87 | S5 integrality of the vanishing-ideal subscheme of an irreducible closed subset |
+| Theorems/Thm_Module_Finite_of_ker_le_range_of_isNoetherianRing.lean | 8e30526d63ea6f4f5c97e6a744b07ceef89fa8f4 | S5 finite generation from a kernel/range exactness condition over a Noetherian ring |
+| Theorems/Thm_ProjSpaceCech_GradedModule_finite_cohomology_of_isFG.lean | a388e8b5a0de0f8a50711020a74f5575bb1a26c4 | S5 finite generation of projective-space Cech cohomology for finitely generated graded modules |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_AffSES_exists_connectingHom.lean | b62a57508664474b9d1259d0fcd0a02dd1a0b68d | S5 proof constructing connecting homomorphisms for the cohomology long exact sequence of an affine short exact sequence |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_dV_comp_biAug.lean | e8b335fd30573cd6cf30cfded5679936abf506a0 | S5 proof of compatibility between the Leray vertical differential and bi-augmentation |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_exists_hom_relHPresheaf_zero.lean | e2b6a60991066484bbeff2539c200374baa3b031 | S5 proof constructing the degree-zero relative Leray cohomology presheaf isomorphism |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_nonempty_relHPresheaf_obj_equiv_of_isAffineOpen.lean | ad1836790308c234474b00f7a83a20afb0b4bf89 | S5 proof of the affine-open relative Leray/preimage Cech cohomology equivalences |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_rows_exact.lean | d9ca6902ee5d429d04f12e854f87044c86509b76 | S5 proof that the Leray double-complex rows are exact |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_right.lean | 38332ecfad093f42c4d976001447977c8a6892a4 | S5 proof of Cech finite generation for the right term of an affine short exact sequence |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_d_comp_d.lean | edf372bcebc04316b3429f4296e7d6baa3e0665a | S5 proof of the Cech differential square-zero identity |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_exists_basicOpen_sections_free_of_isIntegral.lean | 5fb2373171012d7fb6080ad909973b31353ec1cf | S5 proof of basic-open generic freeness over the integral closed-subscheme support |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_exists_idealPowSub_eq_bot.lean | 0d0f5b2264e6d6dab44c0684d90d7dbc2d91de05 | S5 proof that powers of the vanishing ideal annihilate a coherent quasicoherent supported presheaf |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_isCoherent_coker.lean | 766f59b692d1283fba898e1ba6c1fbd4d17d2b75 | S5 proof of coherence for the cokernel presheaf |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_coker.lean | e8b84e00980de1fd9cc5f0f41370870b6caa1bcb | S5 proof of quasicoherence for the cokernel presheaf |
+| P2M/Sol/S_AlgebraicGeometry_ProjSpace_isPullback_map.lean | 2a5873e10f0572572754f30e347157001ad85524 | S5 proof of the projective-space base-change pullback square |
+| P2M/Sol/S_AlgebraicGeometry_ProjSpace_map_preimage_basicOpen_X.lean | ace108ec00b46413b0a5772f579c4cdac85687e5 | S5 proof of the preimage formula for projective-space coordinate basic opens |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_ker_d_succ_le_range_d_of_isAffineOpen.lean | 7f51259dd215943ecae4c2b6db797f6d3b1ffe5a | S5 proof of Cech exactness on affine-open intersections of an ordered affine cover |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_isIntegral_subscheme_vanishingIdeal.lean | e5e010b53afa631610820e20c6a43043634b7c1a | S5 proof that irreducible closed support has an integral vanishing-ideal subscheme |
+| P2M/Sol/S_Module_Finite_of_ker_le_range_of_isNoetherianRing.lean | c2fb2ab93a80817d9c4dac4749a9791f9aa58532 | S5 proof of finite generation from a kernel/range criterion over a Noetherian ring |
+| P2M/Sol/S_ProjSpaceCech_GradedModule_finite_cohomology_of_isFG.lean | f1efbba83b537f6dd2b50dbe687d91604b09a18f | S5 proof of finite generation of projective-space Cech cohomology for finitely generated graded modules |
