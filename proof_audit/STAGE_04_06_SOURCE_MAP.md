@@ -297,3 +297,7 @@ Section 6.42 adds 13 theorem-wrapper/solution pairs (26 pins) and two definition
 ## S5 Abel–Jacobi converse Riemann–Roch and Petersson layer
 
 Section 6.43 adds 17 theorem-wrapper/solution pairs (34 pins) and six supporting definitions (40 pins), covering rational-function curve-over/Riemann–Roch, elliptic fixed-point and cusp-space counts, regular-differential/q-expansion comparison, genus, parabolic periods, Petersson correction, and modular fundamental-domain boundary integrals. Its recursive imports expose 14 theorem modules and seven definitions; these remain the next open source-audit layer.
+
+## S5 Abel–Jacobi converse residue and q-expansion dependency layer
+
+Section 6.44 adds 26 theorem-wrapper/solution pairs (52 pins) and nine supporting definitions (61 pins). The slice covers residue theorem/Riemann–Roch, cusp-space normal forms, j-bar valuation, differential integrality, q-expansion bounds and Gamma0 realization, rational-place descent, and Petersson multiplier correction. All SHAs and unique proof mappings were verified against the upstream tree. Their recursive imports yield a new open frontier of 26 theorem modules and nine definitions.

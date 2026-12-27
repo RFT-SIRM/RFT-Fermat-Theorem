@@ -28,9 +28,19 @@
           "role": "S5 Abel–Jacobi converse supporting definition: Canonical divisor data for algebraic curves"
         },
         {
+          "path": "Definitions/Def_AlgebraicCurve_CanonicalLocalResidueInstanceV2.lean",
+          "blob_sha": "fb4737292645a892ee53bddf82d8e846bbae96e4",
+          "role": "S5 Abel–Jacobi converse recursive definition: Version-two canonical local residue instance"
+        },
+        {
           "path": "Definitions/Def_AlgebraicCurve_ConstantReduction.lean",
           "blob_sha": "7b76781f148a63e896019ece4e67e257a520d65d",
           "role": "Constant-field reduction maps on the curve model"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_Correspondence.lean",
+          "blob_sha": "b129945653bb2e9aa203a3f0f7fb65815a50a488",
+          "role": "S5 Abel–Jacobi converse recursive definition: Correspondences between algebraic curves"
         },
         {
           "path": "Definitions/Def_AlgebraicCurve_CurveModel.lean",
@@ -41,6 +51,11 @@
           "path": "Definitions/Def_AlgebraicCurve_CurveModelConstruction.lean",
           "blob_sha": "de6ada8c98de71f9f19e070f7d91f539604a31eb",
           "role": "Construction of the algebraic curve model"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_Differentials.lean",
+          "blob_sha": "428fe478c09fee074036f5e46aea027dde9b410a",
+          "role": "S5 Abel–Jacobi converse recursive definition: Algebraic differentials and module structure"
         },
         {
           "path": "Definitions/Def_AlgebraicCurve_DivisorClassGroup.lean",
@@ -58,9 +73,19 @@
           "role": "Curve-over-field structure used by reduction and genus proofs"
         },
         {
+          "path": "Definitions/Def_AlgebraicCurve_LocalResidue.lean",
+          "blob_sha": "17df0c6cafd5384702425d135854385f64c8b1fb",
+          "role": "S5 Abel–Jacobi converse recursive definition: Local residue structure on an algebraic curve"
+        },
+        {
           "path": "Definitions/Def_AlgebraicCurve_Pic0Congr.lean",
           "blob_sha": "57fc624454e9de2adaf6f18b6c2af7bd81011d23",
           "role": "Picard-zero congruence for algebraic curves"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_PlaceCompletion.lean",
+          "blob_sha": "2fc43be0ab54133c0e4135006985a33d1b7ab693",
+          "role": "S5 Abel–Jacobi converse recursive definition: Completion of a function field at an algebraic place"
         },
         {
           "path": "Definitions/Def_AlgebraicCurve_PlaceEvaluation.lean",
@@ -111,6 +136,11 @@
           "path": "Definitions/Def_AlgebraicCurve_RiemannRochRows.lean",
           "blob_sha": "91716a2329d3251e36880d606272edba96ae376d",
           "role": "S5 Abel–Jacobi converse supporting definition: Riemann–Roch row and repartition structures"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_WeilOfKaehler.lean",
+          "blob_sha": "5ffbeff290929ee7ac8d1b5e8a7bf644d805894f",
+          "role": "S5 Abel–Jacobi converse recursive definition: Weil differential structure induced by Kähler differentials"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_IdealSheafModule.lean",
@@ -308,6 +338,11 @@
           "role": "S5 supporting definition: Def_AlgebraicGeometry_TwoChartCechSectionsOf.lean"
         },
         {
+          "path": "Definitions/Def_AutomorphicForm_FundamentalDomainExactVolume.lean",
+          "blob_sha": "1f9530dac0eea01282998534645a3efec74da4f4",
+          "role": "S5 Abel–Jacobi converse recursive definition: Exact volume of the automorphic fundamental domain"
+        },
+        {
           "path": "Definitions/Def_AutomorphicForm_FundamentalDomainVolume.lean",
           "blob_sha": "5ba800d0d0a3912546dc8adf09f1253183d64d4d",
           "role": "S5 Abel–Jacobi converse supporting definition: Finite-volume modular fundamental-domain measure"
@@ -436,6 +471,11 @@
           "path": "Definitions/Def_GaloisRep_ResidualEquiv.lean",
           "blob_sha": "2d2423093199ebdc84f73674b396d00984f89b4c",
           "role": "S5 definition: equivalences of residual Galois representations"
+        },
+        {
+          "path": "Definitions/Def_Gamma0HeckeOperatorHom.lean",
+          "blob_sha": "a622b1a229b4dcbbe40119db5a9f06d90655edda",
+          "role": "S5 Abel–Jacobi converse recursive definition: Gamma0 Hecke operator homomorphism on coefficient data"
         },
         {
           "path": "Definitions/Def_GoodReductionJacobian_RelativeGroupLawBaseChange.lean",
@@ -763,6 +803,11 @@
           "role": "S5 generic-fibre supporting definition: defines the q-adic valuation subring and the cusp/infinity places on modular-function subfields"
         },
         {
+          "path": "Definitions/Def_ModularCurve_QExpansionDiff.lean",
+          "blob_sha": "1ee4e138915f648a8394a7711a32c7eca9ea33d3",
+          "role": "S5 Abel–Jacobi converse recursive definition: Differential of q-expansion coefficients"
+        },
+        {
           "path": "Definitions/Def_ModularCurve_ReductionModL.lean",
           "blob_sha": "dbc8c24c75acc738302ed0e7ae4b5f99948f792d",
           "role": "Abelian variety/Jacobian reduction map mod l"
@@ -998,6 +1043,11 @@
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_constantsAreBase_of_exists_isRational.lean",
+          "blob_sha": "563581125502e3fa84885909fc3bf048e85a02f6",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Descent of constants from existence of a rational place (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_dCoordGenerates_of_isCurveOver.lean",
           "blob_sha": "38dc88742da16f1bb6da9eacefe62a4a6835d81b",
           "role": "S5 Abel–Jacobi converse recursive dependency: Generation of the Kähler differential module by dCoord (proof)"
@@ -1036,6 +1086,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed_of_transcendental.lean",
           "blob_sha": "550cb3a597ba124278ec36b7c850afb020d9da4a",
           "role": "S5 Abel–Jacobi converse recursive dependency: Function-field Riemann–Roch over an algebraically closed constant field (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_functionFieldRiemannRoch_of_residueTheoremK_of_isAlgClosed.lean",
+          "blob_sha": "0bfb12649f7bc76d2b88ba8edc7ecd8581d32161",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Function-field Riemann–Roch derived from the residue theorem (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_hasCanonicalDivisor_of_isCurveOver.lean",
@@ -1093,9 +1148,19 @@
           "role": "S5 complex-place point-identification support: transfers integrality into the intermediate-field adjunction"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_isIntegral_adjoin_of_forall_ord_nonneg.lean",
+          "blob_sha": "e28df133cd3086c3d5913c45844c9d7e0c3e1890",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Integrality in a finite field adjunction from nonnegative place orders (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_kaehlerRankOne_of_transcendental.lean",
           "blob_sha": "ff041fc03ed228067532f725c601a4e6b9c546e6",
           "role": "S5 rational-function-field curve-over dependency: constructs explicit bases for polynomial and rational-function differentials and transports them up the tower (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_mem_regularDiffs_iff.lean",
+          "blob_sha": "1380c8cb5c7692e483b4a01e4571cd0aeaf0b739",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Membership criterion for regular differentials (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_Pic0_mem_closure_mk_single_sub_single.lean",
@@ -1168,6 +1233,11 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_isRational_iff_deg_eq_one (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_isRational_of_isAlgClosed.lean",
+          "blob_sha": "733794ca3149c706d453dc03a6a236664d936c0e",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Rationality of places over an algebraically closed constant field (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_Place_mem_iff_adicValuation_le_one.lean",
           "blob_sha": "ea715570dea42c38e1a3b86d8eac2b1f029287e9",
           "role": "S5 rational-function-field curve-over dependency: unpacks the valuation-subring definition and the place valuation (proof module)"
@@ -1181,6 +1251,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_mem_maximalIdeal_iff_adicValuation_lt_one.lean",
           "blob_sha": "115e02defa428be7ba72d6555c01daed6c2cc46a",
           "role": "S5 rational-function-field curve-over dependency: translates valuation-subring membership into the local maximal-ideal criterion (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_add_eq_of_lt.lean",
+          "blob_sha": "16288831aadf6619b43ee0b34be0138162fd2294",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Additivity of place order under a strict valuation inequality (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_algebraMap.lean",
@@ -1201,6 +1276,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_ofHeightOneSpectrum_ne_zero_iff.lean",
           "blob_sha": "21c84ef28b2b6dc700662e980a0ff4551096a0c0",
           "role": "S5 rational-function-field curve-over dependency: reduces order nonvanishing to divisibility by the corresponding irreducible polynomial (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ordDiff_D_eq_ord_sub_one.lean",
+          "blob_sha": "bf012abe727d89641590f6b7668375bfcf74b082",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Place order formula for differentials (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ordDiff_smul_of_perfectField.lean",
+          "blob_sha": "568425d74d622d95c30f9bc9cdf44bff3c5ecfe2",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Scaling formula for differential orders over a perfect field (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_fiberOver.lean",
@@ -1263,6 +1348,11 @@
           "role": "S5 rational-function-field curve-over dependency: uses finite support of nonzero orders and the degree-zero calculation for polynomial algebra maps (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_RationalFunctionField_nonempty_place_of_ratFunc_tower.lean",
+          "blob_sha": "710613c03ba05fa2226240b235249f05ddbcfda6",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Nonempty place above a rational-function-field tower (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_RationalFunctionField_ord_eq_neg_intDegree_of_forall_ne_ofHeightOneSpectrum.lean",
           "blob_sha": "c8c2f9e23d658c0ac66389d8ecb69cdde2a118b1",
           "role": "S5 rational-function-field curve-over dependency: uses the infinity valuation-ring identity and the valuation-to-order logarithm formula (proof module)"
@@ -1306,6 +1396,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_RationalFunctionField_toValuationSubring_eq_of_forall_ne_ofHeightOneSpectrum.lean",
           "blob_sha": "dd3dc366701d1ed2d2dacf0bca3fe5ff894ba6c0",
           "role": "S5 rational-function-field curve-over dependency: uses the adic valuation ring, its rank-one discreteness and triviality on constants (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_regularDiffs_eq_regularDifferentials.lean",
+          "blob_sha": "c9af9d7124a537d98ff6d9cae6fae003083dd4d3",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Equivalence of regular-differential predicates (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_residueTheoremK_of_isAlgClosed.lean",
+          "blob_sha": "9d9498b38d7a34530032d959d4d119405650d380",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Residue theorem for an algebraic function field over an algebraically closed constant field (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean",
@@ -2978,6 +3078,11 @@
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: uses modular-function-field equality, Laurent base change, Puiseux ramification and place/valuation extension arguments"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_analyticOrderAt_le_of_isIntegral_adjoin_coeffEmb_jq.lean",
+          "blob_sha": "521dc8399d75b404a4a893b045d2d24adb6e6fcd",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Analytic order bound from integrality in the coefficient adjunction (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_arithmeticGalois_smul_cuspInftyBar.lean",
           "blob_sha": "3ead6d3683eed64ce8fc41c14c62662deccb02e0",
           "role": "S3 source-level dependency audit"
@@ -3151,6 +3256,16 @@
           "path": "P2M/Sol/S_ModularCurve_CuspSpace_card_cuspSpace_eq_cuspCount.lean",
           "blob_sha": "cbc986d71c5ea482c9ab176b78f6c1b35c85d20d",
           "role": "S5 Abel–Jacobi converse recursive dependency: Cusp-space cardinality equals cusp count (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_CuspSpace_exists_normalForm.lean",
+          "blob_sha": "e971ad093044549d9b3574272d259d1242e5c2eb",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Existence of a normal form for the Gamma0 cusp space (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_CuspSpace_normalFormCriterion.lean",
+          "blob_sha": "93568f6a1df66edd3b79b33a357390d0b17c015a",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Characterization of the cusp-space normal form (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_dedekindPsi_mul_of_coprime.lean",
@@ -3343,6 +3458,11 @@
           "role": "S5 Abel–Jacobi fibre support: analytic circle-integral and residue calculation for local Abel-fibre sums"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_eventually_norm_slash_le_of_isIntegral_adjoin_coeffEmb_jq_inv.lean",
+          "blob_sha": "2b6dba45f0894dc11b0bef7ec5a6771e2000f215",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Eventual slash-norm bound for the inverse integral coefficient function (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_exists_aeval_jq_sub_holomorphicAtInfty.lean",
           "blob_sha": "c943db073a4c3ce9e16202a7b31f846f4027bb69",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_exists_aeval_jq_sub_holomorphicAtInfty (proof module)"
@@ -3356,6 +3476,11 @@
           "path": "P2M/Sol/S_ModularCurve_exists_cuspForm_coeffMap_diffQExpBar_eq_qExpansion_of_mem_regularDifferentialsBar.lean",
           "blob_sha": "ab627807536c221b07abee2c98fa13b95233b2d4",
           "role": "S5 Abel–Jacobi converse recursive dependency: Cusp-form q-expansion from regular differential data (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_cuspForm_multiplier_eq_exp_of_norm_eq_one.lean",
+          "blob_sha": "b563880015870d8355274abbcad595922e861747",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Cusp-form correction of a unit-norm multiplier (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_exists_cuspForm_petersson_eq.lean",
@@ -3491,6 +3616,11 @@
           "path": "P2M/Sol/S_ModularCurve_finiteDimensional_adjoin_coeffEmb_jq_full.lean",
           "blob_sha": "d7b998705b22ceb36d4eaaba1c917ca875c1b7b2",
           "role": "S5 complex-place point-identification support: finite-dimensionality of the full modular-function field over the coefficient-embedded j adjunction"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_finiteDimensional_adjoin_coeffEmb_jq_of_neZero.lean",
+          "blob_sha": "8817793619d3eb055953ac8617ba4388918cf8ac",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Finite-dimensionality of the coefficient-embedding j(q) adjunction (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull.lean",
@@ -4393,6 +4523,21 @@
           "role": "S5 Abel–Jacobi converse: reduces the off-dictionary order to modular-form orders and the cusp-slot decomposition"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_ord_jBar_dvd_three.lean",
+          "blob_sha": "14bc747fce66b524ef6722ec2fcf9d617c5075a4",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Divisibility-by-three bound for the j-bar order (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ord_jBar_sub_1728_dvd_two.lean",
+          "blob_sha": "cad7a9347df5e48a66366cd3aa9c0dbb55aa4712",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Divisibility-by-two bound for the j-bar-minus-1728 order (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ord_jBar_sub_eq_one_of_ne_zero_of_ne.lean",
+          "blob_sha": "0f4c5d1bc694273d9741b10c91d2fef4c49b9c09",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Local order-one identity for j-bar away from the exceptional points (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_order_qExpand.lean",
           "blob_sha": "dfdb8550d116a7acd2d5c79bf127f4e762869bde",
           "role": "S5 Abel–Jacobi converse direct dependency: q-expansion valuation order (proof)"
@@ -4406,6 +4551,11 @@
           "path": "P2M/Sol/S_ModularCurve_Period_six_mul_finrank_parabolicHoms_add_le_index.lean",
           "blob_sha": "66e9b2e5327ad45fcd7b6584c1fe144ee627dfa6",
           "role": "S5 Abel–Jacobi converse recursive dependency: Period/parabolic-hom dimension-index bound (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_periodAlong_add_petersson_mem_periodLattice_of_multiplier_eq_exp.lean",
+          "blob_sha": "e48e1927218669856f0d928b489ec14ffb6bbe2c",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Period plus Petersson period-lattice membership from an exponential multiplier formula (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_periodAlong_smul_sub_periodAlong_eq_period.lean",
@@ -4633,6 +4783,11 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ssPlaces_nonempty (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_sum_neg_ord_jBar_eq_dedekindPsi.lean",
+          "blob_sha": "521a7953741ca30ce8cdd2030caa6a7e1c0ebf2c",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Sum of negative j-bar orders and Dedekind psi (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_sum_period_mul_edgeIntegral_eq_zero.lean",
           "blob_sha": "a7da200dbfde5516c8fe301f9cc9075a9f9514e8",
           "role": "S5 Abel–Jacobi converse recursive dependency: Vanishing of the weighted period-edge-integral sum (proof)"
@@ -4656,6 +4811,11 @@
           "path": "P2M/Sol/S_ModularCurve_theta_mul.lean",
           "blob_sha": "1549f54b06a3d84f9a8d6c9d46ea24de451514ab",
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_theta_mul (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_thetaL_coeffMap_eq_coeffMap_single_mul_derivative.lean",
+          "blob_sha": "dfb9b3b523a18ea7ff920966657317df0db8350a",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Theta-L coefficient-map derivative identity (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_three_mul_natCard_moduliPoint_j_eq_zero_eq_dedekindPsi_add_two_mul_nuThree_of_ne_zero.lean",
@@ -4698,6 +4858,11 @@
           "role": "S5 JZero period-map foundation: uses the q-expansion product and level-one vanishing bound (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularForm_exists_cuspForm_mul_eq_of_analyticOrderAt_le.lean",
+          "blob_sha": "a9861d18eafa41d99bf17d07f2cd4ae871f083ef",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Cusp-form multiplication from an analytic-order bound (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularForm_exists_degeneracy_Gamma0.lean",
           "blob_sha": "7f8cc2d61e00152ae2c32c335d151efc6ce5e131",
           "role": "S5 JZero complex-place construction: restricts the form and composes with the Hecke diagonal action (proof module)"
@@ -4711,6 +4876,11 @@
           "path": "P2M/Sol/S_ModularForm_exists_gamma0_qExpansion_div_eq_E4_cube_div_discriminant.lean",
           "blob_sha": "4668892ee25b6928cb9f8c3bb7789d840521a439",
           "role": "S5 Abel–Jacobi q-expansion support: transports level-one E4 and discriminant forms by Gamma0 degeneracy"
+        },
+        {
+          "path": "P2M/Sol/S_ModularForm_exists_gamma0_qExpansion_eq_of_levelOne.lean",
+          "blob_sha": "96dc9329a1957efbee5ed349fafd4e5ca69b450f",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Gamma0 q-expansion realization from level-one input (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularForm_exists_polynomial_aeval_qExpansion_div_eq_zero_of_isArithmetic.lean",
@@ -4811,6 +4981,11 @@
           "path": "P2M/Sol/S_NeronModelInfra_neronUniqueExtension_of_forall_quasiCompact.lean",
           "blob_sha": "c547418ff019ff2b90507cfa58530610a00bf2a0",
           "role": "S5 proof of Neron uniqueness from generic-fibre injectivity"
+        },
+        {
+          "path": "P2M/Sol/S_omegaRow_T2.lean",
+          "blob_sha": "576b990cc7d3962664721808b52a881a6a1b26d7",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Hecke T2 action on the omega row (proof)"
         },
         {
           "path": "P2M/Sol/S_Padic_exists_complete_algClosed_isometry_algebraicClosure.lean",
@@ -5413,6 +5588,11 @@
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_constantsAreBase_of_exists_isRational.lean",
+          "blob_sha": "a13cc1b398982d8c53dde9889f1e280c11bba896",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Descent of constants from existence of a rational place (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_dCoordGenerates_of_isCurveOver.lean",
           "blob_sha": "1fd6eb6207dd3e5f14422ecc2f808348d3d54b7e",
           "role": "S5 Abel–Jacobi converse recursive dependency: Generation of the Kähler differential module by dCoord (theorem wrapper)"
@@ -5451,6 +5631,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed_of_transcendental.lean",
           "blob_sha": "ab6ea45bd16899ba44899843fee7736989204dee",
           "role": "S5 Abel–Jacobi converse recursive dependency: Function-field Riemann–Roch over an algebraically closed constant field (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_functionFieldRiemannRoch_of_residueTheoremK_of_isAlgClosed.lean",
+          "blob_sha": "5e7590c163b0aa188fe168662295b9df8e657e6c",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Function-field Riemann–Roch derived from the residue theorem (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_hasCanonicalDivisor_of_isCurveOver.lean",
@@ -5508,9 +5693,19 @@
           "role": "S5 complex-place point-identification support: theorem wrapper for integrality transfer into an intermediate field"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_isIntegral_adjoin_of_forall_ord_nonneg.lean",
+          "blob_sha": "48ee8eb6d92cb382c67a426d08195548147dfd12",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Integrality in a finite field adjunction from nonnegative place orders (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_kaehlerRankOne_of_transcendental.lean",
           "blob_sha": "de615747aa0e8435e9cd4c3a8617341c7a6d414d",
           "role": "S5 rational-function-field curve-over dependency: rank-one Kähler differentials for a field extension generated by a transcendental element (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_mem_regularDiffs_iff.lean",
+          "blob_sha": "9f0ac5809d9f61e811a7f500ad51c4a232a80cc8",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Membership criterion for regular differentials (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_Pic0_mem_closure_mk_single_sub_single.lean",
@@ -5583,6 +5778,11 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_isRational_iff_deg_eq_one (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_isRational_of_isAlgClosed.lean",
+          "blob_sha": "3211a90190b1b0b2ec82adb8073c548d2c90dc2d",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Rationality of places over an algebraically closed constant field (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_Place_mem_iff_adicValuation_le_one.lean",
           "blob_sha": "7c86ed950e8da95a279c5346d805335a5f5707cf",
           "role": "S5 rational-function-field curve-over dependency: membership in the valuation subring iff the adic valuation is at most one (theorem wrapper)"
@@ -5596,6 +5796,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_Place_mem_maximalIdeal_iff_adicValuation_lt_one.lean",
           "blob_sha": "c6fdbb9657f3f1ca8f00c1ade383aa690665cd32",
           "role": "S5 rational-function-field curve-over dependency: membership in a place maximal ideal is equivalent to adic valuation strictly below one (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ord_add_eq_of_lt.lean",
+          "blob_sha": "e8d113df49e7009da95b19e2fa7402f78cbfc620",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Additivity of place order under a strict valuation inequality (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_Place_ord_algebraMap.lean",
@@ -5616,6 +5821,16 @@
           "path": "Theorems/Thm_AlgebraicCurve_Place_ord_ofHeightOneSpectrum_ne_zero_iff.lean",
           "blob_sha": "e967eaf3eb5cdcb7e6ddeab4c56078a0f945f7a8",
           "role": "S5 rational-function-field curve-over dependency: criterion for a place order to be nonzero at a height-one polynomial place (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ordDiff_D_eq_ord_sub_one.lean",
+          "blob_sha": "4bd87be9b2eca405c6f6f97a4ad2b7477fe66a7f",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Place order formula for differentials (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ordDiff_smul_of_perfectField.lean",
+          "blob_sha": "b86af678ad249465922cda48a28fad29eca91d52",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Scaling formula for differential orders over a perfect field (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_fiberOver.lean",
@@ -5678,6 +5893,11 @@
           "role": "S5 rational-function-field curve-over dependency: principal divisors on the rational function field have degree zero (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_RationalFunctionField_nonempty_place_of_ratFunc_tower.lean",
+          "blob_sha": "189a52aa50bae5360d11a5688a54f5d1a0098c92",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Nonempty place above a rational-function-field tower (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_RationalFunctionField_ord_eq_neg_intDegree_of_forall_ne_ofHeightOneSpectrum.lean",
           "blob_sha": "bced126bf128923d7aeeb55bfd9c5083463052c7",
           "role": "S5 rational-function-field curve-over dependency: order at the exceptional place equals negative integer degree (theorem wrapper)"
@@ -5721,6 +5941,16 @@
           "path": "Theorems/Thm_AlgebraicCurve_RationalFunctionField_toValuationSubring_eq_of_forall_ne_ofHeightOneSpectrum.lean",
           "blob_sha": "2a43b86b7bbd4f8005f23084b8935273b9534870",
           "role": "S5 rational-function-field curve-over dependency: identifies the valuation subring of a place avoiding finite height-one places with the infinity valuation ring (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_regularDiffs_eq_regularDifferentials.lean",
+          "blob_sha": "5710b09f74d27d5f6edec284226e04c97a970f1f",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Equivalence of regular-differential predicates (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_residueTheoremK_of_isAlgClosed.lean",
+          "blob_sha": "a05b7408c091a3dedf236351866b2f44566f5986",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Residue theorem for an algebraic function field over an algebraically closed constant field (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean",
@@ -7348,6 +7578,11 @@
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: the intermediate field generated by jBar and jNBar is the full modular function field (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_analyticOrderAt_le_of_isIntegral_adjoin_coeffEmb_jq.lean",
+          "blob_sha": "7c8d65a6eb68f9a3e11149bbc1198a955d5f75e2",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Analytic order bound from integrality in the coefficient adjunction (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_arithmeticGalois_smul_cuspInftyBar.lean",
           "blob_sha": "7453fdeeceb4558fd9ee6707baa420bdd70b7ee9",
           "role": "S3 source-level dependency audit"
@@ -7521,6 +7756,16 @@
           "path": "Theorems/Thm_ModularCurve_CuspSpace_card_cuspSpace_eq_cuspCount.lean",
           "blob_sha": "3eab3550b239f759ac6e752a3fd07f739ba02025",
           "role": "S5 Abel–Jacobi converse recursive dependency: Cusp-space cardinality equals cusp count (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_CuspSpace_exists_normalForm.lean",
+          "blob_sha": "bb058c0429eb4a2007ca4e1220608d6167d46385",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Existence of a normal form for the Gamma0 cusp space (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_CuspSpace_normalFormCriterion.lean",
+          "blob_sha": "ccf41a00cf9671556c1c6191412436e570f1bcc6",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Characterization of the cusp-space normal form (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_dedekindPsi_mul_of_coprime.lean",
@@ -7713,6 +7958,11 @@
           "role": "S5 Abel–Jacobi fibre support: theorem wrapper for local constancy of Abel-fibre sums modulo the period lattice"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_eventually_norm_slash_le_of_isIntegral_adjoin_coeffEmb_jq_inv.lean",
+          "blob_sha": "f4ca816270ebcc8b1621c5d623d7254f38ec4465",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Eventual slash-norm bound for the inverse integral coefficient function (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_exists_aeval_jq_sub_holomorphicAtInfty.lean",
           "blob_sha": "d01c87e620fae2f80f4d445b6ff7ce737d39e4eb",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_exists_aeval_jq_sub_holomorphicAtInfty (theorem wrapper)"
@@ -7726,6 +7976,11 @@
           "path": "Theorems/Thm_ModularCurve_exists_cuspForm_coeffMap_diffQExpBar_eq_qExpansion_of_mem_regularDifferentialsBar.lean",
           "blob_sha": "e3166f970a6946f86df585ea36ecbf492ef68746",
           "role": "S5 Abel–Jacobi converse recursive dependency: Cusp-form q-expansion from regular differential data (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_cuspForm_multiplier_eq_exp_of_norm_eq_one.lean",
+          "blob_sha": "17cea628d74fe1ce5ec376742d506334797da949",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Cusp-form correction of a unit-norm multiplier (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_exists_cuspForm_petersson_eq.lean",
@@ -7861,6 +8116,11 @@
           "path": "Theorems/Thm_ModularCurve_finiteDimensional_adjoin_coeffEmb_jq_full.lean",
           "blob_sha": "c3d43e39c49fd73d79c6b8bb763454f279f5c6f0",
           "role": "S5 complex-place point-identification support: theorem wrapper for finite-dimensionality over the coefficient-embedded j-adjunction"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_finiteDimensional_adjoin_coeffEmb_jq_of_neZero.lean",
+          "blob_sha": "a74a9b6206b5a9294122e3694ebb668d5e08618e",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Finite-dimensionality of the coefficient-embedding j(q) adjunction (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull.lean",
@@ -8748,6 +9008,21 @@
           "role": "S5 Abel–Jacobi converse: theorem wrapper proving zero valuation order outside the q-parameter place"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_ord_jBar_dvd_three.lean",
+          "blob_sha": "3fdbe85170f24f80db1cfb4682d04e50a497d4de",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Divisibility-by-three bound for the j-bar order (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ord_jBar_sub_1728_dvd_two.lean",
+          "blob_sha": "4910c10000e4bd22bc1122494df9c60f1f26d5e9",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Divisibility-by-two bound for the j-bar-minus-1728 order (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ord_jBar_sub_eq_one_of_ne_zero_of_ne.lean",
+          "blob_sha": "b3f6681374ece4193956254d6b4171929bb10235",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Local order-one identity for j-bar away from the exceptional points (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_order_qExpand.lean",
           "blob_sha": "fb7a14df48ae9ee2365c86eabac75c1b8adb14a6",
           "role": "S5 Abel–Jacobi converse direct dependency: q-expansion valuation order (theorem wrapper)"
@@ -8761,6 +9036,11 @@
           "path": "Theorems/Thm_ModularCurve_Period_six_mul_finrank_parabolicHoms_add_le_index.lean",
           "blob_sha": "84d1bf7f3e375b7a879d81e404d8ccad465e5dae",
           "role": "S5 Abel–Jacobi converse recursive dependency: Period/parabolic-hom dimension-index bound (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_periodAlong_add_petersson_mem_periodLattice_of_multiplier_eq_exp.lean",
+          "blob_sha": "48b91c89aef3b7f1c026cea38c08e3d25217bd7b",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Period plus Petersson period-lattice membership from an exponential multiplier formula (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_periodAlong_smul_sub_periodAlong_eq_period.lean",
@@ -8988,6 +9268,11 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ssPlaces_nonempty (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_sum_neg_ord_jBar_eq_dedekindPsi.lean",
+          "blob_sha": "c972d4fe8d23c9578419f8a8c0bd3b7821e2b86f",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Sum of negative j-bar orders and Dedekind psi (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_sum_period_mul_edgeIntegral_eq_zero.lean",
           "blob_sha": "b27b155bea1210ad9946a24bf4ba6370d2cd470a",
           "role": "S5 Abel–Jacobi converse recursive dependency: Vanishing of the weighted period-edge-integral sum (theorem wrapper)"
@@ -9011,6 +9296,11 @@
           "path": "Theorems/Thm_ModularCurve_theta_mul.lean",
           "blob_sha": "3a5e34c2c78cb8c9b3f90105a1307241d3a292c3",
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_theta_mul (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_thetaL_coeffMap_eq_coeffMap_single_mul_derivative.lean",
+          "blob_sha": "0b748f9649f5900a1aa40a96335b16a48f2ff07f",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Theta-L coefficient-map derivative identity (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_three_mul_natCard_moduliPoint_j_eq_zero_eq_dedekindPsi_add_two_mul_nuThree_of_ne_zero.lean",
@@ -9053,6 +9343,11 @@
           "role": "S5 JZero period-map foundation: q-expansion order criterion for vanishing of arithmetic modular forms (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularForm_exists_cuspForm_mul_eq_of_analyticOrderAt_le.lean",
+          "blob_sha": "df38a63607a22fb717d41ebfa712603eb659870e",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Cusp-form multiplication from an analytic-order bound (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularForm_exists_degeneracy_Gamma0.lean",
           "blob_sha": "346568fe2e808121a2fb9fafae765bd7906ffa37",
           "role": "S5 JZero complex-place construction: existence of a modular form at a divisible Gamma0 level via degeneracy (theorem wrapper)"
@@ -9066,6 +9361,11 @@
           "path": "Theorems/Thm_ModularForm_exists_gamma0_qExpansion_div_eq_E4_cube_div_discriminant.lean",
           "blob_sha": "b58e1b6d71d391a8921426a75f11e7448331f999",
           "role": "S5 Abel–Jacobi q-expansion support: realizes E4 cubed over the discriminant as a Gamma0 modular-form quotient"
+        },
+        {
+          "path": "Theorems/Thm_ModularForm_exists_gamma0_qExpansion_eq_of_levelOne.lean",
+          "blob_sha": "bb60b1a2fb12a97a8742954a1974dca560b9ed18",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Gamma0 q-expansion realization from level-one input (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularForm_exists_polynomial_aeval_qExpansion_div_eq_zero_of_isArithmetic.lean",
@@ -9166,6 +9466,11 @@
           "path": "Theorems/Thm_NeronModelInfra_neronUniqueExtension_of_forall_quasiCompact.lean",
           "blob_sha": "ec833230ff916797fc052f959480903f1accab8c",
           "role": "S5 Neron uniqueness for quasi-compact smooth test schemes"
+        },
+        {
+          "path": "Theorems/Thm_omegaRow_T2.lean",
+          "blob_sha": "5cf4f33241af6da88850342497aed9e6ccd2d45c",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Hecke T2 action on the omega row (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Padic_exists_complete_algClosed_isometry_algebraicClosure.lean",

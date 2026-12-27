@@ -1158,6 +1158,12 @@ The last two are direct dependencies of the previously pinned Gamma0FundamentalS
 
 The next source boundary extracted from the 17 solution files and the new definitions consists of 14 theorem imports and seven definitions. Those exact module names are stored in data/audit-status.json and docs/NEXT_SESSION.md. In particular, AutomorphicForm.HyperbolicMeasure is a child of the newly pinned FundamentalDomainVolume definition. The current section does not claim the recursive descendants closed. The Abel–Jacobi converse subtree and broader S5 remain partially source-audited.
 
+## 6.44 Recursive dependencies of the Abel–Jacobi converse residue, q-expansion and Petersson layer
+
+This pass adds 26 theorem-wrapper/solution pairs and nine supporting definitions (61 source pins). The theorem pairs complete the direct residue-theorem/Riemann–Roch bridge, cusp-space normal forms, j-bar local-order and divisor-integrality calculations, differential valuation identities, Dedekind-psi valuation sum, regular-differential membership, q-expansion analytic-order bounds and Gamma0 q-expansion realization, rational-place descent and the Petersson multiplier correction. The definitions provide local residues, algebraic differentials, q-expansion differential, place completion, the v2 local-residue instance, Weil/Kähler differentials, exact fundamental-domain volume, Gamma0 Hecke coefficient homomorphism and algebraic-curve correspondences.
+
+All 61 file paths were resolved against the fixed upstream source tree at commit 6e837e75355538c7f80bab5b956861e86c4eacc2; theorem wrappers have unique matching solution files. Previously pinned paths were removed before insertion. Direct custom imports from the 26 new solution bodies and nine definition bodies yield a new frontier of 26 theorem modules and nine definitions. Their exact names are stored in data/audit-status.json. This section closes only the selected import layer, not the entire Abel–Jacobi converse graph or S5. S5 remains PARTIALLY_SOURCE_AUDITED.
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite
