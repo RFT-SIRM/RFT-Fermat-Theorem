@@ -63,3 +63,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Recorded the exact input boundary (`hF`, function-field, canonical-divisor, compact/connected manifold and period-basis assumptions) and scanned the raw solution plus thirteen §6.76 helper solutions for `sorry`, `admit`, local `axiom` and `unsafe` tokens; none were found in those 14 files.
 - Kept external Lean 4.33.1 replay, independent proof verification and classical comparison as open gates. S5 remains PARTIALLY_SOURCE_AUDITED.
 
+### S5 source-audit update — 27 December 2026
+
+- Added 85 exact file pins for the Mathlib PID/free-module, dual-basis, determinant, Smith-normal-form, quotient-cardinality and Noetherian/Orzech support layer at the upstream manifest commit.
+- Audited the component-group cardinality path from positive weighted Gram pairing through the dual-basis range matrix and the Smith-normal-form quotient-cardinality theorem to the absolute Gram determinant.
+- Audited the Kirchhoff determinant step as a rank-one update over `ℚ` followed by injective cast back to `ℤ`; S5 remains PARTIALLY_SOURCE_AUDITED and the external Lean 4.33.1 replay remains open.
+

@@ -2860,3 +2860,96 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | Theorems/Thm_AlgebraicCurve_hasPrincipalDivisors_of_transcendental.lean | fe0a745c795c0c9dc87c63898e0f54d4e5be0cee | Exact principal-divisor existence theorem for a transcendental element (wrapper) |
 | P2M/Sol/S_AlgebraicCurve_hasPrincipalDivisors_of_transcendental.lean | 60f2531824c2d05c203acdb4d5fa138f0d3e4362 | Exact principal-divisor existence proof for a transcendental element |
 
+## 55. File-level Mathlib pins for S5 PID, dual-basis, determinant and quotient-cardinality dependencies (§6.79)
+
+Repository: `leanprover-community/mathlib4`  
+Commit: `db584cd6d46c92f209a44c0f1c829460d327499d`  
+This is a separate source record from the 2,432-file external FLT tree. The 85 additions below are direct-import and selected PID/Noetherian/Smith-normal-form support modules for the already-pinned 21-file Mathlib core set.
+
+| Mathlib source file | Blob SHA | Role |
+|---|---|---|
+| Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean | 142d9b679805fad09776456ea850699c0edfa534 | Direct import of FreeModule.PID: basis cardinality and strong rank condition |
+| Mathlib/LinearAlgebra/FreeModule/Basic.lean | 5bfdafe4fd012b226d9bf9a44d851dcd98a87fe5 | Direct import of FreeModule.PID: construction of Module.Free from a basis |
+| Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean | 1a48ef0b595772bdd88112d9cb81979db94ec102 | Direct import of CardQuotient/IdealQuotient: full-rank quotient decomposition by Smith coefficients |
+| Mathlib/Data/Int/Associated.lean | e5e2b20ca58523cad386e5298273e9d609eafa5a | Direct import of CardQuotient: associated integers and absolute-value classification |
+| Mathlib/Data/Int/NatAbs.lean | 79682208c1934122fe3ab119768d8fad65bd16ef | Direct import of CardQuotient: integer natural-absolute-value homomorphism |
+| Mathlib/LinearAlgebra/BilinearMap.lean | 3e8b3394998a39376747a3ab7fd6465dbad8a229 | Direct import of Dual.Defs: bilinear maps and dual pairing constructions |
+| Mathlib/LinearAlgebra/Span/Defs.lean | 451ec1d3bdfbcfdcab853f49996c26555403f0b4 | Direct import of Dual.Defs and DivisionRing linear-map support: module spans |
+| Mathlib/Tactic/CrossRefAttribute.lean | 699b1acad9a119ad6e11905a1336ebe2f4ad5c9a | Direct import of Dual.Defs: declaration cross-reference infrastructure |
+| Mathlib/Algebra/Module/LinearMap/DivisionRing.lean | 93715bcffc1caeb3e6f1a683dc7b8ff3877442a4 | Direct import of Dual.Lemmas: linear maps to a division ring |
+| Mathlib/LinearAlgebra/Basis/Basic.lean | b0fa1439a882d2dfc0e300b12ebc13c06c8f137d | Direct import of Dual.Lemmas and Matrix.ToLin: basis representation and coordinates |
+| Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean | defc91af3f6d26439c0cc2ce4476608b5dc454dc | Direct import of Dual.Lemmas: cardinality/rank results for dual spaces |
+| Mathlib/LinearAlgebra/Dual/Basis.lean | e53f0baea62686945bb8057ed40067dcb48978f1 | Direct import of Dual.Lemmas: explicit dual basis and dual-basis coordinate evaluation |
+| Mathlib/LinearAlgebra/FiniteDimensional/Lemmas.lean | 6c25b2c94354e59763d4c687223144db9a5f66c2 | Direct import of Dual.Lemmas: finite-dimensional quotient and rank identities |
+| Mathlib/LinearAlgebra/FreeModule/Finite/Basic.lean | f8947cfa58ba7ba62ec2998db19067637c14467a | Direct import of Dual.Lemmas: Module.Finite.of_basis |
+| Mathlib/LinearAlgebra/FreeModule/StrongRankCondition.lean | 6d6e235b90102714d0103dfadb5cdcfcc5f8eff6 | Direct import of Dual.Lemmas: finite-type modules over strong-rank-condition rings |
+| Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean | ff223f9dc9ef872315d63eca26078ac9b89240fe | Direct import of Dual.Lemmas: invariant basis number and matrix rank condition |
+| Mathlib/LinearAlgebra/Projection.lean | 04b8f4e112f5df907f3106c950b0af3ac212f2a9 | Direct import of Dual.Lemmas: projective complements and module projections |
+| Mathlib/LinearAlgebra/SesquilinearForm/Basic.lean | e7b501403596c6aee084ffe263f1854c17d28816 | Direct import of Dual.Lemmas: orthogonality and sesquilinear-form infrastructure |
+| Mathlib/RingTheory/Finiteness/Projective.lean | 7e2bf92a9b53028f1979bba7e4169c07a922f06c | Direct import of Dual.Lemmas: finite projective module splitting |
+| Mathlib/RingTheory/LocalRing/Basic.lean | 63430eac95cd99d02c6b061eaf783ec0650aa587 | Direct import of Dual.Lemmas: local-ring unit/nonunit criteria |
+| Mathlib/RingTheory/TensorProduct/Maps.lean | ddf98d68e24918292c73d26e49562830d51bde37 | Direct import of Dual.Lemmas: tensor-product linear and algebra maps |
+| Mathlib/Algebra/Algebra/Subalgebra/Tower.lean | 1a2d94599704424901da21bd4cf5fb922e87d2b8 | Direct import of Matrix.ToLin: algebra towers and scalar restriction |
+| Mathlib/Algebra/Module/Projective.lean | c6bd0bb04be016d8db64242a4c6175242c72a927 | Direct import of Matrix.ToLin and InvariantBasisNumber: projective module lifting |
+| Mathlib/Data/Finite/Sum.lean | 674e91adacfcb60d6a63257caaee13c7a199b8b3 | Direct import of Matrix.ToLin: finite sum indexing |
+| Mathlib/Data/Matrix/Block.lean | 6da760144a3f2bd0704ae4c904c7cd1d9fdac6f7 | Direct import of Matrix.ToLin and Matrix.Determinant.Basic: block matrix operations |
+| Mathlib/LinearAlgebra/Basis/Fin.lean | 1320a0a72144a37d2d864400a03117402555f008 | Direct import of Matrix.ToLin: finite-index basis constructions |
+| Mathlib/LinearAlgebra/Basis/Prod.lean | 03595d952427d429b9f88849ea9f6b749b119e7a | Direct import of Matrix.ToLin: product bases and free-module products |
+| Mathlib/LinearAlgebra/Basis/SMul.lean | d48b6c6be61b074c80d5bd44aee7e47a179833cb | Direct import of Matrix.ToLin: scalar actions on bases |
+| Mathlib/LinearAlgebra/Matrix/Notation.lean | 0508d8071067df2d1a5c168f9a4a09e7c0e23e3e | Direct import of Matrix.ToLin/Matrix.Determinant.Basic: finite matrix notation and row/column operations |
+| Mathlib/LinearAlgebra/Matrix/StdBasis.lean | a43a5810ca8761121591fc8ed1dda42887a564e2 | Direct import of Matrix.ToLin and FreeModule.Finite.Basic: standard matrix bases |
+| Mathlib/RingTheory/AlgebraTower.lean | 115298b1016d527450806833b24e6a0b8f4b9052 | Direct import of Matrix.ToLin: finite scalar-tower basis extension |
+| Mathlib/RingTheory/Ideal/Span.lean | ab0d0df7f1a1c29ec6eb9588a3cc0cf2efdfde2a | Direct import of Matrix.ToLin: ideal span and principal-ideal support |
+| Mathlib/LinearAlgebra/Basis/Submodule.lean | 9675e3ef19ff73031699ff9ffdf5882a1fc3e531 | Direct import of Matrix.Basis/StrongRankCondition: bases of submodules |
+| Mathlib/LinearAlgebra/Matrix/Reindex.lean | 4a4a01fbfa0961c47eb577f3346f7994cb240623 | Direct import of Matrix.Basis/Determinant: reindexing finite matrices |
+| Mathlib/GroupTheory/GroupAction/Ring.lean | 7c2610e440e2b068ecd4b2d979ff416835b60e66 | Direct import of Matrix.Basis: ring actions and scalar towers |
+| Mathlib/LinearAlgebra/GeneralLinearGroup/Basic.lean | 987a5336156c21d534573c452dbc347d2d311ad0 | Direct import of Determinant: the general linear group as linear equivalences |
+| Mathlib/LinearAlgebra/Matrix/Dual.lean | 7cca7027e5c97ee325b61c37db59eebb0ea46f34 | Direct import of Determinant: transpose corresponds to the dual linear map |
+| Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean | b3ea61392d1cea6611deddfcf2c1da7938f3d9e6 | Direct import of Determinant: invertibility and determinant nonvanishing |
+| Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean | 5aa01b1e6aa10ffbcfef920a8e58e61035f844ca | Direct import of Determinant: matrix representations as linear equivalences |
+| Mathlib/RingTheory/Finiteness/Cardinality.lean | a97a315cef6e9055272ae4d471293eafb952cf80 | Direct import of Determinant/Dual.Lemmas: finite module presentations and cardinality |
+| Mathlib/Tactic/FieldSimp.lean | 9622a688c192e987bac24cf48545b909fdae00b2 | Direct import of Determinant: field-simplification tactic and lemmas |
+| Mathlib/LinearAlgebra/GeneralLinearGroup/AlgEquiv.lean | 27ba036b5d0b8884e9eb3f9eee28c9adc27b8cb1 | Direct import of Determinant: algebra equivalences of endomorphism groups |
+| Mathlib/RingTheory/SimpleRing/Matrix.lean | a2aa2796f017165a5a2d27a0688c57a396e98052 | Direct import of Determinant: simple matrix-ring theory |
+| Mathlib/Data/Matrix/Basic.lean | 54f5e239dbde0d05d623dbc76a89b45501379fe4 | Direct import of Matrix.Determinant.Basic: matrix ring and linear structure |
+| Mathlib/LinearAlgebra/Matrix/RowCol.lean | 8d46f17c0fda13907cf636579784081b0a32c20f | Direct import of Matrix.Determinant.Basic: row/column operations |
+| Mathlib/GroupTheory/Perm/Fin.lean | e2582a29d62569d765f5f5e5daa0426b8d8e41cb | Direct import of Matrix.Determinant.Basic: finite permutation determinant support |
+| Mathlib/LinearAlgebra/Alternating/Basic.lean | fb400ee7e5888328effef2d282b3dfe18371253a | Direct import of Matrix.Determinant.Basic: alternating multilinear maps |
+| Mathlib/LinearAlgebra/Matrix/SemiringInverse.lean | c88a6e455f8181c62bf5c3ae687296380b9eee4e | Direct import of Matrix.Determinant.Basic: determinant and semiring inverse calculus |
+| Mathlib/Data/Matrix/Basis.lean | 4cf260f92e83013775b08ac444af2e685252df62 | Direct import of Matrix.StdBasis: coordinate single-entry matrix basis |
+| Mathlib/LinearAlgebra/Quotient/Pi.lean | d1a9e16241f2050002e1afb275487d5b275f6dbf | Direct import of FreeModule.Finite.Quotient: quotient of finite products of modules |
+| Mathlib/RingTheory/Noetherian/Orzech.lean | eb3f64234d857f965f10ee268d20fe99a4c25462 | Noetherian/Orzech support: injective surjective endomorphisms on Noetherian modules |
+| Mathlib/RingTheory/OrzechProperty.lean | facc0d1a7bd74db9236f89d9e20dd3b91e1b2c31 | Noetherian/Orzech support: finite-ring and module endomorphism property |
+| Mathlib/RingTheory/PrincipalIdealDomain.lean | a3857b75db71ae803869bcad1c43908f6b47c900 | PID support: principal ideals, Euclidean-domain instances and Noetherian ring structure |
+| Mathlib/LinearAlgebra/Dimension/FreeAndStrongRankCondition.lean | 5ea999facd4c73517dd9ab3fb50ea445d3a50789 | Dimension/free-module support for strong rank condition |
+| Mathlib/LinearAlgebra/Basis/Defs.lean | 4428deb1f33dff65f8ebb359dbea82dd56e9a4d6 | Basis definition and basis-to-finsupp equivalence |
+| Mathlib/LinearAlgebra/LinearIndependent/Defs.lean | 7aa2a50b4add8f54e839dd5b18624e7512ba7339 | Linear-independence definitions used in basis and rank arguments |
+| Mathlib/LinearAlgebra/LinearIndependent/Lemmas.lean | 300b8a01f365c20c1d95eeb9275d120c19479c10 | Linear-independence and dual-space lemmas |
+| Mathlib/LinearAlgebra/Dimension/Basic.lean | f6e875d4f717fc1b201b07a83b8e65ecf9963863 | Module rank and finite-dimensional basis cardinality |
+| Mathlib/LinearAlgebra/Dimension/DivisionRing.lean | 2e6f917a2ce024df6575ccb3b68377ab31bd0f1e | Division-ring dimension and rank-nullity support |
+| Mathlib/RingTheory/FiniteType.lean | 1ba1ee31b366013dd88b2f93382762a8c07d8f9c | Finite-type algebra support beneath strong rank condition |
+| Mathlib/Algebra/Algebra/Defs.lean | ed95babadabe6225b79e535044f186a338044184 | Algebra and scalar-map definitions used by free modules |
+| Mathlib/LinearAlgebra/Dimension/Finrank.lean | 9d3c800da753634e2b5913731996053678b8e879 | Finite rank and rank/finrank conversion |
+| Mathlib/RingTheory/Noetherian/Basic.lean | e2457ce2c3363d29576ca8202ace38adf5e8ae9a | Noetherian module foundations and finite-generation criteria |
+| Mathlib/RingTheory/Noetherian/UniqueFactorizationDomain.lean | feb875a2bc7d6890a45dfdfb3946dd220fb2ccb8 | Noetherian UFD and well-founded divisibility support |
+| Mathlib/RingTheory/Ideal/Nonunits.lean | 0c2acbd0278c37fae6b6055c878fe169064a5534 | Ideal nonunit characterization for principal-ideal support |
+| Mathlib/RingTheory/Ideal/Prod.lean | 97eda3d056ea003db1ccff0eedad31d659d191f7 | Product ideals used by Noetherian and PID proofs |
+| Mathlib/Algebra/EuclideanDomain/Basic.lean | 1af3e541f14667ef4f25cdc7925c6bdc001fa0de | Euclidean-domain divisibility and quotient/remainder support |
+| Mathlib/Algebra/EuclideanDomain/Field.lean | 4d0ea217367aacaf0b2d021fd95888be25a877fd | Field instances for Euclidean domains |
+| Mathlib/Algebra/GCDMonoid/Finset.lean | 2307eea5f10e0757f205b29aece1869f0c25a8de | Finite gcd/lcm support for PID constructions |
+| Mathlib/LinearAlgebra/InvariantBasisNumber.lean | 61512f8a35ca17ddf3cab6a51e544fc574d96ff1 | Strong rank and invariant basis number from Orzech/Noetherian/PID properties |
+| Mathlib/LinearAlgebra/Dimension/Subsingleton.lean | 06d50a8fb21c56d004f5fb16f43f5929efa3d93c | Zero-rank and subsingleton dimension facts |
+| Mathlib/Algebra/GroupWithZero/Associated.lean | e3ffb429a6396f51b63cab9570d1fac18069e5bf | Associated elements and unit-equivalence facts |
+| Mathlib/LinearAlgebra/Dimension/Constructions.lean | b3f30440e9fa016ac167564f92d2ea54ec34fe5f | Rank and finrank of submodules and quotients |
+| Mathlib/RingTheory/Noetherian/Defs.lean | 2349fb89d4b146497401ef10a2126c7e8eda3813 | Noetherian module definition and submodule finite-generation criterion |
+| Mathlib/RingTheory/UniqueFactorizationDomain/Ideal.lean | 7cfc828023914cb23efba911c800ddd2d34e4916 | Unique-factorization-domain ideal divisibility foundation |
+| Mathlib/RingTheory/Finiteness/Finsupp.lean | 2082f82178c711a4aabc4a01331396354047f1ad | Finite-generation and finiteness of modules via Finsupp maps |
+| Mathlib/RingTheory/Finiteness/Basic.lean | 3f21935a1d41da0598e44635bc1af8a167dc5017 | Finite-generation basics for modules |
+| Mathlib/Algebra/Order/SuccPred/PartialSups.lean | be021e32a91bc270d3f66e46642e2888ca345917 | Partial-supremum order support used in Noetherian/Orzech proofs |
+| Mathlib/Algebra/Module/Submodule/IterateMapComap.lean | 669f714ed2679d437ecf959072fefe06561f872f | Iterated map/comap criterion used by Noetherian/Orzech |
+| Mathlib/Order/PartialSups.lean | a0efb70ce9a1f01f2a86e63eb3b86a5dafec0762 | Partial-supremum order lemma used in the Noetherian/Orzech property |
+| Mathlib/Algebra/Module/TransferInstance.lean | 11c1737f4af53367103ab963ad2faed7cd79ea78 | Transfer of module/projective instances along equivalences |
+| Mathlib/RingTheory/Ideal/Quotient/Basic.lean | cf606703c0e42ecc621a9fb70588c2e6741c8ba0 | Ideal quotient foundations in the invariant-basis-number path |
+| Mathlib/LinearAlgebra/Finsupp/Pi.lean | e7b6192a1346f11ae3cbb32d5cdf0e2db90935f2 | Finsupp/Pi module structure used by invariant basis number |
+| Mathlib/LinearAlgebra/Quotient/Basic.lean | d7616ee73dc6c99e9539f8ea2f8ad2b1e4f71729 | Quotient module and linear equivalence foundations |
+| Mathlib/LinearAlgebra/Matrix/Adjugate.lean | 6f4e185c30b71c0456eedc2ce671df792c615797 | Matrix adjugate identities underpinning nonsingular inverse/determinant support |

@@ -441,3 +441,9 @@ Section 6.78 reads the raw reciprocity theorem's actual statements and the centr
 
 The theorem's explicit assumptions, especially global meromorphic chart compatibility `hF`, compact/connected manifold structure on the place space, the function-field hypothesis and the finite regular-differential basis, remain application obligations. A textual scan of the raw solution and thirteen §6.76 helper solutions found no `sorry`, `admit`, local `axiom` or `unsafe` declaration. No external Lean 4.33.1 proof replay was performed. This closes the source-level content/sign review for the inspected chain only; it does not establish the full theorem independently.
 
+## S5 Mathlib lattice determinant and quotient-cardinality layer
+
+Section 6.79 audits the component-group cardinality proof against the locked Mathlib revision. The proof obtains `c.dualBasis`, explicitly creates `Module.Free` and `Module.Finite` using the basis, and applies `Submodule.natAbs_det_basis_change` to the full-rank range of the injective Gram map. The latter uses Smith normal form over a PID: the quotient is equivalent to a product of `ZMod (natAbs smithCoefficient)`, so its cardinality equals the absolute determinant of the diagonal inclusion. The basis-change matrix is the transpose of the Gram matrix, and determinant is invariant under transpose. The PID route is grounded in `FreeModule.PID`, `InvariantBasisNumber`, Noetherian/Orzech and principal-ideal-domain sources, now file-pinned at the Mathlib commit recorded in the upstream manifest. The Kirchhoff step is a separate rank-one determinant update over `ℚ`, transported to `ℤ` by cast injectivity.
+
+This closes the source-level dependency map for the relevant Mathlib modules; it is not a full transitive Mathlib pin set or upstream Lean 4.33.1 replay.
+
