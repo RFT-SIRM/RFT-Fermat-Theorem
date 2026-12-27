@@ -1135,6 +1135,29 @@ Supporting definitions:
 
 These imports are listed in data/audit-status.json and remain open for the next pass. Section 6.42 closes only the selected direct layer; it does not close the entire Abel–Jacobi converse graph or S5. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
+## 6.43 Abel–Jacobi converse: Riemann–Roch, cusp-space and Petersson boundary support
+
+Section 6.42 exposed the canonical-divisor/Riemann–Roch, regular-differential, cusp-space and Petersson-edge dependencies. This section pins 17 theorem-wrapper/solution pairs and six supporting definitions (40 source pins).
+
+The 17 pairs cover:
+- separating transcendence, the rational-function curve-over criterion and the Riemann–Roch specialization to that field;
+- the period/parabolic-hom dimension-index bound and the two Gamma0 elliptic fixed-point counts;
+- cusp-space cardinality, q-expansion realization from regular differentials and injectivity of the differential q-expansion map;
+- the genus formula for regular differentials and the strict-period identity for the unit element;
+- the Petersson cusp-form representative, multiplier exponential identity and the edge-integral/parabolic-hom period formulas.
+
+The six definitions added here are:
+- AlgebraicCurve.CanonicalDivisor;
+- AlgebraicCurve.RiemannRochRows;
+- ModularCurve.CuspSpace;
+- ModularCurve.HeckeDifferential;
+- AutomorphicForm.FundamentalDomainVolume;
+- AutomorphicForm.SiegelSetCover.
+
+The last two are direct dependencies of the previously pinned Gamma0FundamentalSet definition; its volume theory uses the fundamental-domain volume and Siegel-set cover.
+
+The next source boundary extracted from the 17 solution files and the new definitions consists of 14 theorem imports and seven definitions. Those exact module names are stored in data/audit-status.json and docs/NEXT_SESSION.md. In particular, AutomorphicForm.HyperbolicMeasure is a child of the newly pinned FundamentalDomainVolume definition. The current section does not claim the recursive descendants closed. The Abel–Jacobi converse subtree and broader S5 remain partially source-audited.
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

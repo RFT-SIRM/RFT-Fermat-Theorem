@@ -293,3 +293,7 @@ Section 6.41 adds 12 theorem-wrapper/solution pairs (24 file pins) for the direc
 ## S5 Abel–Jacobi converse canonical-divisor and Petersson support
 
 Section 6.42 adds 13 theorem-wrapper/solution pairs (26 pins) and two definitions (28 pins total). The slice covers canonical-divisor and Kähler-differential structure, function-field Riemann–Roch, realization derivative/growth, parabolic dimension and Petersson-period multiplier support. Its direct proof-body imports expose 17 further theorem modules and four definitions; these are left open for the next source pass.
+
+## S5 Abel–Jacobi converse Riemann–Roch and Petersson layer
+
+Section 6.43 adds 17 theorem-wrapper/solution pairs (34 pins) and six supporting definitions (40 pins), covering rational-function curve-over/Riemann–Roch, elliptic fixed-point and cusp-space counts, regular-differential/q-expansion comparison, genus, parabolic periods, Petersson correction, and modular fundamental-domain boundary integrals. Its recursive imports expose 14 theorem modules and seven definitions; these remain the next open source-audit layer.
