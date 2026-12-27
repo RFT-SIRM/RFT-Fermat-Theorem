@@ -125,5 +125,15 @@ class ProjectIntegrityTests(unittest.TestCase):
                 self.assertTrue((ROOT / stage["declaration_snapshot"]).is_file())
 
 
+    def test_vector_banner_is_valid_svg(self) -> None:
+        import xml.etree.ElementTree as ET
+        banner = ROOT / "docs/assets/fermat-research-banner.svg"
+        root = ET.parse(banner).getroot()
+        self.assertEqual(root.tag, "{http://www.w3.org/2000/svg}svg")
+        self.assertEqual(root.attrib.get("width"), "1600")
+        self.assertEqual(root.attrib.get("height"), "460")
+        self.assertTrue(root.attrib.get("aria-labelledby"))
+
+
 if __name__ == "__main__":
     unittest.main()
