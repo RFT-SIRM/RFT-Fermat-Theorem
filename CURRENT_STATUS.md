@@ -32,12 +32,13 @@ This is an external verification record. RFT-Fermat-Theorem has not rerun those 
 - Repository foundation and source pins: established.
 - Exact mathematical target: recorded.
 - External six-stage proof spine: mapped from the pinned source documentation.
-- Declaration-level source map: added; exact theorem types and dependencies still require inspection.
+- Declaration-level source map: records the upstream theorem route and source-reported entry points; the full elaborated-type audit remains open.
+- Upstream provenance includes the regular-prime formalization used for p = 7, 11, 13.
 - Classical reconstruction: outline only; not complete.
 - Local Lean statement bridge: kernel-checked locally; it proves only equivalence of formulations, not FLT.
 - Local Lean toolchain: Lean 4.37.1; Mathlib v4.37.1 at the pinned commit.
 - Local axiom audit: RFTFermat.positiveNat_iff_target reports [propext].
-- CI baseline: [run 52064962707](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52064962707) passed on commit 5955d6d9b7ab1a8d3e268feba57ccb66e9514674 (Python 3.11, Python 3.13, Lean build and axiom audit).
+- CI baseline: [run 52065505171](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52065505171) passed on commit 6a5c252302f43c586bf27d3ae22b3af687befbdc (Python 3.11, Python 3.13, Lean build and axiom audit; local axiom output: [propext]).
 - Independent full proof of FLT by this repository: not claimed.
 
 ## 5. Resource boundary

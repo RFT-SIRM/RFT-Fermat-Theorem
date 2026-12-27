@@ -27,7 +27,7 @@ The machine-readable registry is data/claims.json. This page defines the status 
 | FLT-DEF-001 | The classical FLT target and conventions are fixed. | ESTABLISHED_DEFINITION | Statement and domain conventions only. |
 | FLT-EXT-001 | A complete Lean 4 FLT formalization is published at the pinned external commit. | EXTERNAL_FORMALIZATION | External source only; not a locally reproduced build. |
 | FLT-EXT-002 | An MIT verification record reports successful independent checks of the pinned formalization in three equivalent statement forms. | EXTERNAL_VERIFICATION | External verification report dated 14 December 2026. |
-| FLT-LOCAL-001 | The positive-natural target is equivalent to Mathlib's nonzero-natural FLT statement. | LEAN_CHECKED_LOCAL | Lean 4.37.1 / Mathlib v4.37.1; kernel build passed; axiom audit reports [propext]. |
+| FLT-LOCAL-001 | The positive-natural target is equivalent to Mathlib's nonzero-natural FLT statement. | LEAN_CHECKED_LOCAL | Lean 4.37.1 / Mathlib v4.37.1; CI run 52065505171 passed; axiom audit reports [propext]. |
 | FLT-RECON-001 | A complete independent classical reconstruction is present. | OPEN | The current proof map is an outline, not a complete reconstruction. |
 | FLT-RFT-001 | This repository has independently proved Fermat's Last Theorem. | NOT_ESTABLISHED | No such claim is made. |
 
@@ -44,3 +44,8 @@ Every entry in data/claims.json must include:
 - the next verification step.
 
 A test of this registry validates the bookkeeping only. It is not evidence for the mathematical theorem.
+
+
+## Recorded local verification
+
+The local statement bridge was checked on commit `6a5c252302f43c586bf27d3ae22b3af687befbdc` by [GitHub Actions run 52065505171](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52065505171). Python 3.11 and 3.13 integrity jobs passed; Lean 4.37.1 / Mathlib v4.37.1 built the local target; the local axiom audit reported `[propext]`. This verifies the local formulation bridge only.

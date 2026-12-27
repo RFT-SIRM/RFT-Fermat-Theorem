@@ -65,3 +65,8 @@ Acceptance requires a complete chain with exact hypotheses and references. A the
 ## R5 — Further research
 
 Any new number-theoretic contribution must begin with an exact proposition, literature comparison and dependency audit. No result is promoted from analogy or numerical evidence alone.
+
+
+## Verified local baseline — 27 December 2026
+
+[GitHub Actions run 52065505171](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52065505171) passed on commit `6a5c252302f43c586bf27d3ae22b3af687befbdc`: Python 3.11, Python 3.13, the Lean 4.37.1 / Mathlib v4.37.1 local target build, and the axiom audit. The external full FLT proof was not rebuilt by this workflow.

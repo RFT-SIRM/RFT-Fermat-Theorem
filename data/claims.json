@@ -54,8 +54,10 @@
       "remaining_obligations": [],
       "next_step": "Keep the statement bridge and its toolchain pins stable; rerun local CI after changes.",
       "verification": {
-        "workflow_run": 52064962707,
-        "commit": "5955d6d9b7ab1a8d3e268feba57ccb66e9514674",
+        "workflow_run": 52065505171,
+        "commit": "6a5c252302f43c586bf27d3ae22b3af687befbdc",
+        "lean_toolchain": "leanprover/lean4:v4.37.1",
+        "mathlib_commit": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
         "axioms": [
           "propext"
         ]

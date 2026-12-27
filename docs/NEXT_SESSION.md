@@ -19,10 +19,10 @@ ORCID: https://orcid.org/0009-0007-8052-390X
 - The exact FLT statement and domain conventions are recorded.
 - The complete external Lean formalization is pinned at 6e837e75355538c7f80bab5b956861e86c4eacc2.
 - MIT's separate verification record is pinned by URL and date.
-- The six-stage proof route and a declaration entry-point map are recorded.
+- The six-stage proof route and declaration entry-point map are recorded. The regular-prime source used for p = 7, 11, 13 is separately pinned.
 - The local Lean target bridge is kernel-checked with Lean 4.37.1 / Mathlib v4.37.1.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- CI run 52064962707 passed on baseline commit 5955d6d9b7ab1a8d3e268feba57ccb66e9514674.
+- CI run 52065505171 passed on commit 6a5c252302f43c586bf27d3ae22b3af687befbdc.
 - The external full proof build has not been replayed locally.
 - Full classical reconstruction is not complete.
 
