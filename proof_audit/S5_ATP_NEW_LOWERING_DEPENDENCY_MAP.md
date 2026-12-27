@@ -384,6 +384,44 @@ This pass pins four missing supporting definitions and the six theorem/proof pai
 The geometric construction of the torus/abq special fibre, its kernel-pair and pullback-scheme-kernel identifications, and the proof that the special-fibre degeneracy map is flat and surjective are a separate acceptance gate. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.13 Direct reduction, torsion-cardinality and Hecke/Frobenius support for abq
+
+### 6.13.1 Finite-point membership and reduction on prime-to-p levels
+
+The abq construction consumes `mem_finPts_iff` to turn a point of the finite subgroup into its torsion and Neron-extension data. The geometric-point extensionality lemma supplies uniqueness of the reduced coordinate maps once their values agree on algebraically closed points. The reduction layer is separated into three statements: the good-place reduction inputs, surjectivity of reduction on prime-to-l torsion, and injectivity of reduction for a torsion point whose reduction vanishes. The underlying definitions for the mod-l reduction map, Frobenius trace, constant reduction, curve-over-field structure and regular prolongation are now pinned with the theorem/proof wrappers that consume them.
+
+The toric reverse inclusion is supported by the positive-level toric-point description and the inclusion of toricPts into finPts. The finite-order monoid-algebra valuation lemma controls the character values. The residue-field characteristic and Henselian local-ring lemmas supply the local residue hypotheses. The relative-group-law torsion/reduction criterion handles the final point identity.
+
+### 6.13.2 Exact cardinalities and the period-lattice/genus exponent
+
+The range theorem's cardinality argument uses an exact count for finPts and an exact count for toricPts. The target cardinality comes from the torsion of the product of two JZero groups, computed by the period-lattice rank. The rank is then identified with twice the function-field genus.
+
+The source layer is now pinned through:
+- the finPts and toricPts cardinality wrappers/proofs;
+- the torsion cardinality theorem from the period lattice;
+- the period-lattice rank/genus identity;
+- the complex/full modular-function-field comparison;
+- the full/algebraic-closure function-field genus comparison.
+
+The remaining theorem imports inside these proof modules include the finite scheme-kernel section count, special-fibre finiteness and flatness, period-lattice Hecke stability/basis, the genus formula and divisor/regular-prolongation lemmas. These remain the next recursive subgraph.
+
+### 6.13.3 Decomposition-group, Hecke and Frobenius support
+
+The group-action argument uses stability of finPts and toricPts under the decomposition-group action. The Hecke argument uses the two degeneracy pushforwards, the prime-level Hecke input construction, and commutation of Hecke generators with the Galois action. The finite-fixed-point argument is separated into:
+1. choosing a Frobenius element at the place;
+2. identifying the Frobenius specialization composite on JZero;
+3. proving that its fixed-point set is finite;
+4. converting finiteness of the fixed-point kernel into an integer annihilator.
+
+The corresponding definitions for the arithmetic Galois action, period lattice, Hecke input set, toric descent, Frobenius mod-l action and place reduction are pinned. The theorem/proof wrappers directly consumed by the abq equivariance modules are also pinned. The deeper q-expansion, degeneracy-divisor and Frobenius fixed-point imports inside those proofs are deliberately left as an explicit next layer.
+
+### 6.13.4 Direct closure boundary
+
+This pass adds the 26 directly used theorem/proof pairs for finite-point membership, geometric-point extensionality, reduction surjectivity/injectivity, toric inclusion, residue/Henselian control, cardinality/genus comparison, group-action stability, Hecke decomposition and Frobenius fixed points. It also pins 30 supporting definitions directly imported by these helper modules.
+
+This closes the immediate named theorem interfaces used by the algebraic abq family; it does not recursively close every theorem imported by these 26 solutions. The next layer consists of finite scheme-kernel section counts and flatness, period-lattice basis/Hecke stability, constant-reduction/good-place existence, q-expansion coefficient bounds, genus/divisor formulae, Hecke degeneracy divisor identities and Frobenius specialization lemmas. The separate geometric abqFibre/torus special-fibre/kernel-pair/flat-surjective-degeneracy construction remains open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

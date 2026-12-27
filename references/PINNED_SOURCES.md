@@ -610,3 +610,93 @@ These 16 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_abq_smul_of_mem_decompositionSubgroup_of_forall_reductionModL_eq.lean | 391ae12d3867a36feae6236a8d8258ba1a5289a2 | S5 proof: compare twisted reduction sections and descend through the place action |
 | Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_abq_heckeGen_smul_of_forall_reductionModL_eq.lean | 116fe7673866678dbd44cb7f4ed9b6a62b68c336 | S5 theorem wrapper: abq intertwines Hecke-generator actions |
 | P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_abq_heckeGen_smul_of_forall_reductionModL_eq.lean | 1e726e99745bbc5444e5ab077f59e6383246ad3a | S5 proof: compare degeneracy pushforward, Frobenius and reduced Hecke actions |
+
+
+## 17. File-level pins for the S5 abq reduction and Hecke/Frobenius support audit
+
+These 82 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. They include the supporting reduction, curve, period-lattice, q-expansion, Hecke, toric and Frobenius definitions plus the direct theorem/proof wrappers used for reduction, torsion cardinality, decomposition action, Hecke equivariance and finite Frobenius fixed points.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| Definitions/Def_ModularCurve_ReductionModL.lean | dbc8c24c75acc738302ed0e7ae4b5f99948f792d | Abelian variety/Jacobian reduction map mod l |
+| Definitions/Def_EllipticCurve_FrobeniusTrace.lean | 03840706ee7d86b860918ebc71218deb9100404d | Frobenius trace data used for reduction and torsion arguments |
+| Definitions/Def_AlgebraicCurve_ConstantReduction.lean | 7b76781f148a63e896019ece4e67e257a520d65d | Constant-field reduction maps on the curve model |
+| Definitions/Def_AlgebraicCurve_IsCurveOver.lean | a974a75e5aa11c6a8cc45ab891ddb20b763e7bff | Curve-over-field structure used by reduction and genus proofs |
+| Definitions/Def_AlgebraicCurve_RegularProlongation.lean | 5db0456655ef18e7d6e102c7355ad609ed78275b | Regular prolongation data for valuation and reduction arguments |
+| Definitions/Def_GoodReductionJacobian_RelativeGroupLawBaseChange.lean | c60b5bab3df3faa1630f521490bd57230d9140e4 | Base-change data for relative group laws under good reduction |
+| Definitions/Def_ModularCurve_ArithmeticGalois.lean | 0ff4fde4078165297fbe1e9127ed5c22af752e1a | Arithmetic Galois action on modular-curve data |
+| Definitions/Def_ModularCurve_PeriodLattice.lean | d072016032b12933bfdf7efca1ce9e9e615f3da7 | Period-lattice structure and its Hecke action |
+| Definitions/Def_ModularCurve_JqCoeff.lean | b805291d026f3cffa9d763cb52bf73b68f106b75 | q-expansion coefficients for the modular j-function |
+| Definitions/Def_ModularCurve_X0ModL.lean | 8043082b37154c9c8d50a690d9810b784fd0ad1a | Modular curve X_0 modulo l and coefficient maps |
+| Definitions/Def_ModularCurve_GenusNumerics.lean | 291075cb73c278a0035d8efd977d7c4a2fe6900a | Genus numerical data for modular-function fields |
+| Definitions/Def_AlgebraicCurve_PlacesOverDVR.lean | b0251edf014a772d3ef937acc4f3b14278aedc65 | Places over discrete valuation rings and divisor push/pull |
+| Definitions/Def_ModularCurve_CanonicalDivisor.lean | 592313fa7e42917c4f386a2e9d87d6161977f170 | Canonical-divisor data for modular curves |
+| Definitions/Def_AlgebraicCurve_AdelicIndex.lean | c216cd77911a02f27069e29a4fb2ab7a02e5d651 | Adelic index data used in divisor/genus calculations |
+| Definitions/Def_JacJ1Iface.lean | 062bda411013b840d15bf937a0765776ded8439a | Jacobian J_1 interface for the Neron and reduction constructions |
+| Definitions/Def_ModularCurve_ReductionOfPointsAgreesModL.lean | 9c60952439c892c1d501de911a7fe23d813e2604 | Compatibility of point reduction with the mod-l reduction map |
+| Definitions/Def_ModularCurve_FibreModel.lean | 18731874c1ebbc00a206d99c5f94ac74f194cb49 | Fibre model for modular-curve specializations |
+| Definitions/Def_ModularCurve_IgusaScheme.lean | 1084349c364ce52d7cd8692accdd29dde34625fd | Igusa scheme and its geometric-fibre structure |
+| Definitions/Def_AlgebraicCurve_CurveModel.lean | 2142efbf80ad20b5994bffbd28aa38a6cc8ccc39 | Algebraic curve model used in the reduction and genus proofs |
+| Definitions/Def_AlgebraicCurve_CurveModelConstruction.lean | de6ada8c98de71f9f19e070f7d91f539604a31eb | Construction of the algebraic curve model |
+| Definitions/Def_ModularCurve_FrobeniusModL.lean | b1e03c2a0cbe0c6b6ec6739fbb61dccdb6b20b24 | Frobenius action on modular-curve data modulo l |
+| Definitions/Def_ValuationSubring_ReduceAt.lean | 183fd3a3a3b12f7881e1e0266e6857d096486c32 | Reduction of valuation-subring elements at the chosen place |
+| Definitions/Def_AlgebraicGeometry_TwoAffineOpenCover.lean | eed3e0fcdf559d018636b42ff5edd1ed0da1ebe7 | Two-affine-open-cover infrastructure for the finite-point cardinality proof |
+| Definitions/Def_AlgebraicGeometry_NeronSpecialFibreRestriction.lean | 31e7e43331302957334f45a51d3e1a6d9cffcbc8 | Neron-model special-fibre restriction |
+| Definitions/Def_GoodReductionJacobian_RelativeGroupLawFibre.lean | d54ccf03ef76d53f580a52c58f30420a20d02285 | Relative group-law fibre structure under good reduction |
+| Definitions/Def_ModularCurve_X0.lean | 0a566a0aea32800c11840ca4808ae38c1059a3d9 | Base modular curve X_0 structure |
+| Definitions/Def_ModularCurve_LaurentCoeff.lean | d0cb3020c9515898b1d8f110543fb7e62211585e | Laurent coefficient data for q-expansion arguments |
+| Definitions/Def_CuspForm_HeckeAlgebra.lean | 350a429d3b964244e8e857b3b1061495172236fc | Hecke algebra acting on cusp forms |
+| Definitions/Def_AlgebraicCurve_BaseChangeGalois.lean | 756894228a1e1b66c51fa0ed44410fa9fd7eb05e | Galois base-change structure for algebraic curves |
+| Definitions/Def_AlgebraicCurve_DivisorPushPull.lean | efd373936c019d3881ec1724570731ba0fc70302 | Divisor pushforward/pullback infrastructure |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_mem_finPts_iff.lean | e33c5a94cd020f44eb34feded5e1b43cff2196cd | Characterize finite-point membership by torsion and ExtN (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_mem_finPts_iff.lean | b5ad1230ab69d575dc319dd76f55d40bc3d28f91 | Characterize finite-point membership by torsion and ExtN (proof module) |
+| Theorems/Thm_AlgebraicGeometry_SchemeHomOver_ext_of_forall_algebraicClosure_point_of_isReduced_of_flat.lean | 9d9e05eaf2d09807a97ace905ef12388e9d48d1f | Extensionality of scheme morphisms from algebraically closed geometric points under flatness/reducedness (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_SchemeHomOver_ext_of_forall_algebraicClosure_point_of_isReduced_of_flat.lean | e224eefd059df30138fdfb42a36748a73acf64fa | Extensionality of scheme morphisms from algebraically closed geometric points under flatness/reducedness (proof module) |
+| Theorems/Thm_ModularCurve_surjOn_reductionModL_torsion_of_not_dvd.lean | 9746c203232b20f5b57ee76d14c7898c5ad3bd92 | Surjectivity of reduction on prime-to-l torsion (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_surjOn_reductionModL_torsion_of_not_dvd.lean | e6db7d472b15c05719077d94b5eb00df58ab73f8 | Surjectivity of reduction on prime-to-l torsion (proof module) |
+| Theorems/Thm_ModularCurve_reductionInputsModL_of_not_dvd.lean | ea6d00611b82bf0d41c320b5719f06b2d5f84efb | Reduction inputs and good-place coefficient control (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_reductionInputsModL_of_not_dvd.lean | 85820a749e9e921bb97ccc13d433cf7da22648ac | Reduction inputs and good-place coefficient control (proof module) |
+| Theorems/Thm_ModularCurve_eq_zero_of_reductionModL_eq_zero_of_nsmul_eq_zero.lean | 7b061d7bed9406acf1b446637a64e51a77f517c8 | Reduction-injectivity criterion for torsion points (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_eq_zero_of_reductionModL_eq_zero_of_nsmul_eq_zero.lean | cc71c80a738e0df83e89b6e9812de22b7a681524 | Reduction-injectivity criterion for torsion points (proof module) |
+| Theorems/Thm_ValuationSubring_addMonoidAlgebra_algHom_apply_mem_of_isOfFinAddOrder.lean | 33f753357cb010f6b7453dda2604073321e2b50f | Valuation control for finite-additive-order monoid-algebra characters (theorem wrapper) |
+| P2M/Sol/S_ValuationSubring_addMonoidAlgebra_algHom_apply_mem_of_isOfFinAddOrder.lean | 40ea2a175bf4f244e8d907072ca59e445ec1c0f6 | Valuation control for finite-additive-order monoid-algebra characters (proof module) |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_toricPts_of_pos.lean | f3cab08da8ee0d8d15902f0346cf78b06aa26107 | Positive-level toric point description (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_toricPts_of_pos.lean | fd2543a6c97d6d6fb5868121e19aba3bda2844bd | Positive-level toric point description (proof module) |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_toricPts_le_finPts.lean | 2dd06d227e4c361ac23099b613ef9782c5924b85 | Toric subgroup inclusion into finite points (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_toricPts_le_finPts.lean | 38aa72353407811b256abd401bf4f93a9af5ac9b | Toric subgroup inclusion into finite points (proof module) |
+| Theorems/Thm_ValuationSubring_charP_residueField_of_liesOverPrime.lean | 7f31652ff8252e76c2f6abcb58c5b57eddfbc220 | Residue-field characteristic at a prime place (theorem wrapper) |
+| P2M/Sol/S_ValuationSubring_charP_residueField_of_liesOverPrime.lean | 757601318e3352941ab7e723f2203a831ced6d59 | Residue-field characteristic at a prime place (proof module) |
+| Theorems/Thm_ValuationSubring_henselianLocalRing_of_isAlgClosed.lean | 671fd8a7606857c61d1bb07fe21a31d540649de3 | Henselianity of the algebraically closed residue valuation ring (theorem wrapper) |
+| P2M/Sol/S_ValuationSubring_henselianLocalRing_of_isAlgClosed.lean | 49f2a22fd7f0c7a2ed39c37bc73f02b490586019 | Henselianity of the algebraically closed residue valuation ring (proof module) |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_eq_one_of_isTorsionPoint_of_comp_residue_eq.lean | 85179d7f0a0a307b856c682f7d5b995370d20182 | Torsion point reduction criterion under a residue equality (theorem wrapper) |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_eq_one_of_isTorsionPoint_of_comp_residue_eq.lean | 93022e416dd0807161d352bea2c0b49bbaab85b8 | Torsion point reduction criterion under a residue equality (proof module) |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_natCard_finPts.lean | f7282d60eec177cc1b21cc6efade1ca5cc11024b | Exact cardinality of the Neron finite-point subgroup (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_natCard_finPts.lean | 4ea95a565a9bdb7090f3c8ce640a529a68cab318 | Exact cardinality of the Neron finite-point subgroup (proof module) |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_natCard_toricPts.lean | 26fd3e0f4dff8568cf747b800eb21b86c4a2c5e7 | Exact cardinality of the toric point subgroup (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_natCard_toricPts.lean | 124c9045e39c8bdb324c36aec7549ec95f4ebf00 | Exact cardinality of the toric point subgroup (proof module) |
+| Theorems/Thm_ModularCurve_natCard_torsion_jZero_eq_pow_finrank_periodLattice.lean | 25d2c6ec6edc5c857b7823fa0a2ebfd5c1e76e91 | Torsion cardinality from period-lattice rank (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_natCard_torsion_jZero_eq_pow_finrank_periodLattice.lean | c75f801544b69df7851f4857e5d0336790f72569 | Torsion cardinality from period-lattice rank (proof module) |
+| Theorems/Thm_ModularCurve_finrank_periodLattice_eq_two_mul_genusFF.lean | bc55d7863e5fe2c30ce818227d9399919796daf9 | Period-lattice rank and modular-function-field genus identity (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_finrank_periodLattice_eq_two_mul_genusFF.lean | bf551a31b1388b1ce490af0297054f9212df69e6 | Period-lattice rank and modular-function-field genus identity (proof module) |
+| Theorems/Thm_ModularCurve_modularFunctionFieldC_eq_modularFunctionFieldFullC.lean | 26ba556dc6bdc0c9bbc72e303ee9dedeea0beffb | Comparison of complex modular-function field and the full modular-function field (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_modularFunctionFieldC_eq_modularFunctionFieldFullC.lean | 19c24794ef914b3c959ffc340b441140e236356e | Comparison of complex modular-function field and the full modular-function field (proof module) |
+| Theorems/Thm_ModularCurve_genusFF_modularFunctionFieldFullC_eq_genusFF_modularFunctionFieldBar.lean | 037a51e019a07e3c8a78d652462aca5e9939be72 | Genus comparison for full and algebraic-closure modular-function fields (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_genusFF_modularFunctionFieldFullC_eq_genusFF_modularFunctionFieldBar.lean | 17f22029dfab4b3d0d64432e7230cfc1ba6bf186 | Genus comparison for full and algebraic-closure modular-function fields (proof module) |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_smul_mem_finPts.lean | cdec9c402cea7b3e2d46c08d8823d63400de5d3d | Stability of finite points under the decomposition action (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_smul_mem_finPts.lean | 45d82b72d9eb74da2eea76a9a927dd7f28ca40bb | Stability of finite points under the decomposition action (proof module) |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_smul_mem_toricPts.lean | 1e3e5551d44546c89fc16e086efc9dbc12f5bfeb | Stability of toric points under the decomposition action (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_smul_mem_toricPts.lean | fe8da07c3d6a269292cc01e85577aab2b362153e | Stability of toric points under the decomposition action (proof module) |
+| Theorems/Thm_ModularCurve_degeneracyPushforwardPair_heckeOperatorBar_of_not_dvd.lean | 3f2c850d8d2a8b33e2081301428a1fcf142af352 | Hecke operator decomposition through the two degeneracy pushforwards (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_degeneracyPushforwardPair_heckeOperatorBar_of_not_dvd.lean | 918864f49d4da98a70d41a811cb735fa13528752 | Hecke operator decomposition through the two degeneracy pushforwards (proof module) |
+| Theorems/Thm_ModularCurve_heckeInputsAll.lean | c1b249950d72c3e95db88ff71ff261407c2af75b | Prime-level Hecke input construction (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_heckeInputsAll.lean | c229db1a2807899e8358c59d295c03606b6404ac | Prime-level Hecke input construction (proof module) |
+| Theorems/Thm_ModularCurve_heckeGen_smul_galois_smul.lean | cc370475cf27da1f28ba77977975cd0c513c5069 | Commutation of Hecke generators and Galois action (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_heckeGen_smul_galois_smul.lean | 0ca0dbd2d9faec1bfa130ebc863c1195317383c8 | Commutation of Hecke generators and Galois action (proof module) |
+| Theorems/Thm_ValuationSubring_exists_isFrobeniusAt_of_liesOverPrime_algebraicClosure_rat.lean | 34398cd19082e9961495606931e625b2b844f786 | Existence of a Frobenius element at a prime place (theorem wrapper) |
+| P2M/Sol/S_ValuationSubring_exists_isFrobeniusAt_of_liesOverPrime_algebraicClosure_rat.lean | dbf75ee5a8d942246e1233c8d250d06fdb5f8cc0 | Existence of a Frobenius element at a prime place (proof module) |
+| Theorems/Thm_ModularCurve_reductionModL_surjective.lean | 18a8d62b0a0d954d1a0948c628743853cd5e5780 | Surjectivity of the full mod-l reduction map (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_reductionModL_surjective.lean | cea1cb106b0b97ba1797546a79695d1f9609641c | Surjectivity of the full mod-l reduction map (proof module) |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_finite_fixedPoints_frobSp_comp_self.lean | facde2d179a06e515db218d3e94ae05b686fbdbb | Finite fixed points of the Frobenius specialization composite (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_fixedPoints_frobSp_comp_self.lean | db5a69d50ae485120f528d65b7e66e6389d54e33 | Finite fixed points of the Frobenius specialization composite (proof module) |
+| Theorems/Thm_AddMonoidHom_exists_pos_forall_nsmul_eq_zero_of_add_eq_zero_of_finite_fixedPoints_comp_self.lean | 35d3ffa1679fdfb016527f3db229f0adbe0c80c2 | Finite-fixed-point argument forcing an integer annihilator (theorem wrapper) |
+| P2M/Sol/S_AddMonoidHom_exists_pos_forall_nsmul_eq_zero_of_add_eq_zero_of_finite_fixedPoints_comp_self.lean | 281f785745e6bc0ce808df6e83d501676e14c1c8 | Finite-fixed-point argument forcing an integer annihilator (proof module) |

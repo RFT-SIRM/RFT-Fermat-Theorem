@@ -152,3 +152,8 @@ Section 6.11 maps the finite ptsN Hopf quotient, ExtN factorization through the 
 ## S5 prime-to-p algebraic abq family
 
 Section 6.12 maps construction of the level-compatible abq homomorphisms, their toric kernel, full torsion range, decomposition-group equivariance and Hecke equivariance. Four supporting definitions and six theorem/proof pairs are now pinned. Direct reduction/torsion/cardinality/Hecke helper imports and the separate geometric abq-fibre/degeneracy map remain open.
+
+
+## S5 abq reduction, cardinality and Hecke/Frobenius support
+
+Section 6.13 maps the direct reduction/torsion support, exact subgroup cardinalities and period-lattice/genus exponent, decomposition-group and Hecke equivariance, and Frobenius fixed-point argument. Thirty supporting definitions and 26 theorem/proof pairs are now pinned. Deeper imports inside those proof modules and the geometric abqFibre/degeneracy construction remain open.

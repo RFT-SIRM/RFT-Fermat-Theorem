@@ -195,3 +195,8 @@ Section 6.11 of the S5 dependency map traces the ExtN factorization predicate, t
 ## S5 sixteenth-pass algebraic abq family audit
 
 Section 6.12 of the S5 dependency map records the compatible abq homomorphisms from prime-to-p Neron finite points to the product of two JZero groups, the toric kernel criterion, the cardinality argument for the full torsion range, and decomposition-group and Hecke-generator equivariance. Sixteen source pins were added: four supporting definitions and six theorem/proof pairs. The proof modules' reduction, torsion-lifting, Henselian, cardinality/genus, Hecke/Frobenius and degeneracy helper imports remain a distinct open support tree; the geometric torus/abq special-fibre and flat-surjective degeneracy construction is also still open. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 seventeenth-pass abq support dependency audit
+
+Section 6.13 of the S5 dependency map records the direct support layer for the algebraic abq family: finPts membership, geometric-point extensionality, reduction surjectivity/injectivity, toric inclusions, Henselian/residue conditions, exact finPts/toricPts/torsion cardinalities, period-lattice/genus comparison, decomposition action, Hecke degeneracy and Frobenius finite-fixed-point arguments. Eighty-two source pins were added: 30 supporting definitions and 26 theorem/proof pairs. The theorem imports inside those solutions remain a separate recursive layer, as does the geometric abqFibre/torus special-fibre degeneracy construction. S5 remains PARTIALLY_SOURCE_AUDITED.

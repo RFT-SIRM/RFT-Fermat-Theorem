@@ -27,7 +27,7 @@ The current source-level map and its limits are recorded in [S3 dependency map](
 5. Close the affine Hartogs fraction-field criterion and the scheme-theoretic sheaf/affine-cover gluing infrastructure.
 6. Close generic-graph scheme-theoretic image, birational DVR-stalk and fromSpecStalk spreading-out transitive imports.
 7. Close regular-local/Cohen-Macaulay dimension and fppf kernel-pair descent below diagonal-difference extension.
-8. Close the remaining abq reduction/torsion/cardinality/Hecke helper imports and the geometric torus/abq special-fibre, kernel-pair and flat-surjective degeneracy graph; then complete Chebotarev/Eisenstein support and the line-by-line Ribet Theorem 6.1 hypothesis comparison. The algebraic abq family wrappers/proofs are now pinned.
+8. Close the recursive theorem imports beneath the abq reduction/torsion/cardinality/Hecke helper layer: finite scheme-kernel section counts, period-lattice basis/Hecke stability, good-place/constant-reduction existence, q-expansion and genus/divisor formulae, Hecke degeneracy-divisor identities and Frobenius specialization. Then close the geometric torus/abq special-fibre, kernel-pair and flat-surjective degeneracy graph, Chebotarev/Eisenstein support and the full Ribet Theorem 6.1 comparison.
 9. Complete the abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.
 10. Finish the prime-selection/Chebotarev and Eisenstein-component support chain; compare local hypotheses line-by-line with Ribet Theorem 6.1 and the Neron-model lemmas.
 11. Trace S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism.
