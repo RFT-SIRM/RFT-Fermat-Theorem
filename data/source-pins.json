@@ -11386,6 +11386,56 @@
           "path": "Definitions/Def_AlgebraicCurve_ComplexLineIntegral.lean",
           "blob_sha": "c82bffd7167b8dc2b3fa70c1c7acb923f26eced0",
           "role": "complex line-integral and path-period infrastructure for Abel–Jacobi divisors"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_localParam_meromorphicOrderAt_evalAt_eq_ord_complex.lean",
+          "blob_sha": "ec74dd8aab13c98f99e06b47a2e7911da381ac37",
+          "role": "local parameter with meromorphic order equal to place order (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_localParam_meromorphicOrderAt_evalAt_eq_ord_complex.lean",
+          "blob_sha": "d4c6333c7e182f15d196faa93ce1a7b77be5121a",
+          "role": "local parameter with meromorphic order equal to place order (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_localParam_eventually_eq_comp_evalAt_complex.lean",
+          "blob_sha": "3c4309c79563d26eafaffb782326c5783872a751",
+          "role": "uniqueness/composition identity for local-parameter place charts (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_localParam_eventually_eq_comp_evalAt_complex.lean",
+          "blob_sha": "a67f482d4665361d28ba76a9a78c69fbeb332e9a",
+          "role": "uniqueness/composition identity for local-parameter place charts (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_finset_forall_exists_localParam_eq_complex.lean",
+          "blob_sha": "2f15303b425371c6290f760d05deb661e92e3403",
+          "role": "finite cover of the complex place space by local-parameter charts (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_finset_forall_exists_localParam_eq_complex.lean",
+          "blob_sha": "4ee594116ad2632549dd6cabad853e4a9ee87836",
+          "role": "finite cover of the complex place space by local-parameter charts (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_connectedSpace_of_chartedSpace_of_meromorphicOrderAt_eq_ord_complex.lean",
+          "blob_sha": "f9fcca7f4ab6e7b876f3209fb4d8b675a458ecec",
+          "role": "connectedness of the complex place space from chartwise meromorphic order identities (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_connectedSpace_of_chartedSpace_of_meromorphicOrderAt_eq_ord_complex.lean",
+          "blob_sha": "c2bde6dc5903767e9d6f9d2f5bb0024621a0081c",
+          "role": "connectedness of the complex place space from chartwise meromorphic order identities (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_forall_ord_eq.lean",
+          "blob_sha": "213936f9a52aaef5ea19ff1160783123fd8a025f",
+          "role": "element realizing prescribed orders at a finite set of places (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_forall_ord_eq.lean",
+          "blob_sha": "79dfa1f36fb2df1d1e35804d4cada1cc4023ff9f",
+          "role": "element realizing prescribed orders at a finite set of places (proof)"
         }
       ]
     },

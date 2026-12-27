@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.67 pins nine theorem-wrapper/solution pairs and the ComplexLineIntegral definition (nineteen exact pins) beneath the constant-field Pic0 divisibility branch. The next recursive layer is substantial: the complex charted-order proof needs local-parameter and connected-chart lemmas; the Abel–Jacobi principal-divisor proof needs differential-order, regular path-integral and path-period principal-divisor lemmas; the degree-zero period proof needs analyticAt/readDifferential/isPrimitiveAlong lemmas; the genusFF equality needs upper/lower constant-extension genus bounds; the good constant-reduction place-map needs regular-prolongation residue-surjectivity; constant reduction needs valuation-subring retraction/section; genus-Riemann index needs Stichtenoth genus; and the range-algebraMap criterion needs comap and ord-algebraMap lemmas. Continue recursively, then close the abq family. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.68 pins five theorem-wrapper/solution pairs (ten exact pins) for local-parameter meromorphic-order charts, their composition uniqueness, a finite chart cover of the complex place space, connectedness of the place space, and realization of prescribed orders on a finite set. This closes the direct import boundary of the 483-line charted-space meromorphic-order theorem. The 1,143-line local-parameter construction still has four direct theorem imports to audit: power-series coefficient bounds, a degree-one Hahn/Laurent-series place homomorphism, finite-dimensionality of an adjoined transcendental extension, and transcendence from nonzero place order. Continue with those, then the remaining Abel–Jacobi path-period and constant-reduction branches. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2319,7 +2319,17 @@
         "P2M/Sol/S_AlgebraicCurve_exists_genus_riemannIndex_of_isCurveOver.lean",
         "Theorems/Thm_AlgebraicCurve_Place_mem_range_algebraMap_of_forall_ord_eq_zero_of_isAlgClosed.lean",
         "P2M/Sol/S_AlgebraicCurve_Place_mem_range_algebraMap_of_forall_ord_eq_zero_of_isAlgClosed.lean",
-        "Definitions/Def_AlgebraicCurve_ComplexLineIntegral.lean"
+        "Definitions/Def_AlgebraicCurve_ComplexLineIntegral.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_exists_localParam_meromorphicOrderAt_evalAt_eq_ord_complex.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_localParam_meromorphicOrderAt_evalAt_eq_ord_complex.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_localParam_eventually_eq_comp_evalAt_complex.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_localParam_eventually_eq_comp_evalAt_complex.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_exists_finset_forall_exists_localParam_eq_complex.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_finset_forall_exists_localParam_eq_complex.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_connectedSpace_of_chartedSpace_of_meromorphicOrderAt_eq_ord_complex.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_connectedSpace_of_chartedSpace_of_meromorphicOrderAt_eq_ord_complex.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_exists_forall_ord_eq.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_forall_ord_eq.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

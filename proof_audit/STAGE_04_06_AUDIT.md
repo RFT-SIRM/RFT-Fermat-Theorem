@@ -540,3 +540,8 @@ The Pic0 divisibility chain now includes its six immediate constant-field and Ab
 ### S5 constant-field Abel–Jacobi and valuation support — §6.67
 
 The place-divisor n-divisibility proof now has its immediate constant-field, complex Abel–Jacobi and valuation support modules pinned. The next layer is not closed: the complex charted-order proof depends on local parameters and connected charts; the path-period proofs depend on analytic differential and regular path-integral lemmas; constant-extension genus equality depends on genus upper/lower bounds; good reduction depends on regular-prolongation residue-surjectivity; and place descent depends on valuation-ring retraction/section and comap identities. These remain source-audit obligations. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 complex local-parameter and place-space chart support — §6.68
+
+The charted-space meromorphic-order theorem's immediate helper graph is now pinned through five supporting theorem pairs. These provide a local parameter with the correct meromorphic order, uniqueness of the local chart up to evaluation, a finite chart cover, connectedness of the place space, and finite-set order interpolation. The local-parameter construction itself remains open at its power-series, Hahn/Laurent place, finite-dimensionality and transcendence inputs. S5 remains **PARTIALLY_SOURCE_AUDITED**.
