@@ -125,7 +125,7 @@ This is still a source-level dependency map, not a completed transitive audit. S
 
 ## S5 third-pass Néron/finite-part dependency audit
 
-The [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md), Section 6, now records the precise fixed-field base, the repository's formal Néron mapping property, the definitions of ExtN and finPts, and the two distinct extension routes. Inertia-invariant points descend to the fixed field before applying Néron uniqueness; points supplied by the finite-flat Hopf model are extended by the finite-scheme/idempotent/gluing/valuative chain. The audit does not treat finite order by itself as enough for finite-part membership.
+The [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md), Section 6, distinguishes the Neron base shRing A (the valuation ring of the inertia-fixed field) from A (the valuation ring above p). ExtN means extension of the generic point to an A-valued point over shPt A, not merely a section over shRing A. Inertia-invariant points first descend to the fixed field and are then extended by the Neron mapping property over shRing A before base change to A; points supplied by the finite-flat Hopf model use a finite morphism pulled back to A and the valuative criterion. The audit does not treat finite order by itself as enough for finite-part membership.
 
 S5 remains PARTIALLY_SOURCE_AUDITED. The transitive idempotent, Hopf-character, relative-group-law, Néron-glue and generic/special-fibre comparison dependencies remain open, as do the abq-fibre/degeneracy and Chebotarev/Eisenstein branches.
 

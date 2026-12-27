@@ -86,7 +86,7 @@ The p-step now has a dedicated [dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_M
 
 ## S5 Néron extension and finite-part route
 
-Section 6 of the [S5 p-step dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) distinguishes (i) descent of inertia-invariant points to the inertia-fixed field followed by the Néron mapping property, and (ii) extension of points from the finite-flat Hopf model through finite-scheme construction, Henselian idempotent decomposition, relative-group-law gluing and valuative lifting. finPts membership is exactly torsion plus ExtN, not finite order alone. All deeper transitive and literature obligations remain open; S5 remains partial.
+Section 6 of the [S5 p-step dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) distinguishes the Neron base shRing A from the original valuation ring A used in ExtN. ExtN is an A-valued extension over shPt A: the inertia-invariant route first extends over shRing A and then base-changes to A, while the finite-flat Hopf route pulls its finite model back to A and applies the valuative criterion. finPts membership is exactly torsion plus ExtN, not finite order alone. All deeper transitive and literature obligations remain open; S5 remains partial.
 
 
 ## S5 global Neron-glue construction
