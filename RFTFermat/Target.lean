@@ -1,6 +1,8 @@
 module
 
-import Mathlib.NumberTheory.FLT.Basic
+public import Mathlib.NumberTheory.FLT.Basic
+
+@[expose] public section
 
 namespace RFTFermat
 
