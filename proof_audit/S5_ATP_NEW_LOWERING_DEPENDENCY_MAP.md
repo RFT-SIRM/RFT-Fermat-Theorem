@@ -814,6 +814,19 @@ This pass adds **two theorem-wrapper/solution pairs (four exact upstream pins)**
 S5 remains **PARTIALLY_SOURCE_AUDITED**; this is direct source inspection and pinning, not a local replay of the external proof.
 
 
+## 6.30 Coefficient embedding and separating-transcendence inputs
+
+The parent generic-fibre proof uses `ModularCurve.coeffEmb_jq` to identify the coefficient embedding of the rational q-series with `jqModC). This section pins its theorem wrapper and solution. The solution imports only the already pinned `Def_ModularCurve_JqCoeff` and `Def_ModularCurve_LaurentCoeff` definitions, with no custom theorem imports.
+
+The curve-over criterion also requires a separating transcendental generator. The pair `AlgebraicCurve.IsCurveOver.exists_separating_transcendental` supplies an element (t) that is transcendental over the base, generates a finite-dimensional intermediate extension, and leaves a separable extension above it, under the stated perfect-field, essentially-finite-type and curve-over hypotheses. Its proof module uses only the already pinned `Def_AlgebraicCurve_IsCurveOver` and `Def_ModularCurve_CanonicalDivisor` definitions and has no custom theorem imports.
+
+The generic-fibre argument also needs to transfer a known finite-dimensional simple adjunction to a different transcendental generator. The pair `AlgebraicCurve.finiteDimensional_adjoin_of_transcendental` states precisely this transfer: given (x) with `FiniteDimensional (adjoin K {x}) F`, every (t) transcendental over (K) also has `FiniteDimensional (adjoin K {t}) F`. Its proof uses Mathlib transcendence-basis and algebraic-closure infrastructure, with no custom theorem imports and no project definition imports.
+
+This pass adds **three theorem-wrapper/solution pairs (six exact source pins)**. The direct definition dependencies were already pinned. The pairs cover coefficient identification and two field-theoretic inputs used by the generic-fibre construction; they do not close the entire curve-over criterion or the parent generic-fibre theorem. Still open are the criterion's `isCurveOver_of_transcendental` and its finite-residue-field, rational-function-field and Kähler-rank inputs; the `essFiniteType_modularFunctionFieldBar` theorem and jBar/jNBar adjunction; and the recursive Laurent/Puiseux/Place imports below that adjunction.
+
+S5 remains **PARTIALLY_SOURCE_AUDITED**. No local replay of the full external Lean proof is claimed.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

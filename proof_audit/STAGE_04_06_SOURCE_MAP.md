@@ -235,3 +235,8 @@ Section 6.28 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) r
 ## S5 Igusa generic-fibre chart-algebra and Galois bridge
 
 Section 6.29 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the two direct chart/model proof modules: the finite/infinite chart algebra equivalences with coefficient-embedding compatibility, followed by the generic-fibre model isomorphism and arithmetic Galois-compatible point/place correspondence. Two theorem-wrapper/solution pairs (four file pins) were added. The one custom theorem import is already pinned; the second solution has none, and all direct definitions were previously pinned. Parent generic-fibre inputs remain open.
+
+
+## S5 Igusa coefficient and separating-transcendence inputs
+
+Section 6.30 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records three selected field-theoretic inputs: the coefficient identity `coeffEmb_jq`, transfer of finite-dimensionality between simple transcendental adjunctions, and existence of a separating transcendental generator for an essentially finite-type curve-over extension. Three theorem-wrapper/solution pairs (six file pins) were added. All direct definition imports were already pinned, and these solution bodies have no custom theorem imports.

@@ -1588,3 +1588,15 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_ModularCurve_IgusaScheme_exists_algEquiv_tensor_chartAlg_chartRing.lean | 067b183f149e674217a343f101dca0557869d0bc | S5 Igusa generic-fibre chart dependency: constructs the finite and infinite chart-ring algebra equivalences and proves coefficient-embedding compatibility |
 | Theorems/Thm_ModularCurve_IgusaScheme_exists_genericFibreIso_galoisCompat_of_algEquiv_chartAlg_chartRing.lean | df9d5957b536c277c720683df0ac81b27c760d6e | S5 Igusa generic-fibre chart dependency: theorem wrapper for the generic-fibre curve-model isomorphism and arithmetic Galois compatibility |
 | P2M/Sol/S_ModularCurve_IgusaScheme_exists_genericFibreIso_galoisCompat_of_algEquiv_chartAlg_chartRing.lean | a85afe662613661540736de5bd227dd80ce99aaf | S5 Igusa generic-fibre chart dependency: constructs the generic-fibre isomorphism from chart algebra equivalences and verifies the Galois action on point-place correspondence |
+
+
+## 32. File-level pins for the S5 Igusa coefficient and transcendence inputs
+
+| Path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_ModularCurve_coeffEmb_jq.lean | deb646f6cc681bc0213e1f390de646ee47e93ff9 | S5 Igusa generic-fibre field input: coefficient embedding of the rational q-series into the modular-function coefficient field |
+| P2M/Sol/S_ModularCurve_coeffEmb_jq.lean | 69064790f26dbec195c6ab07027ea1ea2d0c4549 | S5 Igusa generic-fibre field input: identifies the coefficient embedding with jqModC and proves q-expansion coefficient identities |
+| Theorems/Thm_AlgebraicCurve_finiteDimensional_adjoin_of_transcendental.lean | ef244d8a2107b6ecb930fdf4111aa099007aaf97 | S5 Igusa generic-fibre field input: transfers finite-dimensionality from one simple adjunction to any transcendental generator |
+| P2M/Sol/S_AlgebraicCurve_finiteDimensional_adjoin_of_transcendental.lean | aada242d6582806405e5b7a17b94839cdd915cb9 | S5 Igusa generic-fibre field input: transcendence-basis and algebraic-closure proof for the finite-dimensionality transfer |
+| Theorems/Thm_AlgebraicCurve_IsCurveOver_exists_separating_transcendental.lean | c61a7add539bf48c993fc48c5b2a3d9456e1b534 | S5 Igusa generic-fibre field input: existence of a separating transcendental generator for an essentially finite-type curve-over extension |
+| P2M/Sol/S_AlgebraicCurve_IsCurveOver_exists_separating_transcendental.lean | 9efacdf9fdd038fb93f1cd9db97aacfb87199f0b | S5 Igusa generic-fibre field input: constructs a separating transcendental element using transcendence degree and Kähler differentials |
