@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as a mathematical research and verification project."
+type: software
+title: "RFT-Fermat-Theorem"
+abstract: >-
+  A source-pinned research and verification project for Fermat's Last Theorem.
+  It audits a published Lean 4 formalization of the Frey-Serre-Ribet-Wiles-
+  Taylor-Wiles proof route, records the exact mathematical statement and
+  source dependencies, and develops a separate local Lean statement bridge
+  and a classical reconstruction dossier. It does not claim a new proof of
+  Fermat's Last Theorem and does not present external formalization results
+  as locally reproduced.
+authors:
+  - family-names: Zaprudnov
+    given-names: Evgeny
+    affiliation: RFT-SIRM Research
+    orcid: "https://orcid.org/0009-0007-8052-390X"
+version: "0.1.0-pre"
+keywords:
+  - Fermat's Last Theorem
+  - number theory
+  - elliptic curves
+  - modular forms
+  - Galois representations
+  - formal verification
+  - Lean 4
+  - mathematical reconstruction
+license: Apache-2.0
+repository-code: "https://github.com/RFT-SIRM/RFT-Fermat-Theorem"

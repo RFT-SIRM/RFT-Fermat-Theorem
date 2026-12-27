@@ -1,0 +1,16 @@
+Copyright 2026 Evgeny Zaprudnov.
+
+This repository contains original research documentation, source-pin records, registry data, validation scripts, Lean statement-bridge material and project configuration prepared for the RFT-SIRM Fermat research programme. The original material is made available under the Apache License, Version 2.0.
+
+External works are cited and pinned for reference; their source trees are not copied into this repository and are not relicensed by this NOTICE. In particular:
+
+- The complete FLT Lean formalization at https://github.com/anthropics/fermats-last-theorem is a separate external work. Its authorship, copyright and Apache-2.0 license remain with that repository.
+- The Imperial College London FLT project at https://github.com/ImperialCollegeLondon/FLT is a separate upstream project. Its authorship and licensing remain with that repository.
+- Mathlib is a separate dependency with its own repository, revision and licensing notices.
+- Wiles, Taylor–Wiles, Ribet and other cited papers retain their respective authorship and publication terms.
+
+This NOTICE is informational. It does not grant rights to third-party works, change their licenses or imply that the authors of external projects contributed to this repository.
+
+Author: Evgeny Zaprudnov  
+Affiliation: RFT-SIRM Research  
+ORCID: https://orcid.org/0009-0007-8052-390X
