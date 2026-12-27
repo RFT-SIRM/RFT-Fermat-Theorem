@@ -92,7 +92,9 @@ class ProjectIntegrityTests(unittest.TestCase):
         claims = json.loads((ROOT / "data/claims.json").read_text(encoding="utf-8"))
         claim = next(item for item in claims["claims"] if item["id"] == "FLT-SOURCE-001")
         self.assertIn("p >= 17", claim["scope"])
-        self.assertIn("open", " ".join(claim["remaining_obligations"]).lower())
+        self.assertIn("dependency graph remains open", claim["scope"].lower())
+        self.assertTrue(claim["remaining_obligations"])
+        self.assertIn("Continue S3", claim["next_step"])
 
 
 if __name__ == "__main__":
