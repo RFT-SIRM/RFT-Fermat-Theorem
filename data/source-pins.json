@@ -7876,6 +7876,46 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_range_moduleIota_app_and_injective.lean",
           "blob_sha": "33d44380bc33463a92e0f45d346f0964a60a1088",
           "role": "S5 Poincare/ideal-sheaf pullback subtree: identifies ideal sections with the kernel of the quotient-scheme map (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_smoothOfRelativeDimension_of_irreducibleSpace.lean",
+          "blob_sha": "7ce783274ae4915dce4d506840e986012dd20b7f",
+          "role": "S5 Igusa local-geometry dependency: relative-dimension theorem for a smooth morphism over an irreducible space (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_smoothOfRelativeDimension_of_irreducibleSpace.lean",
+          "blob_sha": "8fdd1029e05138c4cf6a7f6c32a899b078766f1d",
+          "role": "S5 Igusa local-geometry dependency: standard-smooth localization and dimension argument (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_igusaTo_of_smooth_fiber.lean",
+          "blob_sha": "043502f58f731b29695f10ee5b4fe84a74e3fd9a",
+          "role": "S5 Igusa local-geometry dependency: relative-dimension-one smoothness of the Igusa morphism from smooth fibres (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_igusaTo_of_smooth_fiber.lean",
+          "blob_sha": "36bfd341fcc5c57de88fd7485d7d5d05392d1e4c",
+          "role": "S5 Igusa local-geometry dependency: applies the smooth-fibre relative-dimension criterion (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_flat_igusaTo.lean",
+          "blob_sha": "1e45420ef6280b67cfbdc3bf98550dbd7814bfc1",
+          "role": "S5 Igusa local-geometry dependency: flatness of the Igusa morphism (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_flat_igusaTo.lean",
+          "blob_sha": "4259fb89a6725f662c14dd9f50f4a1774f16a107",
+          "role": "S5 Igusa local-geometry dependency: torsion-free algebra over a Dedekind base and the pinned principal-ideal-ring criterion (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_isIntegral.lean",
+          "blob_sha": "5823f2dd455580620d4ec56af0ea59f120855ca3",
+          "role": "S5 Igusa local-geometry dependency: integrality of the Igusa scheme (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isIntegral.lean",
+          "blob_sha": "12872cdf794cc4a6a119525296ae8783c85adb7a",
+          "role": "S5 Igusa local-geometry dependency: irreducibility from the overlapping charts and reducedness of the scheme (proof module)"
         }
       ]
     },

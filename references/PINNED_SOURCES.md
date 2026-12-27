@@ -1564,3 +1564,17 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_CategoryTheory_MonoidalCategory_nonempty_iso_of_tensor_iso_tensorUnit.lean | d9c1f1e8ca360fc840031d0f42b89ac88fc578e5 | S5 Poincare ideal-sheaf subtree: braided monoidal coherence argument (proof module) |
 | Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_range_moduleIota_app_and_injective.lean | 791b957dbe2205edde16434e229453ba9b9b28ca | S5 Poincare ideal-sheaf subtree: range of ideal-sheaf module inclusion and its injectivity (theorem wrapper) |
 | P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_range_moduleIota_app_and_injective.lean | 33d44380bc33463a92e0f45d346f0964a60a1088 | S5 Poincare ideal-sheaf subtree: identifies ideal sections with the kernel of the quotient-scheme map (proof module) |
+
+
+## 30. File-level pins for the S5 Igusa local-geometry dependency slice
+
+| Path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicGeometry_smoothOfRelativeDimension_of_irreducibleSpace.lean | 7ce783274ae4915dce4d506840e986012dd20b7f | S5 Igusa local geometry: relative-dimension theorem for a smooth morphism over an irreducible space |
+| P2M/Sol/S_AlgebraicGeometry_smoothOfRelativeDimension_of_irreducibleSpace.lean | 8fdd1029e05138c4cf6a7f6c32a899b078766f1d | S5 Igusa local geometry: standard-smooth localization and dimension argument |
+| Theorems/Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_igusaTo_of_smooth_fiber.lean | 043502f58f731b29695f10ee5b4fe84a74e3fd9a | S5 Igusa local geometry: relative-dimension-one smoothness of the Igusa morphism from smooth fibres |
+| P2M/Sol/S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_igusaTo_of_smooth_fiber.lean | 36bfd341fcc5c57de88fd7485d7d5d05392d1e4c | S5 Igusa local geometry: applies the smooth-fibre relative-dimension criterion |
+| Theorems/Thm_ModularCurve_IgusaScheme_flat_igusaTo.lean | 1e45420ef6280b67cfbdc3bf98550dbd7814bfc1 | S5 Igusa local geometry: flatness of the Igusa morphism |
+| P2M/Sol/S_ModularCurve_IgusaScheme_flat_igusaTo.lean | 4259fb89a6725f662c14dd9f50f4a1774f16a107 | S5 Igusa local geometry: torsion-free algebra over a Dedekind base and the pinned principal-ideal-ring criterion |
+| Theorems/Thm_ModularCurve_IgusaScheme_isIntegral.lean | 5823f2dd455580620d4ec56af0ea59f120855ca3 | S5 Igusa local geometry: integrality of the Igusa scheme |
+| P2M/Sol/S_ModularCurve_IgusaScheme_isIntegral.lean | 12872cdf794cc4a6a119525296ae8783c85adb7a | S5 Igusa local geometry: irreducibility from the overlapping charts and reducedness of the scheme |

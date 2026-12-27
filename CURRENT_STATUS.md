@@ -22,7 +22,7 @@ An external MIT verification record reports successful checks of three equivalen
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected proof slices 6.22–6.27 cover q-expansion/Hecke/PhiGen, sheaf/frame/norm/Cech/K0, supersingular/genus/norm-rank/DVR, dual-number/Ribet-matrix reduced pullback, the direct two-hop norm-to-Frobenius import layer, and its nested Poincare ideal-sheaf pullback subtree (nine additional theorem/proof pairs). Igusa geometry, JZero Hecke/period-lattice, modular function-field, Frobenius-separability, both-pushforwards-zero abq-fibre/degeneracy, adelic/valuation foundations and Ribet comparison remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected proof slices 6.22–6.28 cover q-expansion/Hecke/PhiGen, sheaf/frame/norm/Cech/K0, supersingular/genus/norm-rank/DVR, dual-number/Ribet-matrix reduced pullback, the two-hop norm-to-Frobenius import layer, its Poincare ideal-sheaf subtree, and Igusa local smoothness/flatness/integrality. The generic-fibre model/Galois compatibility, JZero Hecke/period-lattice, modular function-field, Frobenius-separability, both-pushforwards-zero abq-fibre/degeneracy, adelic/valuation foundations and Ribet comparison remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
 Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
@@ -31,14 +31,14 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- The verified green `main` baseline entering this Frobenius norm-pushforward audit pass is commit `7bb154ab96cc6b1641379fec8e2f2566fb71be2f`, verified by [Actions run 52106356672](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52106356672). This pass is evaluated separately on its own exact HEAD.
+- The verified green `main` baseline entering this Igusa local-geometry audit pass is commit `1fd6c5baac027f1c2c5bce80f122f0c877cd1acf`, verified by [Actions run 52107173166](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52107173166). This pass is evaluated separately on its own exact HEAD.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates
 
 1. Complete S3's p≥17 and exceptional-prime dependency graph.
 2. Trace both S4 lifting proofs through their deformation, Hecke/Galois and patching imports; compare exact hypotheses with primary sources.
-3. Close the recursive helper imports beneath the two-hop Frobenius norm-pushforward source slice (Picard ideal-sheaf, Igusa smooth/flat/integral, JZero Hecke/period-lattice, Laurent/Kähler and Frobenius-separability trees). Then finish the both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy, Riemann–Roch/Place/valuation and Chebotarev/Eisenstein dependencies; compare exact hypotheses with Ribet Theorem 6.1 and the Neron-model lemmas. Full upstream Lean replay remains a separate acceptance gate.
+3. Close the Igusa generic-fibre curve-model/Galois compatibility proof and its q-expansion/function-field inputs; then trace JZero Hecke/period-lattice and constant-field divisor/place, Laurent/Kähler and Frobenius-separability trees. Finish the both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy, Riemann–Roch/Place/valuation and Chebotarev/Eisenstein dependencies; compare exact hypotheses with Ribet Theorem 6.1 and the Neron-model lemmas. Full upstream Lean replay remains a separate acceptance gate.
 4. Write the complete classical reconstruction with every hypothesis and reference.
 5. Run final clean-checkout CI and review citations, licensing, metadata and claims.
 

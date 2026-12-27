@@ -225,3 +225,8 @@ Section 6.26 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) r
 ## S5 Poincare ideal-sheaf pullback subtree
 
 Section 6.27 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the recursive proof support under the Poincare inverse-module pullback: ideal comap/multiplication, invertible powers, inverse-module and pullback-module comparison, local surjectivity, invertible module criteria, monoidal tensor-unit cancellation, and the ideal-module range helper. Nine theorem-wrapper/solution pairs (18 file pins) were added. The existing duality and PresheafOfModules theorem dependencies and all direct definitions were already pinned, closing this branch's selected custom theorem imports.
+
+
+## S5 Igusa local smoothness/flatness/integrality slice
+
+Section 6.28 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the local geometric proof inputs used by the aggregate Igusa theorem: the smooth-fibre relative-dimension-one result and its irreducible-space criterion, flatness over the Dedekind base, and integrality from the two-chart geometry. Four theorem-wrapper/solution pairs (eight file pins) were added. The separate generic-fibre model/Galois-compatibility dependency remains open.

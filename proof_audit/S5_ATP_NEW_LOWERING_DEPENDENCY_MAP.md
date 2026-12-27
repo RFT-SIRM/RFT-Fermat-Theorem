@@ -784,6 +784,23 @@ The imported support pairs `Modules.IsInvertible.dual`, `Modules.IsInvertible.pu
 Accordingly, the direct custom theorem-import subtree beneath the Poincare ideal-sheaf pullback is now source-pinned through its terminal helper modules. This closes only this branch; it does not close the remaining Igusa geometry, JZero Hecke/period-lattice, function-field Laurent/Kähler or Frobenius-separability branches recorded in section 6.26. The both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy case, Riemann–Roch/adelic and Place/valuation foundations, Chebotarev/Eisenstein/Ribet comparison, and full upstream Lean replay remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.28 Igusa morphism: smoothness, flatness and integrality
+
+The aggregate theorem `ModularCurve.IgusaScheme.isProper_and_smooth_and_geometricallyIntegral` uses the local geometry of the Igusa morphism in three explicit places: `flat_igusaTo` supplies flatness before the generic-fibre argument; `isIntegral` supplies integrality of the Igusa scheme; and `smoothOfRelativeDimension_one_igusaTo_of_smooth_fiber` supplies the final relative-dimension-one smoothness step.
+
+This pass pins four theorem-wrapper/solution pairs (eight exact upstream files):
+
+1. `IgusaScheme.smoothOfRelativeDimension_one_igusaTo_of_smooth_fiber`, together with `AlgebraicGeometry.smoothOfRelativeDimension_of_irreducibleSpace`, its actual proof helper. The proof applies the smooth-fibre criterion and the relative-dimension calculation over an irreducible base.
+2. `IgusaScheme.flat_igusaTo`. The solution constructs an affine open cover and proves torsion-freeness over the Dedekind base, using the already pinned principal-ideal-ring localization theorem.
+3. `IgusaScheme.isIntegral`. Its solution establishes irreducibility through the overlapping chart images and reducedness of the scheme, then combines them into integrality.
+
+The directly used definitions `Def_ModularCurve_IgusaScheme` and `Def_GaloisRep_Flat`, as well as `GaloisRep.isPrincipalIdealRing_ratLocalizedAt` and the relative-dimension descent support, were already pinned. No new definition pins were needed.
+
+The aggregate solution imports `AlgebraicGeometry.Smooth.descendsAlong_surjective_inf_flat_inf_quasiCompact`, but no use-site for that theorem was found in the inspected solution body; it is not counted here as an active proof edge. The independent `exists_curveModel_genericFibre_iso_and_galoisCompat` call is used in the generic-fibre construction and remains open. Its q-expansion, coefficient-embedding, curve-over/transcendental finite-dimensionality and chart-algebra/Galois compatibility dependencies are the next explicit branch, not silently included in this pass.
+
+This closes only the selected local smoothness/flatness/integrality slice, not the whole aggregate Igusa package or its generic-fibre branch. The other S5 obligations and the full upstream Lean replay remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite
