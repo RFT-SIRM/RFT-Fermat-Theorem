@@ -10,7 +10,7 @@ A complete machine-checked Lean formalization of FLT is already publicly availab
 
 ## The theorem
 
-For every integer exponent (n>2), there are no positive integers (a,b,c) satisfying
+For every natural-number exponent n > 2 (equivalently, n ≥ 3), there are no positive integers a, b, c satisfying
 
 `a^n + b^n = c^n`.
 
