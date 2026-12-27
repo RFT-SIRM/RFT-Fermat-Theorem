@@ -145,6 +145,43 @@ Combining Route B with the exact finPts membership theorem gives the formal impl
 This pass closes the named interfaces and immediate proof mechanisms for fixed-field descent, Néron extension, finite Hopf-model gluing and the ExtN/finPts criterion. The complete transitive graphs below the idempotent-lifting and Hopf-character lemmas, the relative-group-law section machinery, the construction of exists_neronGlue, and all generic-fibre/special-fibre comparison infrastructure are not yet closed. The abq-fibre/degeneracy case split and the Chebotarev/Eisenstein support chain also remain open. S5 therefore remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.6 Direct Hopf-kernel, Henselian splitting and base-change proof graph
+
+### 6.6.1 The finite torsion scheme is a genuine kernel object
+
+The relative group law supplies the multiplication-by-n morphism and the unit section. The kernel scheme is the pullback of multiplication-by-n along the unit. In the pinned proof, a point of this pullback over a test scheme T is shown equivalent to a point of the original Jacobian model killed by n. The forward map composes with the kernel inclusion; the reverse map is the universal pullback lift. The proof verifies that the two constructions are inverse using the pullback identities and the monomorphism of the kernel projection. Commutativity of the original group law then restricts the group operations to the kernel, producing a relative group law on the kernel scheme.
+
+This matters for the finite-part argument: the scheme is not introduced only as a set of torsion points. Its functor of points is identified with the torsion subset, and the restricted group law is part of the formal object.
+
+### 6.6.2 Affine global sections carry the group-object structure
+
+For an affine morphism, the proof transfers the relative group-law structure to a group object in the opposite category of commutative algebras. It then uses the monoidal structure and the global-sections equivalence to obtain the Hopf-algebra structure on the coordinate algebra. The group-object equality theorem and the relative-group-law/group-object definition are separate source nodes; both are pinned. The proof module's imports are now closed at the custom-source level for this part of the route.
+
+### 6.6.3 Quotienting by the kernel preserves the Hopf structure
+
+The quotient-Hopf theorem takes an ideal I and explicit stability conditions: comultiplication sends I to zero after the two quotient maps, counit vanishes on I, and the antipode preserves I. It constructs the quotient comultiplication, counit and antipode by the ideal-quotient lifting universal property. The proof then verifies the two counit laws, coassociativity and antipode identities after precomposition with the quotient map; quotient extensionality reduces these checks to the original Hopf algebra. The resulting bialgebra morphism is surjective and has exactly I as its kernel. The Hopf-kernel/coaction definition and the wrapper/proof pair are now pinned.
+
+The surjective Hopf-map branch additionally pins the canonical map, the left-integral identity and the Hopf-Galois theorem. The latter proof explicitly imports those two results and the Hopf-kernel definition. The finite tensor-product localness lemma is separately pinned for the Henselian component argument.
+
+### 6.6.4 Henselian splitting of the finite part
+
+The locally quasi-finite, locally finite-type morphism over a Henselian local ring is treated affine-locally. For an affine open U, the proof forms the induced finite-type and quasi-finite algebra of sections. The Henselian idempotent theorem supplies an idempotent e separating the finite local component. Localization away from e becomes finite over the base; its image gives a finite open piece. Quasi-compactness supplies a finite affine cover, and the proof glues these pieces into a finite disjoint open cover, with the complementary image avoiding the closed point. The companion pullback theorem is then used in the finite-part construction.
+
+The unique lifting theorem for a universally closed map whose image avoids the closed point is also pinned as a separate wrapper/proof pair. This is an actual valuative/lifting input in the finite-part path, not an inference from finiteness alone.
+
+### 6.6.5 Characteristic-zero etaleness and p-adic base change
+
+The p-adic base-change proof starts from the flat Galois-representation data and constructs the relevant algebra-map equivalences using liftEquiv. It transports convolution multiplication through the equivalence, obtains finite-module etale algebras over the characteristic-zero field, and reconstructs compatibility of comultiplication by testing equivariant algebra maps over an algebraic closure. The etale extensionality/evaluation wrappers and their solution modules are pinned, together with the finite-type characteristic-zero Hopf reducedness and etaleness results.
+
+The reducedness route is traced through the Hopf-kernel counit map, the corresponding prime-localized domain criterion, the equivalence identifying the arbitrary kernel with the counit kernel, and the finite basis-lifting/nonvanishing lemmas beneath the localization argument. The flat/residual/adic/local-condition definitions on which this branch depends are also pinned.
+
+### 6.6.6 Exact pin scope and remaining boundary
+
+This pass adds 58 file-level pins in the external FLT source: eight definitions and 25 theorem-wrapper/solution pairs. They close the immediate custom import graph for the scheme-kernel, affine Hopf algebra, Henselian finite open decomposition, quotient-Hopf, Hopf-Galois and characteristic-zero etale/base-change modules inspected in this pass.
+
+This is not a claim that the full finite-flat-to-ExtN proof graph is closed. The Hopf-order basis and integral-model construction, prime-power Hopf-character uniqueness and its convolution/base-change subgraph, the full Tate/Kummer finite-flat prolongation, and the finite-flat-to-valuative-ExtN bridge still require recursive source inspection. Mathlib imports and the wider commutative-algebra foundations are not recursively audited here. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

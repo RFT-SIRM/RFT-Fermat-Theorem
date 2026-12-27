@@ -160,3 +160,8 @@ Section 10 of the S5 dependency map now records the proof-level mechanisms behin
 ## S5 ninth-pass component-group and Neron-glue import audit
 
 Sections 7.8–7.10 of the S5 dependency map now trace the character-lattice quotient, positive weighted Gram-map injectivity, the finite quotient cardinality/determinant formula, the difference-basis marked Gram matrix, the diagonal-plus-constant determinant identity and the Kirchhoff count. It also pins the outer Neron-glue theorem wrapper, its directly imported structural definitions, the unique chart-index lifting theorem/proof pair and the shared Lean utility. Fifteen explicit Mathlib imports are pinned separately at the revision recorded by the upstream lake-manifest. These are direct-import closures; transitive Mathlib, overlap, Hopf, abq-fibre and literature-comparison obligations remain. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 tenth-pass Hopf-kernel and finite-part import audit
+
+Section 6.6 of the S5 dependency map now follows the direct custom import graph for the relative n-torsion scheme, affine group-object/Hopf algebra identification, quotient-Hopf construction, Hopf-Galois criterion, Henselian finite disjoint-open decomposition, and characteristic-zero etale/base-change route. The proof bodies inspected include the pullback universal property for the kernel scheme, ideal-quotient lifts of comultiplication/counit/antipode, finite affine-cover gluing from Henselian idempotents, and algebraic-closure evaluation for etale-map compatibility. Eight definitions and 25 theorem/proof pairs are pinned. The full Hopf-order, character-uniqueness, Tate/Kummer and ExtN valuative graphs remain open; S5 remains PARTIALLY_SOURCE_AUDITED.

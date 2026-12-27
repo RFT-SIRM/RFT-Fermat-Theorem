@@ -31,7 +31,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 | S2 | SOURCE_AUDITED | Do not extend to conductor or lifting claims. |
 | S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs, close the imported valuation/critical-centre chain at 2, and cross-check regular-prime/PID and exponent-5 proofs. See the S3 dependency map. |
 | S4 | PARTIALLY_SOURCE_AUDITED | Trace both restricted modularity-lifting proofs through deformation, Hecke/Galois and patching dependencies; compare primary hypotheses. |
-| S5 | PARTIALLY_SOURCE_AUDITED | Continue below the now-pinned component-group/Kirchhoff determinant and Neron chart/glue import chains; close transitive Mathlib and overlap dependencies, then the finite-flat Hopf, abq-fibre and Ribet-comparison branches. See the S5 p-step dependency map. |
+| S5 | PARTIALLY_SOURCE_AUDITED | Continue below the pinned component-group/Neron glue and finite-part Hopf chains; close Hopf-order/character uniqueness, Tate/Kummer finite-flat and ExtN, then abq-fibre/degeneracy and Ribet comparison. See the S5 p-step dependency map. |
 | S6 | SOURCE_AUDITED | Keep the exact level-two weight-two type aligned with S5 output. |
 
 Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call inventory](../proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md), [S4–S6 audit](../proof_audit/STAGE_04_06_AUDIT.md), [source pins](../references/PINNED_SOURCES.md).
@@ -41,7 +41,7 @@ Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call
 1. Continue the S3 dependency audit beneath the four specialised Mazur inputs and the local inertia/branch-swap proofs; complete the remaining regular-prime/PID and exponent-5 source checks.
 2. Compare the residual-irreducibility prime ranges and local hypotheses against primary literature.
 3. Finish the transitive imports of both S4 modularity-lifting proofs and compare the restricted statements with primary sources.
-4. Continue the S5 transitive audit below the newly pinned component-group/Kirchhoff determinant and Neron chart/glue imports; close transitive Mathlib, overlap and relative-group-law dependencies before the remaining finite-flat Hopf, abq-fibre and Ribet-comparison obligations.
+4. Continue the S5 transitive audit below the newly pinned scheme-kernel, Henselian finite-part, quotient-Hopf, Hopf-Galois and etale/base-change nodes; close the Hopf-order/character-uniqueness, Tate/Kummer finite-flat and ExtN bridge, then abq-fibre/degeneracy and Ribet-comparison obligations.
 5. Start full classical reconstruction after the dependency map is complete enough to state every assumption explicitly.
 
 ## Constraints

@@ -1906,6 +1906,296 @@
           "path": "P2M/Util.lean",
           "blob_sha": "0a73367f78bc165bb5d35e42ca14f5055252e7f6",
           "role": "Lean proof infrastructure and p2m_exact_reverting tactic"
+        },
+        {
+          "path": "Definitions/Def_GoodReductionJacobian_RelativeGroupLawKernel.lean",
+          "blob_sha": "61940b362e2fcf63e8938e159ffdc90e614a43f6",
+          "role": "S5 definition: kernel group scheme of multiplication by n for a relative group law"
+        },
+        {
+          "path": "Definitions/Def_HopfAlgebra_HopfKer.lean",
+          "blob_sha": "59074fa6829492e2536459143c32751cebff4bfc",
+          "role": "S5 definition: Hopf kernel, coaction and canonical map"
+        },
+        {
+          "path": "Definitions/Def_GaloisRep_Flat.lean",
+          "blob_sha": "a72d8d467c48eedb603d4147e8cd8142817ee8cd",
+          "role": "S5 definition: flat Galois representation and local flatness conditions"
+        },
+        {
+          "path": "Definitions/Def_GaloisRep_Residual.lean",
+          "blob_sha": "9cdbdf68671901e15cedaf03663683d056992b91",
+          "role": "S5 definition: residual Galois representation"
+        },
+        {
+          "path": "Definitions/Def_GaloisRep_Adic.lean",
+          "blob_sha": "04a2edd4d23c749b02162be1265770ade332b39f",
+          "role": "S5 definition: adic Galois representation and its finite-level data"
+        },
+        {
+          "path": "Definitions/Def_GaloisRep_ResidualEquiv.lean",
+          "blob_sha": "2d2423093199ebdc84f73674b396d00984f89b4c",
+          "role": "S5 definition: equivalences of residual Galois representations"
+        },
+        {
+          "path": "Definitions/Def_GaloisRep_LocalConditions.lean",
+          "blob_sha": "89822c99384691d1da7e459a65796dfa24d61afa",
+          "role": "S5 definition: local conditions for adic and residual representations"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelativeGroupLawGrpObj.lean",
+          "blob_sha": "e72388d718dbf6a81857c90b6d273cad6ee4a081",
+          "role": "S5 definition: group-object structure underlying the relative group law"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_schemeKer_forall_mem_torsionSubset_iff.lean",
+          "blob_sha": "7f36f70f64ac1197c0c3c19950288b1a38ab97b7",
+          "role": "S5 theorem wrapper: kernel scheme represents the relative n-torsion subset"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_schemeKer_forall_mem_torsionSubset_iff.lean",
+          "blob_sha": "bdef7aa243b6656593545d3a35f07a0606dfca12",
+          "role": "S5 proof: construct the kernel scheme as a pullback and prove its functor-of-points equivalence with torsionSubset"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_isFinite_isOpenImmersion_isClosed_cover_isEmpty_pullback_of_locallyQuasiFinite_of_henselianLocalRing.lean",
+          "blob_sha": "ca94a7cfc83d6498943864472400d3e0659aec50",
+          "role": "S5 theorem wrapper: finite open piece and complementary open piece over a Henselian local base"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_isFinite_isOpenImmersion_isClosed_cover_isEmpty_pullback_of_locallyQuasiFinite_of_henselianLocalRing.lean",
+          "blob_sha": "08cc9e629500db382c9b6fb1377d92e605a6f47b",
+          "role": "S5 proof: pull back a disjoint finite open cover and obtain the finite part"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_existsUnique_comp_eq_of_universallyClosed_of_closedPoint_notMem_range.lean",
+          "blob_sha": "e0da35536c013bd374c4c2cfdf34a29838d7476a",
+          "role": "S5 theorem wrapper: unique lifting along a universally closed map away from the closed point"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_existsUnique_comp_eq_of_universallyClosed_of_closedPoint_notMem_range.lean",
+          "blob_sha": "15a31be1b819f55759d22651437308445cdf0a5f",
+          "role": "S5 proof: use universal closedness and the closed-point exclusion for the unique lift"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_algEquiv_globalSections_of_isAffineHom.lean",
+          "blob_sha": "a6906ba46e6be593fae61af5ee9ac05760d16ab1",
+          "role": "S5 theorem wrapper: identify the affine scheme kernel with a Hopf algebra of global sections"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_algEquiv_globalSections_of_isAffineHom.lean",
+          "blob_sha": "faf0e82c8eddbfb178324a0659deb7c4e0c03474",
+          "role": "S5 proof: transfer group-object structure through the affine global-sections equivalence"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_exists_hopfAlgebra_bialgHom_surjective_ker_eq_of_hopfIdeal_of_commRing.lean",
+          "blob_sha": "1cbfa1a6b30dcdbd9a0bc552f64ac4bf625f2136",
+          "role": "S5 theorem wrapper: quotient a Hopf algebra by a Hopf ideal"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_exists_hopfAlgebra_bialgHom_surjective_ker_eq_of_hopfIdeal_of_commRing.lean",
+          "blob_sha": "07cf174c4dffc1e096b66a368999805c8d9abaa8",
+          "role": "S5 proof: descend comultiplication, counit and antipode through the ideal quotient and verify Hopf laws"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_isHopfGalois_of_surjective.lean",
+          "blob_sha": "c4ea7ad5a367dbadf4d3eb83078f1c43aa712cc1",
+          "role": "S5 theorem wrapper: Hopf-Galois property of a surjective Hopf map"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_isHopfGalois_of_surjective.lean",
+          "blob_sha": "07b55a68db82a164ba8ce9c2927b516326faca7f",
+          "role": "S5 proof: derive Hopf-Galois from the Hopf kernel, a left integral and canonical-map surjectivity"
+        },
+        {
+          "path": "Theorems/Thm_IsLocalRing_tensorProduct_of_moduleFinite_of_isAlgClosed_residueField.lean",
+          "blob_sha": "96c0c8aef5fe9d09bb004ef95414726a90f83c2a",
+          "role": "S5 theorem wrapper: tensor products of finite local algebras over an algebraically closed residue field remain local"
+        },
+        {
+          "path": "P2M/Sol/S_IsLocalRing_tensorProduct_of_moduleFinite_of_isAlgClosed_residueField.lean",
+          "blob_sha": "65312fd89e78b7dc95d7acb85fe643cba06464e0",
+          "role": "S5 proof: localness of the finite tensor product using the residue-field hypothesis"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_exists_algEquiv_baseChange_padic_comul_of_withConv_equiv.lean",
+          "blob_sha": "178c6f3c2cbcb2c344f18d406e3c5a5b0c2b9055",
+          "role": "S5 theorem wrapper: transfer compatible Hopf comultiplication across the p-adic base-change equivalence"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_exists_algEquiv_baseChange_padic_comul_of_withConv_equiv.lean",
+          "blob_sha": "c887ad1824d1e293eabd299266b670217f612f7a",
+          "role": "S5 proof: transport convolution maps, etale algebra structure and comultiplication through the p-adic extension"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_isFinite_isOpenImmersion_disjoint_cover_of_locallyQuasiFinite_of_henselianLocalRing.lean",
+          "blob_sha": "8659495f7a3450706d710fce22e2f73288512ac7",
+          "role": "S5 theorem wrapper: finite disjoint open-cover decomposition over a Henselian local base"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_isFinite_isOpenImmersion_disjoint_cover_of_locallyQuasiFinite_of_henselianLocalRing.lean",
+          "blob_sha": "83d4ecda7fad3a5a6dc76f15ff83de8e34807b83",
+          "role": "S5 proof: localize affine pieces using a lifted idempotent, then glue a finite disjoint open cover"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_grpObj_eq.lean",
+          "blob_sha": "d14d54f55798ccca5eebd36b92eb4f457505d777",
+          "role": "S5 theorem wrapper: recover a group object from the relative group-law structure"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_grpObj_eq.lean",
+          "blob_sha": "334c0ea1c7a80725436243947622b042554e54be",
+          "role": "S5 proof: transfer multiplication and unit along the relative-group-law equivalence"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_exists_leftIntegral_sum_apply_mul_eq_counit.lean",
+          "blob_sha": "6aa3bbe6511b56523f1e4f80118fa538fedc30fe",
+          "role": "S5 theorem wrapper: existence and identity for a left integral"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_exists_leftIntegral_sum_apply_mul_eq_counit.lean",
+          "blob_sha": "7fbef461f1c5821274291f37737028dd229c301e",
+          "role": "S5 proof: construct a left integral and establish its counit multiplication identity"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_canMap_surjective_of_surjective.lean",
+          "blob_sha": "655b6bb798402f12794d56b13e1d30763b38aa79",
+          "role": "S5 theorem wrapper: surjectivity of the canonical Hopf map"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_canMap_surjective_of_surjective.lean",
+          "blob_sha": "8a2a6cf1108f7fb776083e69ccf54ee480f3f11f",
+          "role": "S5 proof: lift canonical-map tensors through a surjective Hopf morphism"
+        },
+        {
+          "path": "Theorems/Thm_AlgHom_liftEquiv_symm_withConv_mul.lean",
+          "blob_sha": "3580a1cac2cdcc048cf8ca64305ca7b65f63fc31",
+          "role": "S5 theorem wrapper: convolution multiplication preserved by the inverse base-change equivalence"
+        },
+        {
+          "path": "P2M/Sol/S_AlgHom_liftEquiv_symm_withConv_mul.lean",
+          "blob_sha": "86c195e5676fbc07999bbad951434aa0273a9e4d",
+          "role": "S5 proof: verify convolution multiplication under liftEquiv symmetry"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_algebra_etale_of_module_finite_of_charZero.lean",
+          "blob_sha": "c9501f6542c2a308a842edaab66af7d9b2555d5a",
+          "role": "S5 theorem wrapper: finite Hopf algebra over a characteristic-zero field is etale"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_algebra_etale_of_module_finite_of_charZero.lean",
+          "blob_sha": "6560d2fb8877b408d3632426aaf04d3638b0d4f2",
+          "role": "S5 proof: deduce etaleness from reducedness of a finite-type Hopf algebra"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_exists_algEquiv_comul_of_etale_of_withConv_equiv_algClosure.lean",
+          "blob_sha": "e395da01ae4e057e151f4a1b76185295829413d8",
+          "role": "S5 theorem wrapper: reconstruct Hopf comultiplication compatibility from etale algebra equivalences"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_exists_algEquiv_comul_of_etale_of_withConv_equiv_algClosure.lean",
+          "blob_sha": "f9b0e26009b47da7b5a73b478c4c45a1cc1af5d5",
+          "role": "S5 proof: use equivariant algebra maps over an algebraic closure to identify the comultiplication"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_isReduced_of_finiteType_of_charZero.lean",
+          "blob_sha": "10c28449dc406c294f97f6f11057a1260e4e08bc",
+          "role": "S5 theorem wrapper: reducedness of finite-type Hopf algebras in characteristic zero"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_isReduced_of_finiteType_of_charZero.lean",
+          "blob_sha": "a76dd172b89f97e343ff7222999130a2d064f350",
+          "role": "S5 proof: reduce to an algebraically closed field and localize at the counit kernel"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_Etale_existsUnique_algHom_forall_comp_eq_of_equivariant.lean",
+          "blob_sha": "518937753c0fa7de1647cb99e3670db504e1925a",
+          "role": "S5 theorem wrapper: uniqueness of equivariant algebra maps for finite etale algebras"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_Etale_existsUnique_algHom_forall_comp_eq_of_equivariant.lean",
+          "blob_sha": "26f9026ad26464f976272f40dc674401c2c02da8",
+          "role": "S5 proof: identify equivariant maps by their geometric points"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_Etale_algHom_ext_of_forall_comp_eq.lean",
+          "blob_sha": "33bf764d325cec00a4ef05adc869cd4808eaec75",
+          "role": "S5 theorem wrapper: extensionality of maps from an etale algebra"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_Etale_algHom_ext_of_forall_comp_eq.lean",
+          "blob_sha": "690a7568735bbd799820f26687231a3257d22ddd",
+          "role": "S5 proof: use all algebraic-closure-valued points to prove equality"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_Etale_eq_of_forall_algHom_apply_eq.lean",
+          "blob_sha": "9727ce111d35323349dd3c4a177bed78647f2e5b",
+          "role": "S5 theorem wrapper: equality of etale algebra elements from all algebraic point evaluations"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_Etale_eq_of_forall_algHom_apply_eq.lean",
+          "blob_sha": "e92f5eb6eb6dab8de6dd39d711bcfe72183410ac",
+          "role": "S5 proof: detect an etale algebra element by its values on algebra maps"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_isReduced_of_finiteType_of_isAlgClosed_of_charZero.lean",
+          "blob_sha": "d7f4362ffb6017c820b2f013412083ffd62104b8",
+          "role": "S5 theorem wrapper: reducedness of finite-type Hopf algebras over algebraically closed characteristic-zero fields"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_isReduced_of_finiteType_of_isAlgClosed_of_charZero.lean",
+          "blob_sha": "cfac259d47132ef7c02896486ee3edf9df22ad5c",
+          "role": "S5 proof: reduce the Hopf algebra to domain localizations at prime ideals"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_isDomain_localization_atPrime_ker_counitAlgHom_of_finiteType_of_charZero.lean",
+          "blob_sha": "f8524e3f018e3ec7e3156a40e38107c8adb9bb17",
+          "role": "S5 theorem wrapper: domain property after localization at the counit kernel"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_isDomain_localization_atPrime_ker_counitAlgHom_of_finiteType_of_charZero.lean",
+          "blob_sha": "7caf71c2b431f8cffe20be9149493cdfbc8f3ff9",
+          "role": "S5 proof: establish the counit-kernel localization criterion from nilpotence and basis lifting"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_isDomain_localization_atPrime_ker_algHom_of_finiteType_of_charZero.lean",
+          "blob_sha": "06506c5319d6c8dced539c8055bfcb4b635b1ec2",
+          "role": "S5 theorem wrapper: domain property at primes above a finite-type Hopf-algebra kernel"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_isDomain_localization_atPrime_ker_algHom_of_finiteType_of_charZero.lean",
+          "blob_sha": "7b26e3b8b785fa25cc640f65b7a80692ba56f0d4",
+          "role": "S5 proof: transport the counit-kernel localization result through the kernel equivalence"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_exists_algEquiv_comap_ker_counitAlgHom_eq_ker_algHom.lean",
+          "blob_sha": "4b0c6242256e47a802a0f9c92176af3065ca9e1f",
+          "role": "S5 theorem wrapper: identify the Hopf-map kernel with the counit-kernel after algebra equivalence"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_exists_algEquiv_comap_ker_counitAlgHom_eq_ker_algHom.lean",
+          "blob_sha": "5298bb413eeff3d1e04faa7c226f4b3ff023737a",
+          "role": "S5 proof: construct the algebra equivalence matching the two kernels"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_mul_not_mem_ker_counitAlgHom_pow_succ_of_lift_basis_charZero.lean",
+          "blob_sha": "30ee9c298592cf73bf68a3f0a4451def67a9ba54",
+          "role": "S5 theorem wrapper: nonvanishing of lifted basis powers modulo the counit kernel"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_mul_not_mem_ker_counitAlgHom_pow_succ_of_lift_basis_charZero.lean",
+          "blob_sha": "59c0a6057d8c0c9b70462cb24941596dc34f3fd5",
+          "role": "S5 proof: show a lifted basis element cannot enter the counit-kernel power"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_exists_fin_lift_basis_ker_counitAlgHom_sq_of_finiteType.lean",
+          "blob_sha": "726d3e83df53c0e83c64cd4e61e1cbb2252e0af3",
+          "role": "S5 theorem wrapper: lift a finite basis modulo the square of the counit kernel"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_exists_fin_lift_basis_ker_counitAlgHom_sq_of_finiteType.lean",
+          "blob_sha": "3875abf5b1d7f9dbc4a386f58512f3cf2359560f",
+          "role": "S5 proof: obtain finite basis lifts from finite type modulo the squared counit kernel"
         }
       ]
     },

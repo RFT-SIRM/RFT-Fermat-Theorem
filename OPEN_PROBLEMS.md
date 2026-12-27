@@ -27,7 +27,7 @@ The current source-level map and its limits are recorded in [S3 dependency map](
 5. Close the affine Hartogs fraction-field criterion and the scheme-theoretic sheaf/affine-cover gluing infrastructure.
 6. Close generic-graph scheme-theoretic image, birational DVR-stalk and fromSpecStalk spreading-out transitive imports.
 7. Close regular-local/Cohen-Macaulay dimension and fppf kernel-pair descent below diagonal-difference extension.
-8. Close idempotent-lifting, quotient-Hopf, Hopf-character uniqueness and finite-flat-to-ExtN proof subgraphs.
+8. Continue below the now-pinned scheme-kernel, Henselian finite-component splitting, quotient-Hopf, Hopf-Galois and characteristic-zero etale/base-change nodes; close the Hopf-order basis and prime-power character-uniqueness graph, then the Tate/Kummer finite-flat and ExtN valuative bridge.
 9. Complete the abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.
 10. Finish the prime-selection/Chebotarev and Eisenstein-component support chain; compare local hypotheses line-by-line with Ribet Theorem 6.1 and the Neron-model lemmas.
 11. Trace S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism.

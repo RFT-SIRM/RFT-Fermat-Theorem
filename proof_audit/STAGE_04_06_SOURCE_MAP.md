@@ -117,3 +117,8 @@ Section 10 of the S5 dependency map now records the direct algebra behind smooth
 ## S5 component-group/Kirchhoff and Neron-glue import chain
 
 Sections 7.8–7.10 of the S5 dependency map trace the component-group quotient from the degree-zero character lattice and positive weighted Gram map through the finite quotient determinant, difference-basis matrix and Kirchhoff count. The immediate custom imports beneath this chain and the Neron-glue chart-index proof are pinned in data/source-pins.json. Fifteen directly imported Mathlib modules are pinned under the separate mathlib-external-flt entry at the Mathlib revision confirmed by the upstream lake-manifest. Full transitive Mathlib and Neron overlap/Hopf branches remain open.
+
+
+## S5 finite-part Hopf construction and direct import boundary
+
+Section 6.6 of the S5 dependency map records the finite torsion kernel scheme, its relative group law, the affine global-sections Hopf algebra, quotient-Hopf descent, Hopf-Galois criterion, Henselian finite disjoint-open splitting and characteristic-zero etale/p-adic base-change path. The direct custom definitions and theorem/proof pairs inspected for these steps are pinned in data/source-pins.json. The subsequent Hopf-order, character-uniqueness, Tate/Kummer finite-flat and ExtN valuative proof trees remain open.
