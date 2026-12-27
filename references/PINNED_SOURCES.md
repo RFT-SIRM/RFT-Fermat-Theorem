@@ -586,3 +586,27 @@ These 11 external FLT source blobs are pinned at anthropics/fermats-last-theorem
 | P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_isIso_genericFibreRestrict_openImm.lean | 393634e2052efda306ef34f8753fdb782c2fcb22 | S5 proof: use algebraically closed generic-fibre points and open-immersion surjectivity |
 | Theorems/Thm_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean | 20f3b0a455a464697e1da3321488f356ce03d18e | S5 theorem wrapper: an open immersion with the algebraically closed point-lifting property is an isomorphism |
 | P2M/Sol/S_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean | 4ec40e972cf8f492160d473f4e1999a279ea08ca | S5 proof: establish the open-immersion isomorphism from geometric-point lifting |
+
+
+## 16. File-level pins for the S5 algebraic abq family
+
+These 16 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. They cover the missing Neron-data/repartition supporting definitions, the compatible abq coordinate maps, their toric kernel and full torsion range, and decomposition-group/Hecke-generator equivariance.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| Definitions/Def_AlgebraicCurve_Repartitions.lean | ea1b9fad00dd8276f79b302a0738b57390e4e9b9 | S5 definition: valuation/divisor repartition data used by reduction and torsion lifts |
+| Definitions/Def_AlgebraicCurve_DivisorClassGroup.lean | 94fb1357421ece64a6c7bb883b4db66e68091b19 | S5 definition: divisor class group foundation for repartitions |
+| Definitions/Def_ModularCurve_HeckeInputsAll.lean | cb27b34cb959a9aa8282a6e3aea09c20bf309e0f | S5 definition: complete Hecke input data for the modular Jacobian |
+| Definitions/Def_ModularCurve_ToricMonodromyPart.lean | 13ac60030a1cb3641719f3c9bbfc03cdad95e38c | S5 definition: toric monodromy component used in lower-level torsion detection |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_abq_family_forall_reductionModL_eq.lean | 02a9182a081d48041811786b49a1b4d8a3a44f4d | S5 theorem wrapper: construct the abq coordinate homomorphisms from reduction classes |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_abq_family_forall_reductionModL_eq.lean | faa530ae164b9b2155f090d5db85abd0f4014db4 | S5 proof: lift the two reduced point-class coordinates to JZero and prove the fibre-map reduction formula |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_abq_eq_zero_iff_mem_toricPts_of_forall_reductionModL_eq.lean | 1a331a3bf6fd563f5ef9a5ee589bedbfed10ee38 | S5 theorem wrapper: kernel of abq is exactly the toric finite-point subgroup |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_abq_eq_zero_iff_mem_toricPts_of_forall_reductionModL_eq.lean | 6236dfd44cddca20ec7da9533f3899e55ec3605c | S5 proof: identify zero coordinates with toric points using reduction, residue and Henselian lifting |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_range_abq_eq_torsionBy_of_forall_reductionModL_eq.lean | 2147447df6c8eb4cc69dd153a4280fa95174b086 | S5 theorem wrapper: image of abq is the full m-torsion subgroup of JZero × JZero |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_range_abq_eq_torsionBy_of_forall_reductionModL_eq.lean | 37c4ad36365cc7788836635e8dfd7543083ce108 | S5 proof: use kernel identification and exact cardinality of finPts, toricPts and Jacobian torsion |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_abq_family_of_coprime.lean | 25b513bffeb046014dd6ff635ac2530605f5baf3 | S5 theorem wrapper: package the abq family with kernel, range, level, Hecke and Galois properties |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_abq_family_of_coprime.lean | 6210a1e3c0d78b80cfc44e4e3561f771db43acae | S5 proof: assemble kernel/range theorems with decomposition-group and Hecke-generator equivariance |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_abq_smul_of_mem_decompositionSubgroup_of_forall_reductionModL_eq.lean | 012b4d6902f158cbc51d1496788a1f45381d3b11 | S5 theorem wrapper: abq commutes with decomposition-group action |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_abq_smul_of_mem_decompositionSubgroup_of_forall_reductionModL_eq.lean | 391ae12d3867a36feae6236a8d8258ba1a5289a2 | S5 proof: compare twisted reduction sections and descend through the place action |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_abq_heckeGen_smul_of_forall_reductionModL_eq.lean | 116fe7673866678dbd44cb7f4ed9b6a62b68c336 | S5 theorem wrapper: abq intertwines Hecke-generator actions |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_abq_heckeGen_smul_of_forall_reductionModL_eq.lean | 1e726e99745bbc5444e5ab077f59e6383246ad3a | S5 proof: compare degeneracy pushforward, Frobenius and reduced Hecke actions |

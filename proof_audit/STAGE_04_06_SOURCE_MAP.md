@@ -147,3 +147,8 @@ Section 6.10 maps the Kummer carrier and its Hopf/convolution-character proofs, 
 ## S5 NeronExtension ExtN and finPts source chain
 
 Section 6.11 maps the finite ptsN Hopf quotient, ExtN factorization through the valuation ring, the closure-intersection criterion, inertia fixed-field descent, generic-fibre isomorphism, decomposition-group Galois stability and finPts membership/assembly. The eleven missing direct wrapper/proof pins for these interfaces are now recorded in data/source-pins.json. Broader scheme-theoretic Mathlib foundations and the abq-fibre/reduction-surjectivity/degeneracy, Chebotarev/Eisenstein and Ribet comparison branches remain open.
+
+
+## S5 prime-to-p algebraic abq family
+
+Section 6.12 maps construction of the level-compatible abq homomorphisms, their toric kernel, full torsion range, decomposition-group equivariance and Hecke equivariance. Four supporting definitions and six theorem/proof pairs are now pinned. Direct reduction/torsion/cardinality/Hecke helper imports and the separate geometric abq-fibre/degeneracy map remain open.

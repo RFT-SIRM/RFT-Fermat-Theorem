@@ -190,3 +190,8 @@ Section 6.10 of the S5 dependency map records the Kummer root-algebra carrier ov
 ## S5 fifteenth-pass NeronExtension ExtN audit
 
 Section 6.11 of the S5 dependency map traces the ExtN factorization predicate, the finite ptsN Hopf quotient, the universally-closed valuation-ring section argument, inertia fixed-field descent, the generic-fibre isomorphism of the Neron open immersion, decomposition-group Galois stability, and finPts membership/assembly. Eleven previously absent direct theorem/proof pins are added. Broad Mathlib scheme-theoretic foundations and the subsequent abq-fibre/reduction-surjectivity/degeneracy, Chebotarev/Eisenstein and Ribet comparison branches remain open. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 sixteenth-pass algebraic abq family audit
+
+Section 6.12 of the S5 dependency map records the compatible abq homomorphisms from prime-to-p Neron finite points to the product of two JZero groups, the toric kernel criterion, the cardinality argument for the full torsion range, and decomposition-group and Hecke-generator equivariance. Sixteen source pins were added: four supporting definitions and six theorem/proof pairs. The proof modules' reduction, torsion-lifting, Henselian, cardinality/genus, Hecke/Frobenius and degeneracy helper imports remain a distinct open support tree; the geometric torus/abq special-fibre and flat-surjective degeneracy construction is also still open. S5 remains PARTIALLY_SOURCE_AUDITED.

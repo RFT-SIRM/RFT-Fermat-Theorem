@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Close the abq-fibre, reduction-surjectivity and degeneracy proof graph; then complete the Chebotarev/Eisenstein support and the line-by-line Ribet Theorem 6.1 hypothesis comparison.",
+      "next_action": "Close the remaining direct reduction/torsion/cardinality/Hecke-Frobenius helper imports under the algebraic abq family, then audit the geometric torus/abq special-fibre, kernel-pair, pullback-kernel and flat-surjective degeneracy construction; next complete Chebotarev/Eisenstein support and the full Ribet Theorem 6.1 comparison.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -743,7 +743,23 @@
         "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_isIso_genericFibreRestrict_openImm.lean",
         "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_isIso_genericFibreRestrict_openImm.lean",
         "Theorems/Thm_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean",
-        "P2M/Sol/S_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean"
+        "P2M/Sol/S_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean",
+        "Definitions/Def_AlgebraicCurve_Repartitions.lean",
+        "Definitions/Def_AlgebraicCurve_DivisorClassGroup.lean",
+        "Definitions/Def_ModularCurve_HeckeInputsAll.lean",
+        "Definitions/Def_ModularCurve_ToricMonodromyPart.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_abq_family_forall_reductionModL_eq.lean",
+        "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_abq_family_forall_reductionModL_eq.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_abq_eq_zero_iff_mem_toricPts_of_forall_reductionModL_eq.lean",
+        "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_abq_eq_zero_iff_mem_toricPts_of_forall_reductionModL_eq.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_range_abq_eq_torsionBy_of_forall_reductionModL_eq.lean",
+        "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_range_abq_eq_torsionBy_of_forall_reductionModL_eq.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_abq_family_of_coprime.lean",
+        "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_abq_family_of_coprime.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_abq_smul_of_mem_decompositionSubgroup_of_forall_reductionModL_eq.lean",
+        "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_abq_smul_of_mem_decompositionSubgroup_of_forall_reductionModL_eq.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_abq_heckeGen_smul_of_forall_reductionModL_eq.lean",
+        "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_abq_heckeGen_smul_of_forall_reductionModL_eq.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",
@@ -753,7 +769,7 @@
         "Close affine Hartogs fraction-field criterion and scheme-theoretic sheaf/affine-cover gluing infrastructure.",
         "Close generic-graph scheme-theoretic image, birational DVR-stalk and fromSpecStalk spreading-out transitive imports.",
         "Close regular-local/Cohen-Macaulay dimension and fppf kernel-pair descent below diagonal-difference extension.",
-        "Close the abq-fibre/reduction-surjectivity/degeneracy graph and its finite-flat compatibility; then close Chebotarev/Eisenstein support and verify all hypotheses in the Ribet Theorem 6.1 comparison. The direct ExtN/finPts wrapper/proof interfaces have been pinned.",
+        "Close direct reduction-mod-p surjectivity, torsion-lift/injectivity, Henselian residue and exact cardinality/period-lattice/genus helpers used by the algebraic abq family; close Hecke/Frobenius fixed-point and degeneracy-pushforward helpers; then pin the geometric torus/abq special-fibre, kernel-pair and flat-surjective degeneracy graph. The six abq theorem/proof pairs and their immediate data definitions are pinned.",
         "Complete abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.",
         "Finish prime-selection/Chebotarev and Eisenstein-component support; compare local hypotheses against Ribet Theorem 6.1 and Neron-model lemmas.",
         "Trace S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism."
