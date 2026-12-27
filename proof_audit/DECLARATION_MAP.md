@@ -102,3 +102,21 @@ For every declaration, record:
 6. any gap between the informal proof-path description and the formal type.
 
 Do not mark a stage complete until its declaration-level audit is complete.
+
+
+## Exact source layout and top-level reduction
+
+The pinned upstream `PROOF-PATH.md` states the source convention explicitly: a theorem `X.y` is declared in `Theorems/Thm_X_y.lean` and proved in `P2M/Sol/S_X_y.lean`; the imports in the proof file identify the theorem statements it cites. At the pinned revision, the documented top-level route is:
+
+1. `fermat_last_theorem` is obtained from `FLT.fermatLastTheorem : FermatLastTheorem`.
+2. Mathlib's `FermatLastTheorem.of_odd_primes` handles the exponent-four branch and reduces the remaining cases to exponent three and odd prime exponents at least five.
+3. `fermatLastTheoremThree` handles exponent three.
+4. `FreyPackage.fermatLastTheoremFor_of_five_le` handles the prime-exponent range p ≥ 5.
+5. That result uses exactly `FreyPackage.of_counterexample` and `FreyPackage.no_frey_package`.
+6. `FreyPackage.no_frey_package` assembles the four later stages: residual irreducibility, modularity, level lowering and the level-two cusp-form contradiction.
+
+The regular-prime source is not just incidental bibliography. The upstream metadata and NOTICE state that `P2M/Sol/S_flt_regular.lean` ports the regular-prime result and is used for p = 7, 11, 13. The corresponding source repository and immutable snapshot are recorded in PINNED_SOURCES.md.
+
+## What this audit does not yet establish
+
+This declaration map has captured the upstream route and source-reported declaration names. It is **not yet** a declaration-by-declaration audit of the elaborated types, imports or proof terms. The next audit pass must inspect each exact declaration and record its full hypotheses, not infer a theorem statement from its name or from PROOF-PATH.md.

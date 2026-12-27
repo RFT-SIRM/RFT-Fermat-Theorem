@@ -76,3 +76,15 @@ These figures are not measurements made by RFT-Fermat-Theorem. They explain why 
 ## Current conclusion
 
 The existence of a complete machine-checked FLT proof is externally documented and externally checked. The local research task is to understand, audit and explain the proof route, not to rebrand the external formalization as a local result.
+
+
+## Upstream provenance and review status
+
+The pinned upstream `formalization.yaml` identifies the work as a complete Lean 4 proof authored by Anthropic and licensed under Apache-2.0. Its source metadata records derivation from:
+- the Imperial College London FLT formalization;
+- `leanprover-community/flt-regular`, which supplies the regular-prime theorem used for exponent cases 7, 11 and 13;
+- Mathlib.
+
+The upstream `NOTICE` and `ATTRIBUTION.md` describe these sources and their file-level attribution. They remain authoritative for the external work. This repository does not copy those external Lean files.
+
+The upstream metadata labels its review status `self-assessed` and lists no reviewers. This is distinct from Andrew V. Sutherland's separate MIT verification record above. A successful formal build, an independent machine-checking record and a peer-review status are different forms of evidence and must not be conflated.

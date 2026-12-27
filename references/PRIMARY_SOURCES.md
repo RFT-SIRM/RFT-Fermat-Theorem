@@ -35,3 +35,10 @@ These sources establish the classical proof architecture and provide reference p
 ## Citation rule
 
 When using a specific statement, theorem or formula, cite the exact page or declaration. A bibliography entry does not by itself establish that the corresponding theorem applies with the hypotheses needed in a particular step.
+
+
+## Regular-prime auxiliary result
+
+8. A. J. Best, C. Birkbeck, R. Brasca, E. Rodriguez Boidi, R. Van de Velde and A. Yang, “A complete formalization of Fermat's Last Theorem for regular primes in Lean,” arXiv:2410.01466.  
+   https://arxiv.org/abs/2410.01466  
+   This is relevant to the regular-prime cases cited by the pinned external FLT formalization. The local project does not import this source.

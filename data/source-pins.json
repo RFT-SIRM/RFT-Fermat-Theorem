@@ -54,6 +54,16 @@
       "kind": "primary_paper",
       "url": "https://doi.org/10.1007/BF01231195",
       "doi": "10.1007/BF01231195"
+    },
+    {
+      "id": "flt-regular",
+      "kind": "upstream_regular_prime_formalization",
+      "repository": "https://github.com/leanprover-community/flt-regular",
+      "branch": "master",
+      "commit": "9f051cbeef5201c29c04e33b6061585c5521d2aa",
+      "commit_date": "2026-12-21",
+      "local_use": "READ_ONLY_REFERENCE",
+      "role": "source identified by the external FLT formalization for regular-prime cases p=7, 11, 13"
     }
   ]
 }

@@ -38,7 +38,20 @@ Snapshot date: 27 December 2026.
 
 This pin records the revision inspected for context. It does not imply that every current file in the upstream repository was audited.
 
-## 4. Local Lean/Mathlib environment
+## 4. Regular-prime auxiliary formalization
+
+| Field | Value |
+|---|---|
+| Repository | https://github.com/leanprover-community/flt-regular |
+| Branch at snapshot | master |
+| Pinned commit | `9f051cbeef5201c29c04e33b6061585c5521d2aa` |
+| Commit date | 21 December 2026 |
+| Role in upstream FLT formalization | Kummer's theorem for regular prime exponents; upstream proof-path identifies p = 7, 11, 13 |
+| Local status | READ-ONLY REFERENCE; no source copied |
+
+The external FLT formalization's NOTICE and formalization metadata identify this project as an upstream source. This repository records the dependency for provenance and mathematical audit only.
+
+## 5. Local Lean/Mathlib environment
 
 | Field | Value |
 |---|---|

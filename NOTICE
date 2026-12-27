@@ -14,3 +14,8 @@ This NOTICE is informational. It does not grant rights to third-party works, cha
 Author: Evgeny Zaprudnov  
 Affiliation: RFT-SIRM Research  
 ORCID: https://orcid.org/0009-0007-8052-390X
+
+
+The pinned external FLT formalization also identifies the following project as an upstream source for its regular-prime cases:
+
+- The Lean formalization of Fermat's Last Theorem for regular primes: https://github.com/leanprover-community/flt-regular, snapshot commit `9f051cbeef5201c29c04e33b6061585c5521d2aa`. Its authorship, Apache-2.0 license and source notices remain with that project. RFT-Fermat-Theorem records it as a read-only provenance reference and does not copy or redistribute its source code.
