@@ -134,3 +134,22 @@ For p ≥ 17, FreyPackage.frey_no_cofixed_large is the substantial branch. Its p
 ## Evidence boundary
 
 “Source-audited” means that the exact pinned source files and declarations were opened and cross-referenced. It does not mean that the external project was rebuilt locally. The local RFT Lean project remains a statement bridge only. The external full build, Comparator sequence and independent-kernel replay have not been run by this repository.
+
+
+## S3 focused dependency record — specialized Mazur/Eisenstein step
+
+The p≥17 branch does not rely on a generic irreducibility slogan. In the inspected large-prime proof, a hypothetical Galois-stable cofixed line is transported to a subgroup NA of the p-torsion with cardinality p. The proof extracts a nonzero point outside NA, controls the determinant action through the cyclotomic character, and uses local information at 2 and 3 to exclude membership in the relevant identity components. For other bad primes it uses the local multiplicative-reduction dichotomy together with a finite-field point-count bound over F3; the auxiliary estimate in the proof is #E(F3) ≤ 10. The final finite-group comparison yields p² ≤ p, contradicting primality of p.
+
+The critical specialized input is `WeierstrassCurve.mazurStepThree_not_inZeroComponentAt`. Its wrapper and proof file are now pinned separately in the source registry. The proof's core combines:
+- finiteness of invariants in the Eisenstein quotient;
+- survival of the cuspidal class in the Hecke-module quotient;
+- specialization of the Mazur quotient;
+- a Tate cusp criterion for the selected quotient point;
+- degree-one places and Galois action on cusp classes.
+
+This establishes the role of the theorem in the large-prime branch; it does not yet audit all imported Hecke, modular-curve, Jacobian and Néron-model dependencies. S3 remains `PARTIALLY_SOURCE_AUDITED`.
+
+| Source file | Blob SHA | Audit role |
+|---|---|---|
+| `Theorems/Thm_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean` | `e2907ace6e782134912a095b84f4d5f9ba9ec1fd` | S3 specialized Mazur/Eisenstein theorem wrapper: exclusion from the identity component at the residual prime |
+| `P2M/Sol/S_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean` | `487cb23e86902f431d7cebdd9211b5c40653f0a7` | S3 proof of the specialized Mazur/Eisenstein step via J0(p), cuspidal class, Eisenstein quotient and Tate cusp criterion |

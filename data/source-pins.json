@@ -228,6 +228,11 @@
           "role": "S4 residual modularity transfer proof"
         },
         {
+          "path": "P2M/Sol/S_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean",
+          "blob_sha": "487cb23e86902f431d7cebdd9211b5c40653f0a7",
+          "role": "S3 proof of the specialized Mazur/Eisenstein step via J0(p), cuspidal class, Eisenstein quotient and Tate cusp criterion"
+        },
+        {
           "path": "P2M/Sol/S_WeierstrassCurve_modThreeOrFiveIrreducible.lean",
           "blob_sha": "efa75f1580e605fd4911423fdb5420a2375492ef",
           "role": "S4 15-isogeny irreducibility proof"
@@ -376,6 +381,11 @@
           "path": "Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_of_switch.lean",
           "blob_sha": "ae4625e1e906011dfd7875c92039c2e337a4ab0c",
           "role": "S4 residual modularity transfer across the switch"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean",
+          "blob_sha": "e2907ace6e782134912a095b84f4d5f9ba9ec1fd",
+          "role": "S3 specialized Mazur/Eisenstein theorem wrapper: exclusion from the identity component at the residual prime"
         },
         {
           "path": "Theorems/Thm_WeierstrassCurve_modThreeOrFiveIrreducible.lean",

@@ -49,21 +49,23 @@
       "document": "proof_audit/STAGE_01_03_AUDIT.md",
       "inventory": "proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md",
       "source_paths": [
-        "Definitions/Def_FLTPrelim_GaloisRep.lean",
         "Definitions/Def_FLTPrelim_CofixedLine.lean",
-        "P2M/Sol/S_FreyPackage_frey_reducible_hasCofixedLine.lean",
+        "Definitions/Def_FLTPrelim_GaloisRep.lean",
+        "P2M/Sol/S_FreyPackage_frey_no_cofixed_eleven.lean",
+        "P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean",
         "P2M/Sol/S_FreyPackage_frey_no_cofixed_of_a_mod_eight.lean",
         "P2M/Sol/S_FreyPackage_frey_no_cofixed_small.lean",
-        "P2M/Sol/S_FreyPackage_frey_no_cofixed_eleven.lean",
-        "P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean"
+        "P2M/Sol/S_FreyPackage_frey_reducible_hasCofixedLine.lean",
+        "P2M/Sol/S_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean",
+        "Theorems/Thm_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean"
       ],
       "remaining_obligations": [
-        "Audit the complete 1,451-line p >= 17 proof and all immediate dependencies.",
-        "Inspect WeierstrassCurve.mazurStepThree_not_inZeroComponentAt and trace its modular-curve and Neron-model dependencies.",
-        "Complete the stable-submodule fixed/cofixed dichotomy and local inertia argument at 2.",
-        "Inspect the exact Kummer and cyclotomic PID prerequisites for p = 7, 11, 13."
+        "Audit the full dependency chain under the specialized Mazur/Eisenstein theorem, including the Hecke module, Eisenstein quotient, cuspidal class, Tate cusp criterion and modular-curve specialization inputs.",
+        "Complete the stable-submodule fixed/cofixed dichotomy and the local inertia argument at 2.",
+        "Complete the p=7, 11, 13 regular-prime/Kummer and cyclotomic PID dependency check.",
+        "Compare the restricted formal residual-irreducibility statement with the relevant primary sources."
       ],
-      "next_action": "Close the large-prime and exceptional-case dependency graph before starting a full S4 audit."
+      "next_action": "Trace all imports under mazurStepThree_not_inZeroComponentAt and finish the exceptional-prime route; S3 remains partial until both graphs are closed."
     },
     {
       "id": "S4",
