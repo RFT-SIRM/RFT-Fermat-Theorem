@@ -866,6 +866,25 @@ Two supporting definitions were not previously in the registry and are now pinne
 This pass adds **12 theorem-wrapper/solution pairs (24 exact source pins) and two supporting definitions (26 pins total)**. It closes the essential-finite-type/jBar-jNBar adjunction branch only. The separate `isCurveOver_modularFunctionFieldBar` theorem imported by the parent still has an open Laurent-base-change/principal-divisor and Kähler differential subtree. The parent generic-fibre proof must not yet be marked complete. JZero Hecke/period-lattice and constant-field divisor/place, Frobenius separability, both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy, Riemann–Roch/adelic and general Place/valuation foundations, Chebotarev/Eisenstein/Ribet comparison, and full upstream Lean replay remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.33 The curve-over branch: Laurent base change, principal divisors and Kähler rank
+
+The remaining direct parent import `ModularCurve.isCurveOver_modularFunctionFieldBar` builds the curve-over package from the full modular-function-field extension. Its 163-line proof calls four substantive results: unconditional principal divisors after Laurent base change to the full field; the paired Laurent-base-change/adjoin theorem; nonvanishing of the Kähler differential of the transcendental generator; and the fact that this differential spans the full Kähler module.
+
+This pass closes the custom theorem imports beneath those calls.
+
+**Principal divisors after Laurent base change.** The unconditional theorem reduces to the principal-divisor result for the full modular function field and the already-pinned modular-polynomial-family package. The full-field principal-divisor proof uses the previously pinned transcendental q-series, modular-polynomial integrality, and `AlgebraicCurve.hasPrincipalDivisors_adjoin_of_transcendental`; it also uses the Laurent-base-change description of the full field, pinned here. The finite-adjoin principal-divisor helper in turn uses the §6.31 principal-divisor theorem for a transcendental extension and the already-pinned PlacesOverDVR definition.
+
+**Laurent-base-change and Hecke tower.** The 572-line `laurentBaseChange_adjoin_pair` solution has seven custom theorem imports, and each has a use-site in the proof body: `coeffMap_qExpand` (coefficient transport); `PhiGen.splits_prime_at_slot` (two use-sites in the prime-splitting calculation); `laurentBaseChange_modularFunctionField` and `functionFieldGeneration_iff_full_eq` (the function-field generation step); `laurentBaseChange_mono` (the degeneracy inclusion at line 480); `isIntegral_jqNModC_mul` (integrality of the level-product generator); and `coeffEmb_jqN` (the coefficient embedding at line 458). The first, second and fourth listed q-expansion/generation inputs were already pinned by earlier audit stages; the Laurent-base-change, monotonicity, integrality and jqN-embedding pairs are added here.
+
+The polynomial-integrality helper depends on `ModularPolynomialData_eval_jqNModC_mul_eq_zero`; that proof uses the already-pinned coefficient-map q-expansion and injectivity results. The full modular-function-field Laurent-base-change helper uses the already-pinned general Laurent-adjoin result and the jqN coefficient embedding added here. The `DegeneracyTower` definition is also pinned: it supplies the tower inclusion/substitution maps used by the long adjoin-pair proof and imports the already-pinned HeckeOperator definition.
+
+**Kähler differential support.** The two Kähler solutions have only standard Mathlib/P2M utility imports, with no project-specific theorem or definition imports. They give the nonzero differential and the spanning statement required to establish rank one in the curve-over proof.
+
+This pass adds **12 theorem-wrapper/solution pairs (24 exact source pins) and one supporting definition (25 pins total)**. All direct custom theorem imports in the selected branch resolve either within this pass or to earlier pinned modules. The parent generic-fibre theorem's direct custom theorem graph is now source-pinned through both `isCurveOver_modularFunctionFieldBar` and `essFiniteType_modularFunctionFieldBar`, including the chart/Galois bridge from §6.29. This is still source inspection and pinning—not full transitive Mathlib closure or a local replay of the external FLT formalization.
+
+S5 remains **PARTIALLY_SOURCE_AUDITED**. Still open are the JZero Hecke/period-lattice and constant-field divisor/place branch; Frobenius separability and decomposition; the both-pushforwards-zero abq-fibre, reduction-surjectivity and degeneracy-map case; Riemann–Roch/adelic and general Place/valuation foundations; Chebotarev/Eisenstein and the line-by-line Ribet Theorem 6.1/Neron-model comparison; and full upstream Lean replay.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

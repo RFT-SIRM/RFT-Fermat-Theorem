@@ -250,3 +250,8 @@ Section 6.31 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) r
 ## S5 essential finite type and jBar/jNBar adjunction subtree
 
 Section 6.32 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the proof of essential finite type via the jBar/jNBar generating pair. Twelve theorem-wrapper/solution pairs (24 file pins) and two supporting definitions (26 pins total) were added: the adjunction equality, full modular-function-field identity and its remaining PhiGen irreducibility helper, Laurent base change, Puiseux ramification, Place/ramification extension, Hahn-series algebraic closure, and rational-function infinity order formulas. The jBar/jNBar proof's direct custom imports resolve to these pairs or to the §6.31 rational-function-field classification; other full-field inputs were already pinned. The separate curve-over/Kähler branch remains open.
+
+
+## S5 Laurent-base-change principal divisors and Kähler curve-over subtree
+
+Section 6.33 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) closes the direct `isCurveOver_modularFunctionFieldBar` proof inputs: unconditional principal divisors after Laurent base change to the full modular function field, the Laurent-base-change/adjoin tower, and the two Kähler differential results. Twelve theorem-wrapper/solution pairs (24 pins) plus the `DegeneracyTower` definition (25 pins total) cover their recursive custom theorem imports. The seven theorem imports of the long adjoin-pair solution were all matched to proof-body use-sites; its other four definitions were already pinned. Together with §6.32 the selected parent generic-fibre custom theorem graph is now source-pinned, while wider S5 arithmetic and full replay obligations remain open.

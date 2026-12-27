@@ -1702,3 +1702,34 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_AlgebraicCurve_RationalFunctionField_ord_placeInfty.lean | e28320bb329cc672efe72fc93cd6e8dce27aaa3a | S5 generic-fibre essential-finite-type/jBar-jNBar subtree: uses the pinned uniqueness and degree-one formula for the exceptional place |
 | Definitions/Def_ModularCurve_QAdicPlace.lean | 7c4d7d245b63d8f90b4c62f0f3e17ed75a7fa5c5 | S5 generic-fibre essential-finite-type/jBar-jNBar subtree: q-adic valuation subring and cusp/infinity places on modular-function subfields |
 | Definitions/Def_HahnSeries_RamificationBound.lean | 308e97c5415f2ef49d1c5a2fe1698f83446a8559 | S5 generic-fibre essential-finite-type/jBar-jNBar subtree: rational ramification scaling, Puiseux embedding and ramification-bound subfield |
+
+
+## 35. File-level pins for the S5 Laurent-base-change and Kähler curve-over audit
+
+| Path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_ModularCurve_hasPrincipalDivisors_laurentBaseChange_modularFunctionFieldFull_unconditional.lean | 847818d7baeb9b67b93b97d5093830776e05ae2e | S5 curve-over Laurent/Kähler dependency: unconditional principal-divisor property after Laurent base change to the full modular function field |
+| P2M/Sol/S_ModularCurve_hasPrincipalDivisors_laurentBaseChange_modularFunctionFieldFull_unconditional.lean | 46ad9744539d7f286efe62faa8d66c77149d6dd8 | S5 curve-over Laurent/Kähler dependency: reduces the full-field principal-divisor property to the modular-polynomial-family construction |
+| Theorems/Thm_ModularCurve_laurentBaseChange_adjoin_pair.lean | 7e7ede83ef7af0c631f4c22e0f0a5b0a70ff0100 | S5 curve-over Laurent/Kähler dependency: Laurent base change of a generated field from the paired q-expansion/degeneracy tower |
+| P2M/Sol/S_ModularCurve_laurentBaseChange_adjoin_pair.lean | dc6fa84da1fb6bb6802d9b554b43505d3d585d38 | S5 curve-over Laurent/Kähler dependency: coefficient maps, PhiGen prime splitting, field-generation, Laurent monotonicity, integrality and coefficient embeddings |
+| Theorems/Thm_KaehlerDifferential_D_ne_zero_of_transcendental.lean | 0effbb08dc08d56eeb15b5ac64cd437c88ff6907 | S5 curve-over Laurent/Kähler dependency: the Kähler differential of a transcendental generator is nonzero |
+| P2M/Sol/S_KaehlerDifferential_D_ne_zero_of_transcendental.lean | 20093a4e20534f93205290f629c39f8d67d83c39 | S5 curve-over Laurent/Kähler dependency: constructs an explicit one-element basis for the Kähler differential module |
+| Theorems/Thm_KaehlerDifferential_span_D_eq_top_of_transcendental.lean | ec27f54c7d6f7fcaf2b873f3bbd43bfcc4ed0640 | S5 curve-over Laurent/Kähler dependency: the Kähler differential of a transcendental generator spans the full module |
+| P2M/Sol/S_KaehlerDifferential_span_D_eq_top_of_transcendental.lean | 62cebec749ca25bd32466347f9a29aee5e5ab11c | S5 curve-over Laurent/Kähler dependency: identifies the span of the explicit one-element basis with the top submodule |
+| Theorems/Thm_ModularCurve_hasPrincipalDivisors_laurentBaseChange_modularFunctionFieldFull.lean | 313ddda226b87adf6865b06f531dc47b8957a172 | S5 curve-over Laurent/Kähler dependency: principal divisors after Laurent base change to the full modular function field |
+| P2M/Sol/S_ModularCurve_hasPrincipalDivisors_laurentBaseChange_modularFunctionFieldFull.lean | 136fe9fbc8db461aa34d2ea557d0ee4fae04069c | S5 curve-over Laurent/Kähler dependency: transcendence, finite field-adjoin generation and integrality of level generators |
+| Theorems/Thm_ModularCurve_laurentBaseChange_modularFunctionField.lean | a0964660827c39e30d94de736d64b1360ad12380 | S5 curve-over Laurent/Kähler dependency: Laurent base change of the modular function field |
+| P2M/Sol/S_ModularCurve_laurentBaseChange_modularFunctionField.lean | ce7cdcd3c91b65b78a056b14ccd029f6d45daeb8 | S5 curve-over Laurent/Kähler dependency: identifies the base-changed field using jq and jqN coefficient embeddings |
+| Theorems/Thm_ModularCurve_laurentBaseChange_mono.lean | 65b51bb40aa97cf25928a056c9ce7f300c172d42 | S5 curve-over Laurent/Kähler dependency: monotonicity of Laurent base change for nested intermediate fields |
+| P2M/Sol/S_ModularCurve_laurentBaseChange_mono.lean | 2e835ce7d3c31d4914ce083d840debd80bb1111c | S5 curve-over Laurent/Kähler dependency: maps each coefficient generator through the Laurent coefficient embedding |
+| Theorems/Thm_ModularCurve_isIntegral_jqNModC_mul.lean | 0e67c1a959d9bb8d06007b8667735a9170fb6a4a | S5 curve-over Laurent/Kähler dependency: integrality of the product-level jqN modular function over a smaller intermediate field |
+| P2M/Sol/S_ModularCurve_isIntegral_jqNModC_mul.lean | 2f26241533b7644996a6270e23a93c8ffaaf0ff3 | S5 curve-over Laurent/Kähler dependency: uses the modular-polynomial evaluation identity to derive an integral equation |
+| Theorems/Thm_ModularCurve_coeffEmb_jqN.lean | 343d9d923b8754d6ad3090c3280eb0be49e14027 | S5 curve-over Laurent/Kähler dependency: coefficient embedding of the level-N q-expansion jqN |
+| P2M/Sol/S_ModularCurve_coeffEmb_jqN.lean | 3093eac4ff73fdb8473ba0523b214a154b9fe070 | S5 curve-over Laurent/Kähler dependency: extends the jq coefficient identity to q-expansions at level N |
+| Theorems/Thm_AlgebraicCurve_hasPrincipalDivisors_adjoin_of_transcendental.lean | 762a2b6d13ba5ceb019813e2a0c8ddebefc98826 | S5 curve-over Laurent/Kähler dependency: principal-divisor property for a field generated by a transcendental element and finitely many integral elements |
+| P2M/Sol/S_AlgebraicCurve_hasPrincipalDivisors_adjoin_of_transcendental.lean | b57f7203c4200f659ce0e31882dff02f11180eeb | S5 curve-over Laurent/Kähler dependency: extends the rational-function principal-divisor property through a finite integral extension |
+| Theorems/Thm_ModularCurve_laurentBaseChange_modularFunctionFieldFull.lean | 58abd27b2d822abc0f12f8af2c3fc8b6b1ff320c | S5 curve-over Laurent/Kähler dependency: Laurent base change of the full modular function field |
+| P2M/Sol/S_ModularCurve_laurentBaseChange_modularFunctionFieldFull.lean | 0371a9a1223c62079c18bbb12e20615337d39e1c | S5 curve-over Laurent/Kähler dependency: describes the result as the field generated by coefficient images of divisor-level jqN |
+| Theorems/Thm_ModularCurve_ModularPolynomialData_eval_jqNModC_mul_eq_zero.lean | 9a8685d91ca7b50bbd4d25e2d36d46d7505ed5d0 | S5 curve-over Laurent/Kähler dependency: modular polynomial vanishes at jqN and its level-product transform |
+| P2M/Sol/S_ModularCurve_ModularPolynomialData_eval_jqNModC_mul_eq_zero.lean | e74d7f944952dae34a67719ef3d03724769d03f8 | S5 curve-over Laurent/Kähler dependency: transports the modular-polynomial evaluation identity through the q-expansion coefficient map |
+| Definitions/Def_ModularCurve_DegeneracyTower.lean | 24e22ccdfea6817e8adf39b46a9df9a9c87e65eb | S5 curve-over Laurent/Kähler dependency: defines the Laurent-base-changed Hecke tower inclusion/substitution maps and induced divisor-exchange predicate |
