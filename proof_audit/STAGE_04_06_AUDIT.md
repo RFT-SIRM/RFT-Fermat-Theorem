@@ -175,3 +175,8 @@ Section 6.7 of the S5 dependency map now follows the integral Hopf-order constru
 ## S5 twelfth-pass FVect and faithfully-flat devissage audit
 
 Section 6.8 of the S5 dependency map now follows the FVectStructure/HasFVectDevissage predicates, the finite etale Galois p-extension and commutator condition, representation-theoretic one-dimensional quotients, point-character Hopf quotient, equivariant point-action FVect construction, faithfully-flat base change and bijectivity descent. The finite-projective Hopf-kernel theorem and the directly used adic/Henselian, integral-closure and valuation-subgroup wrappers are pinned. The deeper Hopf-order greatest/least and profile comparison, Tate/Kummer finite-flat prolongation and ExtN valuative bridge remain open. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 thirteenth-pass Hopf-order comparison audit
+
+Section 6.9 of the S5 dependency map traces the greatest integral Hopf order, Cartier-dual and predual construction of the least order, the dual-evaluation membership criterion, FVect generator/profile normal form, Raynaud valuation-profile vanishing, restriction of the FVect action, rank equality and map/comap comparison. The immediate theorem/proof import chain is pinned. Broad Mathlib algebra/Noetherian dependencies remain outside this direct custom-source closure. The remaining independent S5 gates are the Tate/Kummer finite-flat-to-ExtN bridge, abq-fibre/degeneracy, Chebotarev/Eisenstein and Ribet comparison.

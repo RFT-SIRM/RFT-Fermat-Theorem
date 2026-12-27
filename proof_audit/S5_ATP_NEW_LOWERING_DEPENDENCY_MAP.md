@@ -244,6 +244,33 @@ This pass pins the immediate definitions and theorem/proof pairs beneath the FVe
 The Raynaud Hopf-order comparison theorem is pinned at its outer interface, but the deeper greatest/least Hopf-order, Cartier-dual/predual, FVect profile/generator, and map/comap equality proof graph remains a separate open layer. The broader finite-flat Tate/Kummer prolongation and the valuative bridge from the finite-flat model to ExtN also remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.9 Greatest and least Hopf orders, Cartier duality and FVect profiles
+
+### 6.9.1 The greatest integral Hopf order
+
+The greatest-order construction first bounds every finite Hopf order by the integral closure of the coefficient ring in the finite etale generic-fibre algebra. It then takes the supremum of a family of candidate orders. Finiteness is obtained from the finite integral-closure bound; closure under comultiplication, antipode and counit is proved separately for the generated supremum. The Noetherian greatest-element theorem then supplies a greatest Hopf order. The required finite-etale integral-closure and inclusion lemmas are pinned with their theorem wrappers and proof modules.
+
+### 6.9.2 The least order via Cartier dual and predual
+
+The least-order proof is not obtained by reversing an arbitrary inclusion. It constructs dual and predual Hopf orders using Cartier duality and the pairing between the Hopf algebra and its dual. A membership criterion states that an element belongs to the candidate order when every dual element pairs into the coefficient-ring range. This produces the least order after applying the already-constructed greatest-order result to the dual side. The Cartier-dual definition, dual-order and predual-order theorem/proof pairs, and the dual-evaluation membership criterion are now pinned.
+
+### 6.9.3 FVect normal form and valuation profile
+
+The FVect comparison theorem uses a normal-form generating family when the rank agrees with the cardinality of the finite field. A compatible profile records the cyclic-power data; the cyclic-power-relations presentation supplies its algebraic relations. Under the stated ramification bound, Raynaud's valuation-profile theorem forces the profile to vanish. The FVect action then restricts to the relevant Hopf order, and the Hopf-order rank theorem aligns the integral ranks.
+
+The generator normal form, profile existence, cyclic-power presentation, Raynaud valuation-profile vanishing, action restriction and rank theorem are recorded as separate theorem/proof pairs, because each is an actual import consumed by the FVect Hopf-order comparison.
+
+### 6.9.4 Map/comap comparison and equality of orders
+
+The final comparison uses two directions of map equality under order inclusion, a theorem that mapping preserves Hopf-order structure, and the corresponding comap statement for the Hopf kernel. The least/greatest order results produce the comparison candidates; the dual pairing criterion gives the reverse containment. The FVect-specific theorem uses the action-compatible generator/profile normal form to identify the two orders. The Raynaud comparison proof then combines the Hopf-kernel comap, FVect order equality, map preservation and the equality criterion for Hopf orders.
+
+All direct custom theorem imports in this greatest/least, dual/predual, FVect-profile and map/comap subgraph are now pinned. The underlying algebraic and Noetherian facts brought in through the broad Mathlib imports are not recursively audited here.
+
+### 6.9.5 Remaining S5 boundary
+
+The direct custom Hopf-order comparison chain is source-pinned through greatest/least orders, Cartier dual/predual, FVect profiles, Raynaud's valuation-profile result, and map/comap equality. The next independent acceptance gate is the Tate/Kummer construction of the finite-flat torsion model and its valuative passage to ExtN. The abq-fibre/reduction-surjectivity/degeneracy branch, the Chebotarev/Eisenstein support chain and the line-by-line Ribet Theorem 6.1 comparison also remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

@@ -132,3 +132,8 @@ Section 6.7 of the S5 dependency map now records the integral Hopf-order constru
 ## S5 faithfully-flat FVect and point-action source chain
 
 Section 6.8 maps the FVect devissage data from the DVR/Galois p-extension through representation subquotients, the point-character Hopf quotient, construction of a field action on the Hopf algebra, and faithful-flat base-change bijectivity. The direct imported definitions and theorem/proof pairs are pinned in data/source-pins.json. The Hopf-order greatest/least and profile comparison is a separately open layer; finite-flat Tate/Kummer and ExtN remain open.
+
+
+## S5 greatest/least Hopf-order and FVect comparison chain
+
+Section 6.9 records the greatest integral Hopf order, Cartier-dual/predual least order, FVect generator/profile normal form, Raynaud valuation-profile bound and map/comap order equality. Their direct theorem/proof imports are pinned in data/source-pins.json. Broader Mathlib algebra and Noetherian foundations remain a separate transitive boundary.

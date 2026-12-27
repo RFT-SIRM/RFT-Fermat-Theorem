@@ -403,3 +403,53 @@ These 65 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_HopfAlgebra_exists_bialgHom_forall_comp_eq_of_equivariant_of_forall_fixed_mem_range.lean | 98517b8da77edce2e2fe575bf52c1c86997b6a66 | Equivariant point-action bialgebra map proof |
 | Theorems/Thm_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean | 1e8597005755511ab8c355522876152bb7dbf9c3 | Injective-lift extensionality wrapper |
 | P2M/Sol/S_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean | 8f3f64543b3a77ffd226f68e7bb413df2dfb553e | Lifted algebra-map extensionality proof |
+
+
+## 13. File-level pins for the S5 greatest/least Hopf-order and FVect comparison audit
+
+These 42 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. They cover the greatest/least Hopf-order constructions, Cartier dual/predual and dual-evaluation criterion, FVect generator/profile normal form, Raynaud valuation profile, action restriction and Hopf-order map/comap equality.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| Theorems/Thm_HopfOrder_map_hopfKer_eq_inf_hopfKer.lean | e922051e12f01b254c4cdb7f8fb268d4e3c550ce | Hopf-order image/kernel intersection wrapper |
+| P2M/Sol/S_HopfOrder_map_hopfKer_eq_inf_hopfKer.lean | fac81a5ba4ef3d53042604905c850b41bc5eb711 | Hopf-order map on the kernel proof |
+| Theorems/Thm_HopfOrder_exists_isGreatest.lean | 9f296ea4134652823f695c1d9711528e1eaf94b4 | Greatest Hopf order theorem wrapper |
+| P2M/Sol/S_HopfOrder_exists_isGreatest.lean | 117c5ecd2f0f2e7e190cc030a81341072383a8f0 | Greatest Hopf order from finite closed suprema proof |
+| Theorems/Thm_HopfOrder_exists_isLeast.lean | d92b042a5b97029c6745b7298e6a24d12a25b67e | Least Hopf order theorem wrapper |
+| P2M/Sol/S_HopfOrder_exists_isLeast.lean | 96b942491ccf642b2c046881e0584292c2b61907 | Least Hopf order by Cartier dual and predual proof |
+| Theorems/Thm_HopfOrder_le_integralClosure_of_finite.lean | d808ebc2b4613a64ba64c0c796c46d802c342015 | Finite Hopf order in the integral closure wrapper |
+| P2M/Sol/S_HopfOrder_le_integralClosure_of_finite.lean | 071e1ed660f11e00d4cb2e43b61dea18806ea426 | Integral-closure containment proof |
+| Theorems/Thm_HopfOrder_exists_greatest_of_sup_closed_of_le_noetherian.lean | 7a69c00006d2587e3466f9e788a65f5938f62b5e | Greatest order from Noetherian sup-closed family wrapper |
+| P2M/Sol/S_HopfOrder_exists_greatest_of_sup_closed_of_le_noetherian.lean | d03ff3704eb703876080032e0cb483a685b82e04 | Noetherian greatest-element proof |
+| Theorems/Thm_HopfOrder_integralClosure_finite_of_etale.lean | 3a2b02a03b65bf7195d349ba0a7b73dcb41059bc | Integral closure finiteness for finite etale algebra wrapper |
+| P2M/Sol/S_HopfOrder_integralClosure_finite_of_etale.lean | 7cd987834133d770bb41fac057afc859a9d7845c | Etale integral-closure finiteness proof |
+| Theorems/Thm_HopfOrder_exists_dual_hopfOrder.lean | e8e432cd797352430f756b45829f160c2c9a4819 | Dual Hopf-order existence theorem wrapper |
+| P2M/Sol/S_HopfOrder_exists_dual_hopfOrder.lean | ec966830c49469f734d558939b687e502999b6da | Cartier-dual Hopf-order construction proof |
+| Theorems/Thm_HopfOrder_exists_predual_hopfOrder.lean | d24d6f45ece19b8ee137d15ae493e5eb5a93b65b | Predual Hopf-order existence theorem wrapper |
+| P2M/Sol/S_HopfOrder_exists_predual_hopfOrder.lean | 4cfabb48f6a82daf8da234383961d27844016cfa | Predual Hopf-order construction proof |
+| Theorems/Thm_HopfOrder_mem_of_forall_mem_dual_apply_mem_range.lean | 8a341c4b69dc9f2073ea71cc7b8f9e3174965853 | Dual-evaluation membership criterion wrapper |
+| P2M/Sol/S_HopfOrder_mem_of_forall_mem_dual_apply_mem_range.lean | c15ba54efad0b319b181e55bf266ba57082cbfdb | Dual-evaluation criterion proof |
+| Theorems/Thm_HopfAlgebra_FVect_hopfOrder_eq_of_le_of_forall_act_mem.lean | 655529005ede1941630c404363ac90376a59ba0c | FVect action-compatible Hopf-order comparison wrapper |
+| P2M/Sol/S_HopfAlgebra_FVect_hopfOrder_eq_of_le_of_forall_act_mem.lean | 130cfc8d36bd7b5ee1ce13dd53a21be5ad92711e | FVect action and order comparison proof |
+| Theorems/Thm_HopfAlgebra_FVect_exists_generators_normalForm_of_finrank_eq_card.lean | a705733cec8ada8fef928804e61b4d59d6898349 | FVect generator normal form wrapper |
+| P2M/Sol/S_HopfAlgebra_FVect_exists_generators_normalForm_of_finrank_eq_card.lean | 3318569f0d5894e93f30165b2179220793a9bcb7 | Normal-form generators from rank and cardinality proof |
+| Theorems/Thm_HopfAlgebra_FVect_exists_profile_of_isFCompatible.lean | 43e25c7b87d6d4ade6aed6f4f662f3ceb06275ac | Compatible FVect profile theorem wrapper |
+| P2M/Sol/S_HopfAlgebra_FVect_exists_profile_of_isFCompatible.lean | c28937933d37370a4762a1e9f57f458d1c06e91a | FVect profile construction proof |
+| Theorems/Thm_HopfAlgebra_Raynaud_valProfile_eq_zero_of_ramification_lt.lean | 011c8c5a9408b24bf872d9ae191622328e2d402d | Raynaud valuation-profile vanishing wrapper |
+| P2M/Sol/S_HopfAlgebra_Raynaud_valProfile_eq_zero_of_ramification_lt.lean | c0e53f9127ffa8e6894308c89874ed7b16ecc414 | Valuation-profile vanishing under ramification bound proof |
+| Theorems/Thm_CyclicPowerRelations_presentation.lean | a5a76cb3aa6d5b140ed44e58d746b77d190cf1fb | Cyclic power relations presentation wrapper |
+| P2M/Sol/S_CyclicPowerRelations_presentation.lean | cef374e84449337e96ea4b632e2a11f25027724c | Cyclic power relation presentation proof |
+| Theorems/Thm_HopfAlgebra_FVectStructure_exists_restrict_hopfOrder.lean | ba7472144724c8cb7dab3c37273b9d03e224ceef | Restrict FVect structure to a Hopf order wrapper |
+| P2M/Sol/S_HopfAlgebra_FVectStructure_exists_restrict_hopfOrder.lean | fb0f6f14136667ea889ebc95313ab4c123495595 | FVect action restriction proof |
+| Theorems/Thm_HopfOrder_finrank_eq_finrank.lean | 7eb3d08e06c38b4b48674f26e84ac1f383154612 | Hopf-order rank equality wrapper |
+| P2M/Sol/S_HopfOrder_finrank_eq_finrank.lean | c9ec455848e0ef46bfef76f6c51b4f0c81acac3d | Hopf-order rank equality proof |
+| Theorems/Thm_HopfOrder_map_eq_of_forall_le.lean | 81b136277c3ec0214b215ab202e94c981f27c073 | Hopf-order map equality under inclusion wrapper |
+| P2M/Sol/S_HopfOrder_map_eq_of_forall_le.lean | dd86fd6fe27ece6dd60443a52f875535b3485070 | Map equality under order inclusion proof |
+| Theorems/Thm_HopfOrder_map_eq_of_forall_ge.lean | 547e221ddb5c32b18fa8212f6d6b0d44a494799e | Hopf-order map equality under reverse inclusion wrapper |
+| P2M/Sol/S_HopfOrder_map_eq_of_forall_ge.lean | 553567ab986ce08a48f5ea713cdbd1a2f9e72862 | Reverse-inclusion map equality proof |
+| Theorems/Thm_HopfOrder_isHopfOrder_map.lean | 810bd9ffc21ae56a62ace3ddf65877a3cf275b1b | Hopf-order structure preserved by map wrapper |
+| P2M/Sol/S_HopfOrder_isHopfOrder_map.lean | d75ddef7696c956e33a89dd57216bdd80bc73899 | Mapped Hopf-order structure proof |
+| Theorems/Thm_HopfOrder_isHopfOrder_comap_hopfKer.lean | f49ff11d732a1f4908b18a673f3e13a054f43d4e | Hopf-order structure under Hopf-kernel comap wrapper |
+| P2M/Sol/S_HopfOrder_isHopfOrder_comap_hopfKer.lean | b5f726929f3d2231c961ae5dda47ff9e429692f5 | Hopf-kernel comap Hopf-order proof |
+| Theorems/Thm_HopfAlgebra_FVect_hopfOrder_eq_of_le.lean | 645b1c9a7f65e6681b8804d908243050ce25f242 | FVect Hopf-order equality theorem wrapper |
+| P2M/Sol/S_HopfAlgebra_FVect_hopfOrder_eq_of_le.lean | 3c9386ac7a20d1b2c438366773a37a1c740ec9df | Greatest/least FVect Hopf-order equality proof |
