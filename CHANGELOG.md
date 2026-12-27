@@ -75,3 +75,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Audited the 74-line arithmetic reduction under the stated width and mass identity assumptions and confirmed its immediate project imports are already pinned.
 - Recorded that the mass identity and fibre-width restrictions remain theorem hypotheses; no independent arithmetic or literature claim is made. S5 remains PARTIALLY_SOURCE_AUDITED.
 
+### S5 source-audit update — 27 December 2026
+
+- Added eighteen exact theorem-wrapper/solution pairs (36 file pins) for relative-group-law gluing, overlap compatibility, abelian-scheme base change/fibre structure, geometric integrality/connectedness, regular-local stalks and proper-flat scheme-map bijectivity.
+- Extracted all direct custom imports from the new solution headers and recorded the remaining recursive helper frontier.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or independent proof verification is claimed.
+

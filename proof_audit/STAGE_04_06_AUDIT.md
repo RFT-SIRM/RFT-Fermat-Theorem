@@ -688,3 +688,31 @@ All four wrapper/solution blob SHAs were re-fetched and matched against the immu
 
 **Evidence boundary:** the mass identity and the restrictions on the width-(2) and width-(3) fibres are theorem hypotheses. This source slice does not derive those hypotheses, establish the full arithmetic application, compare it independently with Ribet/Eisenstein primary literature, or replay the upstream Lean 4.33.1 project. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
+## S5 open-overlap and relative-group-law source layer (§6.81)
+
+Section 6.81 adds eighteen theorem-wrapper/solution pairs (36 exact source files) in the local-to-global relative-group-law and abelian-scheme overlap chain. All wrapper and solution blob SHAs were read from the immutable upstream revision `6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+The pinned slice covers:
+1. the local relative-group-law construction from laws defined after localizing away from each base point, with uniqueness of the local identity section as the gluing condition;
+2. uniqueness of a relative group law from its identity section, by transporting multiplication through an identity-preserving scheme morphism and then recovering inverses from the group inverse law;
+3. compatibility of relative group-law multiplication under composition with an abelian-scheme property bundle;
+4. extension of a compatible morphism from an open immersion and factorization through a pullback projection under properness;
+5. construction of the geometrically connected component as an open-and-closed subgroup scheme of finite index;
+6. base change of the abelian-scheme property bundle to a field, the fibre-structure criterion, geometric integrality, geometric connectedness and its descent along surjections;
+7. integrality of a locally Noetherian connected scheme from domain stalks, regularity of smooth stalks and the regular-local-domain theorem;
+8. the proper/geometrically reduced/geometrically connected criterion for bijectivity on points, and the proper-flat fibrewise-bijectivity interface.
+
+The imported solution sizes in this source slice range from 23 to 907 lines. All eighteen theorem wrappers import their matching solution modules. The direct project-specific import lists of the eighteen solutions were extracted; this section records those pairs and the next direct dependency frontier without claiming that the recursive graph is complete.
+
+### Immediate recursive frontier
+
+The following project-specific helper theorem pairs are still missing from the pinned registry and are imported by the new solutions:
+- `RelativeGroupLaw_exists_opens_diagonal_difference_extension_of_forall_ringKrullDim_le_one`, `RelativeGroupLaw_exists_extension_of_diagonal_difference_extension_of_dense`, and `Scheme_PartialMap_mem_domain_toRationalMap_of_valuationRing_stalk`;
+- `bijective_appTop_pullback_snd_of_bijective_appTop`;
+- `RelativeGroupLaw_exists_isOpenImmersion_irreducibleSpace_range_eq_connectedComponent_finiteIndex` and `GeometricallyIrreducible_of_irreducibleSpace_of_isAlgClosed`;
+- `Ideal_exists_isPrime_le_and_le_and_ringKrullDim_quotient_eq_one` and `exists_smoothProperCurve_opens_hom_comp_eq_of_ringKrullDim_eq_one`;
+- `isRegularLocalRing_localization_atPrime_of_isStandardSmooth`;
+- the five proper/flat fibre-bijectivity helpers: `bijective_appTop_of_isProper_of_flat_of_locallyOfFinitePresentation_of_isLocalRing`, `bijective_appTop_pullback_snd_of_bijective_appTop_fiberToSpecResidueField`, `bijective_appTop_of_forall_isMaximal`, `bijective_app_of_forall_isAffineOpen`, and `bijective_app_of_bijective_appTop_morphismRestrict`.
+
+Some direct imports of these helpers were already present in earlier source layers (for example, smooth-stalk integrality and scheme-hom extension); the list above is the residual frontier identified by the current source headers. The overlap and gluing proofs still require their own recursive review, and no full upstream Lean 4.33.1 replay was run. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
