@@ -1278,6 +1278,11 @@
           "role": "S5 proof of regularity of the stalk rings"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed.lean",
+          "blob_sha": "3a2abf7d2ebc85a16f1aff3448fc2d4e7f0d5302",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean",
           "blob_sha": "8f3f64543b3a77ffd226f68e7bb413df2dfb553e",
           "role": "Lifted algebra-map extensionality proof"
@@ -1486,6 +1491,21 @@
           "path": "P2M/Sol/S_FreyPackage_of_counterexample.lean",
           "blob_sha": "2edb80666d3cfc3015c61690df854f0697b34a1c",
           "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_GaloisRep_isFractionRing_ratLocalizedAt.lean",
+          "blob_sha": "be2727b375e71dba25bd7fe2a1870524e21fe27b",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_GaloisRep_isFractionRing_ratLocalizedAt (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_GaloisRep_isLocalization_ratLocalizedAt.lean",
+          "blob_sha": "96aa63f420105cda97807efe6f78af6fa5f208c4",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_GaloisRep_isLocalization_ratLocalizedAt (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_GaloisRep_isPrincipalIdealRing_ratLocalizedAt.lean",
+          "blob_sha": "14f1591c170adbfcbd3614b04773e3d1c80773a6",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_GaloisRep_isPrincipalIdealRing_ratLocalizedAt (proof module)"
         },
         {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_eq_one_of_isTorsionPoint_of_comp_residue_eq.lean",
@@ -2078,6 +2098,11 @@
           "role": "S5 proof: derive a DVR structure from the associated-prime colon relation and integral closedness"
         },
         {
+          "path": "P2M/Sol/S_IsIntegrallyClosed_isRegularLocalRing_localization_atPrime_of_ringKrullDim_eq_one.lean",
+          "blob_sha": "d8491f0902189024f1fc0d0ee57858f448b1ccd7",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_IsIntegrallyClosed_isRegularLocalRing_localization_atPrime_of_ringKrullDim_eq_one (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_IsLocalRing_isAdicComplete_of_module_finite.lean",
           "blob_sha": "7269f33b40e715ba6339cb3a4b91396d89a7711c",
           "role": "Finite-module adic completeness proof"
@@ -2096,6 +2121,11 @@
           "path": "P2M/Sol/S_IsRegularLocalRing_depth_self_eq_ringKrullDim.lean",
           "blob_sha": "9bb9d960927ec74e2926bec3f8d4b8aa4de454cb",
           "role": "S5 proof of the regular-local depth identity"
+        },
+        {
+          "path": "P2M/Sol/S_IsRegularLocalRing_localization_atPrime_tensor_of_isAlgClosed.lean",
+          "blob_sha": "c2bc8479d77fc8fe151432ef02f031920a8eb3d4",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_IsRegularLocalRing_localization_atPrime_tensor_of_isAlgClosed (proof module)"
         },
         {
           "path": "P2M/Sol/S_IsRegularLocalRing_spanFinrank_ker_add_ringKrullDim_eq.lean",
@@ -2228,6 +2258,11 @@
           "role": "S5 component group finiteness from Kirchhoff count"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull.lean",
+          "blob_sha": "29147b52ae6dfed77021892fee9c0d5a95d8a53d",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_finrank_periodLattice_eq_two_mul_genusFF.lean",
           "blob_sha": "bf551a31b1388b1ce490af0297054f9212df69e6",
           "role": "Period-lattice rank and modular-function-field genus identity (proof module)"
@@ -2278,9 +2313,24 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing.lean",
+          "blob_sha": "1254016f2c6d63cad8cf8a79bb4ca620d48da274",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf.lean",
           "blob_sha": "eee63c45e2f9bb1b59550ed52d138a992668baf7",
           "role": "S5 solution module: ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_geometricallyConnected_pullback_snd_igusaTo_of_not_dvd.lean",
+          "blob_sha": "b5a4391f07603bd6daf33f4609f5add649086b5d",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_geometricallyConnected_pullback_snd_igusaTo_of_not_dvd (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_geometricallyConnected_pullback_snd_igusaTo.lean",
+          "blob_sha": "7dc2a203264c6f210e976b9c36d2c33ef49e8f6d",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_geometricallyConnected_pullback_snd_igusaTo (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_geometricallyIntegral_igusaTo.lean",
@@ -2293,9 +2343,49 @@
           "role": "S5 solution module: ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charP"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charZero.lean",
+          "blob_sha": "b6a5198a09401c7bb5d55d866b54eacecc785ac1",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charZero (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isProper_igusaTo.lean",
           "blob_sha": "806faa58fff112137e5113a5b2b24e5aff7fa9e1",
           "role": "S5 solution module: ModularCurve_IgusaScheme_isProper_igusaTo"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgFin_tensor.lean",
+          "blob_sha": "76f9f2ca002393ca27fbaf8eb7f782b4679ba0e6",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgFin_tensor (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgInf_tensor.lean",
+          "blob_sha": "09266b32245a68875dbc89583f18e439eb0cd5ea",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgInf_tensor (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_ringKrullDim_localization_chartAlgFin_tensor.lean",
+          "blob_sha": "1e3b77452f5ab3ec5d7c803011a7e5ad67ee15d6",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_ringKrullDim_localization_chartAlgFin_tensor (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_ringKrullDim_localization_chartAlgInf_tensor.lean",
+          "blob_sha": "59569be535a2dcfcdc41bbdb3a3bb0ff94ee9538",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_ringKrullDim_localization_chartAlgInf_tensor (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_chartFin_residue.lean",
+          "blob_sha": "5e2a339b228e286ac096bf2870d2cf6a3576f63e",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_chartFin_residue (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_chartInf_residue.lean",
+          "blob_sha": "565cb6f54a3382261081478ce1c2c0374cfc0324",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_chartInf_residue (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_of_chartFin_of_chartInf.lean",
+          "blob_sha": "96dd782ee9249f04bdb1adf323647adcccbdbd52",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_of_chartFin_of_chartInf (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_residue.lean",
@@ -2593,6 +2683,11 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_transcendental_jq.lean",
+          "blob_sha": "89912dca08f6d4fa45fc1d598314e6ca4f5b4e75",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_transcendental_jq (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularForm_S2_Gamma0_2_eq_zero.lean",
           "blob_sha": "883075bd8ea836b04dd889fb018b17d7d2b0c9b1",
           "role": "S4-S6 proof-path entry point; declaration-level audit pending"
@@ -2808,6 +2903,11 @@
           "role": "Existence of a Frobenius element at a prime place (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ValuationSubring_exists_liesOverPrime_algebraicClosure_rat.lean",
+          "blob_sha": "46557c6defa69efd6302da464bb0fae1bcebc097",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ValuationSubring_exists_liesOverPrime_algebraicClosure_rat (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ValuationSubring_exists_normal_commutator_mem_of_isDiscreteValuationRing.lean",
           "blob_sha": "ab71d9174a9c3e074ea4165fe58fa1a33bbd433d",
           "role": "DVR normal-subgroup commutator proof"
@@ -2833,6 +2933,11 @@
           "role": "S5 proof of residue-field property"
         },
         {
+          "path": "P2M/Sol/S_ValuationSubring_isAlgClosed_residueField.lean",
+          "blob_sha": "a49772595181d139d48c2c6329bbb1fe4798a9df",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ValuationSubring_isAlgClosed_residueField (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ValuationSubring_isDiscreteValuationRing_comap_fixedField_inertiaSubgroupIn.lean",
           "blob_sha": "de1ac6f88ff8d67294aa2e0dda3228cb653c9bc1",
           "role": "S5 proof of fixed-field DVR"
@@ -2841,6 +2946,16 @@
           "path": "P2M/Sol/S_ValuationSubring_isPGroup_of_forall_mem_iff_smul_sub_mem_sq.lean",
           "blob_sha": "f67f790e1334e09f3ad917de60cbf80fdae46d9e",
           "role": "First filtration layer p-group proof"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_nonempty_residueField_ringEquiv_algebraicClosure_zmod_of_liesOverPrime.lean",
+          "blob_sha": "0e9c53e10500cd40ed5428a1fd442ea40f2330af",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ValuationSubring_nonempty_residueField_ringEquiv_algebraicClosure_zmod_of_liesOverPrime (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_residueField_charP_of_liesOverPrime.lean",
+          "blob_sha": "b6a52bdf94662bdc06cf3627baba7dece5bdc017",
+          "role": "S5 Igusa chart/properness/smoothness dependency: S_ValuationSubring_residueField_charP_of_liesOverPrime (proof module)"
         },
         {
           "path": "P2M/Sol/S_WeierstrassCurve_Affine_Point_eval_psiSq_eq_zero_of_smul_eq_zero.lean",
@@ -3498,6 +3613,11 @@
           "role": "S5 regularity of local stalks on smooth DVR schemes"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed.lean",
+          "blob_sha": "3444b84f62a87d93240af52c588d941f21580520",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean",
           "blob_sha": "1e8597005755511ab8c355522876152bb7dbf9c3",
           "role": "Injective-lift extensionality wrapper"
@@ -3656,6 +3776,21 @@
           "path": "Theorems/Thm_FreyPackage_modularRepOfLevelNewAtPinned_of_newAt.lean",
           "blob_sha": "b8074d03f067010a98dc159d9f4aa594fd96fd08",
           "role": "S5 conversion to pinned new-at trace package"
+        },
+        {
+          "path": "Theorems/Thm_GaloisRep_isFractionRing_ratLocalizedAt.lean",
+          "blob_sha": "0ab7a785bd55dd2a65bb61a3b7d125d508199f51",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_GaloisRep_isFractionRing_ratLocalizedAt (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GaloisRep_isLocalization_ratLocalizedAt.lean",
+          "blob_sha": "3849d715a020cf279e44597eb5b1e7d6698c4378",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_GaloisRep_isLocalization_ratLocalizedAt (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GaloisRep_isPrincipalIdealRing_ratLocalizedAt.lean",
+          "blob_sha": "ba2a15fab2e4a1109222c1d6a423f330a1ea0f8b",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_GaloisRep_isPrincipalIdealRing_ratLocalizedAt (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_eq_one_of_isTorsionPoint_of_comp_residue_eq.lean",
@@ -4248,6 +4383,11 @@
           "role": "S5 theorem wrapper: local DVR criterion from the maximal ideal being an associated prime"
         },
         {
+          "path": "Theorems/Thm_IsIntegrallyClosed_isRegularLocalRing_localization_atPrime_of_ringKrullDim_eq_one.lean",
+          "blob_sha": "b901b53f5d8e35ee2b96227a45b1a17a814403ee",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_IsIntegrallyClosed_isRegularLocalRing_localization_atPrime_of_ringKrullDim_eq_one (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_IsLocalRing_isAdicComplete_of_module_finite.lean",
           "blob_sha": "2beb0097143462e86350e0678a9ceedb21416ceb",
           "role": "Adic completeness over a finite module wrapper"
@@ -4266,6 +4406,11 @@
           "path": "Theorems/Thm_IsRegularLocalRing_depth_self_eq_ringKrullDim.lean",
           "blob_sha": "e1bd1983e86e7acbbe8695ea1f4f15231a7cec6a",
           "role": "S5 depth equals Krull dimension in a regular local ring"
+        },
+        {
+          "path": "Theorems/Thm_IsRegularLocalRing_localization_atPrime_tensor_of_isAlgClosed.lean",
+          "blob_sha": "f0bcda250b12916cc10679bec95718e0a15761b6",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_IsRegularLocalRing_localization_atPrime_tensor_of_isAlgClosed (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_IsRegularLocalRing_spanFinrank_ker_add_ringKrullDim_eq.lean",
@@ -4398,6 +4543,11 @@
           "role": "S5 finiteness of the graph component group"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull.lean",
+          "blob_sha": "8961e0574ca09948dd0d27687f77725e406584ef",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_finrank_periodLattice_eq_two_mul_genusFF.lean",
           "blob_sha": "bc55d7863e5fe2c30ce818227d9399919796daf9",
           "role": "Period-lattice rank and modular-function-field genus identity (theorem wrapper)"
@@ -4448,9 +4598,24 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing.lean",
+          "blob_sha": "136d39bb86c07a93a03c379eabac96f7dcb8eb60",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf.lean",
           "blob_sha": "b2954b781738d4f8cd17c2090641e583efa58475",
           "role": "S5 theorem wrapper: ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_geometricallyConnected_pullback_snd_igusaTo_of_not_dvd.lean",
+          "blob_sha": "cd74e7bfe062344eda8e78fd594a1197d27520a4",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_geometricallyConnected_pullback_snd_igusaTo_of_not_dvd (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_geometricallyConnected_pullback_snd_igusaTo.lean",
+          "blob_sha": "423d2a77ad8498af626ee5734a8747d26d816158",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_geometricallyConnected_pullback_snd_igusaTo (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_geometricallyIntegral_igusaTo.lean",
@@ -4463,9 +4628,49 @@
           "role": "S5 theorem wrapper: ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charP"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charZero.lean",
+          "blob_sha": "445f49460f809632e7168d07dfa0b34e196a8b10",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charZero (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_isProper_igusaTo.lean",
           "blob_sha": "769788392a600e235a6c8818046fb54622671ea8",
           "role": "S5 theorem wrapper: ModularCurve_IgusaScheme_isProper_igusaTo"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgFin_tensor.lean",
+          "blob_sha": "6635b1fe1ba0f446e10e05ba7b0663fb37051569",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgFin_tensor (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgInf_tensor.lean",
+          "blob_sha": "c4e2a35e56a847537e86d25aa9ab39aa5f7d29c7",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgInf_tensor (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_ringKrullDim_localization_chartAlgFin_tensor.lean",
+          "blob_sha": "6eed81dde9ec493742b598adff44d2e845f1e3aa",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_ringKrullDim_localization_chartAlgFin_tensor (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_ringKrullDim_localization_chartAlgInf_tensor.lean",
+          "blob_sha": "a9ded45ca0ad3746af52e5408b7c6b19350cd317",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_ringKrullDim_localization_chartAlgInf_tensor (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_chartFin_residue.lean",
+          "blob_sha": "a54c90f7de8e96d9eee995c1dd2970efca13da62",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_chartFin_residue (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_chartInf_residue.lean",
+          "blob_sha": "cd5a958c8d345a78a8cf8e506f24ccfbb5bced44",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_chartInf_residue (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_of_chartFin_of_chartInf.lean",
+          "blob_sha": "562b53889e0cecd3869b9c95b0f5b013fb0657b0",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_of_chartFin_of_chartInf (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_residue.lean",
@@ -4748,6 +4953,11 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_transcendental_jq.lean",
+          "blob_sha": "f8b39608356e112a73bcb31b2127e7f6854ff4c9",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_transcendental_jq (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean",
           "blob_sha": "308964318e901e3f9395f40e4b9b389b4a0320c7",
           "role": "S4-S6 declaration header; source identity checked at the pinned upstream commit"
@@ -4963,6 +5173,11 @@
           "role": "Existence of a Frobenius element at a prime place (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ValuationSubring_exists_liesOverPrime_algebraicClosure_rat.lean",
+          "blob_sha": "3207df1118e7b8499c97222ae994ba8383fb30fb",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ValuationSubring_exists_liesOverPrime_algebraicClosure_rat (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ValuationSubring_exists_normal_commutator_mem_of_isDiscreteValuationRing.lean",
           "blob_sha": "b296f4e92614d083ba828ad21d5102a6f6c21671",
           "role": "DVR normal-subgroup commutator bound wrapper"
@@ -4988,6 +5203,11 @@
           "role": "S5 fixed-place residue field algebraically closed"
         },
         {
+          "path": "Theorems/Thm_ValuationSubring_isAlgClosed_residueField.lean",
+          "blob_sha": "2a212ad7773818e5deb515885bf205cf38f89bfc",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ValuationSubring_isAlgClosed_residueField (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ValuationSubring_isDiscreteValuationRing_comap_fixedField_inertiaSubgroupIn.lean",
           "blob_sha": "283208af8188c41c5a7e48a97f0138209175d9ac",
           "role": "S5 fixed-field valuation ring is a DVR"
@@ -4996,6 +5216,16 @@
           "path": "Theorems/Thm_ValuationSubring_isPGroup_of_forall_mem_iff_smul_sub_mem_sq.lean",
           "blob_sha": "a72247cc95bec8dddbae6eb57b7591c2340ccf08",
           "role": "p-group criterion wrapper"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_nonempty_residueField_ringEquiv_algebraicClosure_zmod_of_liesOverPrime.lean",
+          "blob_sha": "3075930a0e8b173d133766494f9ddf8181b2798b",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ValuationSubring_nonempty_residueField_ringEquiv_algebraicClosure_zmod_of_liesOverPrime (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_residueField_charP_of_liesOverPrime.lean",
+          "blob_sha": "cff2a9cf5918c498d4695bde801a0605b7f0280a",
+          "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ValuationSubring_residueField_charP_of_liesOverPrime (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_WeierstrassCurve_Affine_Point_eval_psiSq_eq_zero_of_smul_eq_zero.lean",
