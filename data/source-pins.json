@@ -11231,6 +11231,66 @@
           "path": "P2M/Sol/S_ModularCurve_jZero_zsmul_surjective.lean",
           "blob_sha": "01d08ede4d749d066c335455ea508cd975552b13",
           "role": "integer multiplication is surjective on the modular Jacobian JZero (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_constantFieldDescent_finset.lean",
+          "blob_sha": "e0cc7ac9d254a3c930b119befb21601264a6ee6f",
+          "role": "finite constant-field descent and generator package (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_constantFieldDescent_finset.lean",
+          "blob_sha": "64e2e9f28e8abad8d5abb105fb82adb53e2071f2",
+          "role": "finite constant-field descent and generator package (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_constantFieldExtension.lean",
+          "blob_sha": "77a8cfea4705369b2f0f3f63f9c9effcb32d5625",
+          "role": "finite constant-field extension with compatible function-field generator (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_constantFieldExtension.lean",
+          "blob_sha": "dc27023ba82243c5247e49bbcd34dbe97e9e913e",
+          "role": "finite constant-field extension with compatible function-field generator (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom.lean",
+          "blob_sha": "731b77933a322bf6e656a7c15e057f9faaf6cd25",
+          "role": "place realization from a valuation-subring pullback along a ring hom (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom.lean",
+          "blob_sha": "50d3b4b4440a6084c6be5fc53bb128e1eb4d5ca5",
+          "role": "place realization from a valuation-subring pullback along a ring hom (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension.lean",
+          "blob_sha": "60f01f62cc0a04f35aa8b697fd4f5d6316625af5",
+          "role": "place extension and restriction through a constant-field extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension.lean",
+          "blob_sha": "a01ba2508752e8d6bc79063e29e127ed2697e1dc",
+          "role": "place extension and restriction through a constant-field extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_natCast_dvd_ord_sub_single_sub_single_complex.lean",
+          "blob_sha": "9bb066d2b0d22575354aca9b857286bedf6a5610",
+          "role": "place-divisor n-divisibility over the complex constants via Abel–Jacobi periods (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_natCast_dvd_ord_sub_single_sub_single_complex.lean",
+          "blob_sha": "9a9e7925c6ff3004db18a1583f1aca6d06ad47ce",
+          "role": "place-divisor n-divisibility over the complex constants via Abel–Jacobi periods (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_exists_natCast_dvd_ord_sub_of_constantFieldExtension.lean",
+          "blob_sha": "ec016c87ab1107bdbc6ced99ee2094a855e38122",
+          "role": "descend divisor n-divisibility from a constant-field extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_exists_natCast_dvd_ord_sub_of_constantFieldExtension.lean",
+          "blob_sha": "c93d02c81eb7bdf6e5b1953a98783b303dd32900",
+          "role": "descend divisor n-divisibility from a constant-field extension (proof)"
         }
       ]
     },

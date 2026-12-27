@@ -530,3 +530,8 @@ The Kummer genus lower-bound theorem controls the genus of a splitting field of 
 ### S5 Pic0 divisibility and abq Hecke-generator surjectivity — §6.65
 
 The integer-multiplication surjectivity required by the abq Hecke-generator comparison is now pinned through the chain `JZero` → `Pic0` → divisibility of a difference of two place divisors. The 268-line place-divisibility proof still relies on constant-field descent/extension, valuation-subring place lifting, the complex Abel–Jacobi path-period theorem, and divisor divisibility descent. Those six helpers are the next audit targets. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 constant-field descent for Pic0 divisibility — §6.66
+
+The Pic0 divisibility chain now includes its six immediate constant-field and Abel–Jacobi helpers. These prove existence of a suitable finite constant-field descent, lift/restrict places through that extension, construct a divisor with the required n-divisibility over the complex constants using the path-period lattice, and descend the divisor relation back to the original field. The direct custom imports of the place-divisibility theorem are pinned. Several transitive helpers remain open and are listed in the source-map next-action; S5 remains **PARTIALLY_SOURCE_AUDITED**.

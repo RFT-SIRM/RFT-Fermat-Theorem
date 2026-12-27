@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.65 pins the place-divisor n-divisibility lemma, Pic0 multiplication-by-n surjectivity, and JZero integer-multiplication surjectivity (six exact pins). This closes the direct import chain for the abq Hecke-generator equivariance theorem. The 268-line place-divisibility proof still has six unpinned direct helpers: constant-field descent finite set, constant-field extension, place valuation-subring pullback, place restriction over constant-field extension, the complex Abel–Jacobi divisibility theorem, and divisor divisibility descent through constant-field extension. Audit these six in order; this is the next constant-field/abq frontier. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.66 pins six direct helpers beneath the place-divisor n-divisibility theorem (twelve exact pins): finite constant-field descent, constant-field extension, valuation-subring place realization, place restriction across a constant-field extension, the complex Abel–Jacobi divisibility theorem, and divisor-divisibility descent. The direct import boundary of the place-divisibility theorem is now represented. The new helper proof bodies expose the next unresolved imports: linear independence over constant-field extensions; complex line integrals and the charted meromorphic-order/Abel–Jacobi period lemmas; genusFF invariance and constant-reduction/place-map/genus-index constructions; and the range-algebraMap criterion. Continue recursively through these, then return to the abq family. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2288,7 +2288,19 @@
         "Theorems/Thm_AlgebraicCurve_Pic0_exists_nsmul_eq.lean",
         "P2M/Sol/S_AlgebraicCurve_Pic0_exists_nsmul_eq.lean",
         "Theorems/Thm_ModularCurve_jZero_zsmul_surjective.lean",
-        "P2M/Sol/S_ModularCurve_jZero_zsmul_surjective.lean"
+        "P2M/Sol/S_ModularCurve_jZero_zsmul_surjective.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_constantFieldDescent_finset.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_constantFieldDescent_finset.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_constantFieldExtension.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_constantFieldExtension.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_exists_natCast_dvd_ord_sub_single_sub_single_complex.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_natCast_dvd_ord_sub_single_sub_single_complex.lean",
+        "Theorems/Thm_AlgebraicCurve_Divisor_exists_natCast_dvd_ord_sub_of_constantFieldExtension.lean",
+        "P2M/Sol/S_AlgebraicCurve_Divisor_exists_natCast_dvd_ord_sub_of_constantFieldExtension.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",
