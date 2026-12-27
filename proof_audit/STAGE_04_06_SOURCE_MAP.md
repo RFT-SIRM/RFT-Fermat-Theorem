@@ -185,3 +185,8 @@ Section 6.18 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) f
 ## S5 Igusa chart normality and dimension-one fibre layer
 
 Section 6.19 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) traces both chart algebras' integral-closedness proofs and the one-dimensional fibre argument: quotient/base-change to k[X], finite torsion-free hence flat modules, the associated-prime/height-under-integral-extension divisibility step, and the flat finite-algebra PID dimension criterion. Twenty-two additional file pins (eleven theorem/proof pairs) are recorded in `data/source-pins.json`; earlier associated-prime and DVR-localization pins are reused.
+
+
+## S5 connected-Cech and residue-chart equivalence layer
+
+Section 6.20 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) traces the idempotent-lifting Cech lemma, finite middle-chart quotient, integrality/valuation-ring proof that common chart elements are constants, and the finite/inverse residue-chart algebra equivalences. Twenty-two extra source pins (eleven theorem/proof pairs) are recorded in `data/source-pins.json`; the remaining imported tensor-normality, cusp-chart/modular-polynomial and coefficient-reduction dependencies are still open.
