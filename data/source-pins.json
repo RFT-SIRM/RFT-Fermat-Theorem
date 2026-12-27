@@ -3451,6 +3451,61 @@
           "path": "P2M/Sol/S_HopfAlgebra_exists_signTwist_withConv_mulEquiv_padicInt_of_odd_of_not_isSquare.lean",
           "blob_sha": "757a39bb1e8b7123520d0f25e2f25c21bfda90cb",
           "role": "Odd-prime nonsquare sign-twist convolution multiplication equivalence (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_of_mem_of_hopf_of_forall_smul_sub_mem.lean",
+          "blob_sha": "7716eb46b2e8f2bbd4a8499d3966b0463f4626a1",
+          "role": "S5 theorem wrapper: derive ExtN from the finite-flat Hopf model and inertia-difference hypotheses"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_finPts_le_finPts.lean",
+          "blob_sha": "4e538cb54288a66d70e83a466d5b7bf298fcb062",
+          "role": "S5 theorem wrapper: place-level extensions embed the original finite-point subgroup"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_galois_smul.lean",
+          "blob_sha": "483ecf6051d5055f05f1ee692b4539506e5eb211",
+          "role": "S5 theorem wrapper: ExtN is stable under the decomposition-group action"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_galois_smul.lean",
+          "blob_sha": "bb37e56082a678b24639cc50adc10264ff60ba26",
+          "role": "S5 proof: descend the generic-fibre isomorphism through the fixed-field twist"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_le_finPts_of_hopf_of_forall_smul_sub_mem.lean",
+          "blob_sha": "db55ded1e8ee666f65a22fec20026e3cf6eae857",
+          "role": "S5 theorem wrapper: a finite-flat Hopf character subgroup lies in finPts"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_ptsN_eq_comp_of_mem_inertiaInvariants.lean",
+          "blob_sha": "40351c12dd785c652163eab31d06439f8abe371c",
+          "role": "S5 theorem wrapper: inertia-invariant points descend to the fixed-field Neron base"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_ptsN_eq_comp_of_mem_inertiaInvariants.lean",
+          "blob_sha": "28dc65dc9cd61a2295fa0cdfd1f6737a71268f3b",
+          "role": "S5 proof: descend ptsN through the inertia fixed field and the Neron-model section property"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_isIso_genericFibreRestrict_openImm.lean",
+          "blob_sha": "d88eb16c718a721c1d7f105bf7ac54c25c9c9d0b",
+          "role": "S5 theorem wrapper: generic-fibre restriction of the Neron open immersion is an isomorphism"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_isIso_genericFibreRestrict_openImm.lean",
+          "blob_sha": "393634e2052efda306ef34f8753fdb782c2fcb22",
+          "role": "S5 proof: use algebraically closed generic-fibre points and open-immersion surjectivity"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean",
+          "blob_sha": "20f3b0a455a464697e1da3321488f356ce03d18e",
+          "role": "S5 theorem wrapper: an open immersion with the algebraically closed point-lifting property is an isomorphism"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean",
+          "blob_sha": "4ec40e972cf8f492160d473f4e1999a279ea08ca",
+          "role": "S5 proof: establish the open-immersion isomorphism from geometric-point lifting"
         }
       ]
     },

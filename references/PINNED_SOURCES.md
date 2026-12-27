@@ -567,3 +567,22 @@ These 106 external FLT source blobs are pinned at anthropics/fermats-last-theore
 | P2M/Sol/S_HopfAlgebra_exists_signTwist_withConv_equiv_padicInt_of_odd_of_not_isSquare.lean | efe8ab777ca4b67c461972c1a7467033df766ecc | Galois-equivariant sign-twist convolution equivalence for odd nonsquare case (proof module) |
 | Theorems/Thm_HopfAlgebra_exists_signTwist_withConv_mulEquiv_padicInt_of_odd_of_not_isSquare.lean | b36105c528cf7edf7b4e9a067c281f063559337d | Odd-prime nonsquare sign-twist convolution multiplication equivalence (theorem wrapper) |
 | P2M/Sol/S_HopfAlgebra_exists_signTwist_withConv_mulEquiv_padicInt_of_odd_of_not_isSquare.lean | 757a39bb1e8b7123520d0f25e2f25c21bfda90cb | Odd-prime nonsquare sign-twist convolution multiplication equivalence (proof module) |
+
+
+## 15. File-level pins for the S5 NeronExtension ExtN/finPts audit
+
+These 11 external FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. They cover ExtN factorization from the finite-flat Hopf model, inertia-invariant ptsN descent, the Neron generic-fibre isomorphism and decomposition-group Galois stability.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_of_mem_of_hopf_of_forall_smul_sub_mem.lean | 7716eb46b2e8f2bbd4a8499d3966b0463f4626a1 | S5 theorem wrapper: derive ExtN from the finite-flat Hopf model and inertia-difference hypotheses |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_finPts_le_finPts.lean | 4e538cb54288a66d70e83a466d5b7bf298fcb062 | S5 theorem wrapper: place-level extensions embed the original finite-point subgroup |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_galois_smul.lean | 483ecf6051d5055f05f1ee692b4539506e5eb211 | S5 theorem wrapper: ExtN is stable under the decomposition-group action |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_galois_smul.lean | bb37e56082a678b24639cc50adc10264ff60ba26 | S5 proof: descend the generic-fibre isomorphism through the fixed-field twist |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_le_finPts_of_hopf_of_forall_smul_sub_mem.lean | db55ded1e8ee666f65a22fec20026e3cf6eae857 | S5 theorem wrapper: a finite-flat Hopf character subgroup lies in finPts |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_ptsN_eq_comp_of_mem_inertiaInvariants.lean | 40351c12dd785c652163eab31d06439f8abe371c | S5 theorem wrapper: inertia-invariant points descend to the fixed-field Neron base |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_ptsN_eq_comp_of_mem_inertiaInvariants.lean | 28dc65dc9cd61a2295fa0cdfd1f6737a71268f3b | S5 proof: descend ptsN through the inertia fixed field and the Neron-model section property |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_isIso_genericFibreRestrict_openImm.lean | d88eb16c718a721c1d7f105bf7ac54c25c9c9d0b | S5 theorem wrapper: generic-fibre restriction of the Neron open immersion is an isomorphism |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_isIso_genericFibreRestrict_openImm.lean | 393634e2052efda306ef34f8753fdb782c2fcb22 | S5 proof: use algebraically closed generic-fibre points and open-immersion surjectivity |
+| Theorems/Thm_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean | 20f3b0a455a464697e1da3321488f356ce03d18e | S5 theorem wrapper: an open immersion with the algebraically closed point-lifting property is an isomorphism |
+| P2M/Sol/S_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean | 4ec40e972cf8f492160d473f4e1999a279ea08ca | S5 proof: establish the open-immersion isomorphism from geometric-point lifting |

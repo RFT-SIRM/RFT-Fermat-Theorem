@@ -302,6 +302,41 @@ This pass pins the Kummer carrier definitions, its Hopf structure and convolutio
 The source closure here concerns the inspected direct custom theorem/proof imports. It does not assert that every underlying Mathlib analytic estimate, division-polynomial theorem or full Tate-curve library dependency has been recursively audited. The next independent S5 boundary is the Neron-extension ExtN argument: construction of the finite ptsN Hopf quotient, factorization through the valuative model, Galois stability and the finPts closure/assembly chain. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.11 NeronExtension ExtN, fixed-field descent and finite-point closure
+
+### 6.11.1 The ExtN predicate and the finite-point subgroup
+
+For a Neron extension F over the fixed-field valuation ring, `ptsN x` is the point obtained by base-changing the generic point `O.pts x` and composing with the prescribed open immersion into the Neron model. The predicate `ExtN F x` means that this point factors through the special valuation point `shPt A): there exists a section over `shPt A` whose restriction to the geometric generic point recovers `ptsN x`. The subgroup `finPts F m` is the additive closure of those m-torsion points satisfying this factorization property.
+
+This separates the geometric extension property from its group closure: first prove ExtN for generators, then use the subgroup closure and the explicit `mem_finPts_iff` criterion.
+
+### 6.11.2 The finite Hopf quotient and the finite morphism
+
+The existing finite-model theorem constructs an auxiliary scheme X and a finite morphism over the place valuation ring, together with a morphism into the Neron extension whose geometric points include the subgroup V described by the finite-flat Hopf characters. Its direct proof imports are now source-pinned: complete orthogonal idempotents over the Henselian quotient, the counit condition, the Hopf quotient by the corresponding ideal, the Neron ptsN multiplication/specMap identity, the relative-group-law cocycle and inverse-multiplication lemmas, and the finite-point descent through inertia invariants.
+
+The proof is deliberately stated with explicit inertia hypotheses: the inertia displacement of torsion points is required to land in the toric subgroup for p-coprime levels and in the finite subgroup for positive levels. These conditions are not suppressed by the Hopf-algebra construction.
+
+### 6.11.3 From the finite model to an ExtN section
+
+For a point obtained from V, the proof pulls the finite morphism back along `shPt A`. The pullback remains finite, hence universally closed. The geometric point gives a map from the spectrum of the algebraic closure of Q into this pullback, and its ring map factors through the valuation ring A. The universally-closed valuation-ring section theorem then produces a section over the place, which is composed with the Neron morphisms to witness ExtN.
+
+The separate criterion `ExtN ↔ closure-intersection nonempty` expresses the same condition topologically. The forward direction uses specialization of the closed point along the section. The reverse direction uses that the fixed-field valuation ring is a Henselian DVR and applies the section-existence result for a point whose image specializes to the closed point. The closure-range section theorem and its Henselian idempotent/fixed-field prerequisites are already pinned.
+
+### 6.11.4 Fixed-field descent and Galois stability
+
+If x is inertia-invariant, the proof identifies the Galois action on the geometric point `ptsN x` with the action on the generic point under the map `shGenLift`. It then descends that point along the fixed field of the inertia subgroup, using the Neron-model property bundle to extend the resulting section. This gives a section over `shPt A` and therefore the required ExtN factorization.
+
+The generic-fibre restriction of the open immersion is separately proved to be an isomorphism. Its proof uses the Neron open immersion, the fixed-field DVR, and surjectivity of the open-immersion map on algebraically closed generic-fibre points. That generic-fibre isomorphism is then the key input in the decomposition-group Galois-stability theorem: a twist of the generic-fibre section is transported across the isomorphism and descended to a morphism of Neron models.
+
+The source pins in this pass cover the ExtN theorem wrapper, inertia-invariant ptsN descent, generic-fibre isomorphism and its geometric-point lemma, and the Galois-stability wrapper/proof pair.
+
+### 6.11.5 FinPts assembly and precise remaining boundary
+
+The existing `mem_finPts_iff` characterization identifies membership with torsion plus ExtN. The Hopf-specific inclusion theorem places the finite-flat Hopf-character subgroup inside `finPts` once ExtN is established for its elements. The separate `finPts_le_finPts` theorem transports the original place-level finite subgroup into the Neron-extension finite subgroup via the `ExtendsToPlace` witness. The direct theorem/proof imports for these inclusions are pinned; their solution modules were already present in the registry.
+
+This pass closes the direct custom-source interfaces for the finite ptsN Hopf quotient, valuation-ring factorization, inertia fixed-field descent, ExtN Galois stability, and the finPts membership/assembly lemmas. It does not claim that all broad Mathlib scheme-theoretic foundations or the entire abq-fibre/reduction-surjectivity/degeneracy arguments are recursively audited. Those, together with Chebotarev/Eisenstein support and the full line-by-line Ribet Theorem 6.1 comparison, remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

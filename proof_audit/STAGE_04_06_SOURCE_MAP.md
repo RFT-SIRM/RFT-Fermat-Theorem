@@ -142,3 +142,8 @@ Section 6.9 records the greatest integral Hopf order, Cartier-dual/predual least
 ## S5 Tate/Kummer finite-flat p-torsion chain
 
 Section 6.10 maps the Kummer carrier and its Hopf/convolution-character proofs, the Tate p-torsion finite-flat prolongation split into p≥5 and p<5, the underlying Tate torsion parametrization, and the sign-twisted Weierstrass transfer to rational localization. The immediate inspected theorem/proof modules are pinned in data/source-pins.json. The NeronExtension ExtN finite-point, valuation and Galois-stability chain remains open.
+
+
+## S5 NeronExtension ExtN and finPts source chain
+
+Section 6.11 maps the finite ptsN Hopf quotient, ExtN factorization through the valuation ring, the closure-intersection criterion, inertia fixed-field descent, generic-fibre isomorphism, decomposition-group Galois stability and finPts membership/assembly. The eleven missing direct wrapper/proof pins for these interfaces are now recorded in data/source-pins.json. Broader scheme-theoretic Mathlib foundations and the abq-fibre/reduction-surjectivity/degeneracy, Chebotarev/Eisenstein and Ribet comparison branches remain open.

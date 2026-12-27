@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Audit the NeronExtension ExtN chain from its finite ptsN Hopf quotient through the universally-closed valuation-ring factorization, Galois stability, mem_finPts characterization and finPts closure/assembly; then proceed to abq-fibre/reduction-surjectivity/degeneracy and Ribet comparison.",
+      "next_action": "Close the abq-fibre, reduction-surjectivity and degeneracy proof graph; then complete the Chebotarev/Eisenstein support and the line-by-line Ribet Theorem 6.1 hypothesis comparison.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -732,7 +732,18 @@
         "Theorems/Thm_HopfAlgebra_exists_signTwist_withConv_equiv_padicInt_of_odd_of_not_isSquare.lean",
         "P2M/Sol/S_HopfAlgebra_exists_signTwist_withConv_equiv_padicInt_of_odd_of_not_isSquare.lean",
         "Theorems/Thm_HopfAlgebra_exists_signTwist_withConv_mulEquiv_padicInt_of_odd_of_not_isSquare.lean",
-        "P2M/Sol/S_HopfAlgebra_exists_signTwist_withConv_mulEquiv_padicInt_of_odd_of_not_isSquare.lean"
+        "P2M/Sol/S_HopfAlgebra_exists_signTwist_withConv_mulEquiv_padicInt_of_odd_of_not_isSquare.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_of_mem_of_hopf_of_forall_smul_sub_mem.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_finPts_le_finPts.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_galois_smul.lean",
+        "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_galois_smul.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_le_finPts_of_hopf_of_forall_smul_sub_mem.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_ptsN_eq_comp_of_mem_inertiaInvariants.lean",
+        "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_ptsN_eq_comp_of_mem_inertiaInvariants.lean",
+        "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_isIso_genericFibreRestrict_openImm.lean",
+        "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_isIso_genericFibreRestrict_openImm.lean",
+        "Theorems/Thm_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean",
+        "P2M/Sol/S_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",
@@ -742,7 +753,7 @@
         "Close affine Hartogs fraction-field criterion and scheme-theoretic sheaf/affine-cover gluing infrastructure.",
         "Close generic-graph scheme-theoretic image, birational DVR-stalk and fromSpecStalk spreading-out transitive imports.",
         "Close regular-local/Cohen-Macaulay dimension and fppf kernel-pair descent below diagonal-difference extension.",
-        "Close the NeronExtension ExtN finite-point Hopf quotient, universally-closed valuation-ring factorization, Galois stability, mem_finPts characterization and finPts closure/assembly chain. The direct Tate/Kummer p-adic finite-flat p-torsion prolongation and peu-ramifiée Weierstrass transfer imports are now pinned.",
+        "Close the abq-fibre/reduction-surjectivity/degeneracy graph and its finite-flat compatibility; then close Chebotarev/Eisenstein support and verify all hypotheses in the Ribet Theorem 6.1 comparison. The direct ExtN/finPts wrapper/proof interfaces have been pinned.",
         "Complete abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.",
         "Finish prime-selection/Chebotarev and Eisenstein-component support; compare local hypotheses against Ribet Theorem 6.1 and Neron-model lemmas.",
         "Trace S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism."

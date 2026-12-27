@@ -185,3 +185,8 @@ Section 6.9 of the S5 dependency map traces the greatest integral Hopf order, Ca
 ## S5 fourteenth-pass Tate/Kummer finite-flat torsion audit
 
 Section 6.10 of the S5 dependency map records the Kummer root-algebra carrier over Z_p, its finite-flat cocommutative Hopf structure and convolution-character classification; the Tate p-torsion finite-flat prolongation split into p≥5, p=2 and p=3; the additive/Galois Tate torsion parametrization; and the transfer to peu-ramifiée Weierstrass models through sign twist and rational localization. The direct theorem/proof imports inspected for this chain are pinned. Deeper analytic/Mathlib foundations are not claimed as recursively closed. The next open S5 gate is the NeronExtension ExtN finite-point/valuation/Galois closure.
+
+
+## S5 fifteenth-pass NeronExtension ExtN audit
+
+Section 6.11 of the S5 dependency map traces the ExtN factorization predicate, the finite ptsN Hopf quotient, the universally-closed valuation-ring section argument, inertia fixed-field descent, the generic-fibre isomorphism of the Neron open immersion, decomposition-group Galois stability, and finPts membership/assembly. Eleven previously absent direct theorem/proof pins are added. Broad Mathlib scheme-theoretic foundations and the subsequent abq-fibre/reduction-surjectivity/degeneracy, Chebotarev/Eisenstein and Ribet comparison branches remain open. S5 remains PARTIALLY_SOURCE_AUDITED.
