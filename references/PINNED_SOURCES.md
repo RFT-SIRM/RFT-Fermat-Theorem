@@ -1578,3 +1578,13 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_ModularCurve_IgusaScheme_flat_igusaTo.lean | 4259fb89a6725f662c14dd9f50f4a1774f16a107 | S5 Igusa local geometry: torsion-free algebra over a Dedekind base and the pinned principal-ideal-ring criterion |
 | Theorems/Thm_ModularCurve_IgusaScheme_isIntegral.lean | 5823f2dd455580620d4ec56af0ea59f120855ca3 | S5 Igusa local geometry: integrality of the Igusa scheme |
 | P2M/Sol/S_ModularCurve_IgusaScheme_isIntegral.lean | 12872cdf794cc4a6a119525296ae8783c85adb7a | S5 Igusa local geometry: irreducibility from the overlapping charts and reducedness of the scheme |
+
+
+## 31. File-level pins for the S5 Igusa generic-fibre chart-isomorphism audit
+
+| Path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_ModularCurve_IgusaScheme_exists_algEquiv_tensor_chartAlg_chartRing.lean | 9829c320a8dc8ae3a6c3c14875d65703c354bd38 | S5 Igusa generic-fibre chart dependency: theorem wrapper for algebra isomorphisms between the two Igusa chart algebras after base change |
+| P2M/Sol/S_ModularCurve_IgusaScheme_exists_algEquiv_tensor_chartAlg_chartRing.lean | 067b183f149e674217a343f101dca0557869d0bc | S5 Igusa generic-fibre chart dependency: constructs the finite and infinite chart-ring algebra equivalences and proves coefficient-embedding compatibility |
+| Theorems/Thm_ModularCurve_IgusaScheme_exists_genericFibreIso_galoisCompat_of_algEquiv_chartAlg_chartRing.lean | df9d5957b536c277c720683df0ac81b27c760d6e | S5 Igusa generic-fibre chart dependency: theorem wrapper for the generic-fibre curve-model isomorphism and arithmetic Galois compatibility |
+| P2M/Sol/S_ModularCurve_IgusaScheme_exists_genericFibreIso_galoisCompat_of_algEquiv_chartAlg_chartRing.lean | a85afe662613661540736de5bd227dd80ce99aaf | S5 Igusa generic-fibre chart dependency: constructs the generic-fibre isomorphism from chart algebra equivalences and verifies the Galois action on point-place correspondence |

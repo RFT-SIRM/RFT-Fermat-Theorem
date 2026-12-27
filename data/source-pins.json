@@ -7916,6 +7916,26 @@
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isIntegral.lean",
           "blob_sha": "12872cdf794cc4a6a119525296ae8783c85adb7a",
           "role": "S5 Igusa local-geometry dependency: irreducibility from the overlapping charts and reducedness of the scheme (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_algEquiv_tensor_chartAlg_chartRing.lean",
+          "blob_sha": "9829c320a8dc8ae3a6c3c14875d65703c354bd38",
+          "role": "S5 Igusa generic-fibre chart dependency: theorem wrapper for algebra isomorphisms between the two Igusa chart algebras after base change"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_algEquiv_tensor_chartAlg_chartRing.lean",
+          "blob_sha": "067b183f149e674217a343f101dca0557869d0bc",
+          "role": "S5 Igusa generic-fibre chart dependency: constructs the finite and infinite chart-ring algebra equivalences and proves coefficient-embedding compatibility"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_genericFibreIso_galoisCompat_of_algEquiv_chartAlg_chartRing.lean",
+          "blob_sha": "df9d5957b536c277c720683df0ac81b27c760d6e",
+          "role": "S5 Igusa generic-fibre chart dependency: theorem wrapper for the generic-fibre curve-model isomorphism and arithmetic Galois compatibility"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_genericFibreIso_galoisCompat_of_algEquiv_chartAlg_chartRing.lean",
+          "blob_sha": "a85afe662613661540736de5bd227dd80ce99aaf",
+          "role": "S5 Igusa generic-fibre chart dependency: constructs the generic-fibre isomorphism from chart algebra equivalences and verifies the Galois action on point-place correspondence"
         }
       ]
     },

@@ -801,6 +801,19 @@ The aggregate solution imports `AlgebraicGeometry.Smooth.descendsAlong_surjectiv
 This closes only the selected local smoothness/flatness/integrality slice, not the whole aggregate Igusa package or its generic-fibre branch. The other S5 obligations and the full upstream Lean replay remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.29 Igusa generic fibre: chart-algebra equivalences and Galois-compatible model isomorphism
+
+The aggregate theorem `ModularCurve.IgusaScheme.exists_curveModel_genericFibre_iso_and_galoisCompat` consumes a pair of chart-algebra equivalences before constructing the generic-fibre curve-model isomorphism. This section records those two direct theorem/proof pairs.
+
+First, `exists_algEquiv_tensor_chartAlg_chartRing` constructs algebra equivalences for both charts: the finite chart `chartAlgFin` maps, after extension to the algebraic closure, to the curve-model chart ring localized at `jBar`; the infinite chart `chartAlgInf` maps to the chart ring localized at `jBar^{-1}`. In both cases the solution also proves that the equivalence sends the tensor of (1) with a chart element to its coefficient-embedding image in the modular function field. The proof module imports one custom theorem, `chartRing_le_span_coeffEmb_chartAlg`, which was already source-pinned before this pass. All six imported definition modules were already pinned.
+
+Second, `exists_genericFibreIso_galoisCompat_of_algEquiv_chartAlg_chartRing` takes those two chart equivalences and coefficient identities, constructs the morphism from the generator-based curve model to the generic fibre of the Igusa morphism, proves it is an isomorphism, and establishes the arithmetic Galois compatibility of the point/place correspondence. Its proof module has no custom theorem imports; its six direct definition imports were already pinned.
+
+This pass adds **two theorem-wrapper/solution pairs (four exact upstream pins)**. It closes this direct chart-algebra/Galois bridge beneath the generator-based generic-fibre theorem. It does **not** close the parent `exists_curveModel_genericFibre_iso_and_galoisCompat` input graph: its other direct inputs remain essential finite type, `coeffEmb_jq`, the curve-over/transcendental finite-dimensionality criterion and its helpers, and the generator-based generic-fibre reconstruction. Those proof bodies and their recursive imports remain the next gate. The jBar/jNBar adjunction, Laurent/Puiseux ramification and rational-function-field Place classification are also not silently included here.
+
+S5 remains **PARTIALLY_SOURCE_AUDITED**; this is direct source inspection and pinning, not a local replay of the external proof.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

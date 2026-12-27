@@ -230,3 +230,8 @@ Section 6.27 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) r
 ## S5 Igusa local smoothness/flatness/integrality slice
 
 Section 6.28 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the local geometric proof inputs used by the aggregate Igusa theorem: the smooth-fibre relative-dimension-one result and its irreducible-space criterion, flatness over the Dedekind base, and integrality from the two-chart geometry. Four theorem-wrapper/solution pairs (eight file pins) were added. The separate generic-fibre model/Galois-compatibility dependency remains open.
+
+
+## S5 Igusa generic-fibre chart-algebra and Galois bridge
+
+Section 6.29 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the two direct chart/model proof modules: the finite/infinite chart algebra equivalences with coefficient-embedding compatibility, followed by the generic-fibre model isomorphism and arithmetic Galois-compatible point/place correspondence. Two theorem-wrapper/solution pairs (four file pins) were added. The one custom theorem import is already pinned; the second solution has none, and all direct definitions were previously pinned. Parent generic-fibre inputs remain open.
