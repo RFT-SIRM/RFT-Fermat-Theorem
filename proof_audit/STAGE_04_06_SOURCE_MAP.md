@@ -122,3 +122,8 @@ Sections 7.8–7.10 of the S5 dependency map trace the component-group quotient 
 ## S5 finite-part Hopf construction and direct import boundary
 
 Section 6.6 of the S5 dependency map records the finite torsion kernel scheme, its relative group law, the affine global-sections Hopf algebra, quotient-Hopf descent, Hopf-Galois criterion, Henselian finite disjoint-open splitting and characteristic-zero etale/p-adic base-change path. The direct custom definitions and theorem/proof pairs inspected for these steps are pinned in data/source-pins.json. The subsequent Hopf-order, character-uniqueness, Tate/Kummer finite-flat and ExtN valuative proof trees remain open.
+
+
+## S5 Hopf-order and prime-power uniqueness source chain
+
+Section 6.7 of the S5 dependency map now records the integral Hopf-order construction, closure under the Hopf structure maps, convolution-power descent and the characteristic-zero etale/evaluation proof route for prime-power character uniqueness. The immediate definitions and theorem/proof pairs are pinned in data/source-pins.json. The FVect/faithfully-flat base-change and finite-projective Hopf-kernel imports remain open.

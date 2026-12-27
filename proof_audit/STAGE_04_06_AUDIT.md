@@ -165,3 +165,8 @@ Sections 7.8–7.10 of the S5 dependency map now trace the character-lattice quo
 ## S5 tenth-pass Hopf-kernel and finite-part import audit
 
 Section 6.6 of the S5 dependency map now follows the direct custom import graph for the relative n-torsion scheme, affine group-object/Hopf algebra identification, quotient-Hopf construction, Hopf-Galois criterion, Henselian finite disjoint-open decomposition, and characteristic-zero etale/base-change route. The proof bodies inspected include the pullback universal property for the kernel scheme, ideal-quotient lifts of comultiplication/counit/antipode, finite affine-cover gluing from Henselian idempotents, and algebraic-closure evaluation for etale-map compatibility. Eight definitions and 25 theorem/proof pairs are pinned. The full Hopf-order, character-uniqueness, Tate/Kummer and ExtN valuative graphs remain open; S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 eleventh-pass Hopf-order and prime-power uniqueness audit
+
+Section 6.7 of the S5 dependency map now follows the integral Hopf-order construction over the fraction field, including finite spanning, counit, antipode and comultiplication closure; the transfer of convolution powers through base change; and the characteristic-zero etale/evaluation route for prime-power Hopf-character uniqueness. The Hopf-kernel bijectivity wrappers are also pinned. Their remaining FVect/faithfully-flat and finite-projective Hopf-kernel imports are explicitly open. S5 remains PARTIALLY_SOURCE_AUDITED.

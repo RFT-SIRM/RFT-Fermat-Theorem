@@ -182,6 +182,35 @@ This pass adds 58 file-level pins in the external FLT source: eight definitions 
 This is not a claim that the full finite-flat-to-ExtN proof graph is closed. The Hopf-order basis and integral-model construction, prime-power Hopf-character uniqueness and its convolution/base-change subgraph, the full Tate/Kummer finite-flat prolongation, and the finite-flat-to-valuative-ExtN bridge still require recursive source inspection. Mathlib imports and the wider commutative-algebra foundations are not recursively audited here. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.7 Hopf orders and prime-power character uniqueness
+
+### 6.7.1 Integral Hopf orders inside the fraction-field Hopf algebra
+
+The Hopf-order data is built for a domain R, its fraction field K and a Hopf algebra A over K. A subalgebra S over R is compared with A through two explicit maps: the tensor-square map from S tensor S into A tensor A, and the scalar-extension map from K tensor S to A. The proof infrastructure records their behaviour on pure tensors, their ranges, and the compatibility needed to transfer comultiplication and the unit/counit maps.
+
+The finite Hopf-order theorem combines four concrete properties: S is a finite R-module, its scalar extension spans A, comultiplication sends S into the tensor-square range, the counit lands in the image of R, and the antipode preserves S. Separate wrappers/proofs establish finiteness and spanning, counit closure, antipode closure and comultiplication closure; the final theorem assembles them into the integral Hopf order consumed by the uniqueness argument.
+
+### 6.7.2 Convolution powers descend to the integral order
+
+The source then compares convolution powers of the identity on the integral order with those on A. The tensor-square and scalar-extension comparison maps are used to prove equality on pure tensors and extend by linearity. If the convolution power of the identity is one after extending scalars to K, injectivity of base change gives the same identity on S. A separate equivalence characterizes the condition that every convolution-valued algebra map has that power as the identity-map power.
+
+These steps are pinned through the Hopf-order construction, five closure theorem/proof pairs, the convolution-power transfer theorem, the all-maps convolution criterion and the base-change equality theorem.
+
+### 6.7.3 Prime-power uniqueness of Hopf characters
+
+The prime-power uniqueness proof factors through characteristic zero. It uses the equivalence between convolution compatibility and the underlying algebra-map equation, etaleness of the relevant finite-type reduced algebras over a perfect field, extensionality of maps out of etale algebras, and uniqueness of equivariant maps after evaluation on algebraic-closure-valued points. The cocommutative convolution/rank lemma supplies the separate rank-one input.
+
+The base-change uniqueness theorem combines the integral Hopf order with the convolution-power identity and injectivity of base change. This is the formal bridge used by the prime-power Hopf-character theorem; it is not replaced by cardinality counting alone.
+
+### 6.7.4 Hopf-kernel bijectivity and the remaining vector-space descent
+
+The Hopf-kernel Hopf structure and the theorems reducing bijectivity to a bijection on the Hopf kernel are now pinned. Their proof modules make the remaining boundary explicit: one imports finite-projectivity of the Hopf kernel under a surjective Hopf map, and the simpler base-change criterion imports the finite-dimensional vector-space devissage structure together with faithfully flat base-change lemmas. Those definitions and theorem nodes remain open and are listed for the next pass; they are not silently treated as standard consequences.
+
+### 6.7.5 Remaining boundary
+
+This pass pins the Hopf-order and prime-power uniqueness interfaces plus their direct theorem/proof pairs. It does not close the finite-projective Hopf-kernel theorem, the FVectStructure/HasFVectDevissage and faithfully-flat base-change chain, the complete Tate/Kummer finite-flat prolongation, or the finite-flat-to-ExtN valuative lift. The deeper Mathlib algebra and the abq-fibre/degeneracy and Chebotarev/Eisenstein branches also remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

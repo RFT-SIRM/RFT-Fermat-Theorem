@@ -2196,6 +2196,196 @@
           "path": "P2M/Sol/S_HopfAlgebra_exists_fin_lift_basis_ker_counitAlgHom_sq_of_finiteType.lean",
           "blob_sha": "3875abf5b1d7f9dbc4a386f58512f3cf2359560f",
           "role": "S5 proof: obtain finite basis lifts from finite type modulo the squared counit kernel"
+        },
+        {
+          "path": "Definitions/Def_HopfAlgebra_HopfOrderData.lean",
+          "blob_sha": "c457829e1d5571bc6ff1b20f9bbcb7445a9fcda7",
+          "role": "Hopf-order comparison data over a fraction field"
+        },
+        {
+          "path": "Theorems/Thm_HopfOrder_isHopfOrder_range_includeRight_comp_of_surjective_baseChange.lean",
+          "blob_sha": "29655e6cbe31632df93c47db8a67b093670df148",
+          "role": "Hopf-order theorem wrapper from a finite-range base-change comparison"
+        },
+        {
+          "path": "P2M/Sol/S_HopfOrder_isHopfOrder_range_includeRight_comp_of_surjective_baseChange.lean",
+          "blob_sha": "53aa681296b6f7f210d018587de0492b5c66cd16",
+          "role": "Proof that the integral subalgebra has Hopf-order closure"
+        },
+        {
+          "path": "Theorems/Thm_HopfOrder_finite_sup_and_span_sup_eq_top.lean",
+          "blob_sha": "1c9943e17bf963739bfff8b64af80b7b7e31a1e4",
+          "role": "Finite Hopf-order span theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfOrder_finite_sup_and_span_sup_eq_top.lean",
+          "blob_sha": "bc5710c816d7efdf32b453071ec93a6fad8430fb",
+          "role": "Finite generation and fraction-field spanning proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfOrder_counit_mem_range_sup.lean",
+          "blob_sha": "54481c889f6cccc72b917ec7f1ffb76e35a897dc",
+          "role": "Counit closure theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfOrder_counit_mem_range_sup.lean",
+          "blob_sha": "a5f4afcc3ecb5f42dda491858d71be0c55ee3089",
+          "role": "Counit closure proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfOrder_antipode_mem_sup.lean",
+          "blob_sha": "afe4ac720a5c30735bd6ac06c53854c87faee522",
+          "role": "Antipode closure theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfOrder_antipode_mem_sup.lean",
+          "blob_sha": "a4c979f543563ec9bd2e3ac7c79f208f67ab1f61",
+          "role": "Antipode closure proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfOrder_comul_mem_range_sup.lean",
+          "blob_sha": "74c4148f9d7d62c35dce7b213a3a6292001a8119",
+          "role": "Comultiplication closure theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfOrder_comul_mem_range_sup.lean",
+          "blob_sha": "ec46734ffabcc23d7a99a544a35f882c6ffc2517",
+          "role": "Comultiplication closure proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_toConv_id_pow_eq_one_baseChange.lean",
+          "blob_sha": "6acaf3afdeaff898d5175f733caba553283812aa",
+          "role": "Convolution identity base-change theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_toConv_id_pow_eq_one_baseChange.lean",
+          "blob_sha": "1267ed6669386035230392a4fba5fe134903e62b",
+          "role": "Convolution power comparison proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_forall_withConv_pow_eq_one_iff_toConv_id_pow_eq_one.lean",
+          "blob_sha": "bc7ec5085b37ccc7960a613906ec75365a2138f7",
+          "role": "Convolution exponent characterization theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_forall_withConv_pow_eq_one_iff_toConv_id_pow_eq_one.lean",
+          "blob_sha": "23df91ab5c97bf8d1ef89b13679876c24e66dd4a",
+          "role": "All convolution maps reduce to the identity-map power proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_eq_of_baseChange_eq.lean",
+          "blob_sha": "187a93ebb35da90fbfcb106c5dbd38fc6cf07d57",
+          "role": "Hopf-map equality descent theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_eq_of_baseChange_eq.lean",
+          "blob_sha": "5584016e8a4b5200c5f408e559e7f9dc44b44395",
+          "role": "Equality descent through injective base change proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_surjective_of_injective_of_surjective_baseChange_of_pow_eq_one.lean",
+          "blob_sha": "6e496a5f51e3d097f3bd86f58c6089da65d6cc44",
+          "role": "Surjectivity descent with finite convolution exponent theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_surjective_of_injective_of_surjective_baseChange_of_pow_eq_one.lean",
+          "blob_sha": "cb51ddb8930fca933a9643efee0119843019c708",
+          "role": "Surjectivity descent proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfOrder_finite_and_comul_mem_and_antipode_mem_and_counit_mem_range_comp_includeRight.lean",
+          "blob_sha": "2f8572e02a50b201838802d3b3b215a62bc463db",
+          "role": "Finite Hopf-order assembly theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfOrder_finite_and_comul_mem_and_antipode_mem_and_counit_mem_range_comp_includeRight.lean",
+          "blob_sha": "40de5b8aff112e54943bcc9fc92daae395813435",
+          "role": "Finite Hopf order and all structure-map closure proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_existsUnique_bialgHom_forall_apply_comp_eq_of_charZero.lean",
+          "blob_sha": "8e48fe5860b336e24bcb807ce601abe164d4d7df",
+          "role": "Characteristic-zero bialgebra-map uniqueness theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_existsUnique_bialgHom_forall_apply_comp_eq_of_charZero.lean",
+          "blob_sha": "1462e3940eb948b20ac3784e7f6009403c38d018",
+          "role": "Etale and equivariant-point uniqueness proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_convPow_finrank_eq_one_of_isCocomm.lean",
+          "blob_sha": "f730dae1f53fc7a619a44cd2f8393d166ae467a5",
+          "role": "Cocommutative convolution-power/rank criterion theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_convPow_finrank_eq_one_of_isCocomm.lean",
+          "blob_sha": "983f01ff5ef7198b585ae79dd9c8ab832cc8b6a7",
+          "role": "Cocommutative convolution-power/rank criterion proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_existsUnique_bialgHom_baseChange_eq_of_pow_eq_one.lean",
+          "blob_sha": "a74e99325d3530f1949afb414675248fe417a315",
+          "role": "Base-change uniqueness theorem wrapper for bialgebra maps"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_existsUnique_bialgHom_baseChange_eq_of_pow_eq_one.lean",
+          "blob_sha": "18feaec9a9122ed66a4b3caa763263da2cb138bc",
+          "role": "Hopf-order and convolution-power base-change uniqueness proof"
+        },
+        {
+          "path": "Theorems/Thm_BialgHom_exists_coe_eq_of_forall_withConv_comp.lean",
+          "blob_sha": "4932b99ef5252b573dafc8f18a58c930fb48d141",
+          "role": "Underlying algebra-map reconstruction theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_BialgHom_exists_coe_eq_of_forall_withConv_comp.lean",
+          "blob_sha": "05c6868ed0ba04d57d975119cab9926baf2db735",
+          "role": "Underlying algebra-map reconstruction proof"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_Etale_of_isReduced_of_perfectField.lean",
+          "blob_sha": "a888fdb02b36b3adffb5adeceb00666e3dff5172",
+          "role": "Etale structure from reducedness over a perfect field theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_Etale_of_isReduced_of_perfectField.lean",
+          "blob_sha": "78dcfda69e5bf12391f91a0129c62ed9d1d1a746",
+          "role": "Etale structure from perfect-field reducedness proof"
+        },
+        {
+          "path": "Definitions/Def_HopfAlgebra_HopfKerHopf.lean",
+          "blob_sha": "bfda04bcac7442d17085309f4cc48bd32f50e08d",
+          "role": "Hopf algebra structure on the Hopf kernel definition"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_bijective_of_bijective_baseChange_of_pow_eq_one.lean",
+          "blob_sha": "caade6624b8785a14e4860682f80d99665322399",
+          "role": "Bijectivity descent under finite convolution exponent theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_bijective_of_bijective_baseChange_of_pow_eq_one.lean",
+          "blob_sha": "09bc8f1b116baddb29a9179fb059fdff970191fc",
+          "role": "Bijectivity descent through the Hopf kernel proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_surjective_of_bijective_of_bijOn_hopfKer.lean",
+          "blob_sha": "e3c41e1f52ba985e80eb432151466bec7a68cdd5",
+          "role": "Surjectivity from a bijection on the Hopf kernel theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_surjective_of_bijective_of_bijOn_hopfKer.lean",
+          "blob_sha": "4b0f4b4c4c0cd26749ea4c240ef0eb023ba2b5e2",
+          "role": "Hopf-Galois and finite-projective kernel surjectivity proof"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_surjective_of_injective_of_surjective_baseChange_of_pow_eq_one_of_simple.lean",
+          "blob_sha": "961762b62f6fd26bfd32c000a1b914c6fac9df4d",
+          "role": "Simplified finite-exponent base-change surjectivity theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_surjective_of_injective_of_surjective_baseChange_of_pow_eq_one_of_simple.lean",
+          "blob_sha": "aa3c9c8e6fa843c65119cb9a4ebbada87ed2a8f0",
+          "role": "Finite-dimensional vector-space devissage and faithfully-flat base-change proof"
         }
       ]
     },
