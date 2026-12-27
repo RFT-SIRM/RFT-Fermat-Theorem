@@ -749,3 +749,18 @@ Section 6.84 adds twelve exact source files at the immutable upstream revision `
 
 All twelve blob SHA values were re-fetched from the immutable upstream revision and match the recorded pins. All direct project-specific imports of these twelve files are accounted for within this section or in the pinned Mathlib/project environment. This is direct source-import closure, not independent verification of the 353-, 317-, 425-, 455- or 189-line source modules and not a full upstream Lean 4.33.1 replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
+## S5 proper-flat subalgebra, flat-localization and Proj-space dependency layer (§6.85)
+
+Section 6.85 adds 42 exact source files at the immutable upstream revision `6e837e75355538c7f80bab5b956861e86c4eacc2`. The packet consists of seven theorem-wrapper/solution pairs imported by the proper-flat finite-stage construction and thirteen supporting theorem pairs plus two supporting definitions.
+
+The seven primary interfaces are: affine pullback under local finite presentation; finite-stage pullback from a directed subalgebra cover; closed-immersion pullback; flatness of the tensor-product pullback; factorization of separated proper maps; factorization of integral proper maps; and openness of the locus where a localized module remains flat. Their recursive helper slice supplies:
+
+- the direct-limit algebra interface and finite-presentation tensor equivalence;
+- compact-open preimage control, pullback-isomorphism transport, pullback gluing and finite-generation under restriction of scalars;
+- affine pullback and tensor-product surjectivity for closed immersions;
+- hom-pullback and first-projection pullback transport for locally finitely presented stages;
+- localization/tensor flatness, nonzero-localization flatness and the residue-tensor injectivity criterion;
+- the Proj-space definition and its affine-local coordinate-ratio map theorem used in the integral proper factorization.
+
+All 42 upstream blob SHA values were checked against the fixed source revision. The new solution import headers resolve inside this package, the §6.84 SubalgebraStages definition/limit-cone pair, and the previously pinned core source set. This closes the direct custom-import boundary of the selected seven-pair proper-flat chain. The finite-presentation/direct-limit, Proj-space and flatness source bodies have not been independently replayed; the underlying Mathlib properness, flatness and projective-spectrum foundations remain part of the final full upstream Lean replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+

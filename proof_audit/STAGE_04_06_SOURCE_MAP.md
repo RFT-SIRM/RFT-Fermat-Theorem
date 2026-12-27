@@ -467,3 +467,7 @@ Section 6.83 adds eighteen theorem-wrapper/solution pairs and four supporting de
 
 Section 6.84 adds three regular-local support definitions, three separability/TensorProduct theorem-wrapper/solution pairs, and the SubalgebraStages definition plus its limit-cone wrapper/solution (12 exact files). Their direct custom-import chains are closed inside the slice: regular-sequence ascent uses the quotient/non-zero-divisor definition, nilradical primeness uses the TensorProduct field criterion, polynomial irreducibility uses nilradical primeness, and the limit-cone pair uses the SubalgebraStages definition. The wrapper/solution and definition blob SHA values match the pinned upstream revision. This closes the immediate import interfaces only; the broader proper-flat finite-presentation, affine-open, gluing, faithfully-flat and adic-completion dependencies remain open.
 
+## S5 proper-flat subalgebra, flat-localization and Proj-space dependency layer
+
+Section 6.85 adds seven proper-flat bridge theorem/solution pairs and thirteen helper pairs plus the direct-limit and ProjSpace definitions (42 exact files). Their custom-import graph closes with the §6.84 SubalgebraStages limit-cone interface: finite-presentation pullback, compact-open and pullback gluing, closed-immersion/tensor-surjectivity, flat localization, proper factorization and Proj ratio construction. All exact blob SHA values match the immutable upstream source. This closes the direct imports of the selected proper-flat chain, not the complete external proof replay or every Mathlib foundation.
+

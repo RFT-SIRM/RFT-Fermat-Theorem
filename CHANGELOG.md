@@ -100,3 +100,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Re-fetched and matched all twelve upstream blob SHAs; recorded the closed direct custom-import chains and left the broader proper-flat dependency graph open.
 - S5 remains PARTIALLY_SOURCE_AUDITED; no full external Lean replay or FLT proof claim is made.
 
+### S5 source-audit update — 27 December 2026
+
+- Added seven proper-flat bridge theorem-wrapper/solution pairs and thirteen supporting theorem pairs plus the direct-limit and ProjSpace definitions (42 exact source pins).
+- Closed the direct custom-import graph for affine/finite-stage pullback, closed-immersion, flat-localization and proper-map factorization interfaces, reusing the §6.84 SubalgebraStages cone.
+- Recorded the remaining deeper finite-presentation/direct-limit and later Hartogs/fppf/arithmetic comparison gates. S5 remains PARTIALLY_SOURCE_AUDITED.
+

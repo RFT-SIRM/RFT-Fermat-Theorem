@@ -12751,6 +12751,216 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_SubalgebraStages_nonempty_isLimit_cone.lean",
           "blob_sha": "47dacb88dbd5d0eca621743124254e263698c1b4",
           "role": "S5 proper-flat dependency: nonempty inverse-limit cone of subalgebra stages (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_fg_subalgebra_isPullback_of_isAffine_of_locallyOfFinitePresentation.lean",
+          "blob_sha": "912ce597105f65d1ad0e91a5c89df0081ae2a335",
+          "role": "S5 proper-flat dependency: finitely presented affine pullback through a finite-type subalgebra (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_fg_subalgebra_isPullback_of_isAffine_of_locallyOfFinitePresentation.lean",
+          "blob_sha": "530f9f78c31a59a94729106cbda9deea1a71b087",
+          "role": "S5 proper-flat dependency: finitely presented affine pullback through a finite-type subalgebra (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_fg_subalgebra_isPullback_of_iSup_eq_top_of_locallyOfFinitePresentation.lean",
+          "blob_sha": "5629e29d63abde5b20248094cde1d4e22a632e51",
+          "role": "S5 proper-flat dependency: finite-stage pullback when the subalgebra stages have supremum top (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_fg_subalgebra_isPullback_of_iSup_eq_top_of_locallyOfFinitePresentation.lean",
+          "blob_sha": "3137cf3aa658be5c097f9ceb915fdf2e3a986271",
+          "role": "S5 proper-flat dependency: finite-stage pullback when the subalgebra stages have supremum top (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_IsClosedImmersion_exists_fg_subalgebra_of_isClosedImmersion_pullback_map.lean",
+          "blob_sha": "c1f4d38caf38285655543ee2922e605205895e82",
+          "role": "S5 proper-flat dependency: closed immersion descends to a finite subalgebra pullback (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_IsClosedImmersion_exists_fg_subalgebra_of_isClosedImmersion_pullback_map.lean",
+          "blob_sha": "78ebe29dd6ab469a18fef9ae48974577de9cbd65",
+          "role": "S5 proper-flat dependency: closed immersion descends to a finite subalgebra pullback (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Module_Flat_exists_fg_subalgebra_flat_tensorProduct.lean",
+          "blob_sha": "32afd84ebc27c353e92c0e9a9a01660a07afbefc",
+          "role": "S5 proper-flat dependency: flatness descends to a finite subalgebra tensor-product pullback (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_Flat_exists_fg_subalgebra_flat_tensorProduct.lean",
+          "blob_sha": "d75afe865b1df7aac35bfb0c0e677e1b051c8231",
+          "role": "S5 proper-flat dependency: flatness descends to a finite subalgebra tensor-product pullback (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_isProper_surjective_isOpenImmersion_comp_eq_of_isSeparated.lean",
+          "blob_sha": "d3a858f60f7d10dd683c75a2016a033084632683",
+          "role": "S5 proper-map dependency: factor a separated proper map as a proper surjection followed by an open immersion (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_isProper_surjective_isOpenImmersion_comp_eq_of_isSeparated.lean",
+          "blob_sha": "ff5f018955bb9b8cfd4572cd2c35e8d323a89e41",
+          "role": "S5 proper-map dependency: factor a separated proper map as a proper surjection followed by an open immersion (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_isProper_surjective_isOpenImmersion_comp_eq_of_isIntegral.lean",
+          "blob_sha": "8906ffbbcaaf924c9cec0469c553a125ff7b60a7",
+          "role": "S5 proper-map dependency: factor an integral proper map as a proper surjection followed by an open immersion (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_isProper_surjective_isOpenImmersion_comp_eq_of_isIntegral.lean",
+          "blob_sha": "33308a126ed8e588e88e54cc2e7c9f4de068fb1e",
+          "role": "S5 proper-map dependency: factor an integral proper map as a proper surjection followed by an open immersion (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Module_Flat_isOpen_setOf_flat_localization_atPrime.lean",
+          "blob_sha": "f6b5534b9e3a7a141504375ac9b1840baf686c22",
+          "role": "S5 flat-localization dependency: flat loci are open in the prime spectrum (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_Flat_isOpen_setOf_flat_localization_atPrime.lean",
+          "blob_sha": "a48b59bfd6171e4b2071ad60652c733329434a00",
+          "role": "S5 flat-localization dependency: flat loci are open in the prime spectrum (proof)"
+        },
+        {
+          "path": "Definitions/Def_Mathlib_Algebra_IsDirectLimit.lean",
+          "blob_sha": "839a8a01c60918e3990512a408231abad3e0d845",
+          "role": "S5 proper-flat dependency: algebraic direct-limit structure and element comparison (definition)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_exists_finitePresentation_tensorProduct_algEquiv_of_isDirectLimit.lean",
+          "blob_sha": "3d4de1a40590172b57238e2ad5aa2fbbe4c9fd9b",
+          "role": "S5 proper-flat dependency: finite-presentation tensor-product equivalence through an algebraic direct limit (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_exists_finitePresentation_tensorProduct_algEquiv_of_isDirectLimit.lean",
+          "blob_sha": "15ebe17fbc1ec37c9a527c0164cbcf915335be31",
+          "role": "S5 proper-flat dependency: finite-presentation tensor-product equivalence through an algebraic direct limit (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_fg_subalgebra_opens_preimage_eq_of_isCompact.lean",
+          "blob_sha": "292b295ccb9cef8523fad18642f477e4aad37a6f",
+          "role": "S5 proper-flat dependency: compact-open preimage equality at a finite subalgebra stage (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_fg_subalgebra_opens_preimage_eq_of_isCompact.lean",
+          "blob_sha": "96f53acbd1ab391e503702054476f2d885e7dfdb",
+          "role": "S5 proper-flat dependency: compact-open preimage equality at a finite subalgebra stage (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_fg_subalgebra_iso_pullback_of_iso_pullback_of_locallyOfFinitePresentation.lean",
+          "blob_sha": "127e997eee540fd5583382a5c90d82c7f7615c9d",
+          "role": "S5 proper-flat dependency: lift an isomorphism of pullbacks to a finite subalgebra stage (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_fg_subalgebra_iso_pullback_of_iso_pullback_of_locallyOfFinitePresentation.lean",
+          "blob_sha": "0a48fce131138b6712edd17e4b2230e1acf78c0d",
+          "role": "S5 proper-flat dependency: lift an isomorphism of pullbacks to a finite subalgebra stage (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_isPullback_glue_of_isPullback_of_isOpenImmersion.lean",
+          "blob_sha": "ddca444727a7d02262b0e1618ff3931648b4b772",
+          "role": "S5 proper-flat dependency: glue pullback squares across an open immersion (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_isPullback_glue_of_isPullback_of_isOpenImmersion.lean",
+          "blob_sha": "eb956658203548eea3626fcebf475f6a602e7db2",
+          "role": "S5 proper-flat dependency: glue pullback squares across an open immersion (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Subalgebra_fg_restrictScalars_and_le_of_fg.lean",
+          "blob_sha": "ef314205545ce1052d44c62c322f7e239eb5341e",
+          "role": "S5 proper-flat dependency: finite generation under restriction of scalars and subalgebra inclusion (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Subalgebra_fg_restrictScalars_and_le_of_fg.lean",
+          "blob_sha": "cb240ab9bc64ea146c0b3b3ab8fdadfe2ab5ebf4",
+          "role": "S5 proper-flat dependency: finite generation under restriction of scalars and subalgebra inclusion (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_fg_subalgebra_isAffine_pullback_of_isAffine_pullback.lean",
+          "blob_sha": "e3b0e2b91b890f50dab7b6ea55f0afa6f5c73b1f",
+          "role": "S5 proper-flat dependency: preserve affine pullbacks through a finite subalgebra stage (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_fg_subalgebra_isAffine_pullback_of_isAffine_pullback.lean",
+          "blob_sha": "24c1a4f91385d4807ee1bec603801fc0260ff327",
+          "role": "S5 proper-flat dependency: preserve affine pullbacks through a finite subalgebra stage (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_TensorProduct_exists_fg_subalgebra_surjective_map_of_surjective_map.lean",
+          "blob_sha": "72ed241d9cc762414ef70d42ccd73606446643f2",
+          "role": "S5 proper-flat dependency: finite subalgebra stage for a surjective tensor-product map (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_TensorProduct_exists_fg_subalgebra_surjective_map_of_surjective_map.lean",
+          "blob_sha": "0178138662692a2e4632192f9549823be74d4d19",
+          "role": "S5 proper-flat dependency: finite subalgebra stage for a surjective tensor-product map (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_fg_subalgebra_hom_pullback_of_hom_pullback_of_locallyOfFinitePresentation.lean",
+          "blob_sha": "e26167983417b0978fa0ec9effcd7df02f0098a1",
+          "role": "S5 proper-flat dependency: lift a pullback map to a finite subalgebra stage (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_fg_subalgebra_hom_pullback_of_hom_pullback_of_locallyOfFinitePresentation.lean",
+          "blob_sha": "99ba3857da24ced6bfd6d34785678784436a1916",
+          "role": "S5 proper-flat dependency: lift a pullback map to a finite subalgebra stage (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_fg_subalgebra_pullback_fst_comp_eq_of_locallyOfFiniteType.lean",
+          "blob_sha": "0a28808069c7b32f3333a03fbf50fc4e0c735f97",
+          "role": "S5 proper-flat dependency: preserve the first pullback projection under a finite subalgebra stage (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_fg_subalgebra_pullback_fst_comp_eq_of_locallyOfFiniteType.lean",
+          "blob_sha": "73deccb79f1a8e6657352c72a6d2e55df4ccc162",
+          "role": "S5 proper-flat dependency: preserve the first pullback projection under a finite subalgebra stage (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Module_Flat_exists_fg_subalgebra_flat_localization_tensorProduct.lean",
+          "blob_sha": "1b04c9bc32683bbcada770e014df8ae7c1fce36c",
+          "role": "S5 flat-localization dependency: finite subalgebra stage remains flat after localization/tensor product (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_Flat_exists_fg_subalgebra_flat_localization_tensorProduct.lean",
+          "blob_sha": "90a8c11e453d091c3f068746a2f82c8817b097b9",
+          "role": "S5 flat-localization dependency: finite subalgebra stage remains flat after localization/tensor product (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Module_Flat_exists_ne_zero_flat_localization_tensorProduct.lean",
+          "blob_sha": "6106a5b4d71b5f89ffbfbb7c67717d1c26b88a8c",
+          "role": "S5 flat-localization dependency: preserve flatness after localizing at a nonzero element and tensoring (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_Flat_exists_ne_zero_flat_localization_tensorProduct.lean",
+          "blob_sha": "640495f3573c56f5234dbff6f62acb0f692760f6",
+          "role": "S5 flat-localization dependency: preserve flatness after localizing at a nonzero element and tensoring (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Module_flat_of_comap_maximalIdeal_rTensor_injective.lean",
+          "blob_sha": "91c6c087efba636928601fe3a52516c27b030a4d",
+          "role": "S5 flat-localization dependency: flatness criterion from injectivity after residue-field tensoring (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_flat_of_comap_maximalIdeal_rTensor_injective.lean",
+          "blob_sha": "d6950a5219ec3b6c644f7167d9dc09080bef4b39",
+          "role": "S5 flat-localization dependency: flatness criterion from injectivity after residue-field tensoring (proof)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ProjSpace.lean",
+          "blob_sha": "61587d9d7e498e5ca026f0531ca368b4d3c5cc6b",
+          "role": "S5 proper-map dependency: Proj-space scheme and morphism interface (definition)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_ProjSpace_exists_algHom_away_apply_ratio_eq.lean",
+          "blob_sha": "915ce52d9cdd0896f589e17a2e03bb97c649b76f",
+          "role": "S5 proper-map dependency: construct the affine-local Proj map with the projective coordinate ratio identity (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_ProjSpace_exists_algHom_away_apply_ratio_eq.lean",
+          "blob_sha": "c5b3a59546f3e14b8839c54845f4cef35b8f95af",
+          "role": "S5 proper-map dependency: construct the affine-local Proj map with the projective coordinate ratio identity (proof)"
         }
       ]
     },
