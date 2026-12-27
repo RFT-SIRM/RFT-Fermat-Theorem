@@ -3996,6 +3996,221 @@
           "path": "P2M/Sol/S_AddMonoidHom_exists_pos_forall_nsmul_eq_zero_of_add_eq_zero_of_finite_fixedPoints_comp_self.lean",
           "blob_sha": "281f785745e6bc0ce808df6e83d501676e14c1c8",
           "role": "Finite-fixed-point argument forcing an integer annihilator (proof module)"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_DRModelPackageLevel.lean",
+          "blob_sha": "7797b4617049ee94daaafb78e01a169e7b806be9",
+          "role": "Level-model package and special-fibre geometry"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelativePicardFunctor.lean",
+          "blob_sha": "92497c04d55bb0b06ad4f92aadc4db403acb71e4",
+          "role": "Relative Picard functor"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RepresentsRelSubPic.lean",
+          "blob_sha": "fad663896f75d725b9d4c07cf52f2b0e9109c99d",
+          "role": "Representability of the relative sub-Picard functor"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelPicardAlgEquivZeroCut.lean",
+          "blob_sha": "55eefb8caa79fc70c912778d5465eb64c6c4115f",
+          "role": "Relative Picard algebra equivalence and zero-cut data"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelPicardAlgEquivZeroGroupCut.lean",
+          "blob_sha": "fef0460d97c2ada0d86ac7240a6013d74584be37",
+          "role": "Relative Picard algebra equivalence with zero-group cut"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelPicardPullback.lean",
+          "blob_sha": "5c912c25b6735e25ec40485782bba1dd12c3b686",
+          "role": "Relative Picard pullback construction"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesRigidify.lean",
+          "blob_sha": "43a03608389133622cba18f0b992cd7a730dc2e7",
+          "role": "Rigidification of modules in the Picard construction"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_SmoothProperCurveBase.lean",
+          "blob_sha": "a474a30e6774c128d0bf7c3cafe5abbba19cdb9a",
+          "role": "Smooth proper curve base data"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelSubPicBaseChange.lean",
+          "blob_sha": "dd1a13a833b47a9860afc3ccc062a2318f343915",
+          "role": "Base-change data for the relative sub-Picard functor"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelativePic0DesignationBaseChange.lean",
+          "blob_sha": "b6ce790d953bb34532dc2c98bc9b9eb267f5f438",
+          "role": "Base-change designation for relative Picard-zero"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_SplitTorusMu.lean",
+          "blob_sha": "f40083197f67b75e676fd86c8df483034fb17ad2",
+          "role": "Split torus and multiplicative-group structure"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_SupersingularNodePlaces.lean",
+          "blob_sha": "854413ae334b5eba767f7b67f37c419e28f1a580",
+          "role": "Supersingular node places of the modular curve"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_JZeroSemistableSpecialization.lean",
+          "blob_sha": "732837c1ba0e0a7d36e6a2795676772a495b5aa1",
+          "role": "Semistable specialization data for the JZero model"
+        },
+        {
+          "path": "Definitions/Def_WeierstrassCurve_ReductionMap.lean",
+          "blob_sha": "3bb8310be26810b8b0f6bba54be7841e5eb91ac8",
+          "role": "Weierstrass-curve reduction map"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_CoeffSemilinearAut.lean",
+          "blob_sha": "b17bdd32b6dcede79d8a43d660a7330e52cedede",
+          "role": "Semilinear automorphisms of modular q-expansion coefficients"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_PlaceSpecialization.lean",
+          "blob_sha": "3667000b8eb049b154d620d4475de25cd04a02cf",
+          "role": "Place specialization data"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_GlueData.lean",
+          "blob_sha": "5d68e838f29881c6c460e6f6aadd93d248dab38a",
+          "role": "Gluing data for the semistable modular model"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_ProlongationTuple.lean",
+          "blob_sha": "77d503944d54f77e53ff9dfcfa698773907d4b8e",
+          "role": "Prolongation tuple for the special-fibre model"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_Pic0Congr.lean",
+          "blob_sha": "57fc624454e9de2adaf6f18b6c2af7bd81011d23",
+          "role": "Picard-zero congruence for algebraic curves"
+        },
+        {
+          "path": "Definitions/Def_SheafOfModules_Monoidal.lean",
+          "blob_sha": "1a2a2cd1ef5f34ace3bbcb88665425dd28a52085",
+          "role": "Monoidal structure for sheaves of modules"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_IdealSheafModule.lean",
+          "blob_sha": "28d072facdcc1c46fac48fca9b477ccba4f849f1",
+          "role": "Ideal sheaf module structure"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelEffCartierDiv.lean",
+          "blob_sha": "e8fceab73ef0c6addef3958811d86dbf620848fc",
+          "role": "Relative effective Cartier divisors"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelEffCartierDivOfPoint.lean",
+          "blob_sha": "edb70d5fd3754d2003bc13ddecedae34cbf6f33a",
+          "role": "Relative effective Cartier divisor associated with a point"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_JZeroNeronObjectAtP_LevelModel.lean",
+          "blob_sha": "8d3c3be7c43fb8415a3d40936b4104eb12230b37",
+          "role": "JZero Neron level-model structure"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesNormModule.lean",
+          "blob_sha": "5e2c6aa6774d6e9042aa4183f252774af0142abf",
+          "role": "Norm module for the Picard and degeneracy construction"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_JHNeronObjectAtP.lean",
+          "blob_sha": "bf2ea5a91884f548cb4f4de71b357f2891f0bd07",
+          "role": "JH Neron model structure at the chosen place"
+        },
+        {
+          "path": "Definitions/Def_GoodReductionJacobian_RelativeGroupLawKerPair.lean",
+          "blob_sha": "1443f2c58ba6dc99e5b10cde90848bfe9fa379f7",
+          "role": "Kernel pair of the relative group-law morphism"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_exists_representsRelSubPic_torus_abq_specialFibre.lean",
+          "blob_sha": "a6ff6ffcacc880d47f198f26e7417a8f96914778",
+          "role": "Represent the relative sub-Picard object and identify its torus in the special fibre (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_exists_representsRelSubPic_torus_abq_specialFibre.lean",
+          "blob_sha": "033b115901a04b844e144e12db913b1238ea6cf0",
+          "role": "Represent the relative sub-Picard object and identify its torus in the special fibre (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_exists_torusFibre_abqFibre_degeneracy_specialFibre_pins_of_levelModel.lean",
+          "blob_sha": "524d43827f2bf2470799c6cc1fad34910ef6427c",
+          "role": "Construct torus fibre, abq fibre and the flat-surjective degeneracy morphism (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_exists_torusFibre_abqFibre_degeneracy_specialFibre_pins_of_levelModel.lean",
+          "blob_sha": "cbe9a20f42d8b42ca6a51c4ca5b1f583b08e67a4",
+          "role": "Construct torus fibre, abq fibre and the flat-surjective degeneracy morphism (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_fibreMap_abq_schemeHomOverComp_eq_of_pullbackHom_pin.lean",
+          "blob_sha": "797049bf162cd7166ef643571294d8908a4c2bec",
+          "role": "Identify the JZero abq fibre map with the specified pullback scheme morphism (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_fibreMap_abq_schemeHomOverComp_eq_of_pullbackHom_pin.lean",
+          "blob_sha": "32b92d50ef1b3035bb3713ab4fadafc75fa1e564",
+          "role": "Identify the JZero abq fibre map with the specified pullback scheme morphism (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_iso_torus_kerPair_abqFibre.lean",
+          "blob_sha": "59a0f0055af11ee9afa8599a31afe61864740d91",
+          "role": "Identify the abq fibre pair with the torus kernel pair (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_iso_torus_kerPair_abqFibre.lean",
+          "blob_sha": "1b2ff1894813b69b6f0ff4c77716fd01a2ae22cd",
+          "role": "Identify the abq fibre pair with the torus kernel pair (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_iso_pullback_schemeKer_torus_of_abqFibre.lean",
+          "blob_sha": "2e51d3dd8c309063220f61780fbe114503f1f3e3",
+          "role": "Identify the pullback scheme kernel with the torus (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_iso_pullback_schemeKer_torus_of_abqFibre.lean",
+          "blob_sha": "5d9042702fa3d53b2fb78e427d64c5800364cddf",
+          "role": "Identify the pullback scheme kernel with the torus (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JHNeronObjectAtP_exists_iso_torus_kerPair_abqFibre.lean",
+          "blob_sha": "a95f89d83f684c08e63d93d639e00fbc0d9c8f76",
+          "role": "JHNeron analogue of the abq fibre/kernel-pair identification (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JHNeronObjectAtP_exists_iso_torus_kerPair_abqFibre.lean",
+          "blob_sha": "1dae4d38e3b2ea58a375f6c0e32c2959b57d5aaa",
+          "role": "JHNeron analogue of the abq fibre/kernel-pair identification (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JHNeronObjectAtP_exists_abqFibre_descent_zmodp.lean",
+          "blob_sha": "53527ee71cda2bd4b4bbec7598ad642260c087d6",
+          "role": "Descend the JHNeron abq fibre through the residue-field model (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JHNeronObjectAtP_exists_abqFibre_descent_zmodp.lean",
+          "blob_sha": "7c64468f97c3ad4ae8ba12bf49715023159ade6b",
+          "role": "Descend the JHNeron abq fibre through the residue-field model (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JHNeronObjectAtP_exists_iso_pullback_schemeKer_torus_of_abqFibre.lean",
+          "blob_sha": "9feafc904c2550bbf6b990acdec9d43195af20b1",
+          "role": "JHNeron analogue of pullback scheme-kernel identification (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JHNeronObjectAtP_exists_iso_pullback_schemeKer_torus_of_abqFibre.lean",
+          "blob_sha": "644b1ae65016f2d774db8f73917ffe62159dd026",
+          "role": "JHNeron analogue of pullback scheme-kernel identification (proof module)"
         }
       ]
     },

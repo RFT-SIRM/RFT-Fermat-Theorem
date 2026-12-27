@@ -422,6 +422,35 @@ This pass adds the 26 directly used theorem/proof pairs for finite-point members
 This closes the immediate named theorem interfaces used by the algebraic abq family; it does not recursively close every theorem imported by these 26 solutions. The next layer consists of finite scheme-kernel section counts and flatness, period-lattice basis/Hecke stability, constant-reduction/good-place existence, q-expansion coefficient bounds, genus/divisor formulae, Hecke degeneracy divisor identities and Frobenius specialization lemmas. The separate geometric abqFibre/torus special-fibre/kernel-pair/flat-surjective-degeneracy construction remains open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.14 Geometric abq fibre, special-fibre torus and degeneracy map
+
+### 6.14.1 Relative Picard and the torus in the special fibre
+
+The geometric construction starts with the level-model package over the degeneration base and the relative Picard functor of the two glued smooth curves. The relative sub-Picard object is represented by an algebraic space, and the restriction-pair morphism identifies the torus as its closed subgroup kernel. A separate flat-surjectivity theorem for the restriction pair supplies the quotient geometry. The construction also records the supersingular node places and the rigidified relative Picard/base-change equivalences needed to compare the two fibres.
+
+This is a geometric input to the abq family, not just a restatement of the algebraic kernel theorem: it supplies the actual torus fibre and the representing object in the special fibre.
+
+### 6.14.2 The abq fibre and degeneracy morphism
+
+The level-model theorem constructs the torus fibre, the two abq fibre maps and their pullback diagram. From the two maps it forms the degeneracy morphism on the pullback. The proof establishes that the pullback degeneracy morphism is flat and surjective. It does this using the reducedness of the pullback of the kernel, smoothness and geometric integrality of the Igusa fibre, finiteness of the supersingular place set, and the smooth-locus/connected-component properties of the level-model package.
+
+The degeneracy map is tied to the arithmetic Hecke description: the special-fibre map is identified with the sum of the first degeneracy component and Frobenius pushforward on the norm module. Separate theorems classify the Frobenius homomorphism through norm-module base change and identify the Frobenius norm map with the pushforward-mod-l construction.
+
+### 6.14.3 Pullback compatibility and scheme-kernel identifications
+
+The fibre-map theorem shows that the abq morphism over the component base is the prescribed pullback of the relative Picard restriction map. It uses base-change compatibility of the second projection, the relative Picard restriction homomorphism and the corresponding level-model base-change identity.
+
+The kernel-pair theorem identifies the abq fibre with the torus kernel pair; the next theorem identifies the pullback scheme kernel with the torus itself. These identifications are proved through geometric-point extensionality under flatness and the already-defined relative group-law kernel pair. They provide the geometric counterpart of the algebraic statement that the kernel of abq on finite points is toricPts.
+
+The JHNeron branch has its own parallel kernel-pair and pullback-kernel results. Its additional descent theorem reduces the abq fibre over the residue field using Galois-twist uniqueness, reducedness after smoothness over the field, and separated/flat scheme-map extensionality. The two Neron variants are therefore recorded separately.
+
+### 6.14.4 Direct pin scope and remaining helper imports
+
+This pass pins 27 definitions for the level-model, relative Picard, torus, divisor, rigidification, semistable specialization, gluing, prolongation and kernel-pair structures, together with eight theorem/proof pairs for Picard representability, torus fibre/degen­eracy, pullback compatibility and JZero/JHNeron kernel/descent.
+
+The theorem solutions still import a further set of Picard restriction/closed-immersion/flat-surjectivity theorems, supersingular-place existence/finiteness, Igusa smoothness/geometric integrality, reducedness and finite-flat norm-module lemmas, base-change identities and Frobenius-pushforward compatibility. Those recursive helper imports remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

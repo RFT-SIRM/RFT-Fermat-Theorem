@@ -200,3 +200,8 @@ Section 6.12 of the S5 dependency map records the compatible abq homomorphisms f
 ## S5 seventeenth-pass abq support dependency audit
 
 Section 6.13 of the S5 dependency map records the direct support layer for the algebraic abq family: finPts membership, geometric-point extensionality, reduction surjectivity/injectivity, toric inclusions, Henselian/residue conditions, exact finPts/toricPts/torsion cardinalities, period-lattice/genus comparison, decomposition action, Hecke degeneracy and Frobenius finite-fixed-point arguments. Eighty-two source pins were added: 30 supporting definitions and 26 theorem/proof pairs. The theorem imports inside those solutions remain a separate recursive layer, as does the geometric abqFibre/torus special-fibre degeneracy construction. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 eighteenth-pass geometric abq fibre audit
+
+Section 6.14 of the S5 dependency map traces the relative Picard representation of the glued special fibre, the torus as the restriction-pair kernel, the abq fibre and its flat-surjective degeneracy morphism, pullback compatibility, and scheme-kernel/kernel-pair identifications for both JZero and JHNeron. Forty-three source pins were added: 27 supporting definitions and eight theorem/proof pairs. Picard restriction/closed-immersion/flat-surjectivity, supersingular-place, Igusa, reducedness, finite-flat norm-module and Frobenius-pushforward helper imports remain a separate recursive layer. S5 remains PARTIALLY_SOURCE_AUDITED.

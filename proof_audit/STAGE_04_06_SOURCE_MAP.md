@@ -157,3 +157,8 @@ Section 6.12 maps construction of the level-compatible abq homomorphisms, their 
 ## S5 abq reduction, cardinality and Hecke/Frobenius support
 
 Section 6.13 maps the direct reduction/torsion support, exact subgroup cardinalities and period-lattice/genus exponent, decomposition-group and Hecke equivariance, and Frobenius fixed-point argument. Thirty supporting definitions and 26 theorem/proof pairs are now pinned. Deeper imports inside those proof modules and the geometric abqFibre/degeneracy construction remain open.
+
+
+## S5 geometric abq fibre and degeneracy chain
+
+Section 6.14 maps the relative Picard/torus special-fibre construction, flat-surjective degeneracy morphism, pullback compatibility, and the JZero/JHNeron kernel-pair and pullback-scheme-kernel identifications. Twenty-seven definitions and eight theorem/proof pairs are pinned. The deeper Picard, supersingular-place, Igusa and Frobenius/norm-module helper proofs remain open.
