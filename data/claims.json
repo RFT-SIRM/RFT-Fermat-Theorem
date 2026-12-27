@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "claims": [
+    {
+      "id": "FLT-DEF-001",
+      "title": "The classical FLT target and conventions are fixed.",
+      "status": "ESTABLISHED_DEFINITION",
+      "scope": "Statement over positive integers for all exponents n greater than two; equivalent natural-number conventions are documented.",
+      "sources": ["mathlib-local"],
+      "revision": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+      "remaining_obligations": [],
+      "next_step": "Maintain the statement comparison if the target changes."
+    },
+    {
+      "id": "FLT-EXT-001",
+      "title": "A complete Lean 4 formalization of FLT is published.",
+      "status": "EXTERNAL_FORMALIZATION",
+      "scope": "The external theorem fermat_last_theorem at the pinned upstream source revision.",
+      "sources": ["anthropic-flt-lean"],
+      "revision": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+      "remaining_obligations": ["This repository has not replayed the external build or checker sequence."],
+      "next_step": "Complete the source-level dependency audit."
+    },
+    {
+      "id": "FLT-EXT-002",
+      "title": "A separate MIT record reports successful checks of three equivalent FLT statements.",
+      "status": "EXTERNAL_VERIFICATION",
+      "scope": "The pinned external formalization and statement challenge described in the verification record.",
+      "sources": ["mit-flt-verification", "anthropic-flt-lean"],
+      "revision": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+      "remaining_obligations": ["The verification sequence has not been rerun by this repository."],
+      "next_step": "Preserve the source link and compare any future upstream revision."
+    },
+    {
+      "id": "FLT-LOCAL-001",
+      "title": "The positive-natural formulation is equivalent to Mathlib's nonzero-natural FLT statement.",
+      "status": "OPEN",
+      "scope": "The local Lean statement bridge in RFTFermat/Target.lean.",
+      "sources": ["mathlib-local"],
+      "revision": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+      "remaining_obligations": ["A local Lean kernel build and axiom report have not yet been observed."],
+      "next_step": "Pass the local Lean CI job and record its run."
+    },
+    {
+      "id": "FLT-RECON-001",
+      "title": "A complete human-readable reconstruction is present in this repository.",
+      "status": "OPEN",
+      "scope": "All stages from exponent reduction to the final level-two contradiction.",
+      "sources": ["wiles-1995", "taylor-wiles-1995", "ribet-1990", "anthropic-flt-lean"],
+      "revision": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+      "remaining_obligations": ["The current proof map is an outline only.", "Every intermediate hypothesis and dependency must be checked."],
+      "next_step": "Complete the declaration-level proof map."
+    },
+    {
+      "id": "FLT-RFT-001",
+      "title": "This repository has independently proved Fermat's Last Theorem.",
+      "status": "NOT_ESTABLISHED",
+      "scope": "No independent local proof is claimed.",
+      "sources": [],
+      "revision": null,
+      "remaining_obligations": ["No proof is proposed under this claim."],
+      "next_step": "Keep this claim NOT_ESTABLISHED unless a complete proof is actually developed and kernel-checked locally."
+    }
+  ]
+}
