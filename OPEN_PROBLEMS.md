@@ -22,11 +22,12 @@ The current source-level map and its limits are recorded in [S3 dependency map](
 
 1. Close the transitive graph beneath graph Kirchhoff counts and the component-group construction.
 2. Close the overlap closed-immersion, relative-group-law correction and chart-gluing subproofs beneath the Neron construction.
-3. Close the smooth-neighbourhood extension, diagonal-difference correction and quasi-compact gluing imports beneath the Henselian Neron criterion.
-4. Close the idempotent-lifting, quotient-Hopf, Hopf-character uniqueness and finite-flat-to-ExtN proof subgraphs.
-5. Complete the abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.
-6. Finish the prime-selection/Chebotarev and Eisenstein-component support chain; compare every local hypothesis line-by-line with Ribet Theorem 6.1 and the Neron-model lemmas.
-7. Trace all S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism.
+3. Close transitive dependencies beneath smooth-stalk DVR, Henselian dense-section, pointwise-to-open extension, regular-local/Cohen-Macaulay dimension and rational-map specialization results.
+4. Close the fppf descent and kernel-pair reducedness/separatedness arguments used to globalize diagonal-difference extensions.
+5. Close the idempotent-lifting, quotient-Hopf, Hopf-character uniqueness and finite-flat-to-ExtN proof subgraphs.
+6. Complete the abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.
+7. Finish the prime-selection/Chebotarev and Eisenstein-component support chain; compare every local hypothesis line-by-line with Ribet Theorem 6.1 and the Neron-model lemmas.
+8. Trace all S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism.
 
 The detailed source route and remaining boundary are recorded in [S5 p-step dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). S5 remains partially source-audited.
 

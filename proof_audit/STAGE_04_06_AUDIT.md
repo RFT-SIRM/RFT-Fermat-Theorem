@@ -135,3 +135,8 @@ S5 remains PARTIALLY_SOURCE_AUDITED. The transitive idempotent, Hopf-character, 
 Section 7 of the S5 dependency map records the actual construction of the global Neron extension: finite component-group chart indexing, generic-fibre representatives, transition translations and cocycle, scheme gluing, separatedness across distinct charts, construction of the relative group law, recovery of the additive component map and the later Henselian Neron mapping-property criterion.
 
 The audit distinguishes generic-fibre surjectivity supplied by exists_neronGlue from the full Neron mapping property supplied by the Henselian criterion. The latter uses generic-fibre injectivity, local smooth-neighbourhood extension, diagonal-difference correction and quasi-compact gluing. S5 remains PARTIALLY_SOURCE_AUDITED; the transitive imports beneath these named mechanisms remain explicit.
+
+
+## S5 fifth-pass Henselian local-extension audit
+
+Section 8 of the S5 dependency map traces the local extension argument through the DVR stalk at a unique closed-fibre specialization, an integral compact neighbourhood, density of Henselian sections, pointwise extension on a dense set and passage to an open neighbourhood. It then follows the local-to-open gluing, the regular-local/Cohen-Macaulay dimension argument for extending the diagonal difference, and fppf descent of the corrected morphism. The full transitive imports below these named algebraic-geometric lemmas remain open; S5 remains PARTIALLY_SOURCE_AUDITED.

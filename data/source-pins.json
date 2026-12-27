@@ -168,6 +168,11 @@
           "role": "S5 toric descent, abelian quotient and degeneracy maps"
         },
         {
+          "path": "Definitions/Def_Patching_CohenMacaulayOfDim.lean",
+          "blob_sha": "00786a34f636a1cb9014c0bb3da6f2e727efe003",
+          "role": "S5 Cohen-Macaulay dimension and height patching interfaces"
+        },
+        {
           "path": "Definitions/Def_RibetLevelLowering_CharacterGroupApparatusV2.lean",
           "blob_sha": "c886c838762fc63f90be219da93cc3d4d35b87b4",
           "role": "S5 trace-based ModularRepOfLevelAt interface"
@@ -233,6 +238,11 @@
           "role": "S5 proof of scheme-map gluing"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_isOpen_irreducibleComponent_of_isDomain_stalk.lean",
+          "blob_sha": "f445e4835ac93da81762dfebccc693ef7e5f4bfe",
+          "role": "S5 proof of the irreducible-component openness result"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_IsSeparated_of_isClosedImmersion_mapDesc_openCover.lean",
           "blob_sha": "b8124f6d7c5eb22cfb346eeb8dedb096833f46b0",
           "role": "S5 proof of separatedness chart criterion"
@@ -243,9 +253,19 @@
           "role": "S5 proof of local and quasi-compact properties"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_mem_of_ringKrullDim_stalk_le_one_of_isDiscreteValuationRing.lean",
+          "blob_sha": "94c69a2c0435a85b5bd12d045d1a583ba94cf36f",
+          "role": "S5 proof of the dimension-one stalk membership criterion"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_isOpenImmersion_isPullback_of_glue_cocycle.lean",
           "blob_sha": "ba46dd5935023635b3e39a05963cb146078a039d",
           "role": "S5 proof of scheme chart gluing"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_opens_extension_of_pointwise_extension_dense.lean",
+          "blob_sha": "a6b03695149b80682690e1a894f1828261deeae2",
+          "role": "S5 proof of dense pointwise-to-open extension"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_mem_closure_range.lean",
@@ -261,6 +281,36 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_isClosed_range_of_not_exists_section_comp_eq.lean",
           "blob_sha": "6179009ca3e4b28328eee6c50705f9fc1e2ebaae",
           "role": "S5 proof of closedness obstruction to extension"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_RationalMap_exists_specializes_ringKrullDim_le_one_of_not_mem_domain.lean",
+          "blob_sha": "1e640fdabcfd54f48294737290d88e25b2004b56",
+          "role": "S5 proof of the dimension-one specialization lemma"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_dense_setOf_exists_section_of_henselianLocalRing_of_isAlgClosed.lean",
+          "blob_sha": "2b1dafacf42ef0d4200f77d7d56797a64402b121",
+          "role": "S5 proof of density of Henselian sections"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_isDiscreteValuationRing_stalk_of_forall_specializes.lean",
+          "blob_sha": "a5b31e0158e998e42abf661db83e28c9a3296664",
+          "role": "S5 proof of the local DVR stalk result"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_isDomain_and_isIntegrallyClosed_stalk_of_isDiscreteValuationRing.lean",
+          "blob_sha": "895bdd42851923b06d5171c287a1fb696c2a0be1",
+          "role": "S5 proof of domain and integral-closedness of stalks"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_isReduced_of_isReduced_of_isLocallyNoetherian.lean",
+          "blob_sha": "579891f9bf1bbc88c5849388d9be992c3cb5f989",
+          "role": "S5 proof of reducedness for smooth schemes"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_isRegularLocalRing_stalk_of_isDiscreteValuationRing.lean",
+          "blob_sha": "5729e18084ac8d39e0a5150c22f05f9db0c5c4c6",
+          "role": "S5 proof of regularity of the stalk rings"
         },
         {
           "path": "P2M/Sol/S_Bialgebra_existsUnique_counit_apply_eq_one_of_completeOrthogonalIdempotents.lean",
@@ -468,6 +518,11 @@
           "role": "S5 proof of finite-part Hopf algebra"
         },
         {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_isGreatest_opens_difference_extension.lean",
+          "blob_sha": "5e345fa1d7d2da845fa9333668c38e6e1573936a",
+          "role": "S5 proof of the greatest open difference-extension locus"
+        },
+        {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_iso_hom_comp_eq_and_comp_hom_eq_mul.lean",
           "blob_sha": "d694ebf154627a7469968a91b985bcf0b0bc8747",
           "role": "S5 proof of translation isomorphism compatibility"
@@ -551,6 +606,21 @@
           "path": "P2M/Sol/S_IsCyclotomicExtension_Rat_thirteen_pid.lean",
           "blob_sha": "2cc8aa1c356010d80e139ed6216d47a8c31d2148",
           "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_IsLocalRing_IsCohenMacaulayOfDim_ringKrullDim_quotient_add_height.lean",
+          "blob_sha": "0fdcc40ddb602f982b2541856c107e3a13a79278",
+          "role": "S5 proof of the Cohen-Macaulay height relation"
+        },
+        {
+          "path": "P2M/Sol/S_IsRegularLocalRing_depth_self_eq_ringKrullDim.lean",
+          "blob_sha": "9bb9d960927ec74e2926bec3f8d4b8aa4de454cb",
+          "role": "S5 proof of the regular-local depth identity"
+        },
+        {
+          "path": "P2M/Sol/S_IsRegularLocalRing_spanFinrank_ker_add_ringKrullDim_eq.lean",
+          "blob_sha": "2ffb5f7b7a35dc78efb8e7bc43a7ab5b542f0622",
+          "role": "S5 proof of the regular-local dimension formula"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_arithmeticGalois_smul_cuspInftyBar.lean",
@@ -903,6 +973,11 @@
           "role": "S5 gluing of scheme maps over idempotent components"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_isOpen_irreducibleComponent_of_isDomain_stalk.lean",
+          "blob_sha": "431b60525bc914863b418d51369585edcffa03fc",
+          "role": "S5 openness of irreducible components from domain stalks"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_IsSeparated_of_isClosedImmersion_mapDesc_openCover.lean",
           "blob_sha": "b0495d3dfa193aa32188fc7f25942ec1610cb0d3",
           "role": "S5 separatedness from closed chart map-descent"
@@ -913,9 +988,19 @@
           "role": "S5 local finite type and quasi-compactness from finite chart cover"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_mem_of_ringKrullDim_stalk_le_one_of_isDiscreteValuationRing.lean",
+          "blob_sha": "fe92109c0adeb40949f6cdd351ee55879d816ffd",
+          "role": "S5 membership in opens from stalk Krull dimension at most one"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_isOpenImmersion_isPullback_of_glue_cocycle.lean",
           "blob_sha": "87f61e2d2b4b33b0e9be54fd451467e0e9f068a8",
           "role": "S5 gluing open scheme charts along a transition cocycle"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_opens_extension_of_pointwise_extension_dense.lean",
+          "blob_sha": "7d952ebae1c68f631036d2a84235c3499a54e04d",
+          "role": "S5 local extension from pointwise extension on a dense set"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_mem_closure_range.lean",
@@ -936,6 +1021,36 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_isClosed_range_of_not_exists_section_comp_eq.lean",
           "blob_sha": "e134a898a443e9c378453889600f094bffed1d2c",
           "role": "S5 closed generic-point image when no valuation-ring extension exists"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_RationalMap_exists_specializes_ringKrullDim_le_one_of_not_mem_domain.lean",
+          "blob_sha": "f4ae625b11f65166a00755fc95d2d8753f1013d5",
+          "role": "S5 rational-map indeterminacy gives a specialization with dimension at most one"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Smooth_dense_setOf_exists_section_of_henselianLocalRing_of_isAlgClosed.lean",
+          "blob_sha": "b06c661f2eff69802343f68330629244d1776567",
+          "role": "S5 density of sections through the closed fibre over a Henselian local ring"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Smooth_isDiscreteValuationRing_stalk_of_forall_specializes.lean",
+          "blob_sha": "93d776b5b0818e76d76fa56d7ee6f87f0e12525d",
+          "role": "S5 DVR structure of the stalk at a unique closed-fibre specialization"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Smooth_isDomain_and_isIntegrallyClosed_stalk_of_isDiscreteValuationRing.lean",
+          "blob_sha": "b48766f6e5f3a98cec20a1f781dbfd0ad762a3b8",
+          "role": "S5 integrally closed domain stalks on smooth DVR models"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Smooth_isReduced_of_isReduced_of_isLocallyNoetherian.lean",
+          "blob_sha": "421d5f7018a832c74059f40c74fff9b8b07b4420",
+          "role": "S5 smoothness preserves reducedness over locally Noetherian bases"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Smooth_isRegularLocalRing_stalk_of_isDiscreteValuationRing.lean",
+          "blob_sha": "6ae2888530e8ff28f069127cd298a3dc93ea905b",
+          "role": "S5 regularity of local stalks on smooth DVR schemes"
         },
         {
           "path": "Theorems/Thm_Bialgebra_existsUnique_counit_apply_eq_one_of_completeOrthogonalIdempotents.lean",
@@ -1093,6 +1208,11 @@
           "role": "S5 Hopf algebra for finite part of special fibre"
         },
         {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isGreatest_opens_difference_extension.lean",
+          "blob_sha": "5d01398f17ba6000dda84dd8cdcabb4e130e48f8",
+          "role": "S5 greatest open locus for extending the diagonal difference"
+        },
+        {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_iso_hom_comp_eq_and_comp_hom_eq_mul.lean",
           "blob_sha": "6f3ba76b3cd4990605eff537c52a4fdd3b8ef115",
           "role": "S5 generic-fibre translation isomorphism compatibility"
@@ -1176,6 +1296,21 @@
           "path": "Theorems/Thm_IsCyclotomicExtension_Rat_thirteen_pid.lean",
           "blob_sha": "6955c7861fd5c2997115da7da5395a692e5f0d5b",
           "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_IsLocalRing_IsCohenMacaulayOfDim_ringKrullDim_quotient_add_height.lean",
+          "blob_sha": "fee90ab81c9ce4f83d15febf71f533775f38cac1",
+          "role": "S5 Cohen-Macaulay quotient dimension and height relation"
+        },
+        {
+          "path": "Theorems/Thm_IsRegularLocalRing_depth_self_eq_ringKrullDim.lean",
+          "blob_sha": "e1bd1983e86e7acbbe8695ea1f4f15231a7cec6a",
+          "role": "S5 depth equals Krull dimension in a regular local ring"
+        },
+        {
+          "path": "Theorems/Thm_IsRegularLocalRing_spanFinrank_ker_add_ringKrullDim_eq.lean",
+          "blob_sha": "a7a7b716a435cc66ba867b9912e0799a132e55cc",
+          "role": "S5 Krull-dimension formula for regular local quotients"
         },
         {
           "path": "Theorems/Thm_ModularCurve_arithmeticGalois_smul_cuspInftyBar.lean",

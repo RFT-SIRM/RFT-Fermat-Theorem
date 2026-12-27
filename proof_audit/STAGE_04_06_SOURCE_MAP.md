@@ -92,3 +92,8 @@ Section 6 of the [S5 p-step dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.m
 ## S5 global Neron-glue construction
 
 Section 7 of the S5 dependency map tracks the finite component-indexed open charts, generic-fibre transition translations and cocycle, separatedness proof, glued relative group law, additive component map and Henselian mapping-property criterion. It distinguishes generic-fibre surjectivity of the glued model from the full Neron mapping property. Transitive graph and literature-comparison obligations remain open.
+
+
+## S5 local Néron-mapping criterion
+
+Section 8 of the S5 dependency map records the Henselian local extension mechanism: DVR stalks and integral neighbourhoods, dense sections over the algebraically closed residue field, open-neighbourhood extension, regular-local/Cohen-Macaulay dimension control for the diagonal difference, and fppf descent. The detailed transitive proof trees below the named theorems remain open; S5 remains partial.

@@ -215,3 +215,36 @@ This pass maps the immediate chart-gluing, component-map, group-law and Neron-pr
 - the full construction of the original Jacobian chart model and its Hecke/monodromy data.
 
 The earlier open Neron-extension/Hopf/abq-fibre and Chebotarev/Eisenstein obligations also remain. S5 therefore remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 8. Henselian local extension and diagonal-difference descent
+
+### 8.1 Local extension at a closed-fibre point
+
+The local extension theorem is applied at a point eta of a smooth, quasi-compact test scheme T over a DVR R, with image the closed point of Spec R. Its specialization hypothesis says that eta is the only point of the closed fibre specializing to eta. The proof does not infer extension from smoothness alone.
+
+It first proves that T is locally Noetherian, reduced and Noetherian, and that the stalk at eta is a DVR. It then chooses an affine, integral, compact open neighbourhood G of eta with the property that eta specializes to every point of the closed fibre lying in G. The irreducible-component argument removes the other components of the closed fibre from this neighbourhood.
+
+The Henselian-local input is the density theorem for sections of a smooth scheme when the residue field is algebraically closed. It supplies a dense set of closed-fibre points that are images of sections Spec R to G. At each such section, the assumed surjectivity of generic-fibre restriction for the identity test scheme lifts the generic-fibre point to the target model. These lifts give pointwise extensions on a dense subset. The dense-extension theorem then gives an open neighbourhood on which the map extends. A final opens-range repackaging produces the required neighbourhood of eta in T.
+
+### 8.2 From local extensions to an open extension
+
+The local-to-open theorem treats the closed fibre as a Noetherian topological space with finitely many irreducible components. It chooses the generic point of each irreducible component and applies the local result there. It also includes the generic fibre, which is already covered by the original generic-fibre map. The union of these opens gives an open V that contains the generic fibre and meets every irreducible component of the closed fibre. The local extensions agree on overlaps because generic-fibre restriction is injective for flat test schemes when the target is separated. The morphisms therefore glue over V.
+
+The later uniqueness theorem for arbitrary smooth test schemes uses an affine open cover. It first obtains extensions on every affine chart using the quasi-compact case. On chart intersections, flatness and separatedness force the extensions to agree because their generic fibres agree. The affine-chart morphisms then glue to a unique global extension.
+
+### 8.3 Extending the diagonal difference
+
+Given an extension v over an open V containing the generic fibre and meeting every irreducible component of the closed fibre, the relative-group-law theorem constructs the greatest open subset W of T×_R T on which the difference of two pulled-back copies of v extends. The required target section d on W is the diagonal-difference datum.
+
+The proof that W contains the entire diagonal is dimension-theoretic. If a diagonal point q were outside W, it passes to the irreducible component of T×_R T containing q. Smoothness over a DVR gives domain and integrally closed stalks on that component. A rational map from that component to an affine neighbourhood of the identity has q outside its domain. The rational-map specialization theorem then produces a specialization z of q whose stalk has Krull dimension at most one. Regular-local and Cohen-Macaulay height/depth identities supply the dimension estimates needed in that step. The dimension-one stalk membership theorem forces z into V, and the choice of V meeting every closed-fibre component contradicts the assumed failure of extension. Hence the diagonal lies in W.
+
+### 8.4 Descent from diagonal-difference data
+
+Once W contains the diagonal, the global-extension theorem constructs an open Z inside T×_R T using W and the second projection to V. The first projection p:Z→T is a flat, locally finitely presented cover. The group law combines the diagonal-difference section d with v to define a candidate map on Z.
+
+The proof checks equality of the two pullbacks of this candidate to Z×_T Z. It first verifies the equality on a dense open subset, then uses reducedness of the kernel pair and separatedness of the target to extend equality globally. Since schemes are sheaves for the fppf topology, the compatible morphism descends along p to a global map T→A. This is the global extension used in the Henselian Néron criterion.
+
+### 8.5 Remaining boundary
+
+This pass maps the central proof mechanisms for the local section-density argument, the finite irreducible-component open cover, the regular-local/Cohen-Macaulay dimension estimate, and the fppf descent step. It does not close all transitive imports below the smooth-stalk, Henselian-density, rational-map, regular-local and Cohen-Macaulay theorems; the original Jacobian chart model and the earlier finite-flat, abq-fibre and Chebotarev/Eisenstein branches also remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
