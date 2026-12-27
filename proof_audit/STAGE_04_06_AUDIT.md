@@ -535,3 +535,8 @@ The integer-multiplication surjectivity required by the abq Hecke-generator comp
 ### S5 constant-field descent for Pic0 divisibility — §6.66
 
 The Pic0 divisibility chain now includes its six immediate constant-field and Abel–Jacobi helpers. These prove existence of a suitable finite constant-field descent, lift/restrict places through that extension, construct a divisor with the required n-divisibility over the complex constants using the path-period lattice, and descend the divisor relation back to the original field. The direct custom imports of the place-divisibility theorem are pinned. Several transitive helpers remain open and are listed in the source-map next-action; S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 constant-field Abel–Jacobi and valuation support — §6.67
+
+The place-divisor n-divisibility proof now has its immediate constant-field, complex Abel–Jacobi and valuation support modules pinned. The next layer is not closed: the complex charted-order proof depends on local parameters and connected charts; the path-period proofs depend on analytic differential and regular path-integral lemmas; constant-extension genus equality depends on genus upper/lower bounds; good reduction depends on regular-prolongation residue-surjectivity; and place descent depends on valuation-ring retraction/section and comap identities. These remain source-audit obligations. S5 remains **PARTIALLY_SOURCE_AUDITED**.

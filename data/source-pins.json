@@ -11291,6 +11291,101 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Divisor_exists_natCast_dvd_ord_sub_of_constantFieldExtension.lean",
           "blob_sha": "c93d02c81eb7bdf6e5b1953a98783b303dd32900",
           "role": "descend divisor n-divisibility from a constant-field extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_linearIndependent_of_constantFieldExtension.lean",
+          "blob_sha": "11e11023ee306ecef2215ac236e228bda1b1fef3",
+          "role": "linear independence over a finite constant-field extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_linearIndependent_of_constantFieldExtension.lean",
+          "blob_sha": "bf9669ca4ae950c7af1d53356bdbb50bc40927c1",
+          "role": "linear independence over a finite constant-field extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_chartedSpace_meromorphicOrderAt_evalAt_eq_ord_complex.lean",
+          "blob_sha": "4a1040f938ca084eace1c92f3e5b406c1171efcf",
+          "role": "complex charted-space meromorphic order agrees with place order (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_chartedSpace_meromorphicOrderAt_evalAt_eq_ord_complex.lean",
+          "blob_sha": "5f82023356866b6d6ec577e571668f96873fb06d",
+          "role": "complex charted-space meromorphic order agrees with place order (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_isPrincipal_of_abelJacobiDiv_mem_pathPeriodLattice.lean",
+          "blob_sha": "48da4e9f459f36bce9cf7cc25a37c1e714c9fdba",
+          "role": "principal divisor criterion from Abel–Jacobi membership in the path-period lattice (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_abelJacobiDiv_mem_pathPeriodLattice.lean",
+          "blob_sha": "d39573e8889268b1aa992d3e6ea12e35eb7160b9",
+          "role": "principal divisor criterion from Abel–Jacobi membership in the path-period lattice (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_degree_eq_zero_and_abelJacobiDiv_sub_mem_pathPeriodLattice.lean",
+          "blob_sha": "c80b1e6896d846fe6faad8ea4e81bf547cf608be",
+          "role": "degree-zero divisor representative with Abel–Jacobi class in the path-period lattice (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_degree_eq_zero_and_abelJacobiDiv_sub_mem_pathPeriodLattice.lean",
+          "blob_sha": "256fcb04dc2e19e81992da65c5d56bffdae5b105",
+          "role": "degree-zero divisor representative with Abel–Jacobi class in the path-period lattice (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_genusFF_eq_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "e1584548c0008da7a8fa1d63cb7db53988630138",
+          "role": "function-field genus invariance under constant-field extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_genusFF_eq_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "850f1e08377a3a328d1a31b7173d37376b51f300",
+          "role": "function-field genus invariance under constant-field extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_placeMap_mapDomain_eq_ord_of_good_constantReduction.lean",
+          "blob_sha": "7b97802d5a6f51abd463d94601f9c0ebde1aaaea",
+          "role": "place-map divisor identity from a good constant reduction (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_placeMap_mapDomain_eq_ord_of_good_constantReduction.lean",
+          "blob_sha": "f52d0b1ca864f370a8f8443cf01ae43ff702a2c9",
+          "role": "place-map divisor identity from a good constant reduction (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_constantReduction_of_constantFieldExtension.lean",
+          "blob_sha": "3b700c4fe5b260e60e85679fa878bfc78c11d6e0",
+          "role": "existence of a constant reduction for a constant-field extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_constantReduction_of_constantFieldExtension.lean",
+          "blob_sha": "a378efe5cf8350953aabb9374d77d075c1fe3457",
+          "role": "existence of a constant reduction for a constant-field extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_genus_riemannIndex_of_isCurveOver.lean",
+          "blob_sha": "4647a550021cf4e6528b254c20dbcccdcea7a07f",
+          "role": "existence of the genus/Riemann index package for a function-field curve (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_genus_riemannIndex_of_isCurveOver.lean",
+          "blob_sha": "f10879f6353e7c146667a076249a8d30e1545f0b",
+          "role": "existence of the genus/Riemann index package for a function-field curve (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_mem_range_algebraMap_of_forall_ord_eq_zero_of_isAlgClosed.lean",
+          "blob_sha": "f5fc85139b2dea3c9cafbb53337ba4dad91d8749",
+          "role": "place valuation subring lies in the algebra-map range when all base orders vanish (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_mem_range_algebraMap_of_forall_ord_eq_zero_of_isAlgClosed.lean",
+          "blob_sha": "e4c25ad449b91caaddf1a0858f029b24cb113e7b",
+          "role": "place valuation subring lies in the algebra-map range when all base orders vanish (proof)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_ComplexLineIntegral.lean",
+          "blob_sha": "c82bffd7167b8dc2b3fa70c1c7acb923f26eced0",
+          "role": "complex line-integral and path-period infrastructure for Abel–Jacobi divisors"
         }
       ]
     },
