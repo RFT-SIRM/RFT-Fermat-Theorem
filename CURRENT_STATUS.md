@@ -22,7 +22,7 @@ An external MIT verification record reports successful checks of three equivalen
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.48 cover q-expansion/Hecke/PhiGen, geometric/JZero foundations, Abel–Jacobi directions, place evaluation and differential valuation. §6.45 adds 88 pins (direct imports traversed); §6.46 adds six place/transcendence/separability pins; §6.47 adds 22 place-evaluation/divisor-evaluation pins and closes the immediate custom-import inventory of the rational-function-field degree-one proof file; §6.48 adds the differential-order valuation pair (two pins), with its eight direct custom imports already pinned. Its upstream Lean replay and all deeper transitive obligations remain open. Tate residue/completion, Hahn-series ramification, modular-polynomial/Vélu/orbit/degeneracy, Petersson/q-expansion, Hecke divisor action, prime-level norm/finiteness, constant-field, Frobenius, abq-fibre, Chebotarev/Eisenstein/Ribet and full replay remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.75 cover q-expansion/Hecke/PhiGen, geometric and JZero foundations, Abel–Jacobi, place valuation/residue, Tate, Hahn-series ramification, modular-polynomial/Frobenius, constant-field/Pic0 divisibility, local complex charts, path periods and cell-dissection geometry. §§6.72–6.74 establish the cell-dissection and paired-cell-family layers; §6.75 adds 22 theorem-wrapper/solution pairs (44 pins) and closes the paired-cell-family dependency graph at source-import-header level. The raw path-integral reciprocity proof still has boundary, edge, jump, residue and cycle identities to audit. Complete proof-body review, external Lean replay, Chebotarev/Eisenstein/Ribet comparison and the remaining abq/Frobenius acceptance gates remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
 Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
@@ -31,15 +31,17 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- The last verified green `main` baseline before the §6.48 source-audit update is commit `5a66850b5f47d76707a3f17ccf95b06d1008804f`, verified by [Actions run 52126925859](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52126925859). That run passed both Python registry/test jobs and the local Lean 4.37.1 statement-bridge job; it did not replay the external Lean 4.33.1 project.
+- The last verified green `main` baseline is commit `53ef8041725e01bad7b20ea85d6199821e8c49c0`, verified by [Actions run 52132346639](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52132346639) on this exact SHA. This validates the repository integrity checks; it is not the external upstream Lean 4.33.1 replay.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates
 
 1. Complete S3's p≥17 and exceptional-prime dependency graph.
 2. Trace both S4 lifting proofs through their deformation, Hecke/Galois and patching imports; compare exact hypotheses with primary sources.
-3. Close the Igusa generic-fibre curve-model/Galois compatibility proof and its q-expansion/function-field inputs; then trace JZero Hecke/period-lattice and constant-field divisor/place, Laurent/Kähler and Frobenius-separability trees. Finish the both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy, Riemann–Roch/Place/valuation and Chebotarev/Eisenstein dependencies; compare exact hypotheses with Ribet Theorem 6.1 and the Neron-model lemmas. Full upstream Lean replay remains a separate acceptance gate.
+3. Complete the raw path-integral reciprocity boundary/edge/jump/residue/cycle dependency chain; finish the remaining Frobenius/decomposition and both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy branches; compare Chebotarev/Eisenstein and Ribet hypotheses with primary sources and the Néron-model lemmas. Full upstream Lean replay remains a separate acceptance gate.
 4. Write the complete classical reconstruction with every hypothesis and reference.
 5. Run final clean-checkout CI and review citations, licensing, metadata and claims.
 
 The external source reports resource requirements well beyond an ordinary hosted runner. Those are upstream-reported observations, not measurements made here. No independent RFT-SIRM proof of FLT is claimed.
+
+- Current source inventory: 2,404 immutable source pins and 2,295 S5 paths. These are separate inventories and must not be treated as interchangeable.

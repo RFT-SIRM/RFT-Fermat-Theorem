@@ -575,3 +575,16 @@ The local differential readout identity is now pinned, closing its direct import
 ### S5 paired-cell-family geometry and fibre counts — §6.74
 
 The paired-cell-family proof's thirteen immediate geometry/fibre modules are now pinned. This covers the ramification/fibre counts and the local-to-global radial grid construction. Six additional direct imports remain: place negative-order existence, the finite ramification-index sum identity, exact radial-region refinement, the local power-coordinate covering model, sheet decomposition and star-convex trivialization. The raw path-integral reciprocity proof still has further boundary/jump/residue/cycle identities. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+### S5 paired-cell-family transitive geometry and fibre closure — §6.75
+
+Section 6.75 adds 22 theorem-wrapper/solution pairs (44 exact source pins) beneath the paired-cell-family construction. The seven direct helpers left open after §6.74 are now present:
+
+- place existence and valuation-order inputs: negative-order existence for transcendental elements, valuation-subring comap realization, algebra-map order scaling, and nonzero place/rational-function-field degree;
+- finite-fibre and ramification inputs: positivity of inertia degree, nonzero degree after finite-dimensional adjunction, the fibre-cardinality/adjunction-degree equality, and the finite ramification-index excess sum;
+- divisor and genus/Riemann–Roch inputs: nonzero divisor existence, principal divisors for a transcendental element, function-field Riemann–Roch, the rational-function-field canonical-divisor instance, genus-zero identities for rational function fields, canonical-divisor degree from Riemann–Roch, curve-over and function-field-genus invariance;
+- analytic/topological inputs: exact radial-region refinement, the evaluation covering-map property, a local power coordinate, homeomorphic sheet decomposition, complex star-convex trivialization, and compatibility of place evaluation with algebra-map restriction.
+
+The 15 additional recursive pairs close the helper imports exposed by the seven §6.74 direct dependencies. In particular, the negative-order proof now has its two place-construction/valuation-scaling helpers; the finite ramification sum has the principal-divisor, genus and canonical-divisor/Riemann–Roch layer; the covering-map proof has the fibre-cardinality theorem; and that theorem has the algebra-map/restriction evaluation identity. The remaining helper imports are either already pinned or occur within this §6.75 set. All 44 source blob SHAs were obtained from `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`; the new solution import headers contain no unpinned custom theorem or definition paths.
+
+This closes the selected paired-cell-family dependency graph at the direct source-import-header level, including the 4,731-line paired-cell-family solution and its 22 newly pinned theorem/solution support nodes. It does not validate the proof bodies by an independent Lean replay or establish the raw path-integral reciprocity theorem. The next direct frontier is `exists_loops_pathIntegral_reciprocity_raw`: map its cell-boundary, edge-integral, jump, residue and cycle identities, then audit those helpers recursively. S5 remains **PARTIALLY_SOURCE_AUDITED**.

@@ -37,3 +37,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added the `Place.ordDiff_eq_ord_diffCoeff` theorem-wrapper/solution pair (two exact pins).
 - Verified that all eight direct custom imports of the solution were already pinned; no duplicate valuation dependencies were added.
 - Recorded the four outstanding direct Tate residue/completion helper pairs as the next source-audit frontier. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+### S5 source-audit update — 27 December 2026
+
+- Added 22 theorem-wrapper/solution pairs (44 exact source pins) to close the paired-cell-family dependency graph at source-import-header level.
+- Covered the seven remaining direct helpers from §6.74 and their recursive place/valuation, fibre, Riemann–Roch/genus and analytic-coordinate dependencies.
+- Synchronized the complete file-level pin reference against the machine-readable registry: all 2,404 source paths now appear in `references/PINNED_SOURCES.md`.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; the raw reciprocity boundary/jump/residue/cycle chain and full upstream Lean replay remain open.
+

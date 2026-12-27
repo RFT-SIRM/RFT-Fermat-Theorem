@@ -422,3 +422,8 @@ Section 6.73 adds the local differential readout theorem with a simple-pole resi
 ## S5 paired-cell-family geometry and fibre counts
 
 Section 6.74 adds thirteen theorem-wrapper/solution pairs (twenty-six exact pins) for the paired-cell-family construction. These supply the fibre degree and ramification sums, Euler count of the radial grid, analytic coordinates at and across places, rectangular six-arc regions, reciprocal and power-pullback regions, controlled window perimeter, edge and same-side reparametrizations, finite dissection scale data, and global grid geometry. The next direct imports are the place negative-order existence theorem, the finite-sum ramification-index identity, exact radial-region refinement, covering-map/local-coordinate power model, homeomorphic sheet decomposition, and a complex star-convex trivialization. The paired-cell-family theorem is not yet transitively closed.
+
+## S5 paired-cell-family transitive geometry and fibre closure
+
+Section 6.75 adds 22 theorem-wrapper/solution pairs (44 exact pins): the seven §6.74 direct helpers plus fifteen recursive place/valuation, finite-fibre, Riemann–Roch/genus, covering-map, local-coordinate and place-evaluation dependencies. The negative-order, ramification-sum, covering-map and fibre-cardinality branches now have their direct custom theorem imports represented in the source registry. All new solution import headers close against the §6.75 paths or previously pinned source modules. This closes the selected paired-cell-family dependency graph at source-header level, not by upstream Lean replay. The next open branch is the raw path-integral reciprocity proof's cell-boundary, edge, jump, residue and cycle identities.
+

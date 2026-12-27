@@ -2470,3 +2470,350 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_exists_dissectionScaleData.lean | 9ffb04fe0c0b197fa25b40f60a649c42bf6ceda9 | finite scale and local-coordinate data for a global cell dissection (proof) |
 | Theorems/Thm_AlgebraicCurve_RadialRegion_exists_grid_geometry.lean | d64346950d1386e6bb95679fbbc288ae262d0a8a | global radial grid geometry with compatible local regions (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_grid_geometry.lean | 06cf929b5a64dfdb45df188e1d0132773c4cfff4 | global radial grid geometry with compatible local regions (proof) |
+
+## 52. Consolidated file-level source-pin supplement through §6.75
+
+This supplement completes the file-level table against the machine-readable external-source registry at the §6.75 HEAD. The earlier sections contained 2,064 distinct paths; the 340 entries below were present in the registry but not yet represented in this reference table. The combined table now covers all 2,404 source pins at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Definitions/Def_AlgebraicGeometry_NeronModelPropertyBundleCarrier.lean | 8a39cd935292a2ca54018723f3fea73e6905c6bc | S5 formal Neron mapping property |
+| Definitions/Def_FreyPackage_LevelRaising.lean | b6ab3b3e799c95bc4fecdbe220e022691e3bc0c6 | S5 IsNewAt coefficient condition and level-raising witness |
+| Definitions/Def_FreyPackage_LoweringAtUniform.lean | 77cd6c9e6362cad42a69604702729db763427a9f | S5 uniform-level and p-new lowering predicates |
+| Definitions/Def_FreyPackage_MazurPrincipleAtPStep.lean | 16e84fdff4b7a5bf58fb2a37d10f4c29820d945a | S5 characteristic-p Mazur principle interface |
+| Definitions/Def_HeckeGalois_EichlerShimura.lean | fd4787e3f8f4b817dcea45a1ea3c5a6381d52d4f | S3 source-level dependency audit |
+| Definitions/Def_ModularCurve_AtkinLehner.lean | 2388ea8e65b0b038aa87afc72b7f8a2c9c6aee8b | S3 source-level dependency audit |
+| Definitions/Def_ModularCurve_AtPPackage.lean | 44bc2140bf3dffb30de2ef0ae22de23521f0afdf | S5 inertia filtration and Eisenstein component predicates |
+| Definitions/Def_ModularCurve_CuspidalClass.lean | 7d9cf43200edbbe1745b1d203e26eed9ebbc2cbe | S3 source-level dependency audit |
+| Definitions/Def_ModularCurve_Eisenstein.lean | f03fadab758a0a44effa77557b26549a85a9bf34 | S3 source-level dependency audit |
+| Definitions/Def_ModularCurve_HeckeModule.lean | 1df2d7bac37814bef58f30b1b70166452372199a | S3 source-level dependency audit |
+| Definitions/Def_ModularCurve_HeckeOperator.lean | 7e99a779ff9c11f5493251d03f3d8ab04fb752c7 | S3 source-level dependency audit |
+| Definitions/Def_ModularCurve_HeckeOperatorTotal.lean | fbfd972115aa3ce3274d1683b03ea874f8ba9011 | S3 source-level dependency audit |
+| Definitions/Def_ModularCurve_JZeroNeronAtPData.lean | 231b7ae9dac8b4447db5e2c073b6c7613e73df1f | S5 J0 Neron reduction data and level-lowering detector |
+| Definitions/Def_ModularCurve_JZeroNeronAtPDataCore.lean | a3b5f025d97261fa88c86e8e0788d115ff2176a3 | S5 core Neron data: specialization, Raynaud, Eisenstein component and descent |
+| Definitions/Def_ModularCurve_JZeroNeronAtPDataOrdV22.lean | 10b39788ae7e5acfa5d9bc3ee117d94b6c4ae911 | S5 refined Neron toric/finite torsion data |
+| Definitions/Def_ModularCurve_JZeroNeronData.lean | 5329bc8a3afb4a8c7fd1c1e77bbe443565d1b70e | S5 Neron data: toric, finite and finite-part torsion, component module |
+| Definitions/Def_ModularCurve_JZeroNeronObjectAtP_NeronExtension.lean | 1d2993b3ba759e708a0eb0b069341de5fee6afbf | S5 Neron extension and ExtN definition |
+| Definitions/Def_ModularCurve_JZeroNeronObjectAtP.lean | de9d11d096be26ee2ff83743efb9cc457422e4ea | S5 Neron object and finite/toric subgroups in J0(Np) |
+| Definitions/Def_ModularCurve_MazurPrincipleCore.lean | 1e8755d4fcfe3d6a9ba07d87c062d808fd54e51c | S5 abstract Mazur principle and lower-level Hecke torsion target |
+| Definitions/Def_ModularCurve_MazurStepThree.lean | e26a2139b498f18b1485aa67cd8b31a7aff4b603 | S3 source-level dependency audit |
+| Definitions/Def_ModularCurve_MazurStepThreeInputs.lean | 6859433392cc607365b24fb5f227b529f2889c7a | S3 source-level dependency audit |
+| Definitions/Def_ModularCurve_ToricDescentData.lean | a9607ddca574da5104f7a29f7404952108b72834 | S5 toric descent, abelian quotient and degeneracy maps |
+| Definitions/Def_Patching_CohenMacaulayOfDim.lean | 00786a34f636a1cb9014c0bb3da6f2e727efe003 | S5 Cohen-Macaulay dimension and height patching interfaces |
+| Definitions/Def_RibetLevelLowering_CharacterGroupApparatusV2.lean | c886c838762fc63f90be219da93cc3d4d35b87b4 | S5 trace-based ModularRepOfLevelAt interface |
+| Definitions/Def_TateCurve_TateParameter.lean | 9e7ebe3390183aaf21a4a803a5527d7dc93daeac | S5 Tate curve and Tate parameter definitions |
+| Definitions/Def_TateCurve_TorsionParametrization.lean | d29904af79fd41798963051b58b4e80fd41f86b7 | S5 Tate-curve p-torsion parametrization |
+| Definitions/Def_WeierstrassCurve_OddOrderSummingSet.lean | 079bafd85fefdbff508c30fbbcd9e50593e8a448 | S3 source-level dependency audit |
+| Definitions/Def_WeierstrassCurve_Velu.lean | 35bd154a52a4e83267a2930da2438ece8cc64a54 | S3 source-level dependency audit |
+| FinalCheck.lean | 3ffbd60b8f9736f5569e4dd4774701a114d18266 | inspected source |
+| P2M/Sol/S_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean | 579a228e97f5ff626f9814eacd58427f6e18864f | S5 proof using Jacobson-space closed points |
+| P2M/Sol/S_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean | a83294b35bbef33ae7308ceec4e9e39860043971 | S5 proof of valuative criterion |
+| P2M/Sol/S_AlgebraicGeometry_existsUnique_extension_to_affine_of_isIntegrallyClosed_stalk.lean | 2ac51fa5c34ca853af8b25388f864821fa9e22b5 | S5 proof by normal stalks and height-one extension on affine opens |
+| P2M/Sol/S_AlgebraicGeometry_existsUnique_specMap_quotient_mk_comp_eq_of_completeOrthogonalIdempotents.lean | 772f597eb515d175b0588576b5105b66a4dce128 | S5 proof of scheme-map gluing |
+| P2M/Sol/S_AlgebraicGeometry_isOpen_irreducibleComponent_of_isDomain_stalk.lean | f445e4835ac93da81762dfebccc693ef7e5f4bfe | S5 proof of the irreducible-component openness result |
+| P2M/Sol/S_AlgebraicGeometry_IsSeparated_of_isClosedImmersion_mapDesc_openCover.lean | b8124f6d7c5eb22cfb346eeb8dedb096833f46b0 | S5 proof of separatedness chart criterion |
+| P2M/Sol/S_AlgebraicGeometry_locallyOfFiniteType_and_quasiCompact_of_finite_openCover.lean | 68afc1e8e755a5aba104b762495c11303e5734d7 | S5 proof of local and quasi-compact properties |
+| P2M/Sol/S_AlgebraicGeometry_mem_of_ringKrullDim_stalk_le_one_of_isDiscreteValuationRing.lean | 94c69a2c0435a85b5bd12d045d1a583ba94cf36f | S5 proof of the dimension-one stalk membership criterion |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_exists_isOpenImmersion_isPullback_of_glue_cocycle.lean | ba46dd5935023635b3e39a05963cb146078a039d | S5 proof of scheme chart gluing |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_exists_opens_extension_of_fromSpecStalk.lean | 012057ebb58b406ced4f771116c7423cea709c20 | S5 proof using germ-injectivity and finite presentation |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_exists_opens_extension_of_mem_image_graph.lean | 3e1646116e6bbfba1af1ea2f1f8bfce61984e244 | S5 proof by birational graph, local DVR stalk and chart gluing |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_exists_opens_extension_of_pointwise_extension_dense.lean | a6b03695149b80682690e1a894f1828261deeae2 | S5 proof of dense pointwise-to-open extension |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_mem_closure_range.lean | fd0192b238e01b9bc7fda16177e7cc67fc27d02f | S5 proof of closure and section criterion |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_exists_specMap_fixedField_comp_eq_of_forall_comp_eq.lean | 60153f1779a571bc142c4d90c1a2e7c3228a52e4 | S5 proof of fixed-field descent |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isDomain.lean | ecae5d94f283ce3db48b0d570212cebfa09060c2 | S5 proof from reduced-source image factorization |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isReduced.lean | 5f9d4be04d0a1c0541b538a805cdf39b5d741a83 | S5 proof via kernel containment and closed immersion |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isIntegral_image_and_isIso_stalkMap_toImage_genericPoint.lean | 11ed97a9e5841da1e92ceefcb4cf6e7ede1f3252 | S5 proof of integral scheme-theoretic image |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isIso_stalkMap_of_isIso_stalkMap_genericPoint.lean | 5775dff5a0fb334e8d07b782de5d031e4dd90861 | S5 proof of DVR stalk-map isomorphism by fraction field comparison |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_mem_range_of_specializes_of_mem_closure.lean | 9f27705470884e39c0aaf48f2ae387c40b6a0074 | S5 proof via generic points of irreducible components |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_isClosed_range_of_not_exists_section_comp_eq.lean | 6179009ca3e4b28328eee6c50705f9fc1e2ebaae | S5 proof of closedness obstruction to extension |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_RationalMap_exists_specializes_ringKrullDim_le_one_of_not_mem_domain.lean | 1e640fdabcfd54f48294737290d88e25b2004b56 | S5 proof of the dimension-one specialization lemma |
+| P2M/Sol/S_AlgebraicGeometry_Smooth_dense_setOf_exists_section_of_henselianLocalRing_of_isAlgClosed.lean | 2b1dafacf42ef0d4200f77d7d56797a64402b121 | S5 proof of density of Henselian sections |
+| P2M/Sol/S_AlgebraicGeometry_Smooth_exists_comp_eq_id_and_specMap_comp_eq_of_henselianLocalRing.lean | 7c1e4e94fdba13ff7e9a8dca0fb2de7b0793ac19 | S5 proof of smooth section lifting |
+| P2M/Sol/S_AlgebraicGeometry_Smooth_isDiscreteValuationRing_stalk_of_forall_specializes.lean | a5b31e0158e998e42abf661db83e28c9a3296664 | S5 proof of the local DVR stalk result |
+| P2M/Sol/S_AlgebraicGeometry_Smooth_isDomain_and_isIntegrallyClosed_stalk_of_isDiscreteValuationRing.lean | 895bdd42851923b06d5171c287a1fb696c2a0be1 | S5 proof of domain and integral-closedness of stalks |
+| P2M/Sol/S_AlgebraicGeometry_Smooth_isReduced_of_isReduced_of_isLocallyNoetherian.lean | 579891f9bf1bbc88c5849388d9be992c3cb5f989 | S5 proof of reducedness for smooth schemes |
+| P2M/Sol/S_AlgebraicGeometry_Smooth_isRegularLocalRing_stalk_of_isDiscreteValuationRing.lean | 5729e18084ac8d39e0a5150c22f05f9db0c5c4c6 | S5 proof of regularity of the stalk rings |
+| P2M/Sol/S_Bialgebra_existsUnique_counit_apply_eq_one_of_completeOrthogonalIdempotents.lean | 67ea89136462d7d5aace2686781a6b0aa101caa9 | S5 proof of counit-one uniqueness |
+| P2M/Sol/S_CuspForm_newformBadPrimeCoeff.lean | cb2521499b743fe2b3226d15f5c9fa86ce331003 | S5 proof assembling Atkin-Lehner and U-operator coefficient cases |
+| P2M/Sol/S_CuspForm_qCoeff_eq_zero_of_isNewform_of_sq_dvd.lean | a208815048d9c8d6803ecefed199f2fae878784d | S5 U-operator descent proof of bad-prime coefficient vanishing |
+| P2M/Sol/S_CuspForm_qCoeff_sq_eq_one_of_isNewform.lean | 85b63e3c53a05d11426c166b83e6015cdd2aa2ba | S5 Atkin-Lehner proof of coefficient-square identity |
+| P2M/Sol/S_fermat_last_theorem.lean | 76bccdf9203deebfb2fa6e3608eb2966f42abaa7 | inspected source |
+| P2M/Sol/S_fermatLastTheoremEleven.lean | 7712b238b2b6aed1b8a156f133ae878e10e7320f | S3 source-level dependency audit |
+| P2M/Sol/S_fermatLastTheoremFive.lean | f1b6dbf5390f9d37b27dcc096991af1a511d057e | S3 source-level dependency audit |
+| P2M/Sol/S_fermatLastTheoremSeven.lean | ddf4a956efe6b44a52991a4355767e215904a3a2 | S3 source-level dependency audit |
+| P2M/Sol/S_fermatLastTheoremThirteen.lean | 87fb8ce99af828acc57eacf59bf9f54fa8877e49 | S3 source-level dependency audit |
+| P2M/Sol/S_FreyPackage_atPNewLoweringAtUniform.lean | e9313210fb9ecc891bb90a0aac2f720d53d9fad3 | S5 proof reducing uniform p-step to Mazur principle |
+| P2M/Sol/S_FreyPackage_frey_exists_decomposition_branch_swap_of_a_mod_eight.lean | adf56ea854af039815cd489721136765c4bed9df | S3 source-level dependency audit |
+| P2M/Sol/S_FreyPackage_frey_exists_inertia_not_fixed_at_two.lean | 0bf3da9c6ecf37f2fc6f2fc97bd8c6b888d856f2 | S3 source-level dependency audit |
+| P2M/Sol/S_FreyPackage_Mazur_Frey_of_a_mod_eight.lean | 9fecc0a1cf12ad969110dc83f2af3c5b5b3041dd | inspected source |
+| P2M/Sol/S_FreyPackage_Mazur_Frey.lean | ffb1dcff0da7a417a7966d1a341d0340096b91ac | inspected source |
+| P2M/Sol/S_FreyPackage_mazurPrincipleAtPStep.lean | f55474b5c945e20b78b2eae123f7bd52b0f30d0e | S5 proof invoking finite-flat residual modularity lowering |
+| P2M/Sol/S_FreyPackage_modularRepOfLevelNewAtPinned_of_newAt.lean | 2e618e1841087797464a7fb2302cf5f2f8f34ce1 | S5 proof of pinned new-at trace conversion and integral-model comparison |
+| P2M/Sol/S_FreyPackage_no_frey_package.lean | 285ecf230276505ab9ddbb0ba025665b68196891 | inspected source |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_cocycle_forall_comp_eq_specMap_comp_of_forall_existsUnique_conv_eq.lean | 7f9f8c24a4c5d5a98c6b3f79aae4b9ee36505a66 | S5 proof of group-law cocycle |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_eq_mul_inv_of_cocycle_of_isLocalRing_of_smooth_of_henselianLocalRing.lean | 23c1c96197bf21613d21f4c636d5b64b703cee09 | S5 proof of smooth-section theorem |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_extension_of_diagonal_difference_extension.lean | 7b90f627ffa0872d6255a6f3f3ae66df82923e69 | S5 proof of global diagonal-difference extension |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_finitePart_schemeKer_of_henselianLocalRing.lean | e7b73012b247d0735792344e85e5774d654d7dde | S5 proof of finite-part Hopf algebra |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_isGreatest_opens_difference_extension.lean | 5e345fa1d7d2da845fa9333668c38e6e1573936a | S5 proof of the greatest open difference-extension locus |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_iso_hom_comp_eq_and_comp_hom_eq_mul.lean | d694ebf154627a7469968a91b985bcf0b0bc8747 | S5 proof of translation isomorphism compatibility |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_opens_diagonal_difference_extension.lean | 24e502dde556989c6e8407e70ba66c14a4f5063b | S5 proof of open diagonal-difference extension |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_glued_charts_mul_eq.lean | 04ea7891f77f709cab10709ad754cf437872e753 | S5 construction and verification of glued relative group law |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_spec_glued_charts.lean | 58881787a2ab17ebe146b79e6a9aea163755d1dc | S5 proof of component map, kernel and additivity |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_lift_fst_mul_of_not_exists_section.lean | e89721f699a6a6e1ccc062fea7862fdaefac815d | S5 proof of overlap closed immersion criterion |
+| P2M/Sol/S_HenselianLocalRing_exists_algHom_lift_of_etale.lean | 253afcdc10f78890cf09bcdb93441f7ec6d94a0b | S5 proof by standard-etale presentation and Hensel root lifting |
+| P2M/Sol/S_HenselianLocalRing_exists_algHom_lift_of_isSmoothAt.lean | 520adc087db24407343992c3d1ba3f49eb8f6ff1 | S5 proof: reduce smoothness at the prime kernel to a standard-etale localization and invoke the pinned etale Hensel lift |
+| P2M/Sol/S_HenselianLocalRing_exists_completeOrthogonalIdempotents_forall_isLocalRing_quotient_of_moduleFinite.lean | 7f3381f71956823f877646cfd85244ebc4b95318 | S5 proof of idempotent decomposition |
+| P2M/Sol/S_HenselianLocalRing_existsUnique_isIdempotentElem_mk_eq_of_moduleFinite.lean | 86c9483919c3728c5a481fa013dea1c8b77e2ddf | S5 proof of idempotent lifting |
+| P2M/Sol/S_HopfAlgebra_apply_eq_zero_of_bialgHom_of_isLocalRing_of_finrank_eq_prime_pow_of_irreducible.lean | d4d22fa165121f92eec3bf8cb62079c064d63df0 | S5 proof of Hopf character uniqueness |
+| P2M/Sol/S_HopfAlgebra_exists_bialgHom_surjective_ker_eq_span_one_sub_of_counit_eq_one_of_isLocalRing_quotient.lean | 5ce24f7891640905b9a08b3828194a90bd7c2ae6 | S5 proof of quotient bialgebra morphism |
+| P2M/Sol/S_HopfAlgebra_exists_comul_quotient_bijective_of_completeOrthogonalIdempotents_of_counit_apply_eq_one.lean | 1b1b47d3a17434f3351c09c944ebcea6d0f426a6 | S5 proof of quotient Hopf comultiplication |
+| P2M/Sol/S_HopfAlgebra_exists_finiteFlat_ratLocalizedAt_of_padicInt_of_withConv_equiv.lean | 9cb5decc13a0e3d523d820610772bb6bd79d47c0 | S5 Hopf algebra finite-flat base-change proof |
+| P2M/Sol/S_HopfAlgebra_existsUnique_bialgHom_forall_apply_comp_eq_of_finrank_eq_prime_pow_of_irreducible.lean | 218a412fca86ffb386b76b964f2d576e712c049b | S5 proof of unique character factorization |
+| P2M/Sol/S_HopfAlgebra_natCard_algHom_dvd_natCard_algHom_of_surjective.lean | 1aacbceacdd4d2c83b6929b33afa751c5bb3332a | S5 proof of point-count divisibility |
+| P2M/Sol/S_HopfAlgebra_natCard_algHom_eq_finrank_of_charZero.lean | 96a946c9a040dd3e48d152fe139e04ecb6f84f88 | S5 proof of point-count/rank equality |
+| P2M/Sol/S_Ideal_height_eq_one_of_isDiscreteValuationRing_localization_atPrime.lean | 05b5bdfc1adf99ab4887756974b3c750f703e7b0 | S5 proof by the one-dimensional local principal ideal ring theorem |
+| P2M/Sol/S_IrreducibleSpace_genericPoint_mem_range_of_denseRange.lean | c1bdc27ea8cf3c84be43e3a32c52785beb75f1c7 | S5 proof: finite irreducible components force the target generic point into a dense image |
+| P2M/Sol/S_IsCyclotomicExtension_Rat_eleven_pid.lean | be79549cdd96ce13f78acea493c4bba8c387a22f | S3 source-level dependency audit |
+| P2M/Sol/S_IsCyclotomicExtension_Rat_seven_pid.lean | 070f401891f7ffa37f5da56901ea1cae5e1c9751 | S3 source-level dependency audit |
+| P2M/Sol/S_IsCyclotomicExtension_Rat_thirteen_pid.lean | 2cc8aa1c356010d80e139ed6216d47a8c31d2148 | S3 source-level dependency audit |
+| P2M/Sol/S_IsIntegrallyClosed_exists_algebraMap_eq_of_forall_height_eq_one.lean | 8a2687dd8a2e526bc9de622273a8e3c8e030ab21 | S5 proof from associated primes of the denominator ideal |
+| P2M/Sol/S_IsIntegrallyClosed_height_eq_one_of_mem_associatedPrimes.lean | 70f0222c316b002a269f5c6ebcc37083001fb128 | S5 proof via DVR localization |
+| P2M/Sol/S_IsIntegrallyClosed_isDiscreteValuationRing_localization_of_mem_associatedPrimes.lean | 2fc6e940f7f729015fae57e668f9da00e966229c | S5 proof of DVR localization using the colon ideal |
+| P2M/Sol/S_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes.lean | 40e32661590d0a06217a26f5cb4d7085b9343a4a | S5 proof: derive a DVR structure from the associated-prime colon relation and integral closedness |
+| P2M/Sol/S_IsLocalRing_IsCohenMacaulayOfDim_ringKrullDim_quotient_add_height.lean | 0fdcc40ddb602f982b2541856c107e3a13a79278 | S5 proof of the Cohen-Macaulay height relation |
+| P2M/Sol/S_IsRegularLocalRing_depth_self_eq_ringKrullDim.lean | 9bb9d960927ec74e2926bec3f8d4b8aa4de454cb | S5 proof of the regular-local depth identity |
+| P2M/Sol/S_IsRegularLocalRing_spanFinrank_ker_add_ringKrullDim_eq.lean | 2ffb5f7b7a35dc78efb8e7bc43a7ab5b542f0622 | S5 proof of the regular-local dimension formula |
+| P2M/Sol/S_ModularCurve_arithmeticGalois_smul_cuspInftyBar.lean | 3ead6d3683eed64ce8fc41c14c62662deccb02e0 | S3 source-level dependency audit |
+| P2M/Sol/S_ModularCurve_arithmeticGalois_smul_cuspZeroBar.lean | 1d9308789d1252b74cbb060c443bc4fcab220e15 | S3 source-level dependency audit |
+| P2M/Sol/S_ModularCurve_componentGroup_subsingleton.lean | 3b2ca851072c5163e95e202ccc440502f122b9b1 | S5 empty-index component-group edge case |
+| P2M/Sol/S_ModularCurve_cuspidalClassSurvives_heckeModuleBar.lean | bbb63e7a99e806b6226f5e250df6e61b3fd3e064 | S3 source-level dependency audit |
+| P2M/Sol/S_ModularCurve_deg_cuspInftyBar.lean | 9073b58e82612d0ae98626db44ffd122ed67c411 | S3 source-level dependency audit |
+| P2M/Sol/S_ModularCurve_deg_cuspZeroBar.lean | f3c8f80cd92ca81876ea993f87d005920ab3ec5c | S3 source-level dependency audit |
+| P2M/Sol/S_ModularCurve_eisensteinQuotientInvariantsFiniteAt_heckeModuleBar.lean | 8f163735661463017a38fa4ae7ee093ea2d250e3 | S3 source-level dependency audit |
+| P2M/Sol/S_ModularCurve_exists_jZeroNeronAtPDataOrdV22_pNew.lean | 2c76831e6c653eef8409ebc6b6a487d7f34cc910 | S5 Neron and degeneracy map data construction |
+| P2M/Sol/S_ModularCurve_finite_componentGroup_of_pos.lean | 5647ba0515ed228ae4625c0beac18924d6757b91 | S5 component group finiteness from Kirchhoff count |
+| P2M/Sol/S_ModularCurve_hasJZeroNeronAtPDataCore.lean | 12d22f97580f98b49c748edefdfc89378dd06a09 | S5 core Neron data construction |
+| P2M/Sol/S_ModularCurve_hasJZeroNeronAtPDataOrdV22.lean | 9fec9d99b0aa8f81b0069e9ab4cb086f166f3688 | S5 refined Neron data proof |
+| P2M/Sol/S_ModularCurve_hasLowerLevelTorsion_of_finiteFlat_rankTwo_heckeTorsion.lean | 6cdb2a60b21cf6b5cfe584d7cabeb1be1af302b4 | S5 proof using Raynaud finite part, Eisenstein component module and inertia action |
+| P2M/Sol/S_ModularCurve_heckeOperatorsCommuteBar.lean | d0545ad3659e8b56461374e34c5dec1042523d8f | S3 source-level dependency audit |
+| P2M/Sol/S_ModularCurve_inertiaField_comap_isDVR_and_residue_surjective_and_place_fixed.lean | 00b55fb6e3135b32c394ebea7800d8832976c516 | S5 proof of residue extension and fixed place |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_comp_eq_zero_iff_exists_schemeHomOver_shGenLift_eq.lean | a4b980a769fdd349cc1abecc599d165155da2e4c | S5 proof of zero-class lift criterion |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_inertiaInvariants_to_schemeHomOver_specGenericFibreInclusion_bijective.lean | 4957d041a1aafc9640f6c1f59423b4cc3b3060f4 | S5 proof of chart-point and inertia-invariant correspondence |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_toric_eq_fin_eq_of_forall_smul_sub_mem.lean | cd9690a4269c4b750cc51ec73c510141276ec071 | S5 construction of toric and finite torsion subgroups |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_neronGlue.lean | 0579263062e7b558bffc71176d50e94362623596 | S5 Neron glue and component specialization construction |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_nsmul_mem_toricPts_of_mem_finPts.lean | bb71723d560d3a8f6f04cf0b350d8850eec91c51 | S5 finite-to-toric multiple proof via finite fixed points and coset representatives |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_hasLowerLevelTorsion_of_mem_finPts_of_not_mem_toricPts.lean | aa3548b5028d29af804aaab95e999fe0a253e2aa | S5 degeneracy-map case split and lower-level torsion proof |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean | 4caa41c66c3a5a39b153966d5d786e4802a83925 | S5 proof of nonzero lower-level torsion |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_forall_mul_eq_specMap_forall_specMap_comp_eq_ptsN_of_bialgHom_of_isLocalRing.lean | d23129f5f188965b836755af33c7c1e92ea27942 | S5 proof of Neron group-law compatibility |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_hecke_endomorphism.lean | 89c0c5bbed8c75e12620bacf8915c90eecbe42d9 | S5 Hecke endomorphisms extend to Neron |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_hopfAlgebra_finPts_equiv_forall_specMap_comp_eq_ptsN.lean | 95464b7eacf9e969ae1404bbecded4aaa1fcf533 | S5 proof of finite-part Hopf correspondence |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_isFinite_forall_ptsN_comp_eq_of_hopf.lean | 0a543e4b030af8bf5b0c8f9153e8403ec748bab4 | S5 proof of idempotent component gluing for the finite scheme |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_iff_closure_inter_preimage_closedPoint_nonempty.lean | e595cfb99c86a60cc1c625c1c6136bf05138661a | S5 proof of ExtN characterization |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_of_mem_of_hopf_of_forall_smul_sub_mem.lean | 6713c87fea3c1df6ef24a1cfa7dd0037f23eb2b7 | S5 Hopf-model to ExtN valuative lift |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_finPts_le_finPts.lean | 24b258bb15b9e5617b030218ffeaaeaeb139d80c | S5 finite subgroup closure property |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_inertiaInvariants_le_extPts.lean | 4f8a7a536b13e02dcdc73575f3d7b62348defbe1 | S5 inertia-invariant point fixed-field descent |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_le_finPts_of_hopf_of_forall_smul_sub_mem.lean | e17304a1b4577ecc73a3ee75e0fd697f08b8ec9c | S5 Hopf-model points enter finite subgroup |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_locallyQuasiFinite_quasiCompact_flat_schemeNsmul.lean | 79bb7561b49cd3783b75ab6163d77724c40d5495 | S5 proof of Neron multiplication properties |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_mem_finPts_iff.lean | 66df8ffc4404f3177f34db84dc605a232c3e7667 | S5 proof of finite torsion membership equivalence |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_nonempty_neronExtension.lean | 7b24a7cb04a2db2e7424dc2952858da57654dbc5 | S5 Neron extension model construction |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_toricPts_le_ker_degeneracyPushforwardPair.lean | 44846ad8a3bb32ab5c6c4982807de7ebc83d6ebd | S5 proof of degeneracy kernel for toric subgroup |
+| P2M/Sol/S_ModularCurve_mazurQuotientSpecialization_heckeModuleBar.lean | 21cb9bb83b3f4261fdd510074a819b1a72e9069e | S3 source-level dependency audit |
+| P2M/Sol/S_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean | e9e776579e5cd983151c88a29bc0d3d151caa68a | S3 source-level dependency audit |
+| P2M/Sol/S_ModularCurve_natCard_componentGroup_eq_kirchhoffCount.lean | e6f1d46e9c7f85c1b1c69caddb84828a17cf0380 | S5 component-group cardinality via Kirchhoff count |
+| P2M/Sol/S_ModularCurve_natCard_jZeroTorsion_mul_eq_pow_of_ssPlaces.lean | ab15f23f7424be1c5592b0928c5fe8dc9f7285ba | S5 proof of torsion cardinality and genus formula |
+| P2M/Sol/S_ModularCurve_tateCuspCriterion_jQuotVelu.lean | 91733f5f4ed8e1e28cb8d3ba6cbbe59de2d8e335 | S3 source-level dependency audit |
+| P2M/Sol/S_ModularForm_S2_Gamma0_2_eq_zero.lean | 883075bd8ea836b04dd889fb018b17d7d2b0c9b1 | S4-S6 proof-path entry point; declaration-level audit pending |
+| P2M/Sol/S_NeronModelInfra_exists_nhds_extension_of_surjective_genericFibreRestrict_of_smooth.lean | 2636b5a244fb84e8f39422ca28b7d0cd75aaff97 | S5 proof of local-neighbourhood extension |
+| P2M/Sol/S_NeronModelInfra_exists_opens_extension_of_forall_nhds_extension.lean | 5c8123a78fe73cfa3c223357369a762529cab8f2 | S5 proof of open-neighbourhood extension gluing |
+| P2M/Sol/S_NeronModelInfra_genericFibreRestrict_injective_of_flat_of_isSeparated.lean | c6ea78dbbfc3f8236d024f0fb424ad0f8fe0fa7c | S5 proof of generic-fibre uniqueness via scheme-theoretic dominance |
+| P2M/Sol/S_NeronModelInfra_NeronModelPropertyBundle_exists_section_comp_eq.lean | 5a46aca291cb444177bb3b37b4b2736eca7c9378 | S5 proof of Neron mapping property extension |
+| P2M/Sol/S_NeronModelInfra_neronModelPropertyBundle_of_surjective_genericFibreRestrict_of_henselian.lean | f6dcd1e672ac4d3cb40f425174673c232b92b34f | S5 proof of Neron mapping property |
+| P2M/Sol/S_NeronModelInfra_neronUniqueExtension_of_forall_quasiCompact.lean | c547418ff019ff2b90507cfa58530610a00bf2a0 | S5 proof of Neron uniqueness from generic-fibre injectivity |
+| P2M/Sol/S_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean | ddbf26fccbe3616cd3d0adeb665850984d47a921 | S3 source-level dependency audit |
+| P2M/Sol/S_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation_of_five_le.lean | d7bf1599007a17ba56b9102d4bb94897f09e82ba | S5 construction of finite-flat Kummer Hopf algebra |
+| P2M/Sol/S_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation.lean | fef0d01b56f579b45f56675a5412bf31b821ea7c | S5 p-adic Tate finite-flat torsion proof |
+| P2M/Sol/S_ValuationSubring_henselianLocalRing_comap_fixedField_inertiaSubgroupIn.lean | 4c3bd063ac7889a4ab11327e9f2b109dca29fcef | S5 proof of Henselian fixed-field ring |
+| P2M/Sol/S_ValuationSubring_isAlgClosed_residueField_algebraicClosure_rat.lean | 900592ce29b3e0ec8194d2774c1865816d07cd3c | S5 proof of residue-field property |
+| P2M/Sol/S_ValuationSubring_isDiscreteValuationRing_comap_fixedField_inertiaSubgroupIn.lean | de1ac6f88ff8d67294aa2e0dda3228cb653c9bc1 | S5 proof of fixed-field DVR |
+| P2M/Sol/S_WeierstrassCurve_exists_addEquiv_torsion_tateCurve_signTwist_of_tateParameter.lean | b1088d2448498f9bb2b5455bcd59924d15f95ed3 | S5 sign-twist equivariance proof |
+| P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_multiplicativeReduction_of_peuRamifiee.lean | c9065e67f9056160de7b02677ad969df3dde95ce | S5 Tate-parameter reduction of multiplicative model |
+| P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_semistable_of_isPeuRamifieeAt.lean | fa4521e36c21ab065b9eb7758d0e61271a8dec88 | S5 good and multiplicative reduction branches for finite-flat torsion |
+| P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_signTwist_addEquiv.lean | 48d5fdf2adcca34f8f429af2da781d4edd6e72df | S5 sign-twist finite-flat transfer proof |
+| P2M/Sol/S_WeierstrassCurve_exists_hopfAlgebra_rat_torsionBy_withConv_equiv.lean | 5abf577137f8b4bdb229bc07d12cf4eac37c6bf5 | S5 rational torsion Hopf algebra proof |
+| P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isPeuRamifieeAt_of_five_le.lean | 17d83a76178b2dcc79cb17e43522725b4e1c1e8d | S5 proof from finite-flat model to lower-level Hecke torsion |
+| P2M/Sol/S_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean | 487cb23e86902f431d7cebdd9211b5c40653f0a7 | S3 proof of the specialized Mazur/Eisenstein step via J0(p), cuspidal class, Eisenstein quotient and Tate cusp criterion |
+| P2M/Sol/S_WeierstrassCurve_modularity_of_semistableModel.lean | 10050373d3d09a3e30124be553113772d70d799f | S4-S6 proof-path entry point; declaration-level audit pending |
+| P2M/Util.lean | 0a73367f78bc165bb5d35e42ca14f5055252e7f6 | Lean proof infrastructure and p2m_exact_reverting tactic |
+| PROOF-PATH.md | 5a5d69b8f946ddc7587e300632cf924d6bf3373c | inspected source |
+| Theorems/Thm_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean | 715b03c4ce15babef46efc971b8d6a6b9793af1d | S5 closed-point density for locally finite-type schemes over algebraically closed fields |
+| Theorems/Thm_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean | e33099d0b7aa38f4227a9000733d8d652d906f5d | S5 valuative lifting through universally closed finite morphisms |
+| Theorems/Thm_AlgebraicGeometry_existsUnique_extension_to_affine_of_isIntegrallyClosed_stalk.lean | b253c79eda96b37638caad76891e3cf1f9bd60e3 | S5 Hartogs extension of affine-target morphisms from a codimension-one containing open |
+| Theorems/Thm_AlgebraicGeometry_existsUnique_specMap_quotient_mk_comp_eq_of_completeOrthogonalIdempotents.lean | 9b049c33dab313906ae3f061ff249d9ef868b1a7 | S5 gluing of scheme maps over idempotent components |
+| Theorems/Thm_AlgebraicGeometry_isOpen_irreducibleComponent_of_isDomain_stalk.lean | 431b60525bc914863b418d51369585edcffa03fc | S5 openness of irreducible components from domain stalks |
+| Theorems/Thm_AlgebraicGeometry_IsSeparated_of_isClosedImmersion_mapDesc_openCover.lean | b0495d3dfa193aa32188fc7f25942ec1610cb0d3 | S5 separatedness from closed chart map-descent |
+| Theorems/Thm_AlgebraicGeometry_locallyOfFiniteType_and_quasiCompact_of_finite_openCover.lean | 6ab9976ae33cd9b662543b2601499a2ae9c03e64 | S5 local finite type and quasi-compactness from finite chart cover |
+| Theorems/Thm_AlgebraicGeometry_mem_of_ringKrullDim_stalk_le_one_of_isDiscreteValuationRing.lean | fe92109c0adeb40949f6cdd351ee55879d816ffd | S5 membership in opens from stalk Krull dimension at most one |
+| Theorems/Thm_AlgebraicGeometry_Scheme_exists_isOpenImmersion_isPullback_of_glue_cocycle.lean | 87f61e2d2b4b33b0e9be54fd451467e0e9f068a8 | S5 gluing open scheme charts along a transition cocycle |
+| Theorems/Thm_AlgebraicGeometry_Scheme_exists_opens_extension_of_fromSpecStalk.lean | 424df512a43549f2363ba1707902204874177d8a | S5 spreading out a morphism from a point stalk to an open neighbourhood |
+| Theorems/Thm_AlgebraicGeometry_Scheme_exists_opens_extension_of_mem_image_graph.lean | 71e05228411b61ff0ac12e39845023e235f54066 | S5 extension near a point from the scheme-theoretic image of a generic-fibre graph |
+| Theorems/Thm_AlgebraicGeometry_Scheme_exists_opens_extension_of_pointwise_extension_dense.lean | 7d952ebae1c68f631036d2a84235c3499a54e04d | S5 local extension from pointwise extension on a dense set |
+| Theorems/Thm_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_mem_closure_range.lean | 0007195711d1e8adfe11a577475a89689786d474 | S5 valuative section from closure meeting the closed fibre |
+| Theorems/Thm_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_specMap_comp_eq_of_isLocalHom.lean | 45a7f52864594bd79db650bea0746b6f8e7dbfe6 | S5 section factorization through a local homomorphism |
+| Theorems/Thm_AlgebraicGeometry_Scheme_exists_specMap_fixedField_comp_eq_of_forall_comp_eq.lean | 955d9b37d8e31e88b31b061ead5c20df49ff100c | S5 descent of invariant scheme points to fixed field |
+| Theorems/Thm_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isDomain.lean | f501620247379e2f24dc0ebef9f874b309dae1da | S5 lifting through scheme-theoretic image for integral source |
+| Theorems/Thm_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isReduced.lean | 8182de97e3ea9a181d9365ee8d775138d900fce6 | S5 lifting a map through its scheme-theoretic image for reduced source |
+| Theorems/Thm_AlgebraicGeometry_Scheme_Hom_isIntegral_image_and_isIso_stalkMap_toImage_genericPoint.lean | 4a68edd9df1d4397abf681a185fbc570f15d2bd6 | S5 integrality and generic-point stalk isomorphism for quasi-compact immersions |
+| Theorems/Thm_AlgebraicGeometry_Scheme_Hom_isIso_stalkMap_of_isIso_stalkMap_genericPoint.lean | 6370c924547a727967c0fd789da5a38734a7c1da | S5 stalk-map isomorphism propagates from the generic point to a DVR stalk |
+| Theorems/Thm_AlgebraicGeometry_Scheme_Hom_mem_range_of_specializes_of_mem_closure.lean | 9ebb8c7307330464aab96abf1186d697cc956b12 | S5 closure and specialization criterion for landing in an image |
+| Theorems/Thm_AlgebraicGeometry_Scheme_isClosed_range_of_not_exists_section_comp_eq.lean | e134a898a443e9c378453889600f094bffed1d2c | S5 closed generic-point image when no valuation-ring extension exists |
+| Theorems/Thm_AlgebraicGeometry_Scheme_RationalMap_exists_specializes_ringKrullDim_le_one_of_not_mem_domain.lean | f4ae625b11f65166a00755fc95d2d8753f1013d5 | S5 rational-map indeterminacy gives a specialization with dimension at most one |
+| Theorems/Thm_AlgebraicGeometry_Smooth_dense_setOf_exists_section_of_henselianLocalRing_of_isAlgClosed.lean | b06c661f2eff69802343f68330629244d1776567 | S5 density of sections through the closed fibre over a Henselian local ring |
+| Theorems/Thm_AlgebraicGeometry_Smooth_exists_comp_eq_id_and_specMap_comp_eq_of_henselianLocalRing.lean | 80047361c1371320ecad220e62b8c266650037f3 | S5 smooth sections over Henselian local rings |
+| Theorems/Thm_AlgebraicGeometry_Smooth_isDiscreteValuationRing_stalk_of_forall_specializes.lean | 93d776b5b0818e76d76fa56d7ee6f87f0e12525d | S5 DVR structure of the stalk at a unique closed-fibre specialization |
+| Theorems/Thm_AlgebraicGeometry_Smooth_isDomain_and_isIntegrallyClosed_stalk_of_isDiscreteValuationRing.lean | b48766f6e5f3a98cec20a1f781dbfd0ad762a3b8 | S5 integrally closed domain stalks on smooth DVR models |
+| Theorems/Thm_AlgebraicGeometry_Smooth_isReduced_of_isReduced_of_isLocallyNoetherian.lean | 421d5f7018a832c74059f40c74fff9b8b07b4420 | S5 smoothness preserves reducedness over locally Noetherian bases |
+| Theorems/Thm_AlgebraicGeometry_Smooth_isRegularLocalRing_stalk_of_isDiscreteValuationRing.lean | 6ae2888530e8ff28f069127cd298a3dc93ea905b | S5 regularity of local stalks on smooth DVR schemes |
+| Theorems/Thm_Bialgebra_existsUnique_counit_apply_eq_one_of_completeOrthogonalIdempotents.lean | 2c8a80dbcaa139f2084583d2088f1042ff563157 | S5 counit-one idempotent uniqueness |
+| Theorems/Thm_CuspForm_qCoeff_eq_zero_of_isNewform_of_sq_dvd.lean | 419da2ba5278987c71143dd45418cb25bca326b4 | S5 q^2 |
+| Theorems/Thm_CuspForm_qCoeff_sq_eq_one_of_isNewform.lean | 558c73e4e48220bdb2f83980e78567c703c8f940 | S5 q |
+| Theorems/Thm_fermatLastTheoremEleven.lean | fad28f566fb50aafe87f82b2b2b9ef75df0f64b8 | inspected source |
+| Theorems/Thm_fermatLastTheoremFive.lean | de130a0d45d8e4c6731d749a62fcea19eedba67c | inspected source |
+| Theorems/Thm_fermatLastTheoremSeven.lean | 38f8259c56a11dc15facf24e64073fb3bddde37b | inspected source |
+| Theorems/Thm_fermatLastTheoremThirteen.lean | a668c5630f777324b413ed072ff2b34dbfdd6678 | inspected source |
+| Theorems/Thm_FLT_fermatLastTheorem.lean | 7812cd61951c94e51093a5eb14f650cb8929d004 | inspected source |
+| Theorems/Thm_flt_regular.lean | 07ab5cba78608f61022fe563d4808fbe9630f133 | S3 source-level dependency audit |
+| Theorems/Thm_FreyPackage_atPNewLoweringAtUniform.lean | 47ee8ffb109c8017cd2421e33df145838d780c74 | S5 uniform-level p-step theorem wrapper |
+| Theorems/Thm_FreyPackage_frey_exists_decomposition_branch_swap_of_a_mod_eight.lean | edba84e3667007a18ab4f1a7124eb809c2c1b092 | S3 source-level dependency audit |
+| Theorems/Thm_FreyPackage_frey_exists_inertia_not_fixed_at_two.lean | 22ec06150dfa405c0aaaa322adef5dbc004b7569 | S3 source-level dependency audit |
+| Theorems/Thm_FreyPackage_frey_isModular.lean | 1f6a04d17046ed1770b6c667b490423ac08962f9 | S4-S6 proof-path entry point; declaration-level audit pending |
+| Theorems/Thm_FreyPackage_Mazur_Frey.lean | 6616e476a9bf5209d709c3c35e87b209b1d25f2a | inspected source |
+| Theorems/Thm_FreyPackage_mazurPrincipleAtPStep.lean | 67fd10f2331e74f4b8490f4357f9e58608c77ccb | S5 characteristic-p Mazur principle wrapper |
+| Theorems/Thm_FreyPackage_modularRepOfLevelNewAtPinned_of_newAt.lean | b8074d03f067010a98dc159d9f4aa594fd96fd08 | S5 conversion to pinned new-at trace package |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_cocycle_forall_comp_eq_specMap_comp_of_forall_existsUnique_conv_eq.lean | 454c32ac80c9497bd4ee3d4dcc33b8c2764ba36f | S5 group-law cocycle theorem |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_eq_mul_inv_of_cocycle_of_isLocalRing_of_smooth_of_henselianLocalRing.lean | 8e5faf093cf1c486ae31b24a151e2628571fcb8b | S5 Henselian smooth-section theorem |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_extension_of_diagonal_difference_extension.lean | 2ad7b0032c5baea4496a123cb5cafe20a0d2cb39 | S5 global extension from diagonal-difference data |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_finitePart_schemeKer_of_henselianLocalRing.lean | fa287b3c5173f372eb06c27a8256db25ea1fb005 | S5 Hopf algebra for finite part of special fibre |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isGreatest_opens_difference_extension.lean | 5d01398f17ba6000dda84dd8cdcabb4e130e48f8 | S5 greatest open locus for extending the diagonal difference |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_iso_hom_comp_eq_and_comp_hom_eq_mul.lean | 6f3ba76b3cd4990605eff537c52a4fdd3b8ef115 | S5 generic-fibre translation isomorphism compatibility |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_opens_diagonal_difference_extension.lean | 5d8bf4460d41dfe8796fe4b7f574946584340c82 | S5 extending diagonal-difference data over open subsets |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_glued_charts_mul_eq.lean | 0ff92d5b3a97a800e24dc08c50a15fe9b8b30c64 | S5 group law glued from chart multiplication |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_spec_glued_charts.lean | 94909211d02b1fb55209f9a99d92d5af09512f13 | S5 component-group map from glued chart indices |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_lift_fst_mul_of_not_exists_section.lean | 6a9e6bc11fadbd2855b2e519726aac569beb9ee1 | S5 non-extension criterion for overlap closed immersion |
+| Theorems/Thm_HenselianLocalRing_exists_algHom_lift_of_etale.lean | 1d85f111d37aaf4215601bfc4aeddf19696c646f | S5 Henselian lifting of residue-field algebra maps through etale algebras |
+| Theorems/Thm_HenselianLocalRing_exists_algHom_lift_of_isSmoothAt.lean | 6c608e861b5f85d183441189dac523eceef7ce99 | S5 theorem wrapper: lift a residue-field algebra map through a Henselian local ring under smoothness at its kernel |
+| Theorems/Thm_HenselianLocalRing_exists_completeOrthogonalIdempotents_forall_isLocalRing_quotient_of_moduleFinite.lean | e82fd9bf018ad902e8db3be942beb08ade81e973 | S5 Henselian decomposition into complete orthogonal idempotents |
+| Theorems/Thm_HenselianLocalRing_existsUnique_isIdempotentElem_mk_eq_of_moduleFinite.lean | 98efca9968320f11d297ba8eaf2a2cdae385ebd1 | S5 idempotent lifting over finite local quotients |
+| Theorems/Thm_HopfAlgebra_apply_eq_zero_of_bialgHom_of_isLocalRing_of_finrank_eq_prime_pow_of_irreducible.lean | 01a144dae6b4da2e57749ab73f64deb84616c0ca | S5 unique Hopf characters in prime-power rank |
+| Theorems/Thm_HopfAlgebra_exists_bialgHom_surjective_ker_eq_span_one_sub_of_counit_eq_one_of_isLocalRing_quotient.lean | d0e7445c4d92bb279a709c7c038703c0c348fbfa | S5 quotient bialgebra morphism |
+| Theorems/Thm_HopfAlgebra_exists_comul_quotient_bijective_of_completeOrthogonalIdempotents_of_counit_apply_eq_one.lean | ccf398ca3de41a9f1f687e9df6a7a1df23e95f61 | S5 quotient Hopf comultiplication |
+| Theorems/Thm_HopfAlgebra_exists_finiteFlat_ratLocalizedAt_of_padicInt_of_withConv_equiv.lean | da1a0b791b01172c26d42dc4159d20a901be66ec | S5 base change of finite-flat Hopf model to ratLocalizedAt p |
+| Theorems/Thm_HopfAlgebra_existsUnique_bialgHom_forall_apply_comp_eq_of_finrank_eq_prime_pow_of_irreducible.lean | 04df730284bc2d9f542e335d1f864bb73c6bc505 | S5 unique bialgebra character factorization |
+| Theorems/Thm_HopfAlgebra_natCard_algHom_dvd_natCard_algHom_of_surjective.lean | b06ca95f1ae0274d1699ada72baf479483eefd51 | S5 point-count divisibility under surjective Hopf map |
+| Theorems/Thm_HopfAlgebra_natCard_algHom_eq_finrank_of_charZero.lean | 8e502979ddbdc3e2b7898c5f4bffc261e761cca0 | S5 count of algebra-valued points equals Hopf rank |
+| Theorems/Thm_Ideal_height_eq_one_of_isDiscreteValuationRing_localization_atPrime.lean | a03713c943179af95c57d05f947a803c8f185e2a | S5 height-one dimension of primes with DVR localization |
+| Theorems/Thm_IrreducibleSpace_genericPoint_mem_range_of_denseRange.lean | 000c3738418898d21303791e714cf7e109a126a9 | S5 theorem wrapper: generic point belongs to a dense continuous image |
+| Theorems/Thm_IsCyclotomicExtension_Rat_eleven_pid.lean | 5a551a2d4bcfd29289e0b86e662f3b214748c225 | S3 source-level dependency audit |
+| Theorems/Thm_IsCyclotomicExtension_Rat_seven_pid.lean | c33798fa9d338e2fff3661fdf5be09802475bfff | S3 source-level dependency audit |
+| Theorems/Thm_IsCyclotomicExtension_Rat_thirteen_pid.lean | 6955c7861fd5c2997115da7da5395a692e5f0d5b | S3 source-level dependency audit |
+| Theorems/Thm_IsIntegrallyClosed_exists_algebraMap_eq_of_forall_height_eq_one.lean | 8b6d9cd0773b952038c7a7213fcf03f57311ad70 | S5 integrally closed domain fraction-field element criterion at height-one primes |
+| Theorems/Thm_IsIntegrallyClosed_height_eq_one_of_mem_associatedPrimes.lean | caa17d1748ac1cac4cf1a85a1a25fe2ca8bedfbf | S5 height-one property for associated primes in normal Noetherian domains |
+| Theorems/Thm_IsIntegrallyClosed_isDiscreteValuationRing_localization_of_mem_associatedPrimes.lean | e915c76185d709af70879bc8a5ca1c819598466f | S5 DVR localization at associated primes of a principal quotient |
+| Theorems/Thm_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes.lean | c419488707a6fbff44a7a9605c832d601bc64bd3 | S5 theorem wrapper: local DVR criterion from the maximal ideal being an associated prime |
+| Theorems/Thm_IsLocalRing_IsCohenMacaulayOfDim_ringKrullDim_quotient_add_height.lean | fee90ab81c9ce4f83d15febf71f533775f38cac1 | S5 Cohen-Macaulay quotient dimension and height relation |
+| Theorems/Thm_IsRegularLocalRing_depth_self_eq_ringKrullDim.lean | e1bd1983e86e7acbbe8695ea1f4f15231a7cec6a | S5 depth equals Krull dimension in a regular local ring |
+| Theorems/Thm_IsRegularLocalRing_spanFinrank_ker_add_ringKrullDim_eq.lean | a7a7b716a435cc66ba867b9912e0799a132e55cc | S5 Krull-dimension formula for regular local quotients |
+| Theorems/Thm_ModularCurve_arithmeticGalois_smul_cuspInftyBar.lean | 7453fdeeceb4558fd9ee6707baa420bdd70b7ee9 | S3 source-level dependency audit |
+| Theorems/Thm_ModularCurve_arithmeticGalois_smul_cuspZeroBar.lean | beff0b3c975d37bca14ee79597ccff8f9bd6e234 | S3 source-level dependency audit |
+| Theorems/Thm_ModularCurve_cuspidalClassSurvives_heckeModuleBar.lean | db6df619ca89addb4100fd5a72df794960ae01d7 | S3 source-level dependency audit |
+| Theorems/Thm_ModularCurve_deg_cuspInftyBar.lean | 7d03aca7de4173c207284671dc94f29730437212 | S3 source-level dependency audit |
+| Theorems/Thm_ModularCurve_deg_cuspZeroBar.lean | b254b710a00fc79bf24e6b506d7a00c771ef4572 | S3 source-level dependency audit |
+| Theorems/Thm_ModularCurve_eisensteinQuotientInvariantsFiniteAt_heckeModuleBar.lean | 0da4d9bcea36d1cbb3a576bc10fd8e3a2a2a7574 | S3 source-level dependency audit |
+| Theorems/Thm_ModularCurve_exists_jZeroNeronAtPDataOrdV22_pNew.lean | 187986023d21d70229b8dffec8e1c075b111d6e2 | S5 construction of J0(Np) Neron data |
+| Theorems/Thm_ModularCurve_finite_componentGroup_of_pos.lean | 390c01f64c92517f790f711d7558062cbc4d555e | S5 finiteness of the graph component group |
+| Theorems/Thm_ModularCurve_hasJZeroNeronAtPDataCore.lean | 6bf442dececd2f50f53177f6f2e175a9ad2aaf7b | S5 Neron data core theorem wrapper |
+| Theorems/Thm_ModularCurve_hasJZeroNeronAtPDataOrdV22.lean | 25836eef2746960c04a68b17b14f6a48d41d7090 | S5 refined Neron data theorem wrapper |
+| Theorems/Thm_ModularCurve_hasLowerLevelTorsion_of_finiteFlat_rankTwo_heckeTorsion.lean | 1ed38b2127098d6647e432cc4b4ed0f64114e3bc | S5 finite-flat rank-two torsion descent theorem |
+| Theorems/Thm_ModularCurve_heckeOperatorsCommuteBar.lean | b4fd7a0ae68d3185ad79d4fb75528374ed36849e | S3 source-level dependency audit |
+| Theorems/Thm_ModularCurve_inertiaField_comap_isDVR_and_residue_surjective_and_place_fixed.lean | 558363d242cd89e5cacb34286dab92e7a1b72745 | S5 fixed-field residue extension and fixed place |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_comp_eq_zero_iff_exists_schemeHomOver_shGenLift_eq.lean | 4f4e9212ceddcf118e9d70212e746d4ada5fa483 | S5 zero component class criterion for existence of chart-zero lift |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_inertiaInvariants_to_schemeHomOver_specGenericFibreInclusion_bijective.lean | 3fc7c6352a4a6f0b6b85b870409bce3d4008eb70 | S5 generic-fibre chart points identified with inertia invariants |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_toric_eq_fin_eq_of_forall_smul_sub_mem.lean | dbdc98f1cfaf0b40279d3b864ebe1ce034f65ba0 | S5 finite/toric decomposition theorem |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_nsmul_mem_toricPts_of_mem_finPts.lean | 64ab1fbe5c6b9594038f8d0df8a32c3742e79cc2 | S5 finite-to-toric multiple lemma |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_hasLowerLevelTorsion_of_mem_finPts_of_not_mem_toricPts.lean | c891652bb74d3612b6943c04554b6ac52dc81b44 | S5 lower-level torsion from finite non-toric point |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean | 5ce86127d5ce666115157f63010f446eebc9eae6 | S5 nonzero lower-level Hecke torsion from finite non-toric point |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_forall_mul_eq_specMap_forall_specMap_comp_eq_ptsN_of_bialgHom_of_isLocalRing.lean | cdf561de6cc2eaed80ae643923c3102da7c336c7 | S5 Neron morphism from quotient bialgebra |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_hopfAlgebra_finPts_equiv_forall_specMap_comp_eq_ptsN.lean | 8e2bea57cd43ba25725590bda0feefd205671218 | S5 finite-part Hopf algebra/point correspondence |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_isFinite_forall_ptsN_comp_eq_of_hopf.lean | 6a61edb1d0adf38714df49af86ae7a6aed583d9f | S5 finite-flat Hopf model gives a finite scheme mapping to Neron |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_iff_closure_inter_preimage_closedPoint_nonempty.lean | 14c31fed4bab831ca0225d11614a7572fdf0c0f6 | S5 valuative characterization of ExtN |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_locallyQuasiFinite_quasiCompact_flat_schemeNsmul.lean | 44e136beb2d260fedd2df351705e8f4a2956cc56 | S5 locally quasi-finite and flat Neron multiplication |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_mem_finPts_iff.lean | cea69dce963b3d96bcb63a8cfbcf756fddcd5dc5 | S5 finPts membership criterion |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_toricPts_le_ker_degeneracyPushforwardPair.lean | 10d7d8f6ea56091dd4fbe769451b9458612bfceb | S5 toric points lie in both degeneracy pushforward kernels |
+| Theorems/Thm_ModularCurve_mazurQuotientSpecialization_heckeModuleBar.lean | 8c44403252eb7f7d6a6b0319600238cebf4be1d8 | S3 source-level dependency audit |
+| Theorems/Thm_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean | fb10d2f9caca49fd2e816757bf92393ebc70f701 | S3 source-level dependency audit |
+| Theorems/Thm_ModularCurve_natCard_jZeroTorsion_mul_eq_pow_of_ssPlaces.lean | 4859df2fa30ad307b247e55ba53cccd9182bf115 | S5 torsion cardinality from supersingular node places |
+| Theorems/Thm_ModularCurve_tateCuspCriterion_jQuotVelu.lean | 9f6a2d7ebcb65b6e4ad594d224fe9d347c29edbb | S3 source-level dependency audit |
+| Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean | 308964318e901e3f9395f40e4b9b389b4a0320c7 | S4-S6 declaration header; source identity checked at the pinned upstream commit |
+| Theorems/Thm_NeronModelInfra_exists_nhds_extension_of_surjective_genericFibreRestrict_of_smooth.lean | 51cf6baf2fdf78f638f97f6372623e037043b6a1 | S5 local extension around points using smoothness and generic-fibre surjectivity |
+| Theorems/Thm_NeronModelInfra_exists_opens_extension_of_forall_nhds_extension.lean | 1350d4d52c07caddfdc7da4e9da729a873732322 | S5 gluing local extensions to open-subscheme extensions |
+| Theorems/Thm_NeronModelInfra_genericFibreRestrict_injective_of_flat_of_isSeparated.lean | a5514885afbdab525c14ae3dd16038bc6e5bac69 | S5 injectivity of generic-fibre restriction |
+| Theorems/Thm_NeronModelInfra_NeronModelPropertyBundle_exists_section_comp_eq.lean | bd4ce87740df9987b3eb243c3abe5d1c014bd63d | S5 Neron mapping property extension theorem |
+| Theorems/Thm_NeronModelInfra_neronModelPropertyBundle_of_surjective_genericFibreRestrict_of_henselian.lean | 2bf6f657bf42c6a93b967a221ee7e4dabbb81125 | S5 Henselian Neron model property theorem |
+| Theorems/Thm_NeronModelInfra_neronUniqueExtension_of_forall_quasiCompact.lean | ec833230ff916797fc052f959480903f1accab8c | S5 Neron uniqueness for quasi-compact smooth test schemes |
+| Theorems/Thm_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean | 2ff0d1dcabb7635c19f3b78547f99df635e1894a | S3 source-level dependency audit |
+| Theorems/Thm_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation_of_five_le.lean | 8cb55b454b5b3dbb070dfd59f6cf45f64680763a | S5 p>=5 Kummer-Hopfalgebra finite-flat theorem |
+| Theorems/Thm_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation.lean | 33edd357c4f9f2754c9db37d39694d49d5d28af6 | S5 Tate-curve finite-flat torsion theorem |
+| Theorems/Thm_ValuationSubring_henselianLocalRing_comap_fixedField_inertiaSubgroupIn.lean | 19d2ccfe27dbfae7343e3c6fd8c7d38ca0e4609f | S5 fixed-field valuation ring Henselian |
+| Theorems/Thm_ValuationSubring_isAlgClosed_residueField_algebraicClosure_rat.lean | 4952be2e452c4eb4db966642c4e4cb8e97e4482d | S5 fixed-place residue field algebraically closed |
+| Theorems/Thm_ValuationSubring_isDiscreteValuationRing_comap_fixedField_inertiaSubgroupIn.lean | 283208af8188c41c5a7e48a97f0138209175d9ac | S5 fixed-field valuation ring is a DVR |
+| Theorems/Thm_WeierstrassCurve_exists_addEquiv_torsion_tateCurve_signTwist_of_tateParameter.lean | 632bc4fdfdc60ecba899abe04ff1d4179a96245d | S5 transport of p-torsion through Tate-curve sign twist |
+| Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_multiplicativeReduction_of_peuRamifiee.lean | 17486554e8952f513767a25a68273a78cf2d6008 | S5 multiplicative-reduction finite-flat torsion theorem |
+| Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_semistable_of_isPeuRamifieeAt.lean | 6f98e1835d0a4acdc047f952ac46292d5e601b7d | S5 finite-flat p-torsion prolongation theorem |
+| Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_signTwist_addEquiv.lean | a5dbbf59df957bea08c534f4157601293795c9f1 | S5 finite-flat transport across sign-twist equivalence |
+| Theorems/Thm_WeierstrassCurve_exists_hopfAlgebra_rat_torsionBy_withConv_equiv.lean | 353e1ae82c15e64ed71ceea7a98514a8074ab0c0 | S5 rational Hopf algebra model for torsion |
+| Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isPeuRamifieeAt_of_five_le.lean | 0549f60a55fb291a9a0c807bf2a4b9c474b8cbc0 | S5 residual modularity level-division theorem wrapper |
+| Theorems/Thm_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean | e2907ace6e782134912a095b84f4d5f9ba9ec1fd | S3 specialized Mazur/Eisenstein theorem wrapper: exclusion from the identity component at the residual prime |
+| Theorems/Thm_WeierstrassCurve_modularity_of_semistableModel.lean | cf9263491f5a4c437773e6261b74c0e5fea58390 | S4-S6 declaration header; source identity checked at the pinned upstream commit |
+| Theorems/Thm_AlgebraicCurve_Place_exists_ord_neg_of_transcendental.lean | 12d2f93eae44fb87151b9ac23a42d410ca93f04e | S5 paired-cell-family: existence of a place of negative order for a transcendental element (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_exists_ord_neg_of_transcendental.lean | 2dd6754065764ba02741bf4f80a5c4a3899d876d | S5 paired-cell-family: existence of a place of negative order for a transcendental element (proof) |
+| Theorems/Thm_AlgebraicCurve_finsum_ramificationIndexAlong_sub_one_eq.lean | f393e25216b804db12db523a4aadf4f60d433abe | S5 paired-cell-family: finite sum of ramification-index excess over a place fibre (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_finsum_ramificationIndexAlong_sub_one_eq.lean | 05584d447baff1290eeffd44b874448cba483125 | S5 paired-cell-family: finite sum of ramification-index excess over a place fibre (proof) |
+| Theorems/Thm_AlgebraicCurve_RadialRegion_exists_refine_exact.lean | 3aaeff6a71bc9533f0cc6c6dad0422d13f55773a | S5 paired-cell-family: exact refinement of radial regions (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_refine_exact.lean | 15c86d716c590607352b1642506e28e9030c9ef4 | S5 paired-cell-family: exact refinement of radial regions (proof) |
+| Theorems/Thm_AlgebraicCurve_isCoveringMapOn_evalAt.lean | 9ac5a3845950c6e6c16cf897abda1f651c66e2a1 | S5 paired-cell-family: evaluation map is a covering map away from its branch locus (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_isCoveringMapOn_evalAt.lean | a2ad4247775058931c2b74b8f0696c94dcaf0a49 | S5 paired-cell-family: evaluation map is a covering map away from its branch locus (proof) |
+| Theorems/Thm_AlgebraicCurve_exists_localCoordinate_evalAt_eq_pow.lean | 7e62be60723ac355f6a29e2bd9d0f0510fd0ecee | S5 paired-cell-family: local coordinate identifies evaluation with a power map (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_exists_localCoordinate_evalAt_eq_pow.lean | 411721ec4e13f29585647be1fda2cd8592c98a5c | S5 paired-cell-family: local coordinate identifies evaluation with a power map (proof) |
+| Theorems/Thm_Homeomorph_exists_sheet_decomposition.lean | ffc02e84d3b120f241cb6518635ebe66c1f1a71f | S5 paired-cell-family: homeomorphic decomposition into covering sheets (theorem wrapper) |
+| P2M/Sol/S_Homeomorph_exists_sheet_decomposition.lean | d008189a49eedf9e7620f48f4620958295129174 | S5 paired-cell-family: homeomorphic decomposition into covering sheets (proof) |
+| Theorems/Thm_Complex_exists_trivialization_add_pow.lean | 17ddbdfcf9cc65b5ee2a84d88626222ff2199a86 | S5 paired-cell-family: complex star-convex trivialization compatible with a power map (theorem wrapper) |
+| P2M/Sol/S_Complex_exists_trivialization_add_pow.lean | 2cbec3f5dad005d9cdd5aa399386e9ec23035814 | S5 paired-cell-family: complex star-convex trivialization compatible with a power map (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_deg_ne_zero_of_finiteDimensional_adjoin.lean | 8a77c5485302c125732ddff51f951e26c898fdaf | S5 paired-cell-family: nonzero degree of a place after finite-dimensional adjunction (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_deg_ne_zero_of_finiteDimensional_adjoin.lean | a498f2006f463fb0f552210fa5ff5c139fca2bba | S5 paired-cell-family: nonzero degree of a place after finite-dimensional adjunction (proof) |
+| Theorems/Thm_AlgebraicCurve_exists_D_ne_zero.lean | 640685e2ce67ea4e08da59b768f8be058cfe5737 | S5 paired-cell-family: existence of a nonzero divisor (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_exists_D_ne_zero.lean | d48f30cb62f82f450df14b6987097bcf53059d57 | S5 paired-cell-family: existence of a nonzero divisor (proof) |
+| Theorems/Thm_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed.lean | 681dce491a4fcb8b2677fa30d328d86238d84a10 | S5 paired-cell-family: function-field Riemann–Roch over an algebraically closed field (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed.lean | d6da498567999af8ec0878c6b37be220506f21e2 | S5 paired-cell-family: function-field Riemann–Roch over an algebraically closed field (proof) |
+| Theorems/Thm_AlgebraicCurve_instHasCanonicalDivisorRatFuncPerfectField.lean | 1322a1a6afa8bf559dc197183c541a039fd820f2 | S5 paired-cell-family: canonical divisor structure for a rational function field over a perfect field (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_instHasCanonicalDivisorRatFuncPerfectField.lean | b58bc2076f4781299414bd026d92aa9f1a7976f5 | S5 paired-cell-family: canonical divisor structure for a rational function field over a perfect field (proof) |
+| Theorems/Thm_AlgebraicCurve_genus_ratFunc_eq_zero.lean | 39766d1281ece53e086b09d8990893083671643c | S5 paired-cell-family: genus of a rational function field is zero (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_genus_ratFunc_eq_zero.lean | 07256da35809ceacf46587df970d75ba7cdbcc6b | S5 paired-cell-family: genus of a rational function field is zero (proof) |
+| Theorems/Thm_AlgebraicCurve_degree_canonicalDivisor_eq_of_isAlgClosed.lean | 1849ea3a017a483ae33ff133aab421c539a529d9 | S5 paired-cell-family: canonical-divisor degree from Riemann–Roch over an algebraically closed field (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_degree_canonicalDivisor_eq_of_isAlgClosed.lean | 7d877896596bda6d21d18e0138664a1ae04086c5 | S5 paired-cell-family: canonical-divisor degree from Riemann–Roch over an algebraically closed field (proof) |
+| Theorems/Thm_AlgebraicCurve_isCurveOver_of_transcendental_of_perfectField.lean | f6b3c7345399249f6063c411530530b6d3418538 | S5 paired-cell-family: curve-over criterion from transcendence over a perfect base field (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_isCurveOver_of_transcendental_of_perfectField.lean | 961f351be968fd270a4cf2f514b0b4d1b0a92f4b | S5 paired-cell-family: curve-over criterion from transcendence over a perfect base field (proof) |
+| Theorems/Thm_AlgebraicCurve_genusFF_eq_of_algEquiv.lean | 3ece5497dec962d21c5f6cfcc943e0df1bf17a72 | S5 paired-cell-family: function-field genus invariance under algebra equivalence (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_genusFF_eq_of_algEquiv.lean | 3b2f4514a992c5fdd21f93cfd96f6555ca1f1585 | S5 paired-cell-family: function-field genus invariance under algebra equivalence (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_card_fiber_eq_finrank_adjoin_of_ord_eq_one.lean | e7ce8303c1ca85580bd0b8cb7ac07c6f925a49a8 | S5 paired-cell-family: cardinality of a place fibre equals the adjunction degree at order one (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_card_fiber_eq_finrank_adjoin_of_ord_eq_one.lean | 6a9e7a865148f025e1664155dbaf87b1c968381a | S5 paired-cell-family: cardinality of a place fibre equals the adjunction degree at order one (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_exists_comap_eq_toValuationSubring.lean | 94f41868fac6019e772bc51a7dfde07096352300 | S5 paired-cell-family: place existence with valuation-subring comap equality (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_exists_comap_eq_toValuationSubring.lean | 42c56e545b0563a858264c3bd0bd214d92210608 | S5 paired-cell-family: place existence with valuation-subring comap equality (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_exists_ord_algebraMap_eq_mul_ord.lean | b48ea15468ce9572d2b47af1e14698e48319807b | S5 paired-cell-family: order of algebra-map values under place extension (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_exists_ord_algebraMap_eq_mul_ord.lean | 18f703362688b3105955e9ac27bbfad93aa9363d | S5 paired-cell-family: order of algebra-map values under place extension (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_inertiaDeg_pos_of_finiteDimensional.lean | 4f6a406c002ed221fb1173d6134dd78cab6a28ea | S5 paired-cell-family: positivity of inertia degree in a finite-dimensional extension (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_inertiaDeg_pos_of_finiteDimensional.lean | 5e1ad2a2312727ddd93303e96b154b21c763a139 | S5 paired-cell-family: positivity of inertia degree in a finite-dimensional extension (proof) |
+| Theorems/Thm_AlgebraicCurve_RationalFunctionField_deg_ne_zero.lean | d8593ee647455d6aa2c47795572f3634615b6c7c | S5 paired-cell-family: nonzero degree of a rational-function-field place (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_RationalFunctionField_deg_ne_zero.lean | 94177620d04ccec09662adc852bd0d9a9d6165ac | S5 paired-cell-family: nonzero degree of a rational-function-field place (proof) |
+| Theorems/Thm_AlgebraicCurve_genus_ratFunc_eq_zero_of_perfectField.lean | ff864ba33c763d32ffc6486b1fe737e5191d4438 | S5 paired-cell-family: genus-zero rational-function field over a perfect field (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_genus_ratFunc_eq_zero_of_perfectField.lean | a7d52b68151ba03cf97c9b6166ef2cc01840c569 | S5 paired-cell-family: genus-zero rational-function field over a perfect field (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_evalAt_algebraMap_eq_evalAt_restrict.lean | 5c3c6ad57320edad1c39d3fc4fe8ce28d1e9c4b5 | S5 paired-cell-family: evaluation at an algebra-map element agrees with restriction evaluation (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_evalAt_algebraMap_eq_evalAt_restrict.lean | 7d4fa43667c12fb23a0af1ac3a3cf17047dae628 | S5 paired-cell-family: evaluation at an algebra-map element agrees with restriction evaluation (proof) |

@@ -11811,6 +11811,226 @@
           "path": "P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_grid_geometry.lean",
           "blob_sha": "06cf929b5a64dfdb45df188e1d0132773c4cfff4",
           "role": "global radial grid geometry with compatible local regions (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_ord_neg_of_transcendental.lean",
+          "blob_sha": "12d2f93eae44fb87151b9ac23a42d410ca93f04e",
+          "role": "S5 paired-cell-family: existence of a place of negative order for a transcendental element (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_ord_neg_of_transcendental.lean",
+          "blob_sha": "2dd6754065764ba02741bf4f80a5c4a3899d876d",
+          "role": "S5 paired-cell-family: existence of a place of negative order for a transcendental element (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_finsum_ramificationIndexAlong_sub_one_eq.lean",
+          "blob_sha": "f393e25216b804db12db523a4aadf4f60d433abe",
+          "role": "S5 paired-cell-family: finite sum of ramification-index excess over a place fibre (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_finsum_ramificationIndexAlong_sub_one_eq.lean",
+          "blob_sha": "05584d447baff1290eeffd44b874448cba483125",
+          "role": "S5 paired-cell-family: finite sum of ramification-index excess over a place fibre (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RadialRegion_exists_refine_exact.lean",
+          "blob_sha": "3aaeff6a71bc9533f0cc6c6dad0422d13f55773a",
+          "role": "S5 paired-cell-family: exact refinement of radial regions (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_refine_exact.lean",
+          "blob_sha": "15c86d716c590607352b1642506e28e9030c9ef4",
+          "role": "S5 paired-cell-family: exact refinement of radial regions (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_isCoveringMapOn_evalAt.lean",
+          "blob_sha": "9ac5a3845950c6e6c16cf897abda1f651c66e2a1",
+          "role": "S5 paired-cell-family: evaluation map is a covering map away from its branch locus (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_isCoveringMapOn_evalAt.lean",
+          "blob_sha": "a2ad4247775058931c2b74b8f0696c94dcaf0a49",
+          "role": "S5 paired-cell-family: evaluation map is a covering map away from its branch locus (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_localCoordinate_evalAt_eq_pow.lean",
+          "blob_sha": "7e62be60723ac355f6a29e2bd9d0f0510fd0ecee",
+          "role": "S5 paired-cell-family: local coordinate identifies evaluation with a power map (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_localCoordinate_evalAt_eq_pow.lean",
+          "blob_sha": "411721ec4e13f29585647be1fda2cd8592c98a5c",
+          "role": "S5 paired-cell-family: local coordinate identifies evaluation with a power map (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Homeomorph_exists_sheet_decomposition.lean",
+          "blob_sha": "ffc02e84d3b120f241cb6518635ebe66c1f1a71f",
+          "role": "S5 paired-cell-family: homeomorphic decomposition into covering sheets (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Homeomorph_exists_sheet_decomposition.lean",
+          "blob_sha": "d008189a49eedf9e7620f48f4620958295129174",
+          "role": "S5 paired-cell-family: homeomorphic decomposition into covering sheets (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Complex_exists_trivialization_add_pow.lean",
+          "blob_sha": "17ddbdfcf9cc65b5ee2a84d88626222ff2199a86",
+          "role": "S5 paired-cell-family: complex star-convex trivialization compatible with a power map (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Complex_exists_trivialization_add_pow.lean",
+          "blob_sha": "2cbec3f5dad005d9cdd5aa399386e9ec23035814",
+          "role": "S5 paired-cell-family: complex star-convex trivialization compatible with a power map (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_deg_ne_zero_of_finiteDimensional_adjoin.lean",
+          "blob_sha": "8a77c5485302c125732ddff51f951e26c898fdaf",
+          "role": "S5 paired-cell-family: nonzero degree of a place after finite-dimensional adjunction (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_deg_ne_zero_of_finiteDimensional_adjoin.lean",
+          "blob_sha": "a498f2006f463fb0f552210fa5ff5c139fca2bba",
+          "role": "S5 paired-cell-family: nonzero degree of a place after finite-dimensional adjunction (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_D_ne_zero.lean",
+          "blob_sha": "640685e2ce67ea4e08da59b768f8be058cfe5737",
+          "role": "S5 paired-cell-family: existence of a nonzero divisor (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_D_ne_zero.lean",
+          "blob_sha": "d48f30cb62f82f450df14b6987097bcf53059d57",
+          "role": "S5 paired-cell-family: existence of a nonzero divisor (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed.lean",
+          "blob_sha": "681dce491a4fcb8b2677fa30d328d86238d84a10",
+          "role": "S5 paired-cell-family: function-field Riemann–Roch over an algebraically closed field (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed.lean",
+          "blob_sha": "d6da498567999af8ec0878c6b37be220506f21e2",
+          "role": "S5 paired-cell-family: function-field Riemann–Roch over an algebraically closed field (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_instHasCanonicalDivisorRatFuncPerfectField.lean",
+          "blob_sha": "1322a1a6afa8bf559dc197183c541a039fd820f2",
+          "role": "S5 paired-cell-family: canonical divisor structure for a rational function field over a perfect field (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_instHasCanonicalDivisorRatFuncPerfectField.lean",
+          "blob_sha": "b58bc2076f4781299414bd026d92aa9f1a7976f5",
+          "role": "S5 paired-cell-family: canonical divisor structure for a rational function field over a perfect field (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_genus_ratFunc_eq_zero.lean",
+          "blob_sha": "39766d1281ece53e086b09d8990893083671643c",
+          "role": "S5 paired-cell-family: genus of a rational function field is zero (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_genus_ratFunc_eq_zero.lean",
+          "blob_sha": "07256da35809ceacf46587df970d75ba7cdbcc6b",
+          "role": "S5 paired-cell-family: genus of a rational function field is zero (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_degree_canonicalDivisor_eq_of_isAlgClosed.lean",
+          "blob_sha": "1849ea3a017a483ae33ff133aab421c539a529d9",
+          "role": "S5 paired-cell-family: canonical-divisor degree from Riemann–Roch over an algebraically closed field (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_degree_canonicalDivisor_eq_of_isAlgClosed.lean",
+          "blob_sha": "7d877896596bda6d21d18e0138664a1ae04086c5",
+          "role": "S5 paired-cell-family: canonical-divisor degree from Riemann–Roch over an algebraically closed field (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_isCurveOver_of_transcendental_of_perfectField.lean",
+          "blob_sha": "f6b3c7345399249f6063c411530530b6d3418538",
+          "role": "S5 paired-cell-family: curve-over criterion from transcendence over a perfect base field (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_isCurveOver_of_transcendental_of_perfectField.lean",
+          "blob_sha": "961f351be968fd270a4cf2f514b0b4d1b0a92f4b",
+          "role": "S5 paired-cell-family: curve-over criterion from transcendence over a perfect base field (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_genusFF_eq_of_algEquiv.lean",
+          "blob_sha": "3ece5497dec962d21c5f6cfcc943e0df1bf17a72",
+          "role": "S5 paired-cell-family: function-field genus invariance under algebra equivalence (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_genusFF_eq_of_algEquiv.lean",
+          "blob_sha": "3b2f4514a992c5fdd21f93cfd96f6555ca1f1585",
+          "role": "S5 paired-cell-family: function-field genus invariance under algebra equivalence (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_card_fiber_eq_finrank_adjoin_of_ord_eq_one.lean",
+          "blob_sha": "e7ce8303c1ca85580bd0b8cb7ac07c6f925a49a8",
+          "role": "S5 paired-cell-family: cardinality of a place fibre equals the adjunction degree at order one (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_card_fiber_eq_finrank_adjoin_of_ord_eq_one.lean",
+          "blob_sha": "6a9e7a865148f025e1664155dbaf87b1c968381a",
+          "role": "S5 paired-cell-family: cardinality of a place fibre equals the adjunction degree at order one (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_comap_eq_toValuationSubring.lean",
+          "blob_sha": "94f41868fac6019e772bc51a7dfde07096352300",
+          "role": "S5 paired-cell-family: place existence with valuation-subring comap equality (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_comap_eq_toValuationSubring.lean",
+          "blob_sha": "42c56e545b0563a858264c3bd0bd214d92210608",
+          "role": "S5 paired-cell-family: place existence with valuation-subring comap equality (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_ord_algebraMap_eq_mul_ord.lean",
+          "blob_sha": "b48ea15468ce9572d2b47af1e14698e48319807b",
+          "role": "S5 paired-cell-family: order of algebra-map values under place extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_ord_algebraMap_eq_mul_ord.lean",
+          "blob_sha": "18f703362688b3105955e9ac27bbfad93aa9363d",
+          "role": "S5 paired-cell-family: order of algebra-map values under place extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_inertiaDeg_pos_of_finiteDimensional.lean",
+          "blob_sha": "4f6a406c002ed221fb1173d6134dd78cab6a28ea",
+          "role": "S5 paired-cell-family: positivity of inertia degree in a finite-dimensional extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_inertiaDeg_pos_of_finiteDimensional.lean",
+          "blob_sha": "5e1ad2a2312727ddd93303e96b154b21c763a139",
+          "role": "S5 paired-cell-family: positivity of inertia degree in a finite-dimensional extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RationalFunctionField_deg_ne_zero.lean",
+          "blob_sha": "d8593ee647455d6aa2c47795572f3634615b6c7c",
+          "role": "S5 paired-cell-family: nonzero degree of a rational-function-field place (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RationalFunctionField_deg_ne_zero.lean",
+          "blob_sha": "94177620d04ccec09662adc852bd0d9a9d6165ac",
+          "role": "S5 paired-cell-family: nonzero degree of a rational-function-field place (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_genus_ratFunc_eq_zero_of_perfectField.lean",
+          "blob_sha": "ff864ba33c763d32ffc6486b1fe737e5191d4438",
+          "role": "S5 paired-cell-family: genus-zero rational-function field over a perfect field (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_genus_ratFunc_eq_zero_of_perfectField.lean",
+          "blob_sha": "a7d52b68151ba03cf97c9b6166ef2cc01840c569",
+          "role": "S5 paired-cell-family: genus-zero rational-function field over a perfect field (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_evalAt_algebraMap_eq_evalAt_restrict.lean",
+          "blob_sha": "5c3c6ad57320edad1c39d3fc4fe8ce28d1e9c4b5",
+          "role": "S5 paired-cell-family: evaluation at an algebra-map element agrees with restriction evaluation (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_evalAt_algebraMap_eq_evalAt_restrict.lean",
+          "blob_sha": "7d4fa43667c12fb23a0af1ac3a3cf17047dae628",
+          "role": "S5 paired-cell-family: evaluation at an algebra-map element agrees with restriction evaluation (proof)"
         }
       ]
     },
