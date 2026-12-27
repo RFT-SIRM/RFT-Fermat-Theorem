@@ -121,3 +121,10 @@ The definitions of CuspForm.IsNewform and CuspForm.IsNewAt are recorded separate
 The finite-flat input is built from the valuation predicate p|v_p(Delta), Tate uniformization, the p>=5 Kummer/Hopf-algebra construction, sign-twist transport and base change to ratLocalizedAt p. The geometric middle layer is traced through the Néron data, the finite component module, Raynaud's finite-part input, inertia/cyclotomic action and the two degeneracy pushforwards.
 
 This is still a source-level dependency map, not a completed transitive audit. S5 remains PARTIALLY_SOURCE_AUDITED; the unclosed Néron, finite-flat and abq-fibre imports and the line-by-line Ribet comparison remain explicit acceptance obligations.
+
+
+## S5 third-pass Néron/finite-part dependency audit
+
+The [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md), Section 6, now records the precise fixed-field base, the repository's formal Néron mapping property, the definitions of ExtN and finPts, and the two distinct extension routes. Inertia-invariant points descend to the fixed field before applying Néron uniqueness; points supplied by the finite-flat Hopf model are extended by the finite-scheme/idempotent/gluing/valuative chain. The audit does not treat finite order by itself as enough for finite-part membership.
+
+S5 remains PARTIALLY_SOURCE_AUDITED. The transitive idempotent, Hopf-character, relative-group-law, Néron-glue and generic/special-fibre comparison dependencies remain open, as do the abq-fibre/degeneracy and Chebotarev/Eisenstein branches.

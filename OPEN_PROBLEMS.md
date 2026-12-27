@@ -20,13 +20,14 @@ The current source-level map and its limits are recorded in [S3 dependency map](
 
 ## S5 — level lowering
 
-1. Continue below the mapped Néron-extension, component-group, specialization and relative-Jacobian dependencies.
-2. Close the transitive finite-flat Hopf-algebra descent: Tate/Kummer construction, sign twist and base-change machinery.
-3. Complete the abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.
-4. Finish the prime-selection/Chebotarev and Eisenstein-component support chain; compare all local hypotheses against Ribet Theorem 6.1 and the cited Néron-model lemmas.
-5. Trace every S3/S4 hypothesis into the final theorem without strengthening trace congruence to representation isomorphism.
+1. Close the transitive Néron glue and model-property construction beneath the named wrappers, including the relative-Jacobian generic/special-fibre comparison.
+2. Close the idempotent-lifting, quotient-Hopf, Hopf-character uniqueness and relative-group-law Henselian-section subgraphs used to obtain ExtN from the finite-flat model.
+3. Complete the finite-part/component-group and Hecke-endomorphism extension graph, preserving the distinction between finPts and the toric subgroup.
+4. Complete the abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.
+5. Finish the prime-selection/Chebotarev and Eisenstein-component support chain; compare every local hypothesis line-by-line with Ribet Theorem 6.1 and the Néron-model lemmas.
+6. Trace all S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism.
 
-The inspected source route and its current boundary are recorded in [S5 p-step dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). S5 remains partially source-audited.
+The inspected source route and the exact ExtN/finPts boundary are recorded in [S5 p-step dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). S5 remains partially source-audited.
 
 ## S7–S8 — literature comparison and classical reconstruction
 

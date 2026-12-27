@@ -13,6 +13,11 @@
       "local_replay": "NOT_RUN",
       "files": [
         {
+          "path": "Definitions/Def_AlgebraicGeometry_NeronModelPropertyBundleCarrier.lean",
+          "blob_sha": "8a39cd935292a2ca54018723f3fea73e6905c6bc",
+          "role": "S5 formal Neron mapping property"
+        },
+        {
           "path": "Definitions/Def_CuspForm_Newforms.lean",
           "blob_sha": "45cea497ee702b6a8c261beabdd9faab201264d7",
           "role": "S5 newform and bad-prime coefficient definitions"
@@ -133,6 +138,11 @@
           "role": "S5 Neron data: toric, finite and finite-part torsion, component module"
         },
         {
+          "path": "Definitions/Def_ModularCurve_JZeroNeronObjectAtP_NeronExtension.lean",
+          "blob_sha": "1d2993b3ba759e708a0eb0b069341de5fee6afbf",
+          "role": "S5 Neron extension and ExtN definition"
+        },
+        {
           "path": "Definitions/Def_ModularCurve_JZeroNeronObjectAtP.lean",
           "blob_sha": "de9d11d096be26ee2ff83743efb9cc457422e4ea",
           "role": "S5 Neron object and finite/toric subgroups in J0(Np)"
@@ -211,6 +221,26 @@
           "path": "FinalCheck.lean",
           "blob_sha": "3ffbd60b8f9736f5569e4dd4774701a114d18266",
           "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean",
+          "blob_sha": "a83294b35bbef33ae7308ceec4e9e39860043971",
+          "role": "S5 proof of valuative criterion"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_existsUnique_specMap_quotient_mk_comp_eq_of_completeOrthogonalIdempotents.lean",
+          "blob_sha": "772f597eb515d175b0588576b5105b66a4dce128",
+          "role": "S5 proof of scheme-map gluing"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_specMap_fixedField_comp_eq_of_forall_comp_eq.lean",
+          "blob_sha": "60153f1779a571bc142c4d90c1a2e7c3228a52e4",
+          "role": "S5 proof of fixed-field descent"
+        },
+        {
+          "path": "P2M/Sol/S_Bialgebra_existsUnique_counit_apply_eq_one_of_completeOrthogonalIdempotents.lean",
+          "blob_sha": "67ea89136462d7d5aace2686781a6b0aa101caa9",
+          "role": "S5 proof of counit-one uniqueness"
         },
         {
           "path": "P2M/Sol/S_CuspForm_newformBadPrimeCoeff.lean",
@@ -393,9 +423,64 @@
           "role": "inspected source"
         },
         {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_cocycle_forall_comp_eq_specMap_comp_of_forall_existsUnique_conv_eq.lean",
+          "blob_sha": "7f9f8c24a4c5d5a98c6b3f79aae4b9ee36505a66",
+          "role": "S5 proof of group-law cocycle"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_eq_mul_inv_of_cocycle_of_isLocalRing_of_smooth_of_henselianLocalRing.lean",
+          "blob_sha": "23c1c96197bf21613d21f4c636d5b64b703cee09",
+          "role": "S5 proof of smooth-section theorem"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_finitePart_schemeKer_of_henselianLocalRing.lean",
+          "blob_sha": "e7b73012b247d0735792344e85e5774d654d7dde",
+          "role": "S5 proof of finite-part Hopf algebra"
+        },
+        {
+          "path": "P2M/Sol/S_HenselianLocalRing_exists_completeOrthogonalIdempotents_forall_isLocalRing_quotient_of_moduleFinite.lean",
+          "blob_sha": "7f3381f71956823f877646cfd85244ebc4b95318",
+          "role": "S5 proof of idempotent decomposition"
+        },
+        {
+          "path": "P2M/Sol/S_HenselianLocalRing_existsUnique_isIdempotentElem_mk_eq_of_moduleFinite.lean",
+          "blob_sha": "86c9483919c3728c5a481fa013dea1c8b77e2ddf",
+          "role": "S5 proof of idempotent lifting"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_apply_eq_zero_of_bialgHom_of_isLocalRing_of_finrank_eq_prime_pow_of_irreducible.lean",
+          "blob_sha": "d4d22fa165121f92eec3bf8cb62079c064d63df0",
+          "role": "S5 proof of Hopf character uniqueness"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_exists_bialgHom_surjective_ker_eq_span_one_sub_of_counit_eq_one_of_isLocalRing_quotient.lean",
+          "blob_sha": "5ce24f7891640905b9a08b3828194a90bd7c2ae6",
+          "role": "S5 proof of quotient bialgebra morphism"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_exists_comul_quotient_bijective_of_completeOrthogonalIdempotents_of_counit_apply_eq_one.lean",
+          "blob_sha": "1b1b47d3a17434f3351c09c944ebcea6d0f426a6",
+          "role": "S5 proof of quotient Hopf comultiplication"
+        },
+        {
           "path": "P2M/Sol/S_HopfAlgebra_exists_finiteFlat_ratLocalizedAt_of_padicInt_of_withConv_equiv.lean",
           "blob_sha": "9cb5decc13a0e3d523d820610772bb6bd79d47c0",
           "role": "S5 Hopf algebra finite-flat base-change proof"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_existsUnique_bialgHom_forall_apply_comp_eq_of_finrank_eq_prime_pow_of_irreducible.lean",
+          "blob_sha": "218a412fca86ffb386b76b964f2d576e712c049b",
+          "role": "S5 proof of unique character factorization"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_natCard_algHom_dvd_natCard_algHom_of_surjective.lean",
+          "blob_sha": "1aacbceacdd4d2c83b6929b33afa751c5bb3332a",
+          "role": "S5 proof of point-count divisibility"
+        },
+        {
+          "path": "P2M/Sol/S_HopfAlgebra_natCard_algHom_eq_finrank_of_charZero.lean",
+          "blob_sha": "96a946c9a040dd3e48d152fe139e04ecb6f84f88",
+          "role": "S5 proof of point-count/rank equality"
         },
         {
           "path": "P2M/Sol/S_IsCyclotomicExtension_Rat_eleven_pid.lean",
@@ -468,9 +553,19 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_inertiaField_comap_isDVR_and_residue_surjective_and_place_fixed.lean",
+          "blob_sha": "00b55fb6e3135b32c394ebea7800d8832976c516",
+          "role": "S5 proof of residue extension and fixed place"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_toric_eq_fin_eq_of_forall_smul_sub_mem.lean",
           "blob_sha": "cd9690a4269c4b750cc51ec73c510141276ec071",
           "role": "S5 construction of toric and finite torsion subgroups"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_neronGlue.lean",
+          "blob_sha": "0579263062e7b558bffc71176d50e94362623596",
+          "role": "S5 Neron glue and component specialization construction"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_nsmul_mem_toricPts_of_mem_finPts.lean",
@@ -486,6 +581,66 @@
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean",
           "blob_sha": "4caa41c66c3a5a39b153966d5d786e4802a83925",
           "role": "S5 proof of nonzero lower-level torsion"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_forall_mul_eq_specMap_forall_specMap_comp_eq_ptsN_of_bialgHom_of_isLocalRing.lean",
+          "blob_sha": "d23129f5f188965b836755af33c7c1e92ea27942",
+          "role": "S5 proof of Neron group-law compatibility"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_hecke_endomorphism.lean",
+          "blob_sha": "89c0c5bbed8c75e12620bacf8915c90eecbe42d9",
+          "role": "S5 Hecke endomorphisms extend to Neron"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_hopfAlgebra_finPts_equiv_forall_specMap_comp_eq_ptsN.lean",
+          "blob_sha": "95464b7eacf9e969ae1404bbecded4aaa1fcf533",
+          "role": "S5 proof of finite-part Hopf correspondence"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_isFinite_forall_ptsN_comp_eq_of_hopf.lean",
+          "blob_sha": "0a543e4b030af8bf5b0c8f9153e8403ec748bab4",
+          "role": "S5 proof of idempotent component gluing for the finite scheme"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_iff_closure_inter_preimage_closedPoint_nonempty.lean",
+          "blob_sha": "e595cfb99c86a60cc1c625c1c6136bf05138661a",
+          "role": "S5 proof of ExtN characterization"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_of_mem_of_hopf_of_forall_smul_sub_mem.lean",
+          "blob_sha": "6713c87fea3c1df6ef24a1cfa7dd0037f23eb2b7",
+          "role": "S5 Hopf-model to ExtN valuative lift"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_finPts_le_finPts.lean",
+          "blob_sha": "24b258bb15b9e5617b030218ffeaaeaeb139d80c",
+          "role": "S5 finite subgroup closure property"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_inertiaInvariants_le_extPts.lean",
+          "blob_sha": "4f8a7a536b13e02dcdc73575f3d7b62348defbe1",
+          "role": "S5 inertia-invariant point fixed-field descent"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_le_finPts_of_hopf_of_forall_smul_sub_mem.lean",
+          "blob_sha": "e17304a1b4577ecc73a3ee75e0fd697f08b8ec9c",
+          "role": "S5 Hopf-model points enter finite subgroup"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_locallyQuasiFinite_quasiCompact_flat_schemeNsmul.lean",
+          "blob_sha": "79bb7561b49cd3783b75ab6163d77724c40d5495",
+          "role": "S5 proof of Neron multiplication properties"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_mem_finPts_iff.lean",
+          "blob_sha": "66df8ffc4404f3177f34db84dc605a232c3e7667",
+          "role": "S5 proof of finite torsion membership equivalence"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_nonempty_neronExtension.lean",
+          "blob_sha": "7b24a7cb04a2db2e7424dc2952858da57654dbc5",
+          "role": "S5 Neron extension model construction"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_toricPts_le_ker_degeneracyPushforwardPair.lean",
@@ -523,6 +678,16 @@
           "role": "S6 level-one auxiliary vanishing proof"
         },
         {
+          "path": "P2M/Sol/S_NeronModelInfra_NeronModelPropertyBundle_exists_section_comp_eq.lean",
+          "blob_sha": "5a46aca291cb444177bb3b37b4b2736eca7c9378",
+          "role": "S5 proof of Neron mapping property extension"
+        },
+        {
+          "path": "P2M/Sol/S_NeronModelInfra_neronModelPropertyBundle_of_surjective_genericFibreRestrict_of_henselian.lean",
+          "blob_sha": "f6dcd1e672ac4d3cb40f425174673c232b92b34f",
+          "role": "S5 proof of Neron mapping property"
+        },
+        {
           "path": "P2M/Sol/S_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean",
           "blob_sha": "ddbf26fccbe3616cd3d0adeb665850984d47a921",
           "role": "S3 source-level dependency audit"
@@ -536,6 +701,21 @@
           "path": "P2M/Sol/S_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation.lean",
           "blob_sha": "fef0d01b56f579b45f56675a5412bf31b821ea7c",
           "role": "S5 p-adic Tate finite-flat torsion proof"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_henselianLocalRing_comap_fixedField_inertiaSubgroupIn.lean",
+          "blob_sha": "4c3bd063ac7889a4ab11327e9f2b109dca29fcef",
+          "role": "S5 proof of Henselian fixed-field ring"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_isAlgClosed_residueField_algebraicClosure_rat.lean",
+          "blob_sha": "900592ce29b3e0ec8194d2774c1865816d07cd3c",
+          "role": "S5 proof of residue-field property"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_isDiscreteValuationRing_comap_fixedField_inertiaSubgroupIn.lean",
+          "blob_sha": "de1ac6f88ff8d67294aa2e0dda3228cb653c9bc1",
+          "role": "S5 proof of fixed-field DVR"
         },
         {
           "path": "P2M/Sol/S_WeierstrassCurve_exists_addEquiv_torsion_tateCurve_signTwist_of_tateParameter.lean",
@@ -611,6 +791,26 @@
           "path": "PROOF-PATH.md",
           "blob_sha": "5a5d69b8f946ddc7587e300632cf924d6bf3373c",
           "role": "inspected source"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean",
+          "blob_sha": "e33099d0b7aa38f4227a9000733d8d652d906f5d",
+          "role": "S5 valuative lifting through universally closed finite morphisms"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_existsUnique_specMap_quotient_mk_comp_eq_of_completeOrthogonalIdempotents.lean",
+          "blob_sha": "9b049c33dab313906ae3f061ff249d9ef868b1a7",
+          "role": "S5 gluing of scheme maps over idempotent components"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_specMap_fixedField_comp_eq_of_forall_comp_eq.lean",
+          "blob_sha": "955d9b37d8e31e88b31b061ead5c20df49ff100c",
+          "role": "S5 descent of invariant scheme points to fixed field"
+        },
+        {
+          "path": "Theorems/Thm_Bialgebra_existsUnique_counit_apply_eq_one_of_completeOrthogonalIdempotents.lean",
+          "blob_sha": "2c8a80dbcaa139f2084583d2088f1042ff563157",
+          "role": "S5 counit-one idempotent uniqueness"
         },
         {
           "path": "Theorems/Thm_CuspForm_newformBadPrimeCoeff.lean",
@@ -743,9 +943,64 @@
           "role": "S5 conversion to pinned new-at trace package"
         },
         {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_cocycle_forall_comp_eq_specMap_comp_of_forall_existsUnique_conv_eq.lean",
+          "blob_sha": "454c32ac80c9497bd4ee3d4dcc33b8c2764ba36f",
+          "role": "S5 group-law cocycle theorem"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_eq_mul_inv_of_cocycle_of_isLocalRing_of_smooth_of_henselianLocalRing.lean",
+          "blob_sha": "8e5faf093cf1c486ae31b24a151e2628571fcb8b",
+          "role": "S5 Henselian smooth-section theorem"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_finitePart_schemeKer_of_henselianLocalRing.lean",
+          "blob_sha": "fa287b3c5173f372eb06c27a8256db25ea1fb005",
+          "role": "S5 Hopf algebra for finite part of special fibre"
+        },
+        {
+          "path": "Theorems/Thm_HenselianLocalRing_exists_completeOrthogonalIdempotents_forall_isLocalRing_quotient_of_moduleFinite.lean",
+          "blob_sha": "e82fd9bf018ad902e8db3be942beb08ade81e973",
+          "role": "S5 Henselian decomposition into complete orthogonal idempotents"
+        },
+        {
+          "path": "Theorems/Thm_HenselianLocalRing_existsUnique_isIdempotentElem_mk_eq_of_moduleFinite.lean",
+          "blob_sha": "98efca9968320f11d297ba8eaf2a2cdae385ebd1",
+          "role": "S5 idempotent lifting over finite local quotients"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_apply_eq_zero_of_bialgHom_of_isLocalRing_of_finrank_eq_prime_pow_of_irreducible.lean",
+          "blob_sha": "01a144dae6b4da2e57749ab73f64deb84616c0ca",
+          "role": "S5 unique Hopf characters in prime-power rank"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_exists_bialgHom_surjective_ker_eq_span_one_sub_of_counit_eq_one_of_isLocalRing_quotient.lean",
+          "blob_sha": "d0e7445c4d92bb279a709c7c038703c0c348fbfa",
+          "role": "S5 quotient bialgebra morphism"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_exists_comul_quotient_bijective_of_completeOrthogonalIdempotents_of_counit_apply_eq_one.lean",
+          "blob_sha": "ccf398ca3de41a9f1f687e9df6a7a1df23e95f61",
+          "role": "S5 quotient Hopf comultiplication"
+        },
+        {
           "path": "Theorems/Thm_HopfAlgebra_exists_finiteFlat_ratLocalizedAt_of_padicInt_of_withConv_equiv.lean",
           "blob_sha": "da1a0b791b01172c26d42dc4159d20a901be66ec",
           "role": "S5 base change of finite-flat Hopf model to ratLocalizedAt p"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_existsUnique_bialgHom_forall_apply_comp_eq_of_finrank_eq_prime_pow_of_irreducible.lean",
+          "blob_sha": "04df730284bc2d9f542e335d1f864bb73c6bc505",
+          "role": "S5 unique bialgebra character factorization"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_natCard_algHom_dvd_natCard_algHom_of_surjective.lean",
+          "blob_sha": "b06ca95f1ae0274d1699ada72baf479483eefd51",
+          "role": "S5 point-count divisibility under surjective Hopf map"
+        },
+        {
+          "path": "Theorems/Thm_HopfAlgebra_natCard_algHom_eq_finrank_of_charZero.lean",
+          "blob_sha": "8e502979ddbdc3e2b7898c5f4bffc261e761cca0",
+          "role": "S5 count of algebra-valued points equals Hopf rank"
         },
         {
           "path": "Theorems/Thm_IsCyclotomicExtension_Rat_eleven_pid.lean",
@@ -818,6 +1073,11 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_inertiaField_comap_isDVR_and_residue_surjective_and_place_fixed.lean",
+          "blob_sha": "558363d242cd89e5cacb34286dab92e7a1b72745",
+          "role": "S5 fixed-field residue extension and fixed place"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_toric_eq_fin_eq_of_forall_smul_sub_mem.lean",
           "blob_sha": "dbdc98f1cfaf0b40279d3b864ebe1ce034f65ba0",
           "role": "S5 finite/toric decomposition theorem"
@@ -836,6 +1096,36 @@
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean",
           "blob_sha": "5ce86127d5ce666115157f63010f446eebc9eae6",
           "role": "S5 nonzero lower-level Hecke torsion from finite non-toric point"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_forall_mul_eq_specMap_forall_specMap_comp_eq_ptsN_of_bialgHom_of_isLocalRing.lean",
+          "blob_sha": "cdf561de6cc2eaed80ae643923c3102da7c336c7",
+          "role": "S5 Neron morphism from quotient bialgebra"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_hopfAlgebra_finPts_equiv_forall_specMap_comp_eq_ptsN.lean",
+          "blob_sha": "8e2bea57cd43ba25725590bda0feefd205671218",
+          "role": "S5 finite-part Hopf algebra/point correspondence"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_exists_isFinite_forall_ptsN_comp_eq_of_hopf.lean",
+          "blob_sha": "6a61edb1d0adf38714df49af86ae7a6aed583d9f",
+          "role": "S5 finite-flat Hopf model gives a finite scheme mapping to Neron"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_extN_iff_closure_inter_preimage_closedPoint_nonempty.lean",
+          "blob_sha": "14c31fed4bab831ca0225d11614a7572fdf0c0f6",
+          "role": "S5 valuative characterization of ExtN"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_locallyQuasiFinite_quasiCompact_flat_schemeNsmul.lean",
+          "blob_sha": "44e136beb2d260fedd2df351705e8f4a2956cc56",
+          "role": "S5 locally quasi-finite and flat Neron multiplication"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_NeronExtension_mem_finPts_iff.lean",
+          "blob_sha": "cea69dce963b3d96bcb63a8cfbcf756fddcd5dc5",
+          "role": "S5 finPts membership criterion"
         },
         {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_toricPts_le_ker_degeneracyPushforwardPair.lean",
@@ -873,6 +1163,16 @@
           "role": "S6 level-one weight-two vanishing"
         },
         {
+          "path": "Theorems/Thm_NeronModelInfra_NeronModelPropertyBundle_exists_section_comp_eq.lean",
+          "blob_sha": "bd4ce87740df9987b3eb243c3abe5d1c014bd63d",
+          "role": "S5 Neron mapping property extension theorem"
+        },
+        {
+          "path": "Theorems/Thm_NeronModelInfra_neronModelPropertyBundle_of_surjective_genericFibreRestrict_of_henselian.lean",
+          "blob_sha": "2bf6f657bf42c6a93b967a221ee7e4dabbb81125",
+          "role": "S5 Henselian Neron model property theorem"
+        },
+        {
           "path": "Theorems/Thm_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean",
           "blob_sha": "2ff0d1dcabb7635c19f3b78547f99df635e1894a",
           "role": "S3 source-level dependency audit"
@@ -886,6 +1186,21 @@
           "path": "Theorems/Thm_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation.lean",
           "blob_sha": "33edd357c4f9f2754c9db37d39694d49d5d28af6",
           "role": "S5 Tate-curve finite-flat torsion theorem"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_henselianLocalRing_comap_fixedField_inertiaSubgroupIn.lean",
+          "blob_sha": "19d2ccfe27dbfae7343e3c6fd8c7d38ca0e4609f",
+          "role": "S5 fixed-field valuation ring Henselian"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_isAlgClosed_residueField_algebraicClosure_rat.lean",
+          "blob_sha": "4952be2e452c4eb4db966642c4e4cb8e97e4482d",
+          "role": "S5 fixed-place residue field algebraically closed"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_isDiscreteValuationRing_comap_fixedField_inertiaSubgroupIn.lean",
+          "blob_sha": "283208af8188c41c5a7e48a97f0138209175d9ac",
+          "role": "S5 fixed-field valuation ring is a DVR"
         },
         {
           "path": "Theorems/Thm_WeierstrassCurve_apOfModel_congr_of_torsionGaloisCongruent.lean",

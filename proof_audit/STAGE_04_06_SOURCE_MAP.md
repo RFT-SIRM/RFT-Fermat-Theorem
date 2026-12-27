@@ -82,3 +82,8 @@ Useful local records:
 ## S5 characteristic-p dependency map
 
 The p-step now has a dedicated [dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). It records the distinction between global newness and the local IsNewAt coefficient condition, the construction of the finite-flat model of E[p], the Néron/toric/finite argument on J0(Np), and the trace-congruence package obtained at J0(N). The map intentionally leaves the remaining transitive Néron, Hopf-algebra and abq-fibre imports open; S5 remains partial.
+
+
+## S5 Néron extension and finite-part route
+
+Section 6 of the [S5 p-step dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) distinguishes (i) descent of inertia-invariant points to the inertia-fixed field followed by the Néron mapping property, and (ii) extension of points from the finite-flat Hopf model through finite-scheme construction, Henselian idempotent decomposition, relative-group-law gluing and valuative lifting. finPts membership is exactly torsion plus ExtN, not finite order alone. All deeper transitive and literature obligations remain open; S5 remains partial.
