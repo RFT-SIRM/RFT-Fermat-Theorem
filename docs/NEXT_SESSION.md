@@ -40,3 +40,14 @@ ORCID: https://orcid.org/0009-0007-8052-390X
 - Do not use standard CI runners for the multi-hundred-gigabyte external checker sequence.
 - Do not copy external Lean source into this repository.
 - Keep mathematical proof, formal verification, local test results and software integration as separate evidence categories.
+
+
+## S4–S6 source-map entry points
+
+After S3 is complete, use [proof_audit/STAGE_04_06_SOURCE_MAP.md](../proof_audit/STAGE_04_06_SOURCE_MAP.md) to audit:
+
+- S4: semistable modularity, residual modularity, the two restricted modularity-lifting theorems and the 3–5 switch.
+- S5: the squarefree conductor-level statement, odd-prime and p-level removal, finite-flat / peu-ramifiée hypotheses, and the trace-congruence meaning of “arises from”.
+- S6: exact type and proof of the vanishing theorem for weight-two cusp forms at level two.
+
+The stage map only records the upstream proof-path. Do not mark any of S4–S6 audited until exact declarations, proofs, hypotheses and local dependencies are inspected and file blob hashes are pinned.
