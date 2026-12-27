@@ -205,3 +205,8 @@ Section 6.22 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) r
 ## S5 sheafification, frame-dual/norm, norm multiplicativity and Mumford Cech/K0 layer
 
 Section 6.23 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the direct proof bodies for determinant/sheafification frames, dual-frame evaluation, pullback-local-section compatibility, finite norm-section multiplicativity, norm-module frame maps, locally trivial two-affine-cover base change, the Cech H0/H1 kernel-cokernel comparison, and Mumford finite/flat/projective K0 plus flat-complex truncation. The current pass adds 33 theorem-wrapper/solution pairs (66 file pins). Existing presheaf-monoidal, localization/frame-cover and isIso-from-TildeGamma/localization helpers are reused. The full transitive Mathlib graph and upstream Lean replay remain separate acceptance gates.
+
+
+## S5 supersingular-place divisors, genus/cardinality and finite-flat norm-rank/DVR layer
+
+Section 6.24 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the inspected proof chain for finite supersingular j-values, perfect-field principal divisors and separability, finite/nonempty place fibres, the supersingular count/genus identity, finite-flat chart/rank transfer and smooth one-dimensional DVR stalks. The current pass adds 63 theorem-wrapper/solution pairs (126 file pins), reusing one pre-existing pair. The deeper Riemann–Roch/adelic and general Mathlib transitive foundations are still open; no upstream Lean replay is claimed.

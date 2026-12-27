@@ -838,6 +838,11 @@
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_exists_monoidHom_algebraMap_eq_norm_of_isIntegrallyClosed (proof module)"
         },
         {
+          "path": "P2M/Sol/S_Algebra_IsStandardSmoothOfRelativeDimension_isDiscreteValuationRing_localization_atPrime.lean",
+          "blob_sha": "632370f18546dff478b1aafbdd34fa3e6cf6284f",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: Algebra_IsStandardSmoothOfRelativeDimension_isDiscreteValuationRing_localization_atPrime (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_Algebra_norm_algebraMap_eq_of_isPushout_of_isFractionRing.lean",
           "blob_sha": "f63bc767837a7ea1896ad60ca95a30011b117dc3",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_norm_algebraMap_eq_of_isPushout_of_isFractionRing (proof module)"
@@ -846,6 +851,11 @@
           "path": "P2M/Sol/S_Algebra_norm_one_tmul_eq_algebraMap_norm.lean",
           "blob_sha": "3776e415ce66cdb1f6af424f5f5b116aa9e2add8",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_norm_one_tmul_eq_algebraMap_norm (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isIntegrallyClosed_of_isLocalization_atPrime.lean",
+          "blob_sha": "5200f6a589e4354c4378f217026c73f617908f72",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isIntegrallyClosed_of_isLocalization_atPrime (proof module)"
         },
         {
           "path": "P2M/Sol/S_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean",
@@ -861,6 +871,51 @@
           "path": "P2M/Sol/S_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower.lean",
           "blob_sha": "37af729fb577ee375604a29b4a8649ee9fd35ad5",
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_hasPrincipalDivisors_of_finiteDimensional_of_isSeparable.lean",
+          "blob_sha": "7dcd95c07f5b920dfc58f4c418a18ac52d31514a",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_hasPrincipalDivisors_of_finiteDimensional_of_isSeparable (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_hasPrincipalDivisors_of_transcendental_of_isSeparable.lean",
+          "blob_sha": "058d2c5658e069444efd30510cd67e49fbccea17",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_hasPrincipalDivisors_of_transcendental_of_isSeparable (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_infinite_setOf_isClosed_singleton.lean",
+          "blob_sha": "92ad4286a8e0b38fe82205a1516c2f2594c9ccc4",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_infinite_setOf_isClosed_singleton (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed.lean",
+          "blob_sha": "1cecd4c222dc38a88d94816f1308070df751ef37",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_isRational_iff_deg_eq_one.lean",
+          "blob_sha": "5e0bcafc5dd5f24d74b0d5b4855de105882c1ff0",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_isRational_iff_deg_eq_one (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_mem_iff_ord_nonneg.lean",
+          "blob_sha": "27fa4c9a72aa74bfbca02622e3072656cb5b6c27",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_mem_iff_ord_nonneg (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_nonneg_of_mem.lean",
+          "blob_sha": "8fc44e77fd976bd4226a52ed63fd8595cadf7f28",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_ord_nonneg_of_mem (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_fiberOver.lean",
+          "blob_sha": "7303132644652d7cedaa043392f92e548e0f1c96",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_fiberOver (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RationalFunctionField_ord_placeOfPoint_algebraMap.lean",
+          "blob_sha": "82cf1ae6eb84f3e9adce32c3592945d93341e0ea",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_RationalFunctionField_ord_placeOfPoint_algebraMap (proof module)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean",
@@ -886,6 +941,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_isFinite_isOpenImmersion_isClosed_cover_isEmpty_pullback_of_locallyQuasiFinite_of_henselianLocalRing.lean",
           "blob_sha": "08cc9e629500db382c9b6fb1377d92e605a6f47b",
           "role": "S5 proof: pull back a disjoint finite open cover and obtain the finite part"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_opens_flat_morphismRestrict_and_finrank_eq_and_mem_of_ringKrullDim_le_one_of_isFinite.lean",
+          "blob_sha": "f84f6ba590ce5ead8d1fe29bc8cf98bc847e8f42",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_exists_opens_flat_morphismRestrict_and_finrank_eq_and_mem_of_ringKrullDim_le_one_of_isFinite (proof module)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean",
@@ -1408,6 +1468,11 @@
           "role": "S5 proof of domain and integral-closedness of stalks"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_isDomain_and_isIntegrallyClosed_stalk.lean",
+          "blob_sha": "800467c51f261c7ced9c81a9bbbafcbc3ece3ec0",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_Smooth_isDomain_and_isIntegrallyClosed_stalk (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_isReduced_of_isReduced_of_isLocallyNoetherian.lean",
           "blob_sha": "579891f9bf1bbc88c5849388d9be992c3cb5f989",
           "role": "S5 proof of reducedness for smooth schemes"
@@ -1416,6 +1481,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_isRegularLocalRing_stalk_of_isDiscreteValuationRing.lean",
           "blob_sha": "5729e18084ac8d39e0a5150c22f05f9db0c5c4c6",
           "role": "S5 proof of regularity of the stalk rings"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothOfRelativeDimension_isDiscreteValuationRing_stalk_of_isClosed.lean",
+          "blob_sha": "8b6d34c815bfc5302223ed1611c59f6eb808a04a",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_SmoothOfRelativeDimension_isDiscreteValuationRing_stalk_of_isClosed (proof module)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed.lean",
@@ -2363,6 +2433,26 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_card_eq_of_ssJSet.lean",
+          "blob_sha": "722025b608a88c97889a68799ac949410ebdf2cc",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_eq_of_ssJSet (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five.lean",
+          "blob_sha": "fe8f22f8e7e3f895bbb83243cec446102054cffc",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_card_eq_ssCountFormula_of_ssPlaces.lean",
+          "blob_sha": "58d63a65bab86875c35579db98d80ba5014ea74d",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_eq_ssCountFormula_of_ssPlaces (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_card_places_modularFunctionFieldFullC_over_eq_natCard_moduliPoint_j_eq.lean",
+          "blob_sha": "56a5649d4ecea48fe4f663a844bce053769a4a12",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_places_modularFunctionFieldFullC_over_eq_natCard_moduliPoint_j_eq (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_card_primCosetReps_eq_dedekindPsi.lean",
           "blob_sha": "9a38cb01409138fe6e0bc7332f8ba7167a95369c",
           "role": "S5 special-fibre separability dependency: ModularCurve_card_primCosetReps_eq_dedekindPsi (proof module)"
@@ -2371,6 +2461,11 @@
           "path": "P2M/Sol/S_ModularCurve_coeff_eq_zero_of_hasSum_of_slash_invariant.lean",
           "blob_sha": "5516ad9ec509464173657b815f9ef2ba4ecd3813",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_coeff_eq_zero_of_hasSum_of_slash_invariant (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_coeff_jqModC_neg_one.lean",
+          "blob_sha": "04b663118e6a69cd422b1805d56a4d6b777f578e",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_coeff_jqModC_neg_one (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_coeffEmb_injective.lean",
@@ -2418,6 +2513,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_dedekindPsi_of_squarefree (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_dedekindPsi_pos.lean",
+          "blob_sha": "f9c3dc37a665155317b7a7475caf53ca1ff21a0e",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_dedekindPsi_pos (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_dedekindPsi_prime_pow.lean",
           "blob_sha": "4d1343c21c4747a50f89628caf366b0bea388399",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_dedekindPsi_prime_pow (proof module)"
@@ -2436,6 +2536,11 @@
           "path": "P2M/Sol/S_ModularCurve_deg_cuspZeroBar.lean",
           "blob_sha": "f3c8f80cd92ca81876ea993f87d005920ab3ec5c",
           "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_deg_ne_zero_modularFunctionFieldC.lean",
+          "blob_sha": "859af94695577c9db87df831780956e08e8a0da6",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_deg_ne_zero_modularFunctionFieldC (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_degeneracyPushforwardPair_heckeOperatorBar_of_not_dvd.lean",
@@ -2473,9 +2578,39 @@
           "role": "S5 solution module: ModularCurve_DRModelPackageLevel_fibreRestrictAlong_normHom_eq_lift_abq_comp_ribetMatrix"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_finite_crossings.lean",
+          "blob_sha": "035f79885431f7cabc43016b4ccdf6b6144a82bc",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_finite_crossings (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_finrank_pi_eq.lean",
+          "blob_sha": "f98589859e386b0c7d4a83c73e830eae01d22086",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_finrank_pi_eq (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_flat_pi.lean",
+          "blob_sha": "35b93639ffaaa110164b8b85b8b62015ff9ca90a",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_flat_pi (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_isFinite_and_locallyOfFinitePresentation_pi.lean",
+          "blob_sha": "b5010a83528a35be8436f2d19f38aebd1034cabc",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_isFinite_and_locallyOfFinitePresentation_pi (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_comp_one_pi.lean",
           "blob_sha": "341201c48bdff6991a386dd0dee4711b69c69434",
           "role": "S5 proof: use chart restrictions, finite crossings and local DVR structure"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_fibreMap0_pi.lean",
+          "blob_sha": "04a237c63e416b67a0bace278f060415af0864fa",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_fibreMap0_pi (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_pi.lean",
+          "blob_sha": "a4ff9c3562bed9b2bf7b5634fc134f515f52b487",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_pi (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_isReduced_pullback_ker_fibreRestrictAlong_normHom_of_comp_eq.lean",
@@ -2513,6 +2648,11 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_eq_charLGeomPlaceOfPoint_of_ord_pos.lean",
+          "blob_sha": "778275dcd6cbfb6ad677c04be7ec3b81189080e8",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_eq_charLGeomPlaceOfPoint_of_ord_pos (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_eq_cosetTwoVarPoly_of_forall_isRoot.lean",
           "blob_sha": "5de3409371b81faa8dd411ae596e12d84ad37b7b",
           "role": "S5 special-fibre separability dependency: ModularCurve_eq_cosetTwoVarPoly_of_forall_isRoot (proof module)"
@@ -2538,6 +2678,11 @@
           "role": "S5 Neron and degeneracy map data construction"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_exists_modularPolynomialData_evalSymm.lean",
+          "blob_sha": "b8a364f7612189f1c025e786e96a41fb54e5bf4e",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_exists_modularPolynomialData_evalSymm (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_exists_monic_evalAtJ_jqN_eq_zero.lean",
           "blob_sha": "a08f58a8163519078acdf3c77cb18c00c796009e",
           "role": "S5 special-fibre separability dependency: ModularCurve_exists_monic_evalAtJ_jqN_eq_zero (proof module)"
@@ -2556,6 +2701,11 @@
           "path": "P2M/Sol/S_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull.lean",
           "blob_sha": "29147b52ae6dfed77021892fee9c0d5a95d8a53d",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_finiteDimensional_and_isSeparable_adjoin_jGeomGen_of_isSeparable_jqNModC.lean",
+          "blob_sha": "fc80e695b62c83b7268c2de42927f159e2f78741",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_finiteDimensional_and_isSeparable_adjoin_jGeomGen_of_isSeparable_jqNModC (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_finrank_adjoin_jqN_eq_dedekindPsi.lean",
@@ -2613,6 +2763,21 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_functionFieldGeneration (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_genus_eq_genusFF_modularFunctionFieldBar.lean",
+          "blob_sha": "e92031948a49dc20f89777442650a9e1350fb35d",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_genus_eq_genusFF_modularFunctionFieldBar (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_genus_modularFunctionFieldBar_eq_genusFormula.lean",
+          "blob_sha": "6cf39333d0f31e186c980ad3dcfa52162bba4374",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_genus_modularFunctionFieldBar_eq_genusFormula (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_genusFF_modularFunctionFieldBar_mul_add_one_eq_of_ssPlaces.lean",
+          "blob_sha": "6aef73aaa8f44cd3034ef2f2dcab59df076a6487",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_genusFF_modularFunctionFieldBar_mul_add_one_eq_of_ssPlaces (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_genusFF_modularFunctionFieldFullC_eq_genusFF_modularFunctionFieldBar.lean",
           "blob_sha": "17f22029dfab4b3d0d64432e7230cfc1ba6bf186",
           "role": "Genus comparison for full and algebraic-closure modular-function fields (proof module)"
@@ -2628,6 +2793,11 @@
           "role": "Marked Gram matrix proof"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_hasCanonicalDivisor_modularFunctionFieldBar.lean",
+          "blob_sha": "a7e4f83cb32b9c2924a5f9289d322db247d7bb61",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_hasCanonicalDivisor_modularFunctionFieldBar (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_hasJZeroNeronAtPDataCore.lean",
           "blob_sha": "12d22f97580f98b49c748edefdfc89378dd06a09",
           "role": "S5 core Neron data construction"
@@ -2641,6 +2811,11 @@
           "path": "P2M/Sol/S_ModularCurve_hasLowerLevelTorsion_of_finiteFlat_rankTwo_heckeTorsion.lean",
           "blob_sha": "6cdb2a60b21cf6b5cfe584d7cabeb1be1af302b4",
           "role": "S5 proof using Raynaud finite part, Eisenstein component module and inertia action"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_hasPrincipalDivisors_modularFunctionFieldC_of_perfectField.lean",
+          "blob_sha": "ef75e12d87045f910fb47b947db57f730d0b222e",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_hasPrincipalDivisors_modularFunctionFieldC_of_perfectField (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_hasSum_jNum_qParam.lean",
@@ -2836,6 +3011,26 @@
           "path": "P2M/Sol/S_ModularCurve_inertiaField_comap_isDVR_and_residue_surjective_and_place_fixed.lean",
           "blob_sha": "00b55fb6e3135b32c394ebea7800d8832976c516",
           "role": "S5 proof of residue extension and fixed place"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_isIntegral_jqNModC_all_of_modularPolynomialFamily.lean",
+          "blob_sha": "9ee558c870fd25e3f45af201d9b465d9dc0564bd",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_isIntegral_jqNModC_all_of_modularPolynomialFamily (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_isIntegral_jqNModC_all.lean",
+          "blob_sha": "41e21a79b9f15d86fd98b35a92b0c92541623ba0",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_isIntegral_jqNModC_all (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_isSeparable_jqNModC_of_modularPolynomialData.lean",
+          "blob_sha": "65151a4f749c28accbecfd557c6bb4c62369ca57",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_isSeparable_jqNModC_of_modularPolynomialData (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_isSeparable_jqNModC_of_natCast_ne_zero.lean",
+          "blob_sha": "a4ce42e59730052f15bf4a65b5348937d46d4db0",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_isSeparable_jqNModC_of_natCast_ne_zero (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_JHNeronObjectAtP_exists_abqFibre_descent_zmodp.lean",
@@ -3088,6 +3283,11 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_laurent_qParam_coeff_unique (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_le_dedekindPsi.lean",
+          "blob_sha": "1c0e01b02581e4b785eebbdb52643335cb09a634",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_le_dedekindPsi (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_mazurQuotientSpecialization_heckeModuleBar.lean",
           "blob_sha": "21cb9bb83b3f4261fdd510074a819b1a72e9069e",
           "role": "S3 source-level dependency audit"
@@ -3153,6 +3353,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_ModularPolynomialData_transposeToAdjoin_monic_of_qExpansion (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_modularPolynomialFamily.lean",
+          "blob_sha": "a93db85830601fe6b52b70a12be18024126cdd6e",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_modularPolynomialFamily (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
           "blob_sha": "e9e776579e5cd983151c88a29bc0d3d151caa68a",
           "role": "S3 source-level dependency audit"
@@ -3178,6 +3383,11 @@
           "role": "S5 proof of torsion cardinality and genus formula"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_natCard_moduliPoint_j_eq_eq_dedekindPsi_of_ne_zero.lean",
+          "blob_sha": "dc085e9dd118d58bf26c0f214723a8f1f7a19d8e",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_natCard_moduliPoint_j_eq_eq_dedekindPsi_of_ne_zero (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_natCard_torsion_jZero_eq_pow_finrank_periodLattice.lean",
           "blob_sha": "c75f801544b69df7851f4857e5d0336790f72569",
           "role": "Torsion cardinality from period-lattice rank (proof module)"
@@ -3186,6 +3396,21 @@
           "path": "P2M/Sol/S_ModularCurve_nonempty_modularPolynomialData.lean",
           "blob_sha": "0ce061ba0149f12c401f8bbcf9a9ef9719ae9628",
           "role": "S5 special-fibre separability dependency: ModularCurve_nonempty_modularPolynomialData (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_nuThree_prime.lean",
+          "blob_sha": "7f884bf9ffc930076c3929ad944080e39ba00764",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_nuThree_prime (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_nuTwo_prime.lean",
+          "blob_sha": "ad84d44cd757f8787d574c7c98ea0a724afdb6c6",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_nuTwo_prime (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ofNat1728_mem_ssJSet_iff.lean",
+          "blob_sha": "ce9eafabe3df865576b70ee4c45b531897f6dfca",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ofNat1728_mem_ssJSet_iff (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_one_le_coeff_jq.lean",
@@ -3288,6 +3513,16 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_PhiGen_splits_prime_at_slot (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_PhiGen_sum_qTwist_coeff.lean",
+          "blob_sha": "59084e47153885fd576b9ad34dff89aec4d12b31",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_PhiGen_sum_qTwist_coeff (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_place_deg_eq_one_of_isAlgClosed.lean",
+          "blob_sha": "0ab2dcf6a45ba16ef2dc1fcd0c242a7bfcebef5b",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_place_deg_eq_one_of_isAlgClosed (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_qExpansion_cosetTranslate_eq_cosetSubst.lean",
           "blob_sha": "5a8bff7e3d8fe085242da1c804bd8fb54f5567ce",
           "role": "S5 special-fibre separability dependency: ModularCurve_qExpansion_cosetTranslate_eq_cosetSubst (proof module)"
@@ -3338,9 +3573,29 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_separable_cosetTwoVarPoly (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_ssCountFormula_eq_genus.lean",
+          "blob_sha": "f1442c0e7d6e390aed75b48e454741bfa4a624ad",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ssCountFormula_eq_genus (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ssJSet_finite.lean",
+          "blob_sha": "afe85c69d9a29c4dbece2d888f5f700f90788a1a",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ssJSet_finite (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ssJSet_nonempty.lean",
+          "blob_sha": "92b50ce237035ba45d4ee3d577fcf2b111473ab8",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ssJSet_nonempty (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_ssPlaces_finite.lean",
           "blob_sha": "1326b9faaddb90b82ebafafd362ebae08c6bc07b",
           "role": "S5 proof: derive supersingular-place finiteness from finite divisor support"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ssPlaces_nonempty.lean",
+          "blob_sha": "38540ca1298bd15a8c828408177f68585611c32f",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ssPlaces_nonempty (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_surjOn_reductionModL_torsion_of_not_dvd.lean",
@@ -3353,6 +3608,21 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_theta_coeff.lean",
+          "blob_sha": "04900fc0115ac49aeb4c021ae941e5418a2c85c2",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_theta_coeff (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_theta_mul.lean",
+          "blob_sha": "1549f54b06a3d84f9a8d6c9d46ea24de451514ab",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_theta_mul (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_three_mul_natCard_moduliPoint_j_eq_zero_eq_dedekindPsi_add_two_mul_nuThree_of_ne_zero.lean",
+          "blob_sha": "90b18a80a51de1568150a377c60403eb17e2b58e",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_three_mul_natCard_moduliPoint_j_eq_zero_eq_dedekindPsi_add_two_mul_nuThree_of_ne_zero (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_transcendental_jq.lean",
           "blob_sha": "89912dca08f6d4fa45fc1d598314e6ca4f5b4e75",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_transcendental_jq (proof module)"
@@ -3361,6 +3631,21 @@
           "path": "P2M/Sol/S_ModularCurve_transcendental_jqModC.lean",
           "blob_sha": "4d5b9e5684e152526461fcbdacfc844c441de89d",
           "role": "S5 special-fibre separability dependency: ModularCurve_transcendental_jqModC (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_two_mul_natCard_moduliPoint_j_eq_1728_eq_dedekindPsi_add_nuTwo_of_ne_zero.lean",
+          "blob_sha": "59e15f92d89b2c99dfde82be49134b1ea9fffba5",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_two_mul_natCard_moduliPoint_j_eq_1728_eq_dedekindPsi_add_nuTwo_of_ne_zero (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_zero_mem_ssJSet_iff.lean",
+          "blob_sha": "a1c547b23b95500779465daf4add7f0f57a0d0b1",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_zero_mem_ssJSet_iff (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_zero_mem_ssJSet_of_lt_five.lean",
+          "blob_sha": "25db727f92ac2cfb8796ddd718df5d12ecab9dac",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_zero_mem_ssJSet_of_lt_five (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularForm_S2_Gamma0_2_eq_zero.lean",
@@ -3376,6 +3661,11 @@
           "path": "P2M/Sol/S_Module_exists_mumfordTruncation_of_flat_complex.lean",
           "blob_sha": "47fef9a5177273fe910a79fee669644da3d69dbb",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Module_exists_mumfordTruncation_of_flat_complex (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_exists_notMem_and_free_localizedModule_of_isIntegrallyClosed_of_ringKrullDim_le_one.lean",
+          "blob_sha": "cf66d636672d97cf2cce89ffdc621f632767e7ca",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: Module_exists_notMem_and_free_localizedModule_of_isIntegrallyClosed_of_ringKrullDim_le_one (proof module)"
         },
         {
           "path": "P2M/Sol/S_Module_finitePresentation_of_rankAtStalk_eq.lean",
@@ -3723,6 +4013,11 @@
           "role": "S5 Igusa chart/properness/smoothness dependency: S_ValuationSubring_residueField_charP_of_liesOverPrime (proof module)"
         },
         {
+          "path": "P2M/Sol/S_WeierstrassCurve_Affine_evalEval_psi_sq.lean",
+          "blob_sha": "88a712dd26a79e8dcb9a9bab89de21c768a89c91",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: WeierstrassCurve_Affine_evalEval_psi_sq (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_WeierstrassCurve_Affine_Point_eval_psiSq_eq_zero_of_smul_eq_zero.lean",
           "blob_sha": "38bd3a6985038db45e734c289a05dd51ef40585e",
           "role": "Division-polynomial vanishing from torsion (proof module)"
@@ -3738,9 +4033,19 @@
           "role": "Point scalar-annihilation criterion (proof module)"
         },
         {
+          "path": "P2M/Sol/S_WeierstrassCurve_Affine_Point_two_smul_some_eq_zero_iff.lean",
+          "blob_sha": "1842d3775a66f8dbaa6c2db15aa15916e92691af",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: WeierstrassCurve_Affine_Point_two_smul_some_eq_zero_iff (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_WeierstrassCurve_Affine_Point_vcInvFun_add.lean",
           "blob_sha": "1f15a16634107da49dcfd4ffe712cd5beeb61138",
           "role": "Additivity of the inverse variable-change point map (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_Affine_Point_zsmul_some_eq_some_div.lean",
+          "blob_sha": "bea65fbc53e39a8432db1e9b21f4544a8cc58cf8",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: WeierstrassCurve_Affine_Point_zsmul_some_eq_some_div (proof module)"
         },
         {
           "path": "P2M/Sol/S_WeierstrassCurve_card_torsion_of_isAlgClosed.lean",
@@ -3828,6 +4133,11 @@
           "role": "S4 residual modularity transfer proof"
         },
         {
+          "path": "P2M/Sol/S_WeierstrassCurve_j_pow_q_sq_eq_j_of_forall_q_zsmul_eq_zero.lean",
+          "blob_sha": "d90a329883307491082addbba9c54e24cbc73ac0",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: WeierstrassCurve_j_pow_q_sq_eq_j_of_forall_q_zsmul_eq_zero (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean",
           "blob_sha": "487cb23e86902f431d7cebdd9211b5c40653f0a7",
           "role": "S3 proof of the specialized Mazur/Eisenstein step via J0(p), cuspidal class, Eisenstein quotient and Tate cusp criterion"
@@ -3856,6 +4166,11 @@
           "path": "P2M/Sol/S_WeierstrassCurve_nnnorm_twistParam_eq_one.lean",
           "blob_sha": "dccc6dd5888ad509fd7202b410aab91fd6d2b564",
           "role": "Weierstrass twist-parameter norm relation (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_Psi2Sq_ne_zero_of_isElliptic.lean",
+          "blob_sha": "daa9d997bf998722da602a3d84078932dfa79b7b",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: WeierstrassCurve_Psi2Sq_ne_zero_of_isElliptic (proof module)"
         },
         {
           "path": "P2M/Sol/S_WeierstrassCurve_threeFiveSwitchCurve.lean",
@@ -3913,6 +4228,11 @@
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_exists_monoidHom_algebraMap_eq_norm_of_isIntegrallyClosed (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_Algebra_IsStandardSmoothOfRelativeDimension_isDiscreteValuationRing_localization_atPrime.lean",
+          "blob_sha": "abee75f160da35768996810df4b3848e0d1a53e8",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: Algebra_IsStandardSmoothOfRelativeDimension_isDiscreteValuationRing_localization_atPrime (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_Algebra_norm_algebraMap_eq_of_isPushout_of_isFractionRing.lean",
           "blob_sha": "c455b00da16fbd330fd72a0c1fad0c0979115ff2",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_norm_algebraMap_eq_of_isPushout_of_isFractionRing (theorem wrapper)"
@@ -3921,6 +4241,11 @@
           "path": "Theorems/Thm_Algebra_norm_one_tmul_eq_algebraMap_norm.lean",
           "blob_sha": "86fcd98f288528f1632cc7c083b73d558e451dd0",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_norm_one_tmul_eq_algebraMap_norm (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isIntegrallyClosed_of_isLocalization_atPrime.lean",
+          "blob_sha": "8f5ee55ab0ff0ddf0220b436d25c788e45cf72ac",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isIntegrallyClosed_of_isLocalization_atPrime (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean",
@@ -3936,6 +4261,51 @@
           "path": "Theorems/Thm_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower.lean",
           "blob_sha": "79a3f7de1acfb337cf28bf7c8c390d68b2379100",
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_hasPrincipalDivisors_of_finiteDimensional_of_isSeparable.lean",
+          "blob_sha": "608596719af2b0d6ee2084f99aef5e35dd97a710",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_hasPrincipalDivisors_of_finiteDimensional_of_isSeparable (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_hasPrincipalDivisors_of_transcendental_of_isSeparable.lean",
+          "blob_sha": "6cde4c8342025ce10efd3d297e4efd0c327b1c22",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_hasPrincipalDivisors_of_transcendental_of_isSeparable (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_infinite_setOf_isClosed_singleton.lean",
+          "blob_sha": "e2fc02d2d0f0d83178d38a97fbf3cd1def36ecdf",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_infinite_setOf_isClosed_singleton (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed.lean",
+          "blob_sha": "ee6ac8b62a686fcd8e3ec2140ea9c63bd5d92339",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_isRational_iff_deg_eq_one.lean",
+          "blob_sha": "a2a28d26e2ae4a5890f60387bd7ffbe78c8602a8",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_isRational_iff_deg_eq_one (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_mem_iff_ord_nonneg.lean",
+          "blob_sha": "28962a3d5fe84d8106f077ce651a49e0dccdf82a",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_mem_iff_ord_nonneg (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ord_nonneg_of_mem.lean",
+          "blob_sha": "55443a38ed3eba8828478ca3c95b7e6ec2fb9a01",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_ord_nonneg_of_mem (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_fiberOver.lean",
+          "blob_sha": "d55284d54b2c82e2555200ea01316ecb80378f54",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_fiberOver (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RationalFunctionField_ord_placeOfPoint_algebraMap.lean",
+          "blob_sha": "94ce0c4ff5601d65915e475371df27e4af9b5f26",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_RationalFunctionField_ord_placeOfPoint_algebraMap (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean",
@@ -3961,6 +4331,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_exists_isFinite_isOpenImmersion_isClosed_cover_isEmpty_pullback_of_locallyQuasiFinite_of_henselianLocalRing.lean",
           "blob_sha": "ca94a7cfc83d6498943864472400d3e0659aec50",
           "role": "S5 theorem wrapper: finite open piece and complementary open piece over a Henselian local base"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_opens_flat_morphismRestrict_and_finrank_eq_and_mem_of_ringKrullDim_le_one_of_isFinite.lean",
+          "blob_sha": "6a64046d1d2e0fbab3a4b84215cd0ba5e061804c",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_exists_opens_flat_morphismRestrict_and_finrank_eq_and_mem_of_ringKrullDim_le_one_of_isFinite (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean",
@@ -4488,6 +4863,11 @@
           "role": "S5 integrally closed domain stalks on smooth DVR models"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Smooth_isDomain_and_isIntegrallyClosed_stalk.lean",
+          "blob_sha": "db17224c6906574fb0c7bd73d1258444ad127e4e",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_Smooth_isDomain_and_isIntegrallyClosed_stalk (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Smooth_isReduced_of_isReduced_of_isLocallyNoetherian.lean",
           "blob_sha": "421d5f7018a832c74059f40c74fff9b8b07b4420",
           "role": "S5 smoothness preserves reducedness over locally Noetherian bases"
@@ -4496,6 +4876,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Smooth_isRegularLocalRing_stalk_of_isDiscreteValuationRing.lean",
           "blob_sha": "6ae2888530e8ff28f069127cd298a3dc93ea905b",
           "role": "S5 regularity of local stalks on smooth DVR schemes"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothOfRelativeDimension_isDiscreteValuationRing_stalk_of_isClosed.lean",
+          "blob_sha": "41d34e573120df3cf2584303b9ebc50448625ac7",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_SmoothOfRelativeDimension_isDiscreteValuationRing_stalk_of_isClosed (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed.lean",
@@ -5393,6 +5778,26 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_card_eq_of_ssJSet.lean",
+          "blob_sha": "0113fccc00433930e9f7acca37c928c894bdc657",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_eq_of_ssJSet (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five.lean",
+          "blob_sha": "8e7ae9999061d570638605c00adfc813441c06c0",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_card_eq_ssCountFormula_of_ssPlaces.lean",
+          "blob_sha": "2bd63561a7c0ba902fc76e57d3ef4da804d8e7b5",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_eq_ssCountFormula_of_ssPlaces (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_card_places_modularFunctionFieldFullC_over_eq_natCard_moduliPoint_j_eq.lean",
+          "blob_sha": "bb612d7e0102922d2fdebf62d4acbd0a7a394b6e",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_places_modularFunctionFieldFullC_over_eq_natCard_moduliPoint_j_eq (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_card_primCosetReps_eq_dedekindPsi.lean",
           "blob_sha": "891e158864f382d96f2ff9ea2c92891f45397a17",
           "role": "S5 special-fibre separability dependency: ModularCurve_card_primCosetReps_eq_dedekindPsi (theorem wrapper)"
@@ -5401,6 +5806,11 @@
           "path": "Theorems/Thm_ModularCurve_coeff_eq_zero_of_hasSum_of_slash_invariant.lean",
           "blob_sha": "c68718f5a8008d6ffd0ed168790d4c39f6cabbf9",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_coeff_eq_zero_of_hasSum_of_slash_invariant (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_coeff_jqModC_neg_one.lean",
+          "blob_sha": "372b8575532c40111b5b88d02ce9da227ae576b0",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_coeff_jqModC_neg_one (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_coeffEmb_injective.lean",
@@ -5448,6 +5858,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_dedekindPsi_of_squarefree (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_dedekindPsi_pos.lean",
+          "blob_sha": "bf4ef8bf56b1efca2cd42472c2faf6772b57ba99",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_dedekindPsi_pos (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_dedekindPsi_prime_pow.lean",
           "blob_sha": "0ef9bc8bc67da7a0ef3981f231918e11e1512bb7",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_dedekindPsi_prime_pow (theorem wrapper)"
@@ -5466,6 +5881,11 @@
           "path": "Theorems/Thm_ModularCurve_deg_cuspZeroBar.lean",
           "blob_sha": "b254b710a00fc79bf24e6b506d7a00c771ef4572",
           "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_deg_ne_zero_modularFunctionFieldC.lean",
+          "blob_sha": "fd58e1e6d1f93633e93634c48b2ce684ce9682f9",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_deg_ne_zero_modularFunctionFieldC (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_degeneracyPushforwardPair_heckeOperatorBar_of_not_dvd.lean",
@@ -5503,9 +5923,39 @@
           "role": "S5 theorem wrapper: ModularCurve_DRModelPackageLevel_fibreRestrictAlong_normHom_eq_lift_abq_comp_ribetMatrix"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_finite_crossings.lean",
+          "blob_sha": "e28ad9e4244e74b821df604909f05c110247dfa6",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_finite_crossings (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_finrank_pi_eq.lean",
+          "blob_sha": "d0903df8ae7a964d90664a60c96ec739230cbcde",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_finrank_pi_eq (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_flat_pi.lean",
+          "blob_sha": "f4af5fb2a3e88637d44bec8cb6372b2b87addeab",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_flat_pi (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_isFinite_and_locallyOfFinitePresentation_pi.lean",
+          "blob_sha": "af3d67b08566dd6d77a0581956e55f33dcf7185e",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_isFinite_and_locallyOfFinitePresentation_pi (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_comp_one_pi.lean",
           "blob_sha": "0f3bdad114d94c65bfbbf649412933697b3a880b",
           "role": "S5 wrapper: finite-flatness and rank-one fibre of the level-model norm map"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_fibreMap0_pi.lean",
+          "blob_sha": "a4394903e71a8faebdc41645a3dad52bf474987c",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_fibreMap0_pi (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_pi.lean",
+          "blob_sha": "ab842430af8db9b0900a41ddc6a60038265f617a",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_pi (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_isReduced_pullback_ker_fibreRestrictAlong_normHom_of_comp_eq.lean",
@@ -5543,6 +5993,11 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_eq_charLGeomPlaceOfPoint_of_ord_pos.lean",
+          "blob_sha": "65917bd5de5008bb30a8bdad99568f27f4840bf7",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_eq_charLGeomPlaceOfPoint_of_ord_pos (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_eq_cosetTwoVarPoly_of_forall_isRoot.lean",
           "blob_sha": "7bcffb5be629c63d93e5588086c1ff562a98dc8d",
           "role": "S5 special-fibre separability dependency: ModularCurve_eq_cosetTwoVarPoly_of_forall_isRoot (theorem wrapper)"
@@ -5568,6 +6023,11 @@
           "role": "S5 construction of J0(Np) Neron data"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_exists_modularPolynomialData_evalSymm.lean",
+          "blob_sha": "2ed19e1d0eb90ee2c44fba3ab98db2866e145bb8",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_exists_modularPolynomialData_evalSymm (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_exists_monic_evalAtJ_jqN_eq_zero.lean",
           "blob_sha": "1fc0f750d29f068e56563ee88c29f558bf28ea77",
           "role": "S5 special-fibre separability dependency: ModularCurve_exists_monic_evalAtJ_jqN_eq_zero (theorem wrapper)"
@@ -5586,6 +6046,11 @@
           "path": "Theorems/Thm_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull.lean",
           "blob_sha": "8961e0574ca09948dd0d27687f77725e406584ef",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_finiteDimensional_and_isSeparable_adjoin_jGeomGen_of_isSeparable_jqNModC.lean",
+          "blob_sha": "5088631bb00d85737d2dbd0a5e4502797008fe79",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_finiteDimensional_and_isSeparable_adjoin_jGeomGen_of_isSeparable_jqNModC (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_finrank_adjoin_jqN_eq_dedekindPsi.lean",
@@ -5643,6 +6108,21 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_functionFieldGeneration (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_genus_eq_genusFF_modularFunctionFieldBar.lean",
+          "blob_sha": "3859451a93a66beaac1b8a908187e2899fdcb875",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_genus_eq_genusFF_modularFunctionFieldBar (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_genus_modularFunctionFieldBar_eq_genusFormula.lean",
+          "blob_sha": "02d53b90377d902a85fc8a654ae393fcf8dc1a21",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_genus_modularFunctionFieldBar_eq_genusFormula (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_genusFF_modularFunctionFieldBar_mul_add_one_eq_of_ssPlaces.lean",
+          "blob_sha": "80ea53b404368493460c2269317da15646578a7e",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_genusFF_modularFunctionFieldBar_mul_add_one_eq_of_ssPlaces (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_genusFF_modularFunctionFieldFullC_eq_genusFF_modularFunctionFieldBar.lean",
           "blob_sha": "037a51e019a07e3c8a78d652462aca5e9939be72",
           "role": "Genus comparison for full and algebraic-closure modular-function fields (theorem wrapper)"
@@ -5658,6 +6138,11 @@
           "role": "Marked Gram matrix wrapper"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_hasCanonicalDivisor_modularFunctionFieldBar.lean",
+          "blob_sha": "5293bfad8a120712ecbf84384b4ac92af21c216a",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_hasCanonicalDivisor_modularFunctionFieldBar (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_hasJZeroNeronAtPDataCore.lean",
           "blob_sha": "6bf442dececd2f50f53177f6f2e175a9ad2aaf7b",
           "role": "S5 Neron data core theorem wrapper"
@@ -5671,6 +6156,11 @@
           "path": "Theorems/Thm_ModularCurve_hasLowerLevelTorsion_of_finiteFlat_rankTwo_heckeTorsion.lean",
           "blob_sha": "1ed38b2127098d6647e432cc4b4ed0f64114e3bc",
           "role": "S5 finite-flat rank-two torsion descent theorem"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_hasPrincipalDivisors_modularFunctionFieldC_of_perfectField.lean",
+          "blob_sha": "5dab797af0311bd2504c34c53d43ff74c83267e3",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_hasPrincipalDivisors_modularFunctionFieldC_of_perfectField (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_hasSum_jNum_qParam.lean",
@@ -5866,6 +6356,26 @@
           "path": "Theorems/Thm_ModularCurve_inertiaField_comap_isDVR_and_residue_surjective_and_place_fixed.lean",
           "blob_sha": "558363d242cd89e5cacb34286dab92e7a1b72745",
           "role": "S5 fixed-field residue extension and fixed place"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_isIntegral_jqNModC_all_of_modularPolynomialFamily.lean",
+          "blob_sha": "97f5ffb30299d499b3d9fd0a9d6dca7e50cae8cf",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_isIntegral_jqNModC_all_of_modularPolynomialFamily (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_isIntegral_jqNModC_all.lean",
+          "blob_sha": "b43b0da2bc19e6bb1cf1e7a125ae39e8a86eff5c",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_isIntegral_jqNModC_all (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_isSeparable_jqNModC_of_modularPolynomialData.lean",
+          "blob_sha": "21e00dd576921b5cf0da5ca20de4525bc8413d21",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_isSeparable_jqNModC_of_modularPolynomialData (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_isSeparable_jqNModC_of_natCast_ne_zero.lean",
+          "blob_sha": "a71b9e70a4f4b6d0a0a2e09db57b9d6e4cdcd018",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_isSeparable_jqNModC_of_natCast_ne_zero (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_JHNeronObjectAtP_exists_abqFibre_descent_zmodp.lean",
@@ -6103,6 +6613,11 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_laurent_qParam_coeff_unique (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_le_dedekindPsi.lean",
+          "blob_sha": "ab327f8abd28b9979cbfb104ca5bb00ff77193ae",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_le_dedekindPsi (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_mazurQuotientSpecialization_heckeModuleBar.lean",
           "blob_sha": "8c44403252eb7f7d6a6b0319600238cebf4be1d8",
           "role": "S3 source-level dependency audit"
@@ -6168,6 +6683,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_ModularPolynomialData_transposeToAdjoin_monic_of_qExpansion (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_modularPolynomialFamily.lean",
+          "blob_sha": "c67bb830b85da5dce10585799c7df5916725a30f",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_modularPolynomialFamily (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
           "blob_sha": "fb10d2f9caca49fd2e816757bf92393ebc70f701",
           "role": "S3 source-level dependency audit"
@@ -6193,6 +6713,11 @@
           "role": "S5 torsion cardinality from supersingular node places"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_natCard_moduliPoint_j_eq_eq_dedekindPsi_of_ne_zero.lean",
+          "blob_sha": "2c9ef3a2bfd5307ccd8bb6729b3e561edfd29b5a",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_natCard_moduliPoint_j_eq_eq_dedekindPsi_of_ne_zero (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_natCard_torsion_jZero_eq_pow_finrank_periodLattice.lean",
           "blob_sha": "25d2c6ec6edc5c857b7823fa0a2ebfd5c1e76e91",
           "role": "Torsion cardinality from period-lattice rank (theorem wrapper)"
@@ -6201,6 +6726,21 @@
           "path": "Theorems/Thm_ModularCurve_nonempty_modularPolynomialData.lean",
           "blob_sha": "5fbf4588d28be4ee1b84fa950af0b3f8ee0b602d",
           "role": "S5 special-fibre separability dependency: ModularCurve_nonempty_modularPolynomialData (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_nuThree_prime.lean",
+          "blob_sha": "5297b260cdbd9b09f9d137a734a6da622a667bd2",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_nuThree_prime (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_nuTwo_prime.lean",
+          "blob_sha": "8265319ded5ea91142234d3ace61b64fed35ae9b",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_nuTwo_prime (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ofNat1728_mem_ssJSet_iff.lean",
+          "blob_sha": "87bc0dfa725a2e2230b89582d145e1877672528b",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ofNat1728_mem_ssJSet_iff (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_one_le_coeff_jq.lean",
@@ -6303,6 +6843,16 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_PhiGen_splits_prime_at_slot (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_PhiGen_sum_qTwist_coeff.lean",
+          "blob_sha": "8cf26db80b3b43c9fa60860f7f8b06a0f457354a",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_PhiGen_sum_qTwist_coeff (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_place_deg_eq_one_of_isAlgClosed.lean",
+          "blob_sha": "20be9d2648137863edf041c6adbffd5064313131",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_place_deg_eq_one_of_isAlgClosed (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_qExpansion_cosetTranslate_eq_cosetSubst.lean",
           "blob_sha": "671721f61ab79752ad3c42d1dcbe1b552c0a3b62",
           "role": "S5 special-fibre separability dependency: ModularCurve_qExpansion_cosetTranslate_eq_cosetSubst (theorem wrapper)"
@@ -6353,9 +6903,29 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_separable_cosetTwoVarPoly (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_ssCountFormula_eq_genus.lean",
+          "blob_sha": "874843b282f4f28c632b28416d7499669b7b9e7b",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ssCountFormula_eq_genus (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ssJSet_finite.lean",
+          "blob_sha": "77e2320399e051445020d73396f7f83cce1702b2",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ssJSet_finite (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ssJSet_nonempty.lean",
+          "blob_sha": "38011cb2f4988ac5aecac914dc046df0f95c5eee",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ssJSet_nonempty (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_ssPlaces_finite.lean",
           "blob_sha": "c3f8c5e5ab465eaa6a645ebbbbe51f4411948f10",
           "role": "S5 wrapper: finiteness of supersingular places"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ssPlaces_nonempty.lean",
+          "blob_sha": "b213406bb06faa609a1303dd9cecc01abada0e20",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_ssPlaces_nonempty (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_surjOn_reductionModL_torsion_of_not_dvd.lean",
@@ -6368,6 +6938,21 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_theta_coeff.lean",
+          "blob_sha": "59671b5ef3f2b4102fb3aa91a3c70e2701b5e02f",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_theta_coeff (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_theta_mul.lean",
+          "blob_sha": "3a5e34c2c78cb8c9b3f90105a1307241d3a292c3",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_theta_mul (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_three_mul_natCard_moduliPoint_j_eq_zero_eq_dedekindPsi_add_two_mul_nuThree_of_ne_zero.lean",
+          "blob_sha": "23bcd45aae220851f337553512a557423cc5defe",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_three_mul_natCard_moduliPoint_j_eq_zero_eq_dedekindPsi_add_two_mul_nuThree_of_ne_zero (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_transcendental_jq.lean",
           "blob_sha": "f8b39608356e112a73bcb31b2127e7f6854ff4c9",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_transcendental_jq (theorem wrapper)"
@@ -6376,6 +6961,21 @@
           "path": "Theorems/Thm_ModularCurve_transcendental_jqModC.lean",
           "blob_sha": "d42bca6076af2e4d77a7f4be7444bc3594ea8ed2",
           "role": "S5 special-fibre separability dependency: ModularCurve_transcendental_jqModC (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_two_mul_natCard_moduliPoint_j_eq_1728_eq_dedekindPsi_add_nuTwo_of_ne_zero.lean",
+          "blob_sha": "7882725fb87e3ea94a726f581b1942b877faa609",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_two_mul_natCard_moduliPoint_j_eq_1728_eq_dedekindPsi_add_nuTwo_of_ne_zero (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_zero_mem_ssJSet_iff.lean",
+          "blob_sha": "2c4514f7048c1d57c17188d0b9dc374725b6a7ed",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_zero_mem_ssJSet_iff (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_zero_mem_ssJSet_of_lt_five.lean",
+          "blob_sha": "ab463c8def2d51775586d3546b778a3d5c82399d",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_zero_mem_ssJSet_of_lt_five (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean",
@@ -6391,6 +6991,11 @@
           "path": "Theorems/Thm_Module_exists_mumfordTruncation_of_flat_complex.lean",
           "blob_sha": "b623c26d95d81dd778cf245981692926f139a64f",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Module_exists_mumfordTruncation_of_flat_complex (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Module_exists_notMem_and_free_localizedModule_of_isIntegrallyClosed_of_ringKrullDim_le_one.lean",
+          "blob_sha": "fa0ff100e7a6b0683bc46de652a4177e3a1078bc",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: Module_exists_notMem_and_free_localizedModule_of_isIntegrallyClosed_of_ringKrullDim_le_one (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Module_finitePresentation_of_rankAtStalk_eq.lean",
@@ -6738,6 +7343,11 @@
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ValuationSubring_residueField_charP_of_liesOverPrime (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_WeierstrassCurve_Affine_evalEval_psi_sq.lean",
+          "blob_sha": "57cb1dd4290884e77b9b9d2277ca71d4116d6718",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: WeierstrassCurve_Affine_evalEval_psi_sq (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_WeierstrassCurve_Affine_Point_eval_psiSq_eq_zero_of_smul_eq_zero.lean",
           "blob_sha": "363914be5fb9df71d86a8879db7cca0df7960154",
           "role": "Division-polynomial vanishing from torsion (theorem wrapper)"
@@ -6753,9 +7363,19 @@
           "role": "Point scalar-annihilation criterion (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_WeierstrassCurve_Affine_Point_two_smul_some_eq_zero_iff.lean",
+          "blob_sha": "0256b4676bc26f4d19d42e2c853831f9ad7bf862",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: WeierstrassCurve_Affine_Point_two_smul_some_eq_zero_iff (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_WeierstrassCurve_Affine_Point_vcInvFun_add.lean",
           "blob_sha": "9aa1a0da8e0c821ff697c01058333ba1683bd122",
           "role": "Additivity of the inverse variable-change point map (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_Affine_Point_zsmul_some_eq_some_div.lean",
+          "blob_sha": "b594f281671193b35e47d7f78251c0c174deffb6",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: WeierstrassCurve_Affine_Point_zsmul_some_eq_some_div (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_WeierstrassCurve_apOfModel_congr_of_torsionGaloisCongruent.lean",
@@ -6853,6 +7473,11 @@
           "role": "S4 residual modularity transfer across the switch"
         },
         {
+          "path": "Theorems/Thm_WeierstrassCurve_j_pow_q_sq_eq_j_of_forall_q_zsmul_eq_zero.lean",
+          "blob_sha": "b0166697b41cdc2c359c4e497ebf5207668754b3",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: WeierstrassCurve_j_pow_q_sq_eq_j_of_forall_q_zsmul_eq_zero (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_WeierstrassCurve_mazurStepThree_not_inZeroComponentAt.lean",
           "blob_sha": "e2907ace6e782134912a095b84f4d5f9ba9ec1fd",
           "role": "S3 specialized Mazur/Eisenstein theorem wrapper: exclusion from the identity component at the residual prime"
@@ -6881,6 +7506,11 @@
           "path": "Theorems/Thm_WeierstrassCurve_nnnorm_twistParam_eq_one.lean",
           "blob_sha": "7925480f36a330b1b1ab8785e86d1f3ffa144798",
           "role": "Weierstrass twist-parameter norm relation (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_Psi2Sq_ne_zero_of_isElliptic.lean",
+          "blob_sha": "08244956ca275cc14ccfd160a4e6d79b337fee9f",
+          "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: WeierstrassCurve_Psi2Sq_ne_zero_of_isElliptic (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_WeierstrassCurve_threeFiveAuxiliaryCurveExists.lean",
