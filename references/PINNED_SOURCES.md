@@ -1759,3 +1759,26 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_ModularForm_levelOne_eq_zero_of_lt_order_qExpansion.lean | 34c60c8b1e5abc786bce9b85cd7993f6f7771076 | S5 JZero period-map foundation: uses the level-one dimension formula and q-expansion order comparison |
 | Definitions/Def_ModularCurve_PeriodMap.lean | 6c3b9e6eebd4ecf8942433264c5c7c6dc61e305f | S5 JZero period-map supporting definition: equivariant primitives, parabolic homomorphisms and period homomorphisms |
 | Definitions/Def_ModularCurve_PeriodMapBundled.lean | 09af41969f0f444f7a02842453394b421e24406b | S5 JZero period-map supporting definition: bundled cusp-form primitives and canonical period-map selection |
+
+
+## 37. File-level pins for the S5 complex-place dictionary construction
+
+| Path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_ModularCurve_exists_complexPlaceDictionary.lean | d63f22db51d4d81768895207250c206927350c03 | S5 JZero complex-place construction: construction of the complex-place dictionary on the modular function field |
+| P2M/Sol/S_ModularCurve_exists_complexPlaceDictionary.lean | db079531b72a4b8afc417b4289dc2471147c89f2 | S5 JZero complex-place construction: builds the valuation and meromorphic-order dictionary from Laurent q-expansions and realizations |
+| Theorems/Thm_ModularCurve_exists_modularForm_mul_qExpansion_eq_of_mem_laurentBaseChange.lean | 0ca7725374bca8b41b6bb3b391fa4ffdb9a55473 | S5 JZero complex-place construction: realization of a Laurent-base-change element as a quotient of modular forms times its q-expansion |
+| P2M/Sol/S_ModularCurve_exists_modularForm_mul_qExpansion_eq_of_mem_laurentBaseChange.lean | d7819dc4a24604d82c3545a2cf524e11d92cf283 | S5 JZero complex-place construction: reduces Laurent-base-change membership to a ratio of modular forms |
+| Theorems/Thm_ModularCurve_realize_eq_div.lean | 33b9bb9b9d0de478f24669973d6fa49f16bfb3c1 | S5 JZero complex-place construction: realization function equals the modular-form quotient supplied by a representation |
+| P2M/Sol/S_ModularCurve_realize_eq_div.lean | 9b98f0320f2f420df8ba39b3cf403c987be8b8ec | S5 JZero complex-place construction: unfolds realization and identifies its chosen numerator and denominator |
+| Theorems/Thm_AlgebraicCurve_Place_exists_of_orderMap.lean | 75a0fba0bc9e4a34a7329a7fd4a4730e99133796 | S5 JZero complex-place construction: existence of a place associated with an order map |
+| P2M/Sol/S_AlgebraicCurve_Place_exists_of_orderMap.lean | 18a9471a4ef6210ad0ae0b5d0195a212b992e372 | S5 JZero complex-place construction: constructs the valuation subring and place from the order map |
+| Theorems/Thm_ModularCurve_exists_modularForm_mul_qExpansion_eq_coeffEmb_qExpand_jq.lean | 17f6d238a6b4595310aa1cee85fd76ff613da7c3 | S5 JZero complex-place construction: modular-form quotient representation for the coefficient-embedded q-expansion of j |
+| P2M/Sol/S_ModularCurve_exists_modularForm_mul_qExpansion_eq_coeffEmb_qExpand_jq.lean | 7a206d8c19b449592f6d3a484817e986fd6b3f59 | S5 JZero complex-place construction: transports the level-one j q-expansion representation to Gamma0 by degeneracy |
+| Theorems/Thm_ModularCurve_exists_gamma0_qExpansion_div_eq_jqNModC.lean | ee508a50189b12e08ce8356c220b8a3f197229b3 | S5 JZero complex-place construction: modular-form quotient representation of the level-N j-series |
+| P2M/Sol/S_ModularCurve_exists_gamma0_qExpansion_div_eq_jqNModC.lean | 05d33cecca697c06204e197fab05156f829baed0 | S5 JZero complex-place construction: uses the E4/discriminant identity, Gamma0 degeneracy and Laurent q-parameter uniqueness |
+| Theorems/Thm_ModularForm_exists_degeneracy_Gamma0.lean | 346568fe2e808121a2fb9fafae765bd7906ffa37 | S5 JZero complex-place construction: existence of a modular form at a divisible Gamma0 level via degeneracy |
+| P2M/Sol/S_ModularForm_exists_degeneracy_Gamma0.lean | 7f8cc2d61e00152ae2c32c335d151efc6ce5e131 | S5 JZero complex-place construction: restricts a modular form and composes with the Hecke diagonal action |
+| Theorems/Thm_ModularCurve_qParam_coeff_unique.lean | 5cae87f062653795a90f480ba4347715cd610ce3 | S5 JZero complex-place construction: uniqueness of coefficients in a convergent q-parameter power series |
+| P2M/Sol/S_ModularCurve_qParam_coeff_unique.lean | 4d2bc1c48f66b380496dbcf072f387e66f120ab6 | S5 JZero complex-place construction: analytic continuation and power-series coefficient uniqueness on the upper half-plane |
+| Definitions/Def_ModularCurve_ComplexPlaceDictionary.lean | 79c16cf65a07a165a79940f9c7a88edf4fa5fc96 | S5 JZero complex-place construction: defines realization of Laurent-series elements and the complex-place valuation/order dictionary |

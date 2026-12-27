@@ -908,6 +908,20 @@ This closes only the period-map/finite-dimensionality foundation. The parent Hec
 
 S5 remains **PARTIALLY_SOURCE_AUDITED**. No full upstream Lean replay is claimed.
 
+## 6.35 Construction of the complex-place dictionary from Laurent q-expansions
+
+The JZero Hecke-equivariant Pic0/period-lattice theorem needs a dictionary assigning to each point of the upper half-plane a place of the Laurent-base-changed modular function field. The dictionary records a positive ramification index, invariance under Gamma0, a characterization of its valuation subring by boundedness of the realization function near the point, and a meromorphic-order formula relating the realization to the place order.
+
+This pass pins the construction theorem and its direct support. The main proof uses three ingredients: a modular-form quotient representation for each element of the Laurent-base-change field; the identification of the realization function with the quotient in that representation; and existence of a valuation place from the resulting order map.
+
+The quotient representation has a short recursive q-expansion chain. The general Laurent-base-change representation reduces to the coefficient-embedded q-expansion of j. That theorem transports the level-one E4-cubed/discriminant representation to Gamma0 using the degeneracy map. The Gamma0 construction depends on the already pinned j q-expansion identity, the new modular-form degeneracy pair, and Laurent q-parameter coefficient uniqueness. The latter theorem was already pinned in the prior q-expansion audit; this pass adds its lower q-parameter coefficient uniqueness theorem. The place-from-order-map and realize-equals-quotient solutions have no additional custom theorem imports.
+
+This pass adds **eight theorem-wrapper/solution pairs (16 exact file pins) and one supporting definition (17 pins total)**. The ComplexPlaceDictionary definition imports X0, LaurentCoeff and DivisorClassGroup, all already pinned. The direct custom theorem graph of the selected dictionary-construction theorem now closes within this pass or reuses the previously pinned Laurent q-parameter uniqueness and j q-expansion results.
+
+This does **not** yet prove that every complex place corresponds to a unique upper-half-plane point. The separate `ComplexPlaceDictionary_exists_pt_eq_of_mem` proof remains open and includes transcendence/finite-dimensionality, chart-algebra integrality, bounded-realization integrality and point-place comparison. Abel–Jacobi/principal-divisor equivalence, the Hecke action on the divisor map, prime-level Hecke norm inputs, and the constant-field genus/Riemann–Roch branch also remain open.
+
+S5 remains **PARTIALLY_SOURCE_AUDITED**. No full upstream Lean replay is claimed.
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

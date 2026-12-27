@@ -260,3 +260,8 @@ Section 6.33 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) c
 ## S5 period-map and Hecke-stable lattice foundation
 
 Section 6.34 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the period-map prerequisite layer for JZero divisibility: equivariant primitives, fullness of the period-map range, Hecke stability of the period lattice, and finite-dimensionality of cusp forms on Gamma0. Nine theorem-wrapper/solution pairs (18 file pins) and two period-map definitions (20 pins total) were added. The custom theorem imports close within this set. The complex-place dictionary, Abel–Jacobi/principal-divisor, Hecke divisor-action and prime-level norm/finiteness branches remain open.
+
+
+## S5 complex-place dictionary construction
+
+Section 6.35 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records construction of the complex-place dictionary from Laurent q-expansions: modular-form quotient representation, realization identity, order-map place construction, Gamma0 degeneracy and q-parameter coefficient uniqueness. Eight theorem-wrapper/solution pairs (16 pins) and the ComplexPlaceDictionary definition (17 pins total) were added. The direct custom theorem imports close within this slice or reuse earlier q-expansion pins. The point-place identification and Abel–Jacobi/Hecke divisor-map branches remain open.

@@ -8641,6 +8641,91 @@
           "path": "Definitions/Def_ModularCurve_PeriodMapBundled.lean",
           "blob_sha": "09af41969f0f444f7a02842453394b421e24406b",
           "role": "S5 JZero period-map supporting definition: bundles cusp-form primitives and the canonical period-map selection"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_complexPlaceDictionary.lean",
+          "blob_sha": "d63f22db51d4d81768895207250c206927350c03",
+          "role": "S5 JZero complex-place construction: construction of the complex-place dictionary on the modular function field (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_complexPlaceDictionary.lean",
+          "blob_sha": "db079531b72a4b8afc417b4289dc2471147c89f2",
+          "role": "S5 JZero complex-place construction: builds the valuation/meromorphic-order dictionary from Laurent q-expansions and realizations (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_modularForm_mul_qExpansion_eq_of_mem_laurentBaseChange.lean",
+          "blob_sha": "0ca7725374bca8b41b6bb3b391fa4ffdb9a55473",
+          "role": "S5 JZero complex-place construction: realization of a Laurent-base-change element as a quotient of modular forms times its q-expansion (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_modularForm_mul_qExpansion_eq_of_mem_laurentBaseChange.lean",
+          "blob_sha": "d7819dc4a24604d82c3545a2cf524e11d92cf283",
+          "role": "S5 JZero complex-place construction: reduces membership in the Laurent-base-change field to a ratio of modular forms (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_realize_eq_div.lean",
+          "blob_sha": "33b9bb9b9d0de478f24669973d6fa49f16bfb3c1",
+          "role": "S5 JZero complex-place construction: realization function equals the quotient supplied by a modular-form representation (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_realize_eq_div.lean",
+          "blob_sha": "9b98f0320f2f420df8ba39b3cf403c987be8b8ec",
+          "role": "S5 JZero complex-place construction: unfolds the realization definition and identifies its chosen numerator and denominator (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_of_orderMap.lean",
+          "blob_sha": "75a0fba0bc9e4a34a7329a7fd4a4730e99133796",
+          "role": "S5 JZero complex-place construction: existence of a place associated with an order map (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_of_orderMap.lean",
+          "blob_sha": "18a9471a4ef6210ad0ae0b5d0195a212b992e372",
+          "role": "S5 JZero complex-place construction: constructs the valuation subring and its place from the order map (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_modularForm_mul_qExpansion_eq_coeffEmb_qExpand_jq.lean",
+          "blob_sha": "17f6d238a6b4595310aa1cee85fd76ff613da7c3",
+          "role": "S5 JZero complex-place construction: modular-form quotient representation for the coefficient-embedded q-expansion of j (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_modularForm_mul_qExpansion_eq_coeffEmb_qExpand_jq.lean",
+          "blob_sha": "7a206d8c19b449592f6d3a484817e986fd6b3f59",
+          "role": "S5 JZero complex-place construction: transports the level-one j q-expansion representation to Gamma0 by degeneracy (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_gamma0_qExpansion_div_eq_jqNModC.lean",
+          "blob_sha": "ee508a50189b12e08ce8356c220b8a3f197229b3",
+          "role": "S5 JZero complex-place construction: modular-form representation of the level-N j-series as a quotient of q-expansions (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_gamma0_qExpansion_div_eq_jqNModC.lean",
+          "blob_sha": "05d33cecca697c06204e197fab05156f829baed0",
+          "role": "S5 JZero complex-place construction: uses the E4/discriminant expression, degeneracy of modular forms and Laurent q-parameter coefficient uniqueness (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularForm_exists_degeneracy_Gamma0.lean",
+          "blob_sha": "346568fe2e808121a2fb9fafae765bd7906ffa37",
+          "role": "S5 JZero complex-place construction: existence of a modular form at a divisible Gamma0 level via degeneracy (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularForm_exists_degeneracy_Gamma0.lean",
+          "blob_sha": "7f8cc2d61e00152ae2c32c335d151efc6ce5e131",
+          "role": "S5 JZero complex-place construction: restricts the form and composes with the Hecke diagonal action (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_qParam_coeff_unique.lean",
+          "blob_sha": "5cae87f062653795a90f480ba4347715cd610ce3",
+          "role": "S5 JZero complex-place construction: uniqueness of coefficients in a convergent q-parameter power series (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_qParam_coeff_unique.lean",
+          "blob_sha": "4d2bc1c48f66b380496dbcf072f387e66f120ab6",
+          "role": "S5 JZero complex-place construction: analytic continuation and power-series coefficient uniqueness on the upper half-plane (proof module)"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_ComplexPlaceDictionary.lean",
+          "blob_sha": "79c16cf65a07a165a79940f9c7a88edf4fa5fc96",
+          "role": "S5 JZero complex-place supporting definition: defines realization of Laurent-series elements and the complex-place valuation/order dictionary"
         }
       ]
     },
