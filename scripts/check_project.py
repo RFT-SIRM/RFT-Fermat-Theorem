@@ -21,6 +21,7 @@ VALID_STATUSES = {
     "WRITTEN_PROOF",
     "EXACT_CERTIFICATE",
     "NUMERICALLY_REPRODUCED",
+    "SOURCE_AUDITED",
     "PROPOSED",
     "OPEN",
     "NOT_ESTABLISHED",
@@ -39,6 +40,7 @@ REQUIRED_FILES = (
     "OPEN_PROBLEMS.md",
     "references/PINNED_SOURCES.md",
     "proof_audit/PROOF_SPINE.md",
+    "proof_audit/STAGE_01_03_AUDIT.md",
     "RFTFermat/Target.lean",
     "CITATION.cff",
     "pyproject.toml",
@@ -137,6 +139,22 @@ def validate_project(root: Path = ROOT) -> list[str]:
         commit = source.get("commit")
         if commit is not None and not SHA_RE.fullmatch(str(commit)):
             errors.append(f"Invalid immutable commit for source {source_id}: {commit}")
+        file_pins = source.get("files", [])
+        if not isinstance(file_pins, list):
+            errors.append(f"File pins for source {source_id} must be a list.")
+            continue
+        seen_paths: set[str] = set()
+        for file_pin in file_pins:
+            file_path = file_pin.get("path")
+            blob_sha = file_pin.get("blob_sha")
+            if not isinstance(file_path, str) or not file_path:
+                errors.append(f"Source {source_id} has a file pin without a path.")
+                continue
+            if file_path in seen_paths:
+                errors.append(f"Source {source_id} has duplicate file pin: {file_path}")
+            seen_paths.add(file_path)
+            if not SHA_RE.fullmatch(str(blob_sha or "")):
+                errors.append(f"Source {source_id} has an invalid blob SHA for {file_path}.")
 
     claims = claims_doc.get("claims")
     if not isinstance(claims, list) or not claims:
