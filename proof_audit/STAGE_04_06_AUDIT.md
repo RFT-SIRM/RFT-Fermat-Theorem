@@ -515,3 +515,8 @@ The Kummer genus theorem relates the function-field genus of a splitting field o
 ### S5 constant-field genus-scaling: Riemann–Roch and adelic closure — §6.62
 
 The remaining six custom theorem imports of the Kummer genus-scaling proof are now pinned. They supply the rational-function-field Stichtenoth genus, adelic index-of-specialty, negative-degree section vanishing, H1 dimension, canonical-divisor genus identity, and the local differential expansion in a place. Their direct custom imports are already present in the registry. This closes the selected theorem-specific source graph through two import levels, but does not certify the transitive Mathlib proof foundations or replay the upstream Lean project. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 characteristic-nonzero Kummer genus and separable norm support — §6.63
+
+The characteristic-nonzero version of the Kummer genus-scaling theorem is now source-pinned with its separable ramification and norm prerequisites. The ramification-index proof uses a separable place norm formula, which in turn reduces to a relative ideal norm identity for a maximal prime. This supplies the alternate characteristic hypothesis needed by later arithmetic arguments. It does not close the separate finite-set ramification inequality or any Chebotarev/Eisenstein/Ribet comparison. S5 remains **PARTIALLY_SOURCE_AUDITED**.

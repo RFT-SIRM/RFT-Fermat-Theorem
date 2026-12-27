@@ -11111,6 +11111,46 @@
           "path": "P2M/Sol/S_AlgebraicCurve_exists_mem_D_eq_smul_D_of_isCurveOver.lean",
           "blob_sha": "116cf36f984b2615dc315050026c380fd054cf07",
           "role": "local differential is a valuation-ring multiple of a uniformizer differential (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_genusFF_sub_one_eq_of_isSplittingField_of_forall_dvd_ord_of_natCast_ne_zero.lean",
+          "blob_sha": "6b4241a714f19f137ca6b70dbc82060e31671bf5",
+          "role": "Kummer splitting-field genus scaling when the prime characteristic cast is nonzero (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_genusFF_sub_one_eq_of_isSplittingField_of_forall_dvd_ord_of_natCast_ne_zero.lean",
+          "blob_sha": "3f52ce8b44253c46e49b26960679237311caf61b",
+          "role": "Kummer splitting-field genus scaling when the prime characteristic cast is nonzero (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ramificationIndex_eq_one_of_forall_dvd_ord_of_isSeparable.lean",
+          "blob_sha": "dc5a95ea47757ccb39da376c7551a0be88413185",
+          "role": "ramification index one from place-order divisibility in a separable extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_one_of_forall_dvd_ord_of_isSeparable.lean",
+          "blob_sha": "7cb8f4772e09c4e78a1fbee0b8b826869cd9b71c",
+          "role": "ramification index one from place-order divisibility in a separable extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver_of_isSeparable.lean",
+          "blob_sha": "ab1cf0facf5d29dc5091ca0567c0d7b9041019ec",
+          "role": "place order of a field norm as the inertia-weighted fibre sum in a separable extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver_of_isSeparable.lean",
+          "blob_sha": "8a18df5c731eba387778cb95f20a8444d21436b1",
+          "role": "place order of a field norm as the inertia-weighted fibre sum in a separable extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_relNorm_eq_pow_of_isMaximal_of_isSeparable.lean",
+          "blob_sha": "558d18a9439d24d0337e300b58b798e90152c152",
+          "role": "relative ideal norm of a maximal prime as a ramification-free inertia-degree power (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_relNorm_eq_pow_of_isMaximal_of_isSeparable.lean",
+          "blob_sha": "769f8ab6bd6bab1f200b5353eccf51520c87c512",
+          "role": "relative ideal norm of a maximal prime as a ramification-free inertia-degree power (proof)"
         }
       ]
     },

@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.62 pins the six remaining direct theorem imports beneath the §6.61 Kummer genus-scaling proof: rational-function-field Stichtenoth genus, the genus-reached adelic index formula, negative-degree ell vanishing, H1 index identification, canonical-divisor ell/genus identity, and the local differential-multiple lemma (twelve exact pins). Together §§6.61–6.62 close the selected direct custom theorem-import graph of the Kummer genus-scaling theorem. Continue with the adjacent constant-field genus/degree comparison and ramification-valuation lemmas, then trace Frobenius/decomposition and the geometric abq-fibre/degeneracy branch. Chebotarev/Eisenstein/Ribet comparison and full upstream Lean replay remain separate acceptance gates; S5 stays PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.63 pins the characteristic-nonzero variant of the Kummer genus-scaling theorem, the separable ramification-index-one theorem, the separable place norm formula and the relative ideal-norm theorem (eight exact pins). This closes the variant theorem's direct import chain through the Kummer norm calculation. Next inspect `two_mul_genusFF_sub_one_ge_of_isSplittingField_X_pow_sub_C`, whose remaining direct imports include the ramification-degree sum, ramification-index/fibre-center comparison and a finite-set avoidance lemma; then continue the constant-field and Frobenius decomposition branches. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2264,7 +2264,15 @@
         "Theorems/Thm_AlgebraicCurve_ell_canonicalDivisor_eq_genus_of_riemannRoch.lean",
         "P2M/Sol/S_AlgebraicCurve_ell_canonicalDivisor_eq_genus_of_riemannRoch.lean",
         "Theorems/Thm_AlgebraicCurve_exists_mem_D_eq_smul_D_of_isCurveOver.lean",
-        "P2M/Sol/S_AlgebraicCurve_exists_mem_D_eq_smul_D_of_isCurveOver.lean"
+        "P2M/Sol/S_AlgebraicCurve_exists_mem_D_eq_smul_D_of_isCurveOver.lean",
+        "Theorems/Thm_AlgebraicCurve_genusFF_sub_one_eq_of_isSplittingField_of_forall_dvd_ord_of_natCast_ne_zero.lean",
+        "P2M/Sol/S_AlgebraicCurve_genusFF_sub_one_eq_of_isSplittingField_of_forall_dvd_ord_of_natCast_ne_zero.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_ramificationIndex_eq_one_of_forall_dvd_ord_of_isSeparable.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_one_of_forall_dvd_ord_of_isSeparable.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver_of_isSeparable.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver_of_isSeparable.lean",
+        "Theorems/Thm_AlgebraicCurve_relNorm_eq_pow_of_isMaximal_of_isSeparable.lean",
+        "P2M/Sol/S_AlgebraicCurve_relNorm_eq_pow_of_isMaximal_of_isSeparable.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",
