@@ -1,0 +1,67 @@
+# Roadmap
+
+Work proceeds through acceptance-gated stages. Do not promote a stage because a document or file exists; promote it only when its stated gate has passed.
+
+## R0 — Research foundation
+
+**IN PROGRESS**
+
+| Deliverable | Status |
+|---|---|
+| Exact FLT target and domain conventions | COMPLETE |
+| External Lean source and Mathlib revisions pinned | COMPLETE |
+| Primary bibliography and license boundary | COMPLETE |
+| Claims registry and integrity checks | COMPLETE |
+| Local Lean target bridge | IMPLEMENTED; build pending |
+| First CI run | PENDING |
+
+## R1 — External formalization audit
+
+**IN PROGRESS**
+
+| Session | Task | Acceptance gate |
+|---|---|---|
+| S1 | Inspect the exact target declaration and final bridge file | Elaborated target types recorded |
+| S2 | Map the top-level reduction and Frey package construction | Exact hypotheses and declarations recorded |
+| S3 | Audit residual irreducibility and the exceptional prime ranges | Each prime range and fallback proof identified |
+| S4 | Audit modularity and the 3–5 switch | Restricted modularity statements and dependencies recorded |
+| S5 | Audit level lowering and the level-two cusp-form contradiction | Exact level and local conditions recorded |
+| S6 | Inspect source tree, imports and axiom boundary | Reproducible static audit record complete |
+| S7 | Compare the external proof map with the primary papers | Differences and scope limitations documented |
+
+The full external build and checker run are not acceptance gates for ordinary CI. Their resource requirements are beyond standard hosted runners and must be assessed separately.
+
+## R2 — Classical reconstruction
+
+**NOT STARTED**
+
+1. Reconstruct exponent reduction.
+2. Derive and normalize the Frey package from a hypothetical counterexample.
+3. Verify the discriminant, conductor and semistability conditions used.
+4. Reconstruct the irreducibility argument with all prime cases.
+5. Reconstruct the precise modularity and residual modularity steps.
+6. Reconstruct level lowering to level two and the final contradiction.
+
+Acceptance requires a complete chain with exact hypotheses and references. A theorem name or informal summary is insufficient.
+
+## R3 — Local Lean verification
+
+**IN PROGRESS**
+
+- Build the exact target and positive/nonzero bridge.
+- Record local axiom output.
+- Add independently authored lemmas only when their statements and assumptions are clear.
+- Keep every local result separate from the external FLT theorem.
+
+## R4 — Independent verification and release readiness
+
+**NOT STARTED**
+
+- Freeze source pins and generated evidence.
+- Re-run the local workflow from a clean checkout.
+- Audit all links, metadata, licensing and claims.
+- Publish a pre-release only when the local checks pass and all external/local boundaries are explicit.
+
+## R5 — Further research
+
+Any new number-theoretic contribution must begin with an exact proposition, literature comparison and dependency audit. No result is promoted from analogy or numerical evidence alone.
