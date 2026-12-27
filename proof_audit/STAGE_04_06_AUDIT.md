@@ -500,3 +500,8 @@ The theorem `heckeInputsAlong_of_prime` packages the inputs needed for a prime-l
 ### S5 modular-polynomial and valuation support — §6.59
 
 This pass pins the direct modular-polynomial-data support for both degeneracy maps, the polynomial evaluation identity used by beta finite-along, and the two place-order lemmas used by the arithmetic ramification/norm calculations. It also pins `CharLFrobeniusGeomLevel`, a 1,594-line definition module imported by the positive-order wrapper. That definition is not transitively closed: it imports the Frobenius endomorphism and Pic0 structures, the modular fibre polynomial, and the unconditional geometric Frobenius identity, which remain the next source targets. The deeper Mathlib ideal factorization and norm foundations remain outside this pin set. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 characteristic-p Frobenius and prime-level Hecke closure — §6.60
+
+The four missing direct imports of `CharLFrobeniusGeomLevel` are now pinned: `FrobeniusEndo`, `FrobeniusEndoPic0`, `FibrePoly` and the unconditional geometric Frobenius identity. Their own direct dependencies (`KroneckerTransport` and the characteristic-p q-expansion power theorem) are included. Together with §§6.58–6.59, the selected prime-level Hecke input assembly now has its direct theorem/definition import graph represented in the registry: modular-polynomial alpha/beta integrality and finiteness, ramification–inertia, divisor norm and separability. The deeper Mathlib ideal factorization/norm proof foundations and full external Lean replay remain separate gates. S5 remains **PARTIALLY_SOURCE_AUDITED**.

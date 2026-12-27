@@ -2282,3 +2282,11 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | Theorems/Thm_AlgebraicCurve_Place_ord_eq_zero_iff_adicValuation_eq_one.lean | ecf3aa46642ec57b84d40bf64a6ccda32a301561 | order-zero iff adic valuation equals one (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_Place_ord_eq_zero_iff_adicValuation_eq_one.lean | 56bff7124ff414893d7c54321524688e552a4058 | order-zero iff adic valuation equals one (proof) |
 | Definitions/Def_ModularCurve_CharLFrobeniusGeomLevel.lean | a10c497b18017bc900abc37c3d921c98e0f75c83 | characteristic-p Frobenius action on the geometric modular-function field |
+| Definitions/Def_AlgebraicCurve_FrobeniusEndo.lean | d081d4e04a6ae5bc3a5e7eaf94fb56b4948e110e | Frobenius endomorphism structure and its integral norm witness |
+| Definitions/Def_AlgebraicCurve_FrobeniusEndoPic0.lean | 370f079cc740234d4dcf57066d6f22b17bb838a5 | Frobenius pullback/pushforward on places, divisors and Pic0 |
+| Definitions/Def_ModularCurve_FibrePoly.lean | 651b89a89ea45625ad2754c6f19c263f5a674a04 | modular-polynomial fibre reduction and characteristic-p factorization |
+| Definitions/Def_ModularCurve_KroneckerTransport.lean | f76d70ebd254780cd6202802fdffd2755ca0ad93 | q-expansion and modular-polynomial Kronecker transport |
+| Theorems/Thm_ModularCurve_frobenius_identity_geom_unconditional.lean | c9f32adb6bb53811c73573159c8e180e316a9132 | geometric Frobenius identity for the modular j-parameter (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_frobenius_identity_geom_unconditional.lean | 086aa0576a76ab6a97da58f8aa00cc765c9a8f01 | geometric Frobenius identity for the modular j-parameter (proof) |
+| Theorems/Thm_ModularCurve_map_intCast_pow_char_eq_qExpand.lean | dfd7d0e72c6f96c5ffd955f058b9ee8bf8eed71c | characteristic-p power identity for coefficient-mapped Laurent series (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_map_intCast_pow_char_eq_qExpand.lean | 07ea84cb4aab036210e303990b918c543e4a7025 | characteristic-p power identity for coefficient-mapped Laurent series (proof) |

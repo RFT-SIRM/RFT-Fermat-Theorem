@@ -10871,6 +10871,46 @@
           "path": "Definitions/Def_ModularCurve_CharLFrobeniusGeomLevel.lean",
           "blob_sha": "a10c497b18017bc900abc37c3d921c98e0f75c83",
           "role": "characteristic-p Frobenius action on the geometric modular-function field"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_FrobeniusEndo.lean",
+          "blob_sha": "d081d4e04a6ae5bc3a5e7eaf94fb56b4948e110e",
+          "role": "Frobenius endomorphism structure and its integral norm witness"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_FrobeniusEndoPic0.lean",
+          "blob_sha": "370f079cc740234d4dcf57066d6f22b17bb838a5",
+          "role": "Frobenius pullback/pushforward on places, divisors and Pic0"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_FibrePoly.lean",
+          "blob_sha": "651b89a89ea45625ad2754c6f19c263f5a674a04",
+          "role": "modular-polynomial fibre reduction and characteristic-p factorization"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_KroneckerTransport.lean",
+          "blob_sha": "f76d70ebd254780cd6202802fdffd2755ca0ad93",
+          "role": "q-expansion and modular-polynomial Kronecker transport"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_frobenius_identity_geom_unconditional.lean",
+          "blob_sha": "c9f32adb6bb53811c73573159c8e180e316a9132",
+          "role": "geometric Frobenius identity for the modular j-parameter (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_frobenius_identity_geom_unconditional.lean",
+          "blob_sha": "086aa0576a76ab6a97da58f8aa00cc765c9a8f01",
+          "role": "geometric Frobenius identity for the modular j-parameter (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_map_intCast_pow_char_eq_qExpand.lean",
+          "blob_sha": "dfd7d0e72c6f96c5ffd955f058b9ee8bf8eed71c",
+          "role": "characteristic-p power identity for coefficient-mapped Laurent series (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_map_intCast_pow_char_eq_qExpand.lean",
+          "blob_sha": "07ea84cb4aab036210e303990b918c543e4a7025",
+          "role": "characteristic-p power identity for coefficient-mapped Laurent series (proof)"
         }
       ]
     },

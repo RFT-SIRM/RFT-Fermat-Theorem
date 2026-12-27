@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.59 pins four modular-polynomial-data integrality/finiteness pairs, the modular-polynomial evaluation identity, two place-order lemmas, and the 1,594-line CharLFrobeniusGeomLevel definition (fifteen exact pins). The next direct imports of that definition are Frobenius endomorphism, Frobenius action on Pic0, fibre polynomial, and the unconditional geometric Frobenius identity. The 977-line ramification/inertia and 1,252-line divisor norm proofs also require lower valuation/factorization and ideal-norm imports. Continue with those exact dependencies; S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.60 pins the four direct Frobenius/fibre dependencies of CharLFrobeniusGeomLevel: the Frobenius endomorphism and Pic0 structures, fibre polynomial, Kronecker transport, and the unconditional geometric Frobenius identity with its characteristic-p q-expansion helper (eight exact pins). This closes the definition's direct import boundary. The selected prime-level Hecke assembly graph is now source-pinned through the modular-polynomial, alpha/beta integrality/finiteness, ramification–inertia, norm-formula and separability interfaces. Next audit the constant-field divisor/place/genus/Riemann–Roch/valuation branch, then the Frobenius/decomposition and abq-fibre/degeneracy branches; retain the Chebotarev/Eisenstein/Ribet and full upstream Lean replay gates. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2216,7 +2216,15 @@
         "P2M/Sol/S_AlgebraicCurve_Place_exists_ord_pos.lean",
         "Theorems/Thm_AlgebraicCurve_Place_ord_eq_zero_iff_adicValuation_eq_one.lean",
         "P2M/Sol/S_AlgebraicCurve_Place_ord_eq_zero_iff_adicValuation_eq_one.lean",
-        "Definitions/Def_ModularCurve_CharLFrobeniusGeomLevel.lean"
+        "Definitions/Def_ModularCurve_CharLFrobeniusGeomLevel.lean",
+        "Definitions/Def_AlgebraicCurve_FrobeniusEndo.lean",
+        "Definitions/Def_AlgebraicCurve_FrobeniusEndoPic0.lean",
+        "Definitions/Def_ModularCurve_FibrePoly.lean",
+        "Definitions/Def_ModularCurve_KroneckerTransport.lean",
+        "Theorems/Thm_ModularCurve_frobenius_identity_geom_unconditional.lean",
+        "P2M/Sol/S_ModularCurve_frobenius_identity_geom_unconditional.lean",
+        "Theorems/Thm_ModularCurve_map_intCast_pow_char_eq_qExpand.lean",
+        "P2M/Sol/S_ModularCurve_map_intCast_pow_char_eq_qExpand.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",
