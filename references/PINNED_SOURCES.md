@@ -2190,3 +2190,31 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | Theorems/Thm_AlgebraicCurve_Place_isSeparable_adjoin_of_ord_eq_one.lean | e693e4799ff464d53f5e6776bdfd87ce9e7d46aa | Theorem wrapper: order-one place gives a separable simple extension |
 | P2M/Sol/S_AlgebraicCurve_Place_isSeparable_adjoin_of_ord_eq_one.lean | d228d1b6028f9764a74fc34c53da6c5997c0f189 | Proof: order-one place gives a separable simple extension |
 
+## 50. File-level pins for the S5 place-evaluation and divisor-evaluation calculus
+
+All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The maximal-ideal/adic-valuation criterion used by the congruence proof was pinned in an earlier section and is intentionally not duplicated here.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicCurve_Place_evalAt_congr.lean | d5a76fab24d680c7594071fcbab313157da0e48a | residue evaluation respects valuation congruence (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_evalAt_congr.lean | 376dc709de914ea2b5418fae0d778a9441e4758c | residue evaluation respects valuation congruence (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_evalAt_algebraMap.lean | 48bfe43cb611ba263bd3867f8dc497e66918ddb3 | evaluation recovers base-field elements (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_evalAt_algebraMap.lean | 5850e9bc688b660489d5b32d648b752efc003fd7 | evaluation recovers base-field elements (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_evalAt_mul.lean | 67c78656263b2cb298e73cdf716088cff1180ec0 | multiplicativity at rational places (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_evalAt_mul.lean | 3e5244b721f0ceaee6e40ada0cf4e2e8f3839894 | multiplicativity at rational places (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_evalAt_inv.lean | bd3d1c052d98db6fe36069a87953abf0d804d403 | inversion at order-zero elements (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_evalAt_inv.lean | e46643de3afa5741e4206aa03090cc1fdefdf661 | inversion at order-zero elements (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_evalAt_zpow.lean | 1f1010a9fa0ee1f7b786ac1c2185103ef100d7fe | integer powers at order-zero elements (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_evalAt_zpow.lean | 6b674bd12d722160c1e728c854d3745293cf389c | integer powers at order-zero elements (proof) |
+| Theorems/Thm_AlgebraicCurve_Divisor_evalFun_add.lean | 8cfff20a8eebb19f316f5cfd5e7c2d36d9671249 | additivity over divisor addition (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_add.lean | 00ac693cfc8093be01584ba2a7778a8dbc0b8c98 | additivity over divisor addition (proof) |
+| Theorems/Thm_AlgebraicCurve_Divisor_evalFun_mul.lean | acc7d8592a4d56159344dbf901296839d288996e | multiplicativity in the function argument (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_mul.lean | 70aff7ffa9257a49918d0e8e9854923d0e525254 | multiplicativity in the function argument (proof) |
+| Theorems/Thm_AlgebraicCurve_Divisor_evalFun_ne_zero.lean | bc4e270d459c4d70d39097d6a1e79190c3ebe935 | nonvanishing of divisor evaluation (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_ne_zero.lean | a99f03882e3be5a39e7b0c909e115ed117825b5c | nonvanishing of divisor evaluation (proof) |
+| Theorems/Thm_AlgebraicCurve_Divisor_evalFun_zsmul.lean | fa766fd2e3918af4df72cbc45a49ba77945486e2 | integer scalar multiplication (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_zsmul.lean | daa3f3ee72570c9ccb82ce01544293a5bb4716dd | integer scalar multiplication (proof) |
+| Theorems/Thm_AlgebraicCurve_Divisor_evalFun_zpow_left.lean | 74ad5cbdd750b5beb925e75a8e4a7d6b2dd1b322 | integer powers in the function argument (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_zpow_left.lean | 628a6eaff74706c52a54b0120148762e1441da93 | integer powers in the function argument (proof) |
+| Theorems/Thm_AlgebraicCurve_Divisor_evalFun_single_sub_single.lean | d797daa3657f8c32694ad7e68d10b1d617c28e46 | evaluation of a difference of two single-place divisors (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_single_sub_single.lean | ea2bf87bcffeb8500049e8ac497193c45d2fa6a6 | evaluation of a difference of two single-place divisors (proof) |

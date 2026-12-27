@@ -26,3 +26,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added three place-transcendence/separability theorem-proof pairs (six exact pins) as §6.46, with the remaining recursive import branches explicitly left open.
 - Preserved S5 as PARTIALLY_SOURCE_AUDITED and kept full external Lean replay as a separate acceptance gate.
 
+### S5 source-audit update — 27 December 2026
+
+- Added eleven theorem-wrapper/solution pairs (22 exact pins) for place residue evaluation and divisor evaluation identities; reused the previously pinned maximal-ideal criterion.
+- Completed the direct custom-import inventory of the pinned rational-function-field degree-one proof file while keeping its full proof replay and transitive graph open.
+- Updated the live source map, audit status and continuation handoff; S5 remains PARTIALLY_SOURCE_AUDITED.
+

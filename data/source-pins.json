@@ -10476,6 +10476,116 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_isSeparable_adjoin_of_ord_eq_one.lean",
           "blob_sha": "d228d1b6028f9764a74fc34c53da6c5997c0f189",
           "role": "S5 Abel–Jacobi recursive dependency: Place order-one separability (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_evalAt_congr.lean",
+          "blob_sha": "d5a76fab24d680c7594071fcbab313157da0e48a",
+          "role": "S5 place evaluation dependency: residue evaluation respects valuation congruence (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_evalAt_congr.lean",
+          "blob_sha": "376dc709de914ea2b5418fae0d778a9441e4758c",
+          "role": "S5 place evaluation dependency: residue evaluation respects valuation congruence (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_evalAt_algebraMap.lean",
+          "blob_sha": "48bfe43cb611ba263bd3867f8dc497e66918ddb3",
+          "role": "S5 place evaluation dependency: evaluation recovers base-field elements (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_evalAt_algebraMap.lean",
+          "blob_sha": "5850e9bc688b660489d5b32d648b752efc003fd7",
+          "role": "S5 place evaluation dependency: evaluation recovers base-field elements (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_evalAt_mul.lean",
+          "blob_sha": "67c78656263b2cb298e73cdf716088cff1180ec0",
+          "role": "S5 place evaluation dependency: multiplicativity at rational places (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_evalAt_mul.lean",
+          "blob_sha": "3e5244b721f0ceaee6e40ada0cf4e2e8f3839894",
+          "role": "S5 place evaluation dependency: multiplicativity at rational places (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_evalAt_inv.lean",
+          "blob_sha": "bd3d1c052d98db6fe36069a87953abf0d804d403",
+          "role": "S5 place evaluation dependency: inversion at order-zero elements (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_evalAt_inv.lean",
+          "blob_sha": "e46643de3afa5741e4206aa03090cc1fdefdf661",
+          "role": "S5 place evaluation dependency: inversion at order-zero elements (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_evalAt_zpow.lean",
+          "blob_sha": "1f1010a9fa0ee1f7b786ac1c2185103ef100d7fe",
+          "role": "S5 place evaluation dependency: integer powers at order-zero elements (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_evalAt_zpow.lean",
+          "blob_sha": "6b674bd12d722160c1e728c854d3745293cf389c",
+          "role": "S5 place evaluation dependency: integer powers at order-zero elements (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_evalFun_add.lean",
+          "blob_sha": "8cfff20a8eebb19f316f5cfd5e7c2d36d9671249",
+          "role": "S5 divisor evaluation dependency: additivity over divisor addition (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_add.lean",
+          "blob_sha": "00ac693cfc8093be01584ba2a7778a8dbc0b8c98",
+          "role": "S5 divisor evaluation dependency: additivity over divisor addition (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_evalFun_mul.lean",
+          "blob_sha": "acc7d8592a4d56159344dbf901296839d288996e",
+          "role": "S5 divisor evaluation dependency: multiplicativity in the function argument (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_mul.lean",
+          "blob_sha": "70aff7ffa9257a49918d0e8e9854923d0e525254",
+          "role": "S5 divisor evaluation dependency: multiplicativity in the function argument (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_evalFun_ne_zero.lean",
+          "blob_sha": "bc4e270d459c4d70d39097d6a1e79190c3ebe935",
+          "role": "S5 divisor evaluation dependency: nonvanishing of divisor evaluation (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_ne_zero.lean",
+          "blob_sha": "a99f03882e3be5a39e7b0c909e115ed117825b5c",
+          "role": "S5 divisor evaluation dependency: nonvanishing of divisor evaluation (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_evalFun_zsmul.lean",
+          "blob_sha": "fa766fd2e3918af4df72cbc45a49ba77945486e2",
+          "role": "S5 divisor evaluation dependency: integer scalar multiplication (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_zsmul.lean",
+          "blob_sha": "daa3f3ee72570c9ccb82ce01544293a5bb4716dd",
+          "role": "S5 divisor evaluation dependency: integer scalar multiplication (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_evalFun_zpow_left.lean",
+          "blob_sha": "74ad5cbdd750b5beb925e75a8e4a7d6b2dd1b322",
+          "role": "S5 divisor evaluation dependency: integer powers in the function argument (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_zpow_left.lean",
+          "blob_sha": "628a6eaff74706c52a54b0120148762e1441da93",
+          "role": "S5 divisor evaluation dependency: integer powers in the function argument (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_evalFun_single_sub_single.lean",
+          "blob_sha": "d797daa3657f8c32694ad7e68d10b1d617c28e46",
+          "role": "S5 divisor evaluation dependency: evaluation of a difference of two single-place divisors (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_evalFun_single_sub_single.lean",
+          "blob_sha": "ea2bf87bcffeb8500049e8ac497193c45d2fa6a6",
+          "role": "S5 divisor evaluation dependency: evaluation of a difference of two single-place divisors (proof)"
         }
       ]
     },
