@@ -51,3 +51,14 @@ After S3 is complete, use [proof_audit/STAGE_04_06_SOURCE_MAP.md](../proof_audit
 - S6: exact type and proof of the vanishing theorem for weight-two cusp forms at level two.
 
 The stage map only records the upstream proof-path. Do not mark any of S4–S6 audited until exact declarations, proofs, hypotheses and local dependencies are inspected and file blob hashes are pinned.
+
+
+## S3 — large-prime dependency audit
+
+Start from [S3_LARGE_PRIME_CALL_INVENTORY.md](../proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md), which was mechanically extracted from the immutable 1,451-line proof file. Treat it only as an index.
+
+1. Classify every qualified identifier as theorem, definition, structure field, projection or local variable.
+2. Open the exact theorem declaration and proof file for every immediate external dependency.
+3. Trace the specialised Mazur/Eisenstein input into modular-curve, Jacobian, Néron-model and component-group dependencies.
+4. Record exact hypotheses, proof source, imported dependencies and blob SHA in the source registry.
+5. Keep S3 partial until the complete p ≥ 17 dependency graph has been reviewed.
