@@ -4,7 +4,7 @@ Work proceeds through acceptance-gated stages. Do not promote a stage because a 
 
 ## R0 — Research foundation
 
-**IN PROGRESS**
+**COMPLETE — LOCAL FOUNDATION AND BASELINE CI PASSED**
 
 | Deliverable | Status |
 |---|---|
@@ -12,8 +12,8 @@ Work proceeds through acceptance-gated stages. Do not promote a stage because a 
 | External Lean source and Mathlib revisions pinned | COMPLETE |
 | Primary bibliography and license boundary | COMPLETE |
 | Claims registry and integrity checks | COMPLETE |
-| Local Lean target bridge | IMPLEMENTED; build pending |
-| First CI run | PENDING |
+| Local Lean target bridge | COMPLETE; kernel checked |
+| First CI run | PASSED — Python 3.11/3.13, Lean build, axiom audit |
 
 ## R1 — External formalization audit
 
@@ -46,10 +46,10 @@ Acceptance requires a complete chain with exact hypotheses and references. A the
 
 ## R3 — Local Lean verification
 
-**IN PROGRESS**
+**LOCAL STATEMENT BRIDGE COMPLETE; FURTHER FORMAL WORK OPEN**
 
-- Build the exact target and positive/nonzero bridge.
-- Record local axiom output.
+- Build the exact target and positive/nonzero bridge — COMPLETE.
+- Record local axiom output — [propext].
 - Add independently authored lemmas only when their statements and assumptions are clear.
 - Keep every local result separate from the external FLT theorem.
 

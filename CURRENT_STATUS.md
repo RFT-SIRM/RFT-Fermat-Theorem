@@ -32,18 +32,20 @@ This is an external verification record. RFT-Fermat-Theorem has not rerun those 
 - Repository foundation and source pins: established.
 - Exact mathematical target: recorded.
 - External six-stage proof spine: mapped from the pinned source documentation.
-- Full theorem-by-theorem dependency audit: in progress.
+- Declaration-level source map: added; exact theorem types and dependencies still require inspection.
 - Classical reconstruction: outline only; not complete.
-- Local Lean statement bridge: implemented as a statement-level result, not as a proof of FLT.
-- Local Lean build and CI: pending first workflow result.
+- Local Lean statement bridge: kernel-checked locally; it proves only equivalence of formulations, not FLT.
+- Local Lean toolchain: Lean 4.37.1; Mathlib v4.37.1 at the pinned commit.
+- Local axiom audit: RFTFermat.positiveNat_iff_target reports [propext].
+- CI baseline: [run 52064962707](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52064962707) passed on commit 5955d6d9b7ab1a8d3e268feba57ccb66e9514674 (Python 3.11, Python 3.13, Lean build and axiom audit).
 - Independent full proof of FLT by this repository: not claimed.
 
 ## 5. Resource boundary
 
 The external README reports a from-scratch build of 60,475 modules and 13,499,329 lines. It reports a peak memory use of approximately 153 GB for the build and approximately 230 GB for the Comparator sequence. Those figures are upstream-reported resource observations, not measurements made by this repository.
 
-The ordinary GitHub-hosted CI therefore checks this repository's small local Lean target, documentation, source-pin registry and tests. It does not download or rebuild the full external proof tree.
+The ordinary GitHub-hosted CI checks this repository's small local Lean target, documentation, source-pin registry and tests. It does not download or rebuild the full external proof tree.
 
 ## 6. Next acceptance gate
 
-Complete a source-level map of the external theorem dependency graph, verify the exact hypotheses used in each of the six proof stages, and record any difference between the natural-language proof map and the elaborated Lean statements. See ROADMAP.md.
+Complete the declaration-level audit of exponent reduction, Frey-package construction and residual irreducibility. The exact entry points are collected in proof_audit/DECLARATION_MAP.md; the next-session handoff is docs/NEXT_SESSION.md.

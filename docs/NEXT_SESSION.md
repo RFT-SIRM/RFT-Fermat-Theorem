@@ -2,7 +2,7 @@
 
 Snapshot: 27 December 2026  
 Repository: https://github.com/RFT-SIRM/RFT-Fermat-Theorem  
-Default branch at creation: Основной  
+Default branch: Основной  
 Research author: Evgeny Zaprudnov · RFT-SIRM Research  
 ORCID: https://orcid.org/0009-0007-8052-390X
 
@@ -14,29 +14,30 @@ ORCID: https://orcid.org/0009-0007-8052-390X
 4. Work on one acceptance gate at a time.
 5. Inspect the exact diff before any source update.
 
-## Current state
+## Verified foundation
 
-- The repository was empty before the research foundation was created.
 - The exact FLT statement and domain conventions are recorded.
 - The complete external Lean formalization is pinned at 6e837e75355538c7f80bab5b956861e86c4eacc2.
 - MIT's separate verification record is pinned by URL and date.
-- The six-stage proof route is mapped from the upstream proof-path document.
-- The local Lean project is intended to contain only a statement formulation bridge.
-- Full external replay has not been run locally.
+- The six-stage proof route and a declaration entry-point map are recorded.
+- The local Lean target bridge is kernel-checked with Lean 4.37.1 / Mathlib v4.37.1.
+- The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
+- CI run 52064962707 passed on baseline commit 5955d6d9b7ab1a8d3e268feba57ccb66e9514674.
+- The external full proof build has not been replayed locally.
 - Full classical reconstruction is not complete.
 
-## Immediate next task
+## Immediate next task — R1/S1–S3
 
-Complete R1/S1–S3:
-1. Inspect Theorems/Thm_fermat_last_theorem.lean, FinalCheck.lean and the exact source modules for exponent reduction and the Frey package.
-2. Record declaration-level source links and exact hypotheses in a theorem dependency table.
-3. Inspect the irreducibility proof across the ranges p ≥ 17, p = 5, 7, 11, 13, and its special local branch.
-4. Update the proof map only after each declaration has been opened.
+1. Inspect Theorems/Thm_fermat_last_theorem.lean and FinalCheck.lean at the pinned external commit.
+2. Open the exact source declarations for exponent reduction and the Frey package.
+3. Record theorem types, hypotheses and source links in proof_audit/DECLARATION_MAP.md.
+4. Inspect residual irreducibility across p ≥ 17, p = 5, 7, 11, 13, and the special local branch.
+5. Update the source map only after each declaration has been opened and checked.
 
 ## Important constraints
 
 - Do not claim this repository has proved FLT.
 - Do not mark the external formalization as locally built.
-- Do not use standard CI runners for the multi-hundred-gigabyte checker sequence.
+- Do not use standard CI runners for the multi-hundred-gigabyte external checker sequence.
 - Do not copy external Lean source into this repository.
 - Keep mathematical proof, formal verification, local test results and software integration as separate evidence categories.

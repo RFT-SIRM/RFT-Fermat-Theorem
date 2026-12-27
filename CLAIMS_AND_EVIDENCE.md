@@ -27,7 +27,7 @@ The machine-readable registry is data/claims.json. This page defines the status 
 | FLT-DEF-001 | The classical FLT target and conventions are fixed. | ESTABLISHED_DEFINITION | Statement and domain conventions only. |
 | FLT-EXT-001 | A complete Lean 4 FLT formalization is published at the pinned external commit. | EXTERNAL_FORMALIZATION | External source only; not a locally reproduced build. |
 | FLT-EXT-002 | An MIT verification record reports successful independent checks of the pinned formalization in three equivalent statement forms. | EXTERNAL_VERIFICATION | External verification report dated 14 December 2026. |
-| FLT-LOCAL-001 | The positive-natural target is equivalent to Mathlib's nonzero-natural FLT statement. | OPEN | Local Lean source is present; status becomes LEAN_CHECKED_LOCAL only after the local kernel build is observed. |
+| FLT-LOCAL-001 | The positive-natural target is equivalent to Mathlib's nonzero-natural FLT statement. | LEAN_CHECKED_LOCAL | Lean 4.37.1 / Mathlib v4.37.1; kernel build passed; axiom audit reports [propext]. |
 | FLT-RECON-001 | A complete independent classical reconstruction is present. | OPEN | The current proof map is an outline, not a complete reconstruction. |
 | FLT-RFT-001 | This repository has independently proved Fermat's Last Theorem. | NOT_ESTABLISHED | No such claim is made. |
 
