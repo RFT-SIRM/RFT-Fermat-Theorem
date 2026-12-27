@@ -2440,3 +2440,7 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_CellDissection_exists_tree_cotree.lean | 9936192a8a4e57e51457123cbf98a30fc5a62bb1 | tree-cotree decomposition of the cell-dissection graph (proof) |
 | Theorems/Thm_AlgebraicCurve_CellDissection_exists_polygonWord.lean | 0ebc2abf3c3de7af22093e58df0ecff75d905a30 | polygon-word representation of the cell-dissection surface (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_CellDissection_exists_polygonWord.lean | cff9d87963bb5fcc0c688018a1e5555a8994909f | polygon-word representation of the cell-dissection surface (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_readDifferential_eventuallyEq_div_add_of_ordDifferential.lean | 77b65dab9aea986ef7f8793701f17451104f9656 | local Laurent expansion of a differential with residue term and analytic remainder (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_readDifferential_eventuallyEq_div_add_of_ordDifferential.lean | b395d31b2a03ad17a847857eca7948e9703e8894 | local Laurent expansion of a differential with residue term and analytic remainder (proof) |
+| Theorems/Thm_AlgebraicCurve_exists_pairedCellFamily.lean | 8cb8b8fbcb0f04a1926d1590cb2e2436e343e752 | existence of a paired finite cell family with compatible edges, coverage and Euler count (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_exists_pairedCellFamily.lean | 96b238f2c5fd6bb881555eed0671d5ee16aef31e | existence of a paired finite cell family with compatible edges, coverage and Euler count (proof) |

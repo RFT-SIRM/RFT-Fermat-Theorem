@@ -414,3 +414,7 @@ Section 6.71 adds seven theorem-wrapper/solution pairs (fourteen exact pins): ca
 ## S5 cell-dissection topology and period-lattice support
 
 Section 6.72 adds the CellDissection definition and seven theorem-wrapper/solution pairs (fifteen exact pins): fundamental cycles from a spanning tree, skew-symmetry of the chord matrix, real-span generation of the path-period lattice, local coefficient calculus, existence of a compatible cell dissection, tree-cotree decomposition, and polygon-word representation. These are core topological inputs to the raw path-integral reciprocity proof. The next direct imports are the place differential readout/addition identity and paired-cell-family existence; the larger reciprocity proof still depends on the remaining boundary, jump, residue and cycle identities.
+
+## S5 local differential Laurent expansion and paired cell family
+
+Section 6.73 adds the local differential readout theorem with a simple-pole residue term and analytic remainder, plus the 4,731-line paired-cell-family construction (four exact pins). The differential readout closes the last direct import of local coefficient calculus. The paired-cell-family proof constructs compatible paired radial cells, edge identifications, coverage, marked-point interiors and the Euler characteristic count. Its thirteen direct theorem imports remain open: fibre degree/ramification sums, Euler grid count, analytic coordinates, radial-region geometry/reparametrizations, dissection scale data and grid geometry.

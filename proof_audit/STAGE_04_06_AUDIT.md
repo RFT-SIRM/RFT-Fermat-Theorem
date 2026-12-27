@@ -565,3 +565,8 @@ The canonical local residue instance and the path-primitive, local-chart, Rieman
 ### S5 cell-dissection topology and period-lattice support — §6.72
 
 The cell-dissection structure and its graph/topology prerequisites are now source-pinned. This includes the fundamental cycle basis, chord-matrix skew symmetry, period-lattice real span, cell decomposition, tree-cotree and polygon-word data. Two direct imports under this layer remain open: the place differential readout/addition identity and paired-cell-family existence. The raw reciprocity proof still has further cell-boundary and residue/jump identities to audit. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 local differential Laurent expansion and paired cell family — §6.73
+
+The local differential readout identity is now pinned, closing its direct import. The paired-cell-family theorem is pinned at the source level, but its large construction still depends on thirteen unpinned theorem modules covering place-fibre counts, analytic coordinates and radial cell geometry. This is not a completed topological proof or a Lean replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.

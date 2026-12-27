@@ -11661,6 +11661,26 @@
           "path": "P2M/Sol/S_AlgebraicCurve_CellDissection_exists_polygonWord.lean",
           "blob_sha": "cff9d87963bb5fcc0c688018a1e5555a8994909f",
           "role": "polygon-word representation of the cell-dissection surface (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_readDifferential_eventuallyEq_div_add_of_ordDifferential.lean",
+          "blob_sha": "77b65dab9aea986ef7f8793701f17451104f9656",
+          "role": "local Laurent expansion of a differential with residue term and analytic remainder (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_readDifferential_eventuallyEq_div_add_of_ordDifferential.lean",
+          "blob_sha": "b395d31b2a03ad17a847857eca7948e9703e8894",
+          "role": "local Laurent expansion of a differential with residue term and analytic remainder (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_pairedCellFamily.lean",
+          "blob_sha": "8cb8b8fbcb0f04a1926d1590cb2e2436e343e752",
+          "role": "existence of a paired finite cell family with compatible edges, coverage and Euler count (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_pairedCellFamily.lean",
+          "blob_sha": "96b238f2c5fd6bb881555eed0671d5ee16aef31e",
+          "role": "existence of a paired finite cell family with compatible edges, coverage and Euler count (proof)"
         }
       ]
     },
