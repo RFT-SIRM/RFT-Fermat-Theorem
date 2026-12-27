@@ -938,6 +938,24 @@ The exported transcendence theorem proof uses the `BridgeSol` route and the alre
 The next open branch is the Abel–Jacobi equivalence between principal divisors and period-lattice membership, followed by the Hecke map-domain divisor relation and `heckeInputsAlong_of_prime` prime-level integrality/finiteness/norm-separability. The constant-field divisor/place/genus/Riemann–Roch/valuation branch, Frobenius/decomposition, the both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy case, Chebotarev/Eisenstein/Ribet comparison and full upstream Lean replay remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.37 Abel–Jacobi necessity: a principal divisor maps into the period lattice
+
+The target is `ModularCurve.ComplexPlaceDictionary.abelJacobi_mem_periodLattice_of_isPrincipal`. Given a finitely supported integer divisor on `ℍ` whose pushforward under the complex-place dictionary is principal, the theorem proves that its Abel–Jacobi sum belongs to the period lattice.
+
+The proof first extracts a nonzero function-field element `x` with the prescribed divisor. The Laurent-base-change representation theorem writes `x` as a quotient of modular forms with a q-expansion identity. The dictionary realization is therefore meromorphic and Gamma0-invariant. Its meromorphic order at a point is identified with the divisor coefficient multiplied by the ramification index. At places outside the dictionary image, the divisor coefficient vanishes: the q-parameter condition would otherwise identify that place with a dictionary point, contradicting the choice of place. This establishes the required order formula.
+
+The period argument then invokes `abelJacobi_mem_periodLattice_of_meromorphicOrderAt_eq`. The latter changes the ramification-weighted order formula into the orbit-stabilizer formula by using `two_mul_ramification_eq_card_stabilizer` and `pt_eq_pt_iff`. The cusp-limit hypotheses are supplied separately by `exists_tendsto_realize_smul_of_forall_ord_eq_zero`; its proof uses the q-expansion quotient representation and the previously pinned realization identities.
+
+This pass adds 13 theorem-wrapper/solution pairs (26 pins) and the supporting definition `AbelFibreSum` (one pin; 27 pins total). The pairs are:
+- principal-divisor-to-period-lattice theorem and its meromorphic-order and nonzero-cusp-limit helpers;
+- the orbit-stabilizer Abel-Jacobi period theorem, twice-ramification/stabilizer identity and dictionary-place orbit criterion;
+- the local Abel-fibre sum, period-integral transformation and level-one diagonal-Hecke q-expansion formula;
+- the stabilizer-divisibility bound and the local (E_4^3/\Delta) j-multiplicity formula;
+- q-expansion quotient membership in Laurent base change and the modular-form orbit-separation theorem.
+
+The immediate helper layer is now source-pinned through these 13 pairs. The selected solution files expose a further recursive layer which is not claimed closed here: the Abel-fibre local-constancy proof imports the finite-orbit/nonvanishing, residue/circle-integral, derivative and cusp-residue estimates; the period-integral transformation imports the primitive period-difference identity; the j-multiplicity calculation imports the modular transformation identity for (E_4^3/\Delta); q-expansion quotient membership imports the arithmetic polynomial, Gamma0 index and Gamma0 q-expansion quotient lemmas; and orbit separation imports the period-pair uniformization definition and lattice-equivalence theorem. These remaining paths are recorded in the next-action field of `data/audit-status.json` and `docs/NEXT_SESSION.md`.
+
+This section covers only the principal-divisor-to-period-lattice direction. The converse direction, which reconstructs a meromorphic function from period-lattice membership and proves the divisor principal, remains open. The Hecke divisor-map relation and prime-level Hecke norm/finiteness inputs also remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**; this is a static upstream source audit, not a local replay of the external Lean project.
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

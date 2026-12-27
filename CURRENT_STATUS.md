@@ -22,7 +22,7 @@ An external MIT verification record reports successful checks of three equivalen
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.36 include q-expansion/Hecke/PhiGen, dual-number/Ribet-matrix, Frobenius norm-pushforward, Igusa/generic-fibre, JZero period-map/Hecke-stable lattice and complex-place dictionary construction plus point-place identification. Section 6.36 adds nine theorem/proof pairs and two supporting definitions (20 pins). Abel–Jacobi/principal-divisor equivalence, Hecke divisor action, prime-level Hecke norm/integrality/finiteness, constant-field genus/Riemann–Roch/valuation, Frobenius/decomposition, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet comparison and full replay remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.37 include q-expansion/Hecke/PhiGen, dual-number/Ribet-matrix, Frobenius norm-pushforward, Igusa/generic-fibre, JZero period-map/Hecke-stable lattice and complex-place dictionary/point-place identification. Section 6.36 adds nine theorem/proof pairs and two definitions (20 pins); §6.37 adds the principal-divisor-to-period-lattice direction and its selected stabilizer/ramification/place helpers (13 pairs plus one definition; 27 pins). Abel–Jacobi converse and the remaining recursive Abel-fibre, period, q-expansion and orbit-separation imports remain open, along with Hecke divisor action, prime-level norm/integrality/finiteness, constant-field, Frobenius, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet comparison and full replay. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
 Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- The last verified green `main` baseline entering this point-place identification pass is commit `ee01f549eed7c9c5f3eccb6fb517ebd362c899c5`, verified by [Actions run 52113314270](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52113314270). The point-identification changes are evaluated separately on their exact HEAD.
+- The last verified green `main` baseline entering the Abel–Jacobi necessity pass is commit `a3582ebbea8759226f99587fbbe8d2b2cc8b7607`, verified by [Actions run 52115269435](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52115269435). The Abel–Jacobi source-audit changes are evaluated separately on their exact HEAD.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates

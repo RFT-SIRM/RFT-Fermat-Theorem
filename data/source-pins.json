@@ -483,6 +483,11 @@
           "role": "Jacobian J_1 interface for the Neron and reduction constructions"
         },
         {
+          "path": "Definitions/Def_ModularCurve_AbelFibreSum.lean",
+          "blob_sha": "df6255413cae52e1153acc5bdb9a977132893b31",
+          "role": "S5 Abel–Jacobi fibre support: definition of the weighted Abel-fibre sum over Gamma0-orbits"
+        },
+        {
           "path": "Definitions/Def_ModularCurve_ArithmeticGalois.lean",
           "blob_sha": "0ff4fde4078165297fbe1e9127ed5c22af752e1a",
           "role": "Arithmetic Galois action on modular-curve data"
@@ -2818,6 +2823,11 @@
           "role": "Diagonal-plus-constant determinant proof"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_abelJacobi_mem_periodLattice_of_meromorphicOrderAt_eq_card_stabilizer.lean",
+          "blob_sha": "e4c858cabe69e09c3dd3d1c58bc9ca5083322277",
+          "role": "S5 Abel–Jacobi stabilizer support: analytic Abel-fibre sum and period-lattice necessity argument"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_addSubgroupClosure_range_periodAlong_eq_top.lean",
           "blob_sha": "05a42188060ecbf5fd282d8a3f633c4656f629f2",
           "role": "S5 JZero period-map foundation: uses primitive existence and finite-dimensional cusp forms with path-integral continuity (proof module)"
@@ -2903,9 +2913,29 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_coeffMap_qExpand (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_abelJacobi_mem_periodLattice_of_isPrincipal.lean",
+          "blob_sha": "75d33af65c06d7617688e548865d526bc64a3f64",
+          "role": "S5 Abel–Jacobi necessity: constructs the realizing modular-function quotient and reduces the period claim to meromorphic orders"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_abelJacobi_mem_periodLattice_of_meromorphicOrderAt_eq.lean",
+          "blob_sha": "412760002257aecc4497e9f7c192b5689a6a19d0",
+          "role": "S5 Abel–Jacobi necessity: reduces ramification-weighted divisor orders to orbit-stabilizer multiplicities"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_pt_eq_of_mem.lean",
           "blob_sha": "5e5504805e65cf69d5f8798566883d6ec5fc884d",
           "role": "S5 complex-place point identification: proof that a place containing the coefficient-embedded j parameter is represented by an upper-half-plane point"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_pt_eq_pt_iff.lean",
+          "blob_sha": "a8e04cec918e9d3ff9fee59b4343e4d3e92419d1",
+          "role": "S5 Abel–Jacobi point support: separates non-equivalent upper-half-plane points using modular-form quotients"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_two_mul_ramification_eq_card_stabilizer.lean",
+          "blob_sha": "d2dcce46eba2bdeda01b88fd0b36faad64758f01",
+          "role": "S5 Abel–Jacobi stabilizer support: proves the ramification/stabilizer identity using q-expansion and meromorphic j multiplicity"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_componentGroup_subsingleton.lean",
@@ -3098,6 +3128,11 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_evalAtJGen_injective (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_eventually_abelFibreSum_sub_mem_periodLattice.lean",
+          "blob_sha": "ba2c46f6b77973e66322325c3690b50847e732e6",
+          "role": "S5 Abel–Jacobi fibre support: analytic circle-integral and residue calculation for local Abel-fibre sums"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_exists_aeval_jq_sub_holomorphicAtInfty.lean",
           "blob_sha": "c943db073a4c3ce9e16202a7b31f846f4027bb69",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_exists_aeval_jq_sub_holomorphicAtInfty (proof module)"
@@ -3151,6 +3186,11 @@
           "path": "P2M/Sol/S_ModularCurve_exists_phiIrreducible_of_finrank_eq.lean",
           "blob_sha": "3f8dda48416a4677ec997b62a2f1499639502194",
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: uses the pinned monic polynomial relation and injectivity of the PhiGen evaluation map"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_tendsto_realize_smul_of_forall_ord_eq_zero.lean",
+          "blob_sha": "ecffdcfed1dd3432124e359060667c4e4c5a362a",
+          "role": "S5 Abel–Jacobi necessity: obtains nonzero limits at every SL2Z cusp from modular-form quotient q-expansions and place orders"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_exists_transcendental_finiteDimensional_modularFunctionFieldBar.lean",
@@ -3888,6 +3928,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_mem_adjoin_jq_of_hasSum_of_slash_invariant (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_meromorphicOrderAt_E4_cube_div_discriminant_sub_eq_card_stabilizer_div_two.lean",
+          "blob_sha": "0f64928bb9f9a3bfdb625121f397ef6f9a6c703a",
+          "role": "S5 Abel–Jacobi ramification support: computes j-function multiplicity at elliptic and generic points"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_minpoly_jqN_map_eq_prod_slots.lean",
           "blob_sha": "77f79b0808c02d87944c64e6d048ea53a990bcd4",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_minpoly_jqN_map_eq_prod_slots (proof module)"
@@ -4018,6 +4063,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_one_le_coeff_jq (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_periodAlong_smul_sub_periodAlong_eq_period.lean",
+          "blob_sha": "4fdd6b7b03b6d3701bcd8c3c724852c201a4d77b",
+          "role": "S5 Abel–Jacobi period support: derives the period-integral transformation from an equivariant primitive"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_periodLatticeHeckeStable.lean",
           "blob_sha": "3dbd89d006493191ce1c4f19bb7fe3af9bbac3e0",
           "role": "S5 JZero period-map foundation: compares period functionals with the Hecke matrix families (proof module)"
@@ -4141,6 +4191,11 @@
           "path": "P2M/Sol/S_ModularCurve_qExpansion_discriminant_eq_X_mul_tprod.lean",
           "blob_sha": "b5a349b9f9330488c23a10450b4e5ba4fa36dfd9",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_qExpansion_discriminant_eq_X_mul_tprod (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_qExpansion_div_mem_laurentBaseChange.lean",
+          "blob_sha": "a2cff9a7a4d5a625c7b1377479c647e98d43072b",
+          "role": "S5 Abel–Jacobi point support: constructs the Laurent-base-change field membership criterion for q-expansion quotients"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_qExpansion_E4_eq_map_eisenstein4.lean",
@@ -4293,6 +4348,11 @@
           "role": "S5 JZero complex-place construction: restricts the form and composes with the Hecke diagonal action (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularForm_exists_gamma0_apply_mul_apply_ne_of_forall_smul_ne.lean",
+          "blob_sha": "4c0e04b5d71226d0621be4d95db6daeb299211ee",
+          "role": "S5 Abel–Jacobi point support: constructs separating modular forms from period-lattice uniformization"
+        },
+        {
           "path": "P2M/Sol/S_ModularForm_exists_qExpansion_eq_aeval_mul_pow_levelOne.lean",
           "blob_sha": "d7cf8c7b29301b86ccb24cd57dd9cc79b14dacd7",
           "role": "S5 complex-place point-identification support: expresses level-one modular-form q-expansions using a polynomial in E4 cubed over the discriminant"
@@ -4311,6 +4371,11 @@
           "path": "P2M/Sol/S_ModularForm_levelOne_eq_zero_of_lt_order_qExpansion.lean",
           "blob_sha": "34c60c8b1e5abc786bce9b85cd7993f6f7771076",
           "role": "S5 JZero period-map foundation: uses the level-one dimension formula and q-expansion order comparison (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularForm_qExpansion_heckeDiagMatrix_smul_eq_qExpand_of_levelOne.lean",
+          "blob_sha": "f7440c895594df52782d67417a17d0cae5230ab7",
+          "role": "S5 Abel–Jacobi ramification support: transports q-expansion through the Gamma0 degeneracy construction"
         },
         {
           "path": "P2M/Sol/S_ModularForm_S2_Gamma0_2_eq_zero.lean",
@@ -4611,6 +4676,11 @@
           "path": "P2M/Sol/S_TwoChartCech_Mumford_projective_ker_of_fibre_surjective.lean",
           "blob_sha": "0f398dbbec3c1f041158da5b7636d37386f8ee42",
           "role": "S5 solution module: TwoChartCech_Mumford_projective_ker_of_fibre_surjective"
+        },
+        {
+          "path": "P2M/Sol/S_UpperHalfPlane_natCard_stabilizer_dvd_two_mul_of_meromorphicOrderAt_eq.lean",
+          "blob_sha": "e3726246722edb1aa0b768cae84db850dc194097",
+          "role": "S5 Abel–Jacobi ramification support: proves the stabilizer divisibility bound from the local Mobius action"
         },
         {
           "path": "P2M/Sol/S_UpperHalfPlane_qExpansion_prod.lean",
@@ -6778,6 +6848,11 @@
           "role": "Diagonal-plus-constant determinant wrapper"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_abelJacobi_mem_periodLattice_of_meromorphicOrderAt_eq_card_stabilizer.lean",
+          "blob_sha": "be155529ebbefbf42eb27a4c01cff9f2a4c99bb2",
+          "role": "S5 Abel–Jacobi stabilizer support: theorem wrapper for period membership from the orbit-stabilizer meromorphic-order formula"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_addSubgroupClosure_range_periodAlong_eq_top.lean",
           "blob_sha": "6e3bd64fe18df2ef0a642f79a3b776eadc9b2cc3",
           "role": "S5 JZero period-map foundation: additive closure of the period-map range is the full dual cusp-form space (theorem wrapper)"
@@ -6863,9 +6938,29 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_coeffMap_qExpand (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_abelJacobi_mem_periodLattice_of_isPrincipal.lean",
+          "blob_sha": "ec1b7b1aa8aa4382a9e907651d605be69fd0cf6b",
+          "role": "S5 Abel–Jacobi necessity: theorem wrapper deriving period-lattice membership from a principal divisor"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_abelJacobi_mem_periodLattice_of_meromorphicOrderAt_eq.lean",
+          "blob_sha": "93aa7a2cbd20b4e21b4f78303d628f0a36ce7af7",
+          "role": "S5 Abel–Jacobi necessity: theorem wrapper converting prescribed meromorphic orders into period-lattice membership"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_pt_eq_of_mem.lean",
           "blob_sha": "abf70400e61c4802fee7586f405f862949c65997",
           "role": "S5 complex-place point identification: theorem wrapper matching a place to a complex upper-half-plane point"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_pt_eq_pt_iff.lean",
+          "blob_sha": "202f1430b5e6c6d8be86b7fedfaa4bf532ffd7a7",
+          "role": "S5 Abel–Jacobi point support: theorem wrapper identifying equality of dictionary places with Gamma0-orbit equivalence"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_two_mul_ramification_eq_card_stabilizer.lean",
+          "blob_sha": "00598c0306b3ae0d7e515c75453b7ec0ac321c5f",
+          "role": "S5 Abel–Jacobi stabilizer support: theorem wrapper identifying twice the dictionary ramification with the Gamma0 stabilizer cardinality"
         },
         {
           "path": "Theorems/Thm_ModularCurve_componentGroup_subsingleton.lean",
@@ -7058,6 +7153,11 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_evalAtJGen_injective (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_eventually_abelFibreSum_sub_mem_periodLattice.lean",
+          "blob_sha": "55f94db38da89300fa0af598963720de8695701e",
+          "role": "S5 Abel–Jacobi fibre support: theorem wrapper for local constancy of Abel-fibre sums modulo the period lattice"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_exists_aeval_jq_sub_holomorphicAtInfty.lean",
           "blob_sha": "d01c87e620fae2f80f4d445b6ff7ce737d39e4eb",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_exists_aeval_jq_sub_holomorphicAtInfty (theorem wrapper)"
@@ -7111,6 +7211,11 @@
           "path": "Theorems/Thm_ModularCurve_exists_phiIrreducible_of_finrank_eq.lean",
           "blob_sha": "eb9655ed9c0e74ce7a4ceed1a2c9d8091bd80f7b",
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: existence of an irreducible modular-polynomial datum from the specified finite-rank identity (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_tendsto_realize_smul_of_forall_ord_eq_zero.lean",
+          "blob_sha": "98d86cd9a02cce02478959f5a8821d1b03c3de3a",
+          "role": "S5 Abel–Jacobi necessity: theorem wrapper for nonzero cusp limits from vanishing orders away from the q-place"
         },
         {
           "path": "Theorems/Thm_ModularCurve_exists_transcendental_finiteDimensional_modularFunctionFieldBar.lean",
@@ -7833,6 +7938,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_mem_adjoin_jq_of_hasSum_of_slash_invariant (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_meromorphicOrderAt_E4_cube_div_discriminant_sub_eq_card_stabilizer_div_two.lean",
+          "blob_sha": "a540a9d23f4300a9c6a3b65af6682993e33a5507",
+          "role": "S5 Abel–Jacobi ramification support: theorem wrapper for the local order of the modular j-function difference"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_minpoly_jqN_map_eq_prod_slots.lean",
           "blob_sha": "6a55c7608d1874a53e141908aa79495694bae8b5",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_minpoly_jqN_map_eq_prod_slots (theorem wrapper)"
@@ -7963,6 +8073,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_one_le_coeff_jq (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_periodAlong_smul_sub_periodAlong_eq_period.lean",
+          "blob_sha": "81f36b36007ce9d3d03696e7816c454bc51597e5",
+          "role": "S5 Abel–Jacobi period support: theorem wrapper for the modular transformation law of period integrals"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_periodLatticeHeckeStable.lean",
           "blob_sha": "a41a06cbddd99e0180c09898f8a06eb9f3064e34",
           "role": "S5 JZero period-map foundation: Hecke stability of the period lattice (theorem wrapper)"
@@ -8086,6 +8201,11 @@
           "path": "Theorems/Thm_ModularCurve_qExpansion_discriminant_eq_X_mul_tprod.lean",
           "blob_sha": "ce2876fa4319ce2c8d30dcce2d9015027ad71fe6",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_qExpansion_discriminant_eq_X_mul_tprod (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_qExpansion_div_mem_laurentBaseChange.lean",
+          "blob_sha": "02985764a095e60d72408944ff9f6655a6eb147c",
+          "role": "S5 Abel–Jacobi point support: theorem wrapper placing a modular-form q-expansion quotient in Laurent base change"
         },
         {
           "path": "Theorems/Thm_ModularCurve_qExpansion_E4_eq_map_eisenstein4.lean",
@@ -8238,6 +8358,11 @@
           "role": "S5 JZero complex-place construction: existence of a modular form at a divisible Gamma0 level via degeneracy (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularForm_exists_gamma0_apply_mul_apply_ne_of_forall_smul_ne.lean",
+          "blob_sha": "265ee845e9b342b7db8d84ad1872ef2e393117dc",
+          "role": "S5 Abel–Jacobi point support: theorem wrapper separating two Gamma0-orbits by modular-form evaluations"
+        },
+        {
           "path": "Theorems/Thm_ModularForm_exists_qExpansion_eq_aeval_mul_pow_levelOne.lean",
           "blob_sha": "2956df4199967b162adddaf86a492885af310777",
           "role": "S5 complex-place point-identification support: theorem wrapper for the level-one q-expansion polynomial representation"
@@ -8256,6 +8381,11 @@
           "path": "Theorems/Thm_ModularForm_levelOne_eq_zero_of_lt_order_qExpansion.lean",
           "blob_sha": "842af80816d6205516dca21e99bb24db044f4ad2",
           "role": "S5 JZero period-map foundation: level-one modular-form vanishing above the dimension/order bound (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularForm_qExpansion_heckeDiagMatrix_smul_eq_qExpand_of_levelOne.lean",
+          "blob_sha": "1a3b2e0718d006e448b07f9659e2d5dcce6434fb",
+          "role": "S5 Abel–Jacobi ramification support: theorem wrapper for the level-one q-expansion under the diagonal Hecke action"
         },
         {
           "path": "Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean",
@@ -8556,6 +8686,11 @@
           "path": "Theorems/Thm_TwoChartCech_Mumford_projective_ker_of_fibre_surjective.lean",
           "blob_sha": "86aa131746e07c0000c6ce332a5f9f9ef6d58d04",
           "role": "S5 theorem wrapper: TwoChartCech_Mumford_projective_ker_of_fibre_surjective"
+        },
+        {
+          "path": "Theorems/Thm_UpperHalfPlane_natCard_stabilizer_dvd_two_mul_of_meromorphicOrderAt_eq.lean",
+          "blob_sha": "e7642c5282d95307c56c7d285923fd0a844ef7cd",
+          "role": "S5 Abel–Jacobi ramification support: theorem wrapper bounding stabilizer cardinality by twice a meromorphic order"
         },
         {
           "path": "Theorems/Thm_UpperHalfPlane_qExpansion_prod.lean",
