@@ -10626,6 +10626,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_tateAgreement.lean",
           "blob_sha": "0cdb5dfb808b40299e6cb67b591f0f10c6a58887",
           "role": "S5 Tate residue/completion dependency: local Tate agreement theorem (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_tateChainRule.lean",
+          "blob_sha": "075927e3d483e3162fe9d3f773116c2908fa3368",
+          "role": "S5 Tate residue/completion dependency: differential chain rule for Tate residue (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_tateChainRule.lean",
+          "blob_sha": "0a05526b4344b5551f633ef894fb8f8f39e8765a",
+          "role": "S5 Tate residue/completion dependency: differential chain rule for Tate residue (proof)"
         }
       ]
     },

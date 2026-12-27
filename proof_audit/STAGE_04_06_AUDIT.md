@@ -460,3 +460,8 @@ The `tateTraceCompat_of_isSeparable` theorem assumes an integral separable tower
 ### S5 local Tate agreement — §6.51
 
 The `tateAgreement` theorem assumes that the function-field extension is a curve over a perfect base, every place has finite residue, and the Tate commutator-finiteness statement holds. Its 4,817-line solution constructs a Cohen/Laurent completion section, derives a Tate kernel-data witness, and obtains the local Tate agreement statement from that data. Its fifteen direct custom definition imports were already pinned, including the §6.49 `tateCommFinite` pair. The wrapper and proof blob SHAs were checked against the fixed upstream source. This records source-level structure and direct imports only; it is not a Lean kernel replay of the large helper body. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 Tate residue differential chain rule — §6.52
+
+The `tateChainRule` theorem assumes an integral field extension, canonical local residue structures for the base and upper fields, finite residue at places of the upper field, and the `tateCommFinite` hypothesis. Its 2,833-line solution applies the Tate residue derivation-factor identity to obtain the differential chain rule. All fourteen direct custom definition imports were already pinned. The wrapper and solution blob SHAs were checked against the fixed upstream source revision. The four immediate Tate theorem pairs in §§6.49–6.52 are now source-pinned; this does not close their internal helper proof trees or constitute an external Lean replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.

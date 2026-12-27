@@ -330,3 +330,7 @@ Section 6.50 adds the theorem-wrapper/solution pair for `tateTraceCompat_of_isSe
 ## S5 local Tate agreement
 
 Section 6.51 adds the theorem-wrapper/solution pair for `tateAgreement` (two exact pins). Under the upstream `IsCurveOver`, perfect-base-field and finite-residue hypotheses, together with `tateCommFinite`, the 4,817-line solution constructs a Cohen/Laurent completion section, obtains the corresponding Tate kernel data, and applies the kernel-data agreement theorem. Its fifteen direct custom definition imports are already pinned; the required commutator-finiteness theorem was added in §6.49. The wrapper/solution mapping and blob SHAs were checked against the immutable upstream revision. The internal helper proof tree and full upstream replay remain open.
+
+## S5 Tate residue differential chain rule
+
+Section 6.52 adds the theorem-wrapper/solution pair for `tateChainRule` (two exact pins). Under an integral extension with the canonical local residue structures and finite-residue hypotheses, and given Tate commutator-finiteness for the upper field, the 2,833-line solution derives the chain rule from the Tate residue derivation-factor identity. Its fourteen direct custom definition imports were already pinned. The theorem wrapper and proof blob SHAs were checked against the immutable upstream revision. Together §§6.49–6.52 pin the four immediate Tate finite/trace/agreement/chain-rule pairs, but their internal helper proof trees and transitive completion/trace foundations remain open.

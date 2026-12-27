@@ -2233,3 +2233,5 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_tateTraceCompat_of_isSeparable.lean | 7015bbcb92a62f15e4d8d684912378a9c84a8337 | Tate trace compatibility under integral separable extension (proof) |
 | Theorems/Thm_AlgebraicCurve_tateAgreement.lean | 028a8c30707a2afcf5ba1b7e5c408fc70e2f1d30 | local Tate agreement theorem (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_tateAgreement.lean | 0cdb5dfb808b40299e6cb67b591f0f10c6a58887 | local Tate agreement theorem (proof) |
+| Theorems/Thm_AlgebraicCurve_tateChainRule.lean | 075927e3d483e3162fe9d3f773116c2908fa3368 | Tate residue differential chain rule (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_tateChainRule.lean | 0a05526b4344b5551f633ef894fb8f8f39e8765a | Tate residue differential chain rule (proof) |
