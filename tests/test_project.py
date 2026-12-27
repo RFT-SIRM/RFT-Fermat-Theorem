@@ -84,5 +84,16 @@ class ProjectIntegrityTests(unittest.TestCase):
         self.assertIn("not a local replay", source_map)
 
 
+    def test_s3_large_prime_inventory_does_not_overstate_audit(self) -> None:
+        inventory = (ROOT / "proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md").read_text(encoding="utf-8")
+        self.assertIn("16f282e721fd66e1593db1149266834bfd99af1a", inventory)
+        self.assertIn("mechanical identifier inventory", inventory)
+        self.assertIn("does not change the status of S3", inventory)
+        claims = json.loads((ROOT / "data/claims.json").read_text(encoding="utf-8"))
+        claim = next(item for item in claims["claims"] if item["id"] == "FLT-SOURCE-001")
+        self.assertIn("p >= 17", claim["scope"])
+        self.assertIn("open", " ".join(claim["remaining_obligations"]).lower())
+
+
 if __name__ == "__main__":
     unittest.main()
