@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Continue the Abel–Jacobi necessity dependency graph. Section 6.38 adds 14 theorem-wrapper/solution pairs and two supporting definitions (30 pins), covering the direct recursive inputs under the Abel-fibre residue calculation, period transformation, local j-multiplicity, q-expansion quotient membership and orbit separation. The only newly exposed direct custom theorem imports still open in this selected lower layer are `Complex.integral_mul_dbar_eq_neg_pi_mul_finsum_residue`, `Complex.locallyIntegrableOn_of_simplePoles`, and `UpperHalfPlane.integral_mul_eq_zero_of_periodic_of_tendsto_atImInfty`; the earlier Dedekind-psi prime-power and coprime-multiplicativity inputs are already pinned. Next inspect and close those three analytic theorem pairs and their proof dependencies. Then audit the converse Abel–Jacobi direction (period-lattice membership to a principal divisor), followed by the Hecke divisor-map relation and prime-level Hecke norm/finiteness. Constant-field, Frobenius/decomposition, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet comparison and full upstream Lean replay remain open. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "The selected Abel–Jacobi necessity dependency graph is now source-pinned through the level-one dbar/residue and periodic interval-integral arguments. Section 6.39 adds three theorem-wrapper/solution pairs (six pins): holomorphic dbar-integral vanishing, the simple-pole dbar integral, and the period-one interval-integral vanishing theorem. Their direct custom imports resolve to these six new paths; the locally-integrable simple-pole proof is elementary and imports no custom theorem. Next audit the converse Abel–Jacobi direction (period-lattice membership to a principal divisor), including the meromorphic reconstruction/exponential cusp-form correction and place-order obstruction. Afterward close the Hecke map-domain divisor relation and prime-level Hecke norm/finiteness/separability. Constant-field divisor/place/genus/Riemann–Roch, Frobenius/decomposition, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet comparison and full upstream Lean replay remain open. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -1864,7 +1864,13 @@
         "P2M/Sol/S_UpperHalfPlane_levelOne_sum_residue_div_card_stabilizer_eq_zero.lean",
         "Theorems/Thm_ModularCurve_card_projectiveLine_zmod.lean",
         "P2M/Sol/S_ModularCurve_card_projectiveLine_zmod.lean",
-        "Definitions/Def_ModularCurve_ProjectiveLine.lean"
+        "Definitions/Def_ModularCurve_ProjectiveLine.lean",
+        "Theorems/Thm_Complex_integral_mul_dbar_eq_zero_of_differentiableOn.lean",
+        "P2M/Sol/S_Complex_integral_mul_dbar_eq_zero_of_differentiableOn.lean",
+        "Theorems/Thm_Complex_integral_inv_sub_mul_dbar_eq_neg_pi_mul.lean",
+        "P2M/Sol/S_Complex_integral_inv_sub_mul_dbar_eq_neg_pi_mul.lean",
+        "Theorems/Thm_UpperHalfPlane_intervalIntegral_eq_zero_of_periodic_of_tendsto_atImInfty.lean",
+        "P2M/Sol/S_UpperHalfPlane_intervalIntegral_eq_zero_of_periodic_of_tendsto_atImInfty.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

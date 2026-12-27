@@ -1913,6 +1913,16 @@
           "role": "S5 Abel–Jacobi fibre support: proves differentiation under the circle integral with uniform denominator bounds"
         },
         {
+          "path": "P2M/Sol/S_Complex_integral_inv_sub_mul_dbar_eq_neg_pi_mul.lean",
+          "blob_sha": "5bc9a63cff5f1093e210e5228ef398b8f54fae84",
+          "role": "S5 Abel–Jacobi analytic support: radial cutoff and limiting argument for the Cauchy–Pompeiu simple-pole integral"
+        },
+        {
+          "path": "P2M/Sol/S_Complex_integral_mul_dbar_eq_zero_of_differentiableOn.lean",
+          "blob_sha": "6f812777a5515caaf427f8ea21e7684299167a91",
+          "role": "S5 Abel–Jacobi analytic support: proves the dbar vanishing identity by integration by parts and the Cauchy–Riemann equations"
+        },
+        {
           "path": "P2M/Sol/S_CuspForm_finiteDimensional_Gamma0.lean",
           "blob_sha": "5c35b27149e5c2a2d7f2a66a062f5d4d360af3c1",
           "role": "S5 JZero period-map foundation: reduces to finite-dimensionality of modular forms on arithmetic subgroups (proof module)"
@@ -4748,6 +4758,11 @@
           "role": "S5 Abel–Jacobi fibre support: constructs slash-invariant local residues and their orbit sum"
         },
         {
+          "path": "P2M/Sol/S_UpperHalfPlane_intervalIntegral_eq_zero_of_periodic_of_tendsto_atImInfty.lean",
+          "blob_sha": "ced1039d89c2c966c30b426b0fd1d1578ebd2435",
+          "role": "S5 Abel–Jacobi analytic support: uses holomorphic rectangle deformation and the decay at the cusp to prove interval-integral vanishing"
+        },
+        {
           "path": "P2M/Sol/S_UpperHalfPlane_levelOne_sum_residue_div_card_stabilizer_eq_zero.lean",
           "blob_sha": "4a71493a453b46db9461470f4df11d47e5388e22",
           "role": "S5 Abel–Jacobi fibre support: proves the level-one residue sum by a global dbar integral argument"
@@ -6056,6 +6071,16 @@
           "path": "Theorems/Thm_Complex_hasDerivAt_circleIntegral_mul_deriv_div_sub.lean",
           "blob_sha": "de3ec9ee618d4f7cddae1d7c8cf1d4a2b5360bf7",
           "role": "S5 Abel–Jacobi fibre support: differentiates a contour integral with moving simple poles"
+        },
+        {
+          "path": "Theorems/Thm_Complex_integral_inv_sub_mul_dbar_eq_neg_pi_mul.lean",
+          "blob_sha": "d6e72f05f62a7b2930a863155d44fa62157f712f",
+          "role": "S5 Abel–Jacobi analytic support: evaluates the dbar integral of a simple pole against a compactly supported test function"
+        },
+        {
+          "path": "Theorems/Thm_Complex_integral_mul_dbar_eq_zero_of_differentiableOn.lean",
+          "blob_sha": "e10872a3f613f417d83774e83190cc3650d3af60",
+          "role": "S5 Abel–Jacobi analytic support: compactly supported dbar integral vanishes for a holomorphic integrand"
         },
         {
           "path": "Theorems/Thm_CuspForm_finiteDimensional_Gamma0.lean",
@@ -8826,6 +8851,11 @@
           "path": "Theorems/Thm_UpperHalfPlane_exists_residue_cuspForm_div_sub.lean",
           "blob_sha": "0769aa852d9ea6349e7b12ba89cc3e3e7354a220",
           "role": "S5 Abel–Jacobi fibre support: residue data for a cusp form divided by a meromorphic function difference"
+        },
+        {
+          "path": "Theorems/Thm_UpperHalfPlane_intervalIntegral_eq_zero_of_periodic_of_tendsto_atImInfty.lean",
+          "blob_sha": "3973386c5bc0f56e2c471ee6e593e28f881be205",
+          "role": "S5 Abel–Jacobi analytic support: vanishing of a period-one interval integral under holomorphy and cusp decay"
         },
         {
           "path": "Theorems/Thm_UpperHalfPlane_levelOne_sum_residue_div_card_stabilizer_eq_zero.lean",

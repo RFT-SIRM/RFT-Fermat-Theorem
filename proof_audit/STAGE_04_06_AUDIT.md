@@ -347,3 +347,13 @@ The period branch adds the primitive endpoint-difference formula. The local j br
 The new layer therefore contains 14 theorem/proof pairs and two definitions: PeriodPair.Uniformization and ModularCurve.ProjectiveLine. All other direct custom theorem imports of the selected proof bodies resolve to the 30 new pins or previously pinned inputs. The remaining three analytic theorem imports below the level-one residue theorem are recorded as open, not silently treated as Mathlib or completed dependencies.
 
 This section does not close the converse Abel–Jacobi implication from period-lattice membership to a principal divisor, nor the Hecke map-domain divisor relation, prime-level Hecke norm/finiteness, constant-field, Frobenius, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet comparison or full upstream Lean replay. The audit remains source-level; S5 is **PARTIALLY_SOURCE_AUDITED**.
+
+## S5 forty-third-pass analytic closure of the Abel–Jacobi necessity graph
+
+Section 6.39 adds three theorem-wrapper/solution pairs (six exact upstream file pins). These close the three direct custom theorem imports remaining beneath the level-one residue theorem.
+
+The Cauchy–Pompeiu dbar formula is reduced to the two pinned identities: the dbar integral vanishes for a holomorphic function against a compactly supported test function, and the dbar integral of a simple pole evaluates to minus pi times the test-function value. The second proof itself imports the first identity, so both theorem/proof pairs are included. The periodic upper-half-plane integral is reduced to the interval-integral vanishing theorem; its proof uses holomorphic rectangle deformation and the cusp-decay limit and has no further custom theorem imports.
+
+The locally-integrable simple-pole criterion used by the dbar proof is a direct local argument: near each point the function is a simple-pole model plus an analytic remainder; the model is integrable on a disk in complex dimension one. Its theorem and solution were already pinned in Section 6.38 and introduce no further custom imports.
+
+Thus the selected source graph from the Abel–Jacobi principal-divisor theorem through the Abel-fibre residue sum, level-one global dbar integral, simple-pole Cauchy formula and period-one interval integral has no remaining direct custom theorem import. This is a source-level closure of the selected necessity subtree only; it is not a Lean replay of the complete external project. The converse Abel–Jacobi direction and the remaining S5 gates remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.

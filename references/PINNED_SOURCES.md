@@ -1874,3 +1874,14 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Theorems/Thm_ModularCurve_card_projectiveLine_zmod.lean | ade94587b253b2a8f8388e1750416428f1cdd602 | S5 Abel–Jacobi q-expansion support: counts projective-line classes over ZMod N using Dedekind psi |
 | P2M/Sol/S_ModularCurve_card_projectiveLine_zmod.lean | f4d70978fd670c6e81d818ce8ddb9ab86f7da065 | S5 Abel–Jacobi q-expansion support: reduces projective-line cardinality to prime powers and CRT |
 | Definitions/Def_ModularCurve_ProjectiveLine.lean | a7ac6cedc0990ba09b32f4a3883cf2015f17fcc2 | S5 Abel–Jacobi q-expansion support: defines unimodular rows, projective-line quotients and Borel subgroup |
+
+## 41. File-level pins for the S5 Abel–Jacobi dbar and periodic integral identities
+
+| Path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_Complex_integral_mul_dbar_eq_zero_of_differentiableOn.lean | e10872a3f613f417d83774e83190cc3650d3af60 | S5 Abel–Jacobi analytic support: compactly supported dbar integral vanishes for a holomorphic integrand |
+| P2M/Sol/S_Complex_integral_mul_dbar_eq_zero_of_differentiableOn.lean | 6f812777a5515caaf427f8ea21e7684299167a91 | S5 Abel–Jacobi analytic support: proves the dbar vanishing identity by integration by parts and the Cauchy–Riemann equations |
+| Theorems/Thm_Complex_integral_inv_sub_mul_dbar_eq_neg_pi_mul.lean | d6e72f05f62a7b2930a863155d44fa62157f712f | S5 Abel–Jacobi analytic support: evaluates the dbar integral of a simple pole against a compactly supported test function |
+| P2M/Sol/S_Complex_integral_inv_sub_mul_dbar_eq_neg_pi_mul.lean | 5bc9a63cff5f1093e210e5228ef398b8f54fae84 | S5 Abel–Jacobi analytic support: radial cutoff and limiting argument for the Cauchy–Pompeiu simple-pole integral |
+| Theorems/Thm_UpperHalfPlane_intervalIntegral_eq_zero_of_periodic_of_tendsto_atImInfty.lean | 3973386c5bc0f56e2c471ee6e593e28f881be205 | S5 Abel–Jacobi analytic support: vanishing of a period-one interval integral under holomorphy and cusp decay |
+| P2M/Sol/S_UpperHalfPlane_intervalIntegral_eq_zero_of_periodic_of_tendsto_atImInfty.lean | ced1039d89c2c966c30b426b0fd1d1578ebd2435 | S5 Abel–Jacobi analytic support: uses holomorphic rectangle deformation and the decay at the cusp to prove interval-integral vanishing |

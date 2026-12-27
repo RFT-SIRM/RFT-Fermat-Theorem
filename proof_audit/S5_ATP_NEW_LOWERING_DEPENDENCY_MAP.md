@@ -999,6 +999,21 @@ The 14 theorem/proof pairs are:
 The two supporting definitions are PeriodPair.Uniformization and ModularCurve.ProjectiveLine. All other direct custom theorem imports from these selected solution bodies were already pinned or are one of these new paths. The three unresolved level-one analytic imports above remain open, as does the Abel–Jacobi converse direction and the Hecke divisor map. This is a static upstream source audit, not a replay of the full external proof. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.39 Analytic closure of the level-one Abel–Jacobi residue argument
+
+Section 6.38 identified three direct custom theorem inputs beneath the level-one residue theorem. This section adds their three theorem-wrapper/solution pairs (six source pins).
+
+First, the Cauchy–Pompeiu dbar-residue identity uses:
+- the holomorphic dbar integral vanishing theorem for a differentiable function and compactly supported test function;
+- the simple-pole dbar integral identity, whose proof itself uses the preceding holomorphic vanishing theorem.
+
+Second, the periodic integral over a horizontal unit interval is reduced to the interval-integral vanishing theorem. Its proof uses a holomorphic primitive/rectangle argument and the limit at the cusp. No further custom theorem import occurs in that solution body.
+
+The locally-integrable simple-pole criterion is already source-pinned in §6.38. Its proof decomposes the local function into a simple-pole model and an analytic remainder; the model is integrable on a disk in the real two-dimensional complex plane, and the analytic remainder is locally bounded. It has no custom theorem imports.
+
+Consequently, all direct custom theorem imports identified along the selected Abel–Jacobi necessity chain, including its Abel-fibre residue calculation and level-one dbar argument, now resolve to pinned source files. This closes only the selected source dependency graph for the necessity direction. It does not establish the converse implication from period-lattice membership to a principal divisor, nor the Hecke, prime-level norm, constant-field, Frobenius, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet or full-replay obligations. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite
