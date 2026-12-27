@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.58 pins the prime-level `heckeInputsAlong_of_prime` assembly theorem and its six immediate input pairs (seven theorem-wrapper/solution pairs, fourteen exact pins). The assembly constructs alpha/beta integrality and finiteness, the fundamental ramification–inertia identity, the divisor norm formula and characteristic-zero separability. The six input solution bodies expose the next direct frontier: the four modular-polynomial-data integrality/finiteness pairs, the Place positive-order witness and the Place order-zero/adically-unit criterion. The 977-line ramification/inertia and 1,252-line norm-formula proofs also require their lower valuation and ideal-norm dependencies. Continue recursively; S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.59 pins four modular-polynomial-data integrality/finiteness pairs, the modular-polynomial evaluation identity, two place-order lemmas, and the 1,594-line CharLFrobeniusGeomLevel definition (fifteen exact pins). The next direct imports of that definition are Frobenius endomorphism, Frobenius action on Pic0, fibre polynomial, and the unconditional geometric Frobenius identity. The 977-line ramification/inertia and 1,252-line divisor norm proofs also require lower valuation/factorization and ideal-norm imports. Continue with those exact dependencies; S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2201,7 +2201,22 @@
         "Theorems/Thm_AlgebraicCurve_separableAlong_of_charZero.lean",
         "P2M/Sol/S_AlgebraicCurve_separableAlong_of_charZero.lean",
         "Theorems/Thm_ModularCurve_heckeInputsAlong_of_prime.lean",
-        "P2M/Sol/S_ModularCurve_heckeInputsAlong_of_prime.lean"
+        "P2M/Sol/S_ModularCurve_heckeInputsAlong_of_prime.lean",
+        "Theorems/Thm_ModularCurve_heckeAlphaBarIntegral_of_modularPolynomialData.lean",
+        "P2M/Sol/S_ModularCurve_heckeAlphaBarIntegral_of_modularPolynomialData.lean",
+        "Theorems/Thm_ModularCurve_heckeBetaBarIntegral_of_modularPolynomialData.lean",
+        "P2M/Sol/S_ModularCurve_heckeBetaBarIntegral_of_modularPolynomialData.lean",
+        "Theorems/Thm_ModularCurve_finiteAlong_heckeAlphaBar_of_modularPolynomialData.lean",
+        "P2M/Sol/S_ModularCurve_finiteAlong_heckeAlphaBar_of_modularPolynomialData.lean",
+        "Theorems/Thm_ModularCurve_finiteAlong_heckeBetaBar_of_modularPolynomialData.lean",
+        "P2M/Sol/S_ModularCurve_finiteAlong_heckeBetaBar_of_modularPolynomialData.lean",
+        "Theorems/Thm_ModularCurve_ModularPolynomialData_eval_jqNModC_of_mul_eq_zero.lean",
+        "P2M/Sol/S_ModularCurve_ModularPolynomialData_eval_jqNModC_of_mul_eq_zero.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_exists_ord_pos.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_ord_pos.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_ord_eq_zero_iff_adicValuation_eq_one.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_ord_eq_zero_iff_adicValuation_eq_one.lean",
+        "Definitions/Def_ModularCurve_CharLFrobeniusGeomLevel.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

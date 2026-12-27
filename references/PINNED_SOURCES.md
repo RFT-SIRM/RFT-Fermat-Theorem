@@ -2267,3 +2267,18 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_separableAlong_of_charZero.lean | fbcc420afbaf8a5c522e629aaa9226a926100571 | S5 prime-level Hecke input: separability in characteristic zero (proof) |
 | Theorems/Thm_ModularCurve_heckeInputsAlong_of_prime.lean | 52cbaa6bda004f4ac6d6e720a573d341c412c6e5 | S5 prime-level Hecke input: assemble integral, finite, norm and separability data (theorem wrapper) |
 | P2M/Sol/S_ModularCurve_heckeInputsAlong_of_prime.lean | 9c2deb496e1e13365af909163147eca27451f278 | S5 prime-level Hecke input: assemble integral, finite, norm and separability data (proof) |
+| Theorems/Thm_ModularCurve_heckeAlphaBarIntegral_of_modularPolynomialData.lean | bd5fe0d84e9554643f7a4fc562bcd887f7aa6dd2 | alpha degeneracy integrality from modular-polynomial data (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_heckeAlphaBarIntegral_of_modularPolynomialData.lean | 84cdf12fcb6a6178319195ce221bab05494ac7e1 | alpha degeneracy integrality from modular-polynomial data (proof) |
+| Theorems/Thm_ModularCurve_heckeBetaBarIntegral_of_modularPolynomialData.lean | 61bf8a4b314447fd0755e50d9dfaf60eb5a64edd | beta degeneracy integrality from symmetric modular-polynomial data (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_heckeBetaBarIntegral_of_modularPolynomialData.lean | fcc1df58641d10886b1f83f981070b43f80a662f | beta degeneracy integrality from symmetric modular-polynomial data (proof) |
+| Theorems/Thm_ModularCurve_finiteAlong_heckeAlphaBar_of_modularPolynomialData.lean | 4baec53012e41feeb65b73f543da9bb55d0a14ad | alpha degeneracy finite extension from modular-polynomial data (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_finiteAlong_heckeAlphaBar_of_modularPolynomialData.lean | caec5b54a50d603e2b0d2f4037eee3b210bdf4b8 | alpha degeneracy finite extension from modular-polynomial data (proof) |
+| Theorems/Thm_ModularCurve_finiteAlong_heckeBetaBar_of_modularPolynomialData.lean | 7e6534afba870b68be194e4d9ebf1b0e6603654b | beta degeneracy finite extension from modular-polynomial data (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_finiteAlong_heckeBetaBar_of_modularPolynomialData.lean | 37ad553865b904c2a0ce55049df46a3ce2ff4f1e | beta degeneracy finite extension from modular-polynomial data (proof) |
+| Theorems/Thm_ModularCurve_ModularPolynomialData_eval_jqNModC_of_mul_eq_zero.lean | 0ae8e068be728a677b69e77333bd4327845f5e76 | modular-polynomial evaluation vanishing at the level-dilated j-parameter (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_ModularPolynomialData_eval_jqNModC_of_mul_eq_zero.lean | 0cc0a4fd42bef767ab0bd6595e2dbc0cd62533da | modular-polynomial evaluation vanishing at the level-dilated j-parameter (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_exists_ord_pos.lean | 64c99f76799cb8713431b1d2d2d73c8623387a6b | existence of an element of positive place order (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_exists_ord_pos.lean | 5d7460d6ff3d4713d09bb19798b14a87559ddfb2 | existence of an element of positive place order (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_ord_eq_zero_iff_adicValuation_eq_one.lean | ecf3aa46642ec57b84d40bf64a6ccda32a301561 | order-zero iff adic valuation equals one (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_ord_eq_zero_iff_adicValuation_eq_one.lean | 56bff7124ff414893d7c54321524688e552a4058 | order-zero iff adic valuation equals one (proof) |
+| Definitions/Def_ModularCurve_CharLFrobeniusGeomLevel.lean | a10c497b18017bc900abc37c3d921c98e0f75c83 | characteristic-p Frobenius action on the geometric modular-function field |

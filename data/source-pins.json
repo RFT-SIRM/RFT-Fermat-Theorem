@@ -10796,6 +10796,81 @@
           "path": "P2M/Sol/S_ModularCurve_heckeInputsAlong_of_prime.lean",
           "blob_sha": "9c2deb496e1e13365af909163147eca27451f278",
           "role": "S5 prime-level Hecke input: assemble integral, finite, norm and separability data (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_heckeAlphaBarIntegral_of_modularPolynomialData.lean",
+          "blob_sha": "bd5fe0d84e9554643f7a4fc562bcd887f7aa6dd2",
+          "role": "alpha degeneracy integrality from modular-polynomial data (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_heckeAlphaBarIntegral_of_modularPolynomialData.lean",
+          "blob_sha": "84cdf12fcb6a6178319195ce221bab05494ac7e1",
+          "role": "alpha degeneracy integrality from modular-polynomial data (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_heckeBetaBarIntegral_of_modularPolynomialData.lean",
+          "blob_sha": "61bf8a4b314447fd0755e50d9dfaf60eb5a64edd",
+          "role": "beta degeneracy integrality from symmetric modular-polynomial data (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_heckeBetaBarIntegral_of_modularPolynomialData.lean",
+          "blob_sha": "fcc1df58641d10886b1f83f981070b43f80a662f",
+          "role": "beta degeneracy integrality from symmetric modular-polynomial data (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_finiteAlong_heckeAlphaBar_of_modularPolynomialData.lean",
+          "blob_sha": "4baec53012e41feeb65b73f543da9bb55d0a14ad",
+          "role": "alpha degeneracy finite extension from modular-polynomial data (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_finiteAlong_heckeAlphaBar_of_modularPolynomialData.lean",
+          "blob_sha": "caec5b54a50d603e2b0d2f4037eee3b210bdf4b8",
+          "role": "alpha degeneracy finite extension from modular-polynomial data (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_finiteAlong_heckeBetaBar_of_modularPolynomialData.lean",
+          "blob_sha": "7e6534afba870b68be194e4d9ebf1b0e6603654b",
+          "role": "beta degeneracy finite extension from modular-polynomial data (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_finiteAlong_heckeBetaBar_of_modularPolynomialData.lean",
+          "blob_sha": "37ad553865b904c2a0ce55049df46a3ce2ff4f1e",
+          "role": "beta degeneracy finite extension from modular-polynomial data (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ModularPolynomialData_eval_jqNModC_of_mul_eq_zero.lean",
+          "blob_sha": "0ae8e068be728a677b69e77333bd4327845f5e76",
+          "role": "modular-polynomial evaluation vanishing at the level-dilated j-parameter (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ModularPolynomialData_eval_jqNModC_of_mul_eq_zero.lean",
+          "blob_sha": "0cc0a4fd42bef767ab0bd6595e2dbc0cd62533da",
+          "role": "modular-polynomial evaluation vanishing at the level-dilated j-parameter (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_ord_pos.lean",
+          "blob_sha": "64c99f76799cb8713431b1d2d2d73c8623387a6b",
+          "role": "existence of an element of positive place order (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_ord_pos.lean",
+          "blob_sha": "5d7460d6ff3d4713d09bb19798b14a87559ddfb2",
+          "role": "existence of an element of positive place order (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ord_eq_zero_iff_adicValuation_eq_one.lean",
+          "blob_sha": "ecf3aa46642ec57b84d40bf64a6ccda32a301561",
+          "role": "order-zero iff adic valuation equals one (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_eq_zero_iff_adicValuation_eq_one.lean",
+          "blob_sha": "56bff7124ff414893d7c54321524688e552a4058",
+          "role": "order-zero iff adic valuation equals one (proof)"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_CharLFrobeniusGeomLevel.lean",
+          "blob_sha": "a10c497b18017bc900abc37c3d921c98e0f75c83",
+          "role": "characteristic-p Frobenius action on the geometric modular-function field"
         }
       ]
     },

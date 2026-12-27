@@ -495,3 +495,8 @@ The theorem `ComplexPlaceDictionary.exists_mapDomain_eq_heckeDivBar_abelJacobi_s
 ### S5 prime-level Hecke inputs — §6.58
 
 The theorem `heckeInputsAlong_of_prime` packages the inputs needed for a prime-level Hecke correspondence. Its 35-line solution obtains alpha/beta integrality from modular-polynomial data, finite-along properties for both degeneracy maps, the fundamental ramification–inertia identity for beta, the norm formula for alpha, and separability from characteristic zero. The six immediate input theorems and the assembly theorem were pinned as seven wrapper/solution pairs (fourteen pins). The direct custom import list of the assembly solution is now represented in the registry. The next recursive layer is not closed: four modular-polynomial-data support pairs, two place valuation lemmas, and the deeper ideal-norm/factorization foundations remain to be inspected. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 modular-polynomial and valuation support — §6.59
+
+This pass pins the direct modular-polynomial-data support for both degeneracy maps, the polynomial evaluation identity used by beta finite-along, and the two place-order lemmas used by the arithmetic ramification/norm calculations. It also pins `CharLFrobeniusGeomLevel`, a 1,594-line definition module imported by the positive-order wrapper. That definition is not transitively closed: it imports the Frobenius endomorphism and Pic0 structures, the modular fibre polynomial, and the unconditional geometric Frobenius identity, which remain the next source targets. The deeper Mathlib ideal factorization and norm foundations remain outside this pin set. S5 remains **PARTIALLY_SOURCE_AUDITED**.
