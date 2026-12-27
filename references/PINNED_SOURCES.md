@@ -1839,3 +1839,38 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Theorems/Thm_ModularForm_exists_gamma0_apply_mul_apply_ne_of_forall_smul_ne.lean | 265ee845e9b342b7db8d84ad1872ef2e393117dc | S5 Abel–Jacobi point support: theorem wrapper separating two Gamma0-orbits by modular-form evaluations |
 | P2M/Sol/S_ModularForm_exists_gamma0_apply_mul_apply_ne_of_forall_smul_ne.lean | 4c0e04b5d71226d0621be4d95db6daeb299211ee | S5 Abel–Jacobi point support: constructs separating modular forms from period-lattice uniformization |
 | Definitions/Def_ModularCurve_AbelFibreSum.lean | df6255413cae52e1153acc5bdb9a977132893b31 | S5 Abel–Jacobi fibre support: definition of the weighted Abel-fibre sum over Gamma0-orbits |
+
+## 40. File-level pins for the S5 Abel–Jacobi recursive analytic and arithmetic layer
+
+| Path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_ModularCurve_finite_image_orbitRel_meromorphicOrderAt_sub_ne_zero.lean | c864442c373c41312d6df5ee55c2a481556ee91f | S5 Abel–Jacobi fibre support: finiteness of divisor support modulo Gamma0 orbits |
+| P2M/Sol/S_ModularCurve_finite_image_orbitRel_meromorphicOrderAt_sub_ne_zero.lean | f6dd99d372236556e71ee326982c24d6f51d1bff | S5 Abel–Jacobi fibre support: reduces meromorphic nonzero orders to a compact fundamental-domain argument |
+| Theorems/Thm_Complex_circleIntegral_eq_sum_residue_of_simplePole.lean | c460e427bc2ab7c15b7ac3bb3c3602da9abe2c62 | S5 Abel–Jacobi fibre support: circle-integral residue formula for finitely many simple poles |
+| P2M/Sol/S_Complex_circleIntegral_eq_sum_residue_of_simplePole.lean | 794aa0966fe1ba9f09b48a71f1c013f948eeb3cb | S5 Abel–Jacobi fibre support: proves the circle-integral formula by subtracting principal parts |
+| Theorems/Thm_Complex_hasDerivAt_circleIntegral_mul_deriv_div_sub.lean | de3ec9ee618d4f7cddae1d7c8cf1d4a2b5360bf7 | S5 Abel–Jacobi fibre support: differentiates a contour integral with moving simple poles |
+| P2M/Sol/S_Complex_hasDerivAt_circleIntegral_mul_deriv_div_sub.lean | 8c5971ba6ef751875f98b9b927793e915e2c8fe6 | S5 Abel–Jacobi fibre support: proves differentiation under the circle integral with uniform denominator bounds |
+| Theorems/Thm_UpperHalfPlane_eventually_forall_exists_smul_mem_of_meromorphicOrderAt_pos.lean | 3838f59d3585bc44eae7b70fc6d1b0a3e4b7811b | S5 Abel–Jacobi fibre support: local stability of orbit representatives for nearby meromorphic values |
+| P2M/Sol/S_UpperHalfPlane_eventually_forall_exists_smul_mem_of_meromorphicOrderAt_pos.lean | aa284492d6e2946bf1d53d2f0aa4bcd4e7f7e4bb | S5 Abel–Jacobi fibre support: compact fundamental-domain and cusp-tail argument for nearby fibres |
+| Theorems/Thm_UpperHalfPlane_exists_residue_cuspForm_div_sub.lean | 0769aa852d9ea6349e7b12ba89cc3e3e7354a220 | S5 Abel–Jacobi fibre support: residue data for a cusp form divided by a meromorphic function difference |
+| P2M/Sol/S_UpperHalfPlane_exists_residue_cuspForm_div_sub.lean | 90e7746136dffed3a307425a8300cb994c6dc7c6 | S5 Abel–Jacobi fibre support: constructs slash-invariant local residues and their orbit sum |
+| Theorems/Thm_ModularCurve_period_apply_eq_sub_of_hasEquivariantPrimitive.lean | f387084dc8865aeed193d89c87f3b443eb16e37e | S5 Abel–Jacobi period support: identifies a modular period with the primitive's endpoint difference |
+| P2M/Sol/S_ModularCurve_period_apply_eq_sub_of_hasEquivariantPrimitive.lean | a0dc3c62010c3e174db14b0e3bd8514f35bf5fcb | S5 Abel–Jacobi period support: fundamental theorem of calculus along the upper-half-plane segment |
+| Theorems/Thm_ModularCurve_exists_smul_eq_of_E4_cube_div_discriminant_eq.lean | d9baefe3ac480d8436a61581524de9cb778cd819 | S5 Abel–Jacobi j support: separates SL2Z orbits by the modular j-function |
+| P2M/Sol/S_ModularCurve_exists_smul_eq_of_E4_cube_div_discriminant_eq.lean | 0b3911b1b8e6a3d943d905317563bf685fe31287 | S5 Abel–Jacobi j support: derives lattice equivalence from equality of Weierstrass invariants |
+| Theorems/Thm_ModularForm_exists_polynomial_aeval_qExpansion_div_eq_zero_of_isArithmetic.lean | d4707208eed93eea561adf840becf6b872b0f5e3 | S5 Abel–Jacobi q-expansion support: algebraicity of arithmetic modular-form q-expansion quotients |
+| P2M/Sol/S_ModularForm_exists_polynomial_aeval_qExpansion_div_eq_zero_of_isArithmetic.lean | 6de5de088e1a9dbc02597254cf9aa20c40c628a1 | S5 Abel–Jacobi q-expansion support: norm and trace polynomial relation over the level-one j-generator |
+| Theorems/Thm_ModularCurve_Gamma0_index.lean | 9498bc1fc5e33406c462abbe68d7514b5fb1557c | S5 Abel–Jacobi q-expansion support: computes the index of Gamma0 by Dedekind psi |
+| P2M/Sol/S_ModularCurve_Gamma0_index.lean | 1b5dc88df7757a9da45681a28c8c6d4450b3348b | S5 Abel–Jacobi q-expansion support: identifies Gamma0 with the Borel congruence subgroup and counts projective-line classes |
+| Theorems/Thm_ModularForm_exists_gamma0_qExpansion_div_eq_E4_cube_div_discriminant.lean | b58e1b6d71d391a8921426a75f11e7448331f999 | S5 Abel–Jacobi q-expansion support: realizes E4 cubed over the discriminant as a Gamma0 modular-form quotient |
+| P2M/Sol/S_ModularForm_exists_gamma0_qExpansion_div_eq_E4_cube_div_discriminant.lean | 4668892ee25b6928cb9f8c3bb7789d840521a439 | S5 Abel–Jacobi q-expansion support: transports level-one E4 and discriminant forms by Gamma0 degeneracy |
+| Theorems/Thm_PeriodPair_lattice_eq_of_g2_eq_of_g3_eq.lean | 67b7c4b7eea62434ecca8ff173a660a32cc55636 | S5 Abel–Jacobi uniformization support: equal Weierstrass invariants imply equal period lattices |
+| P2M/Sol/S_PeriodPair_lattice_eq_of_g2_eq_of_g3_eq.lean | c83e6b99812442e007f82610f7bd7ca42b1607ae | S5 Abel–Jacobi uniformization support: analytic continuation of Weierstrass p-functions identifies lattices |
+| Definitions/Def_PeriodPair_Uniformization.lean | 3c14209c84bdc720664ec75f4edbfba7b3309827 | S5 Abel–Jacobi uniformization support: period-pair invariants, Weierstrass uniformization and lattice scaling |
+| Theorems/Thm_UpperHalfPlane_sum_residue_div_card_stabilizer_eq_zero_of_slashInvariant.lean | cc3e03429945506c3c93055a36017e0e4ae3df77 | S5 Abel–Jacobi fibre support: reduces Gamma0 orbit-residue sums to the level-one residue theorem |
+| P2M/Sol/S_UpperHalfPlane_sum_residue_div_card_stabilizer_eq_zero_of_slashInvariant.lean | 6e85b941bd5916831df29fc8a1bd4dadd155150d | S5 Abel–Jacobi fibre support: unfolds orbit representatives, stabilizers and residue transport |
+| Theorems/Thm_UpperHalfPlane_levelOne_sum_residue_div_card_stabilizer_eq_zero.lean | 7196a9cb9b6b603d84a4992a40eda8e9c4ae4fbd | S5 Abel–Jacobi fibre support: level-one residue theorem for slash-invariant meromorphic functions |
+| P2M/Sol/S_UpperHalfPlane_levelOne_sum_residue_div_card_stabilizer_eq_zero.lean | 4a71493a453b46db9461470f4df11d47e5388e22 | S5 Abel–Jacobi fibre support: proves the level-one residue sum by a global dbar integral argument |
+| Theorems/Thm_ModularCurve_card_projectiveLine_zmod.lean | ade94587b253b2a8f8388e1750416428f1cdd602 | S5 Abel–Jacobi q-expansion support: counts projective-line classes over ZMod N using Dedekind psi |
+| P2M/Sol/S_ModularCurve_card_projectiveLine_zmod.lean | f4d70978fd670c6e81d818ce8ddb9ab86f7da065 | S5 Abel–Jacobi q-expansion support: reduces projective-line cardinality to prime powers and CRT |
+| Definitions/Def_ModularCurve_ProjectiveLine.lean | a7ac6cedc0990ba09b32f4a3883cf2015f17fcc2 | S5 Abel–Jacobi q-expansion support: defines unimodular rows, projective-line quotients and Borel subgroup |

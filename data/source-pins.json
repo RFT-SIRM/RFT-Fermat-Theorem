@@ -708,6 +708,11 @@
           "role": "S5 special-fibre modular-polynomial support definition: Def_ModularCurve_PrimCosetReps"
         },
         {
+          "path": "Definitions/Def_ModularCurve_ProjectiveLine.lean",
+          "blob_sha": "a7ac6cedc0990ba09b32f4a3883cf2015f17fcc2",
+          "role": "S5 Abel–Jacobi q-expansion support: defines unimodular rows, projective-line quotients and Borel subgroup"
+        },
+        {
           "path": "Definitions/Def_ModularCurve_ProlongationTuple.lean",
           "blob_sha": "77d503944d54f77e53ff9dfcfa698773907d4b8e",
           "role": "Prolongation tuple for the special-fibre model"
@@ -771,6 +776,11 @@
           "path": "Definitions/Def_Patching_CohenMacaulayOfDim.lean",
           "blob_sha": "00786a34f636a1cb9014c0bb3da6f2e727efe003",
           "role": "S5 Cohen-Macaulay dimension and height patching interfaces"
+        },
+        {
+          "path": "Definitions/Def_PeriodPair_Uniformization.lean",
+          "blob_sha": "3c14209c84bdc720664ec75f4edbfba7b3309827",
+          "role": "S5 Abel–Jacobi uniformization support: period-pair invariants, Weierstrass uniformization and lattice scaling"
         },
         {
           "path": "Definitions/Def_PresheafOfModules_ExteriorPower.lean",
@@ -1893,6 +1903,16 @@
           "role": "S5 Poincare/ideal-sheaf pullback subtree: braided monoidal coherence argument (proof module)"
         },
         {
+          "path": "P2M/Sol/S_Complex_circleIntegral_eq_sum_residue_of_simplePole.lean",
+          "blob_sha": "794aa0966fe1ba9f09b48a71f1c013f948eeb3cb",
+          "role": "S5 Abel–Jacobi fibre support: proves the circle-integral formula by subtracting principal parts"
+        },
+        {
+          "path": "P2M/Sol/S_Complex_hasDerivAt_circleIntegral_mul_deriv_div_sub.lean",
+          "blob_sha": "8c5971ba6ef751875f98b9b927793e915e2c8fe6",
+          "role": "S5 Abel–Jacobi fibre support: proves differentiation under the circle integral with uniform denominator bounds"
+        },
+        {
           "path": "P2M/Sol/S_CuspForm_finiteDimensional_Gamma0.lean",
           "blob_sha": "5c35b27149e5c2a2d7f2a66a062f5d4d360af3c1",
           "role": "S5 JZero period-map foundation: reduces to finite-dimensionality of modular forms on arithmetic subgroups (proof module)"
@@ -2873,6 +2893,11 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_card_primCosetReps_eq_dedekindPsi (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_card_projectiveLine_zmod.lean",
+          "blob_sha": "f4d70978fd670c6e81d818ce8ddb9ab86f7da065",
+          "role": "S5 Abel–Jacobi q-expansion support: reduces projective-line cardinality to prime powers and CRT"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_coeff_eq_zero_of_hasSum_of_slash_invariant.lean",
           "blob_sha": "5516ad9ec509464173657b815f9ef2ba4ecd3813",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_coeff_eq_zero_of_hasSum_of_slash_invariant (proof module)"
@@ -3188,6 +3213,11 @@
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: uses the pinned monic polynomial relation and injectivity of the PhiGen evaluation map"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_exists_smul_eq_of_E4_cube_div_discriminant_eq.lean",
+          "blob_sha": "0b3911b1b8e6a3d943d905317563bf685fe31287",
+          "role": "S5 Abel–Jacobi j support: derives lattice equivalence from equality of Weierstrass invariants"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_exists_tendsto_realize_smul_of_forall_ord_eq_zero.lean",
           "blob_sha": "ecffdcfed1dd3432124e359060667c4e4c5a362a",
           "role": "S5 Abel–Jacobi necessity: obtains nonzero limits at every SL2Z cusp from modular-form quotient q-expansions and place orders"
@@ -3201,6 +3231,11 @@
           "path": "P2M/Sol/S_ModularCurve_finite_componentGroup_of_pos.lean",
           "blob_sha": "5647ba0515ed228ae4625c0beac18924d6757b91",
           "role": "S5 component group finiteness from Kirchhoff count"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_finite_image_orbitRel_meromorphicOrderAt_sub_ne_zero.lean",
+          "blob_sha": "f6dd99d372236556e71ee326982c24d6f51d1bff",
+          "role": "S5 Abel–Jacobi fibre support: reduces meromorphic nonzero orders to a compact fundamental-domain argument"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_finiteDimensional_adjoin_coeffEmb_jq_full.lean",
@@ -3276,6 +3311,11 @@
           "path": "P2M/Sol/S_ModularCurve_functionFieldGeneration.lean",
           "blob_sha": "e50f4a4816b21cfdc718d1198b982dcb140ac196",
           "role": "S5 special-fibre separability dependency: ModularCurve_functionFieldGeneration (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_Gamma0_index.lean",
+          "blob_sha": "1b5dc88df7757a9da45681a28c8c6d4450b3348b",
+          "role": "S5 Abel–Jacobi q-expansion support: identifies Gamma0 with the Borel congruence subgroup and counts projective-line classes"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_genus_eq_genusFF_modularFunctionFieldBar.lean",
@@ -4063,6 +4103,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_one_le_coeff_jq (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_period_apply_eq_sub_of_hasEquivariantPrimitive.lean",
+          "blob_sha": "a0dc3c62010c3e174db14b0e3bd8514f35bf5fcb",
+          "role": "S5 Abel–Jacobi period support: fundamental theorem of calculus along the upper-half-plane segment"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_periodAlong_smul_sub_periodAlong_eq_period.lean",
           "blob_sha": "4fdd6b7b03b6d3701bcd8c3c724852c201a4d77b",
           "role": "S5 Abel–Jacobi period support: derives the period-integral transformation from an equivariant primitive"
@@ -4353,6 +4398,16 @@
           "role": "S5 Abel–Jacobi point support: constructs separating modular forms from period-lattice uniformization"
         },
         {
+          "path": "P2M/Sol/S_ModularForm_exists_gamma0_qExpansion_div_eq_E4_cube_div_discriminant.lean",
+          "blob_sha": "4668892ee25b6928cb9f8c3bb7789d840521a439",
+          "role": "S5 Abel–Jacobi q-expansion support: transports level-one E4 and discriminant forms by Gamma0 degeneracy"
+        },
+        {
+          "path": "P2M/Sol/S_ModularForm_exists_polynomial_aeval_qExpansion_div_eq_zero_of_isArithmetic.lean",
+          "blob_sha": "6de5de088e1a9dbc02597254cf9aa20c40c628a1",
+          "role": "S5 Abel–Jacobi q-expansion support: norm and trace polynomial relation over the level-one j-generator"
+        },
+        {
           "path": "P2M/Sol/S_ModularForm_exists_qExpansion_eq_aeval_mul_pow_levelOne.lean",
           "blob_sha": "d7cf8c7b29301b86ccb24cd57dd9cc79b14dacd7",
           "role": "S5 complex-place point-identification support: expresses level-one modular-form q-expansions using a polynomial in E4 cubed over the discriminant"
@@ -4481,6 +4536,11 @@
           "path": "P2M/Sol/S_PadicInt_KummerCarrier_exists_antipode.lean",
           "blob_sha": "be2af3f76f9680e4445e8197abb00c1d3a55ed32",
           "role": "Kummer carrier antipode (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_PeriodPair_lattice_eq_of_g2_eq_of_g3_eq.lean",
+          "blob_sha": "c83e6b99812442e007f82610f7bd7ca42b1607ae",
+          "role": "S5 Abel–Jacobi uniformization support: analytic continuation of Weierstrass p-functions identifies lattices"
         },
         {
           "path": "P2M/Sol/S_Polynomial_irreducible_of_transitive_ringAut.lean",
@@ -4678,6 +4738,21 @@
           "role": "S5 solution module: TwoChartCech_Mumford_projective_ker_of_fibre_surjective"
         },
         {
+          "path": "P2M/Sol/S_UpperHalfPlane_eventually_forall_exists_smul_mem_of_meromorphicOrderAt_pos.lean",
+          "blob_sha": "aa284492d6e2946bf1d53d2f0aa4bcd4e7f7e4bb",
+          "role": "S5 Abel–Jacobi fibre support: compact fundamental-domain and cusp-tail argument for nearby fibres"
+        },
+        {
+          "path": "P2M/Sol/S_UpperHalfPlane_exists_residue_cuspForm_div_sub.lean",
+          "blob_sha": "90e7746136dffed3a307425a8300cb994c6dc7c6",
+          "role": "S5 Abel–Jacobi fibre support: constructs slash-invariant local residues and their orbit sum"
+        },
+        {
+          "path": "P2M/Sol/S_UpperHalfPlane_levelOne_sum_residue_div_card_stabilizer_eq_zero.lean",
+          "blob_sha": "4a71493a453b46db9461470f4df11d47e5388e22",
+          "role": "S5 Abel–Jacobi fibre support: proves the level-one residue sum by a global dbar integral argument"
+        },
+        {
           "path": "P2M/Sol/S_UpperHalfPlane_natCard_stabilizer_dvd_two_mul_of_meromorphicOrderAt_eq.lean",
           "blob_sha": "e3726246722edb1aa0b768cae84db850dc194097",
           "role": "S5 Abel–Jacobi ramification support: proves the stabilizer divisibility bound from the local Mobius action"
@@ -4686,6 +4761,11 @@
           "path": "P2M/Sol/S_UpperHalfPlane_qExpansion_prod.lean",
           "blob_sha": "9f0f2ea852474620c7dd2f89a8a70fff6a867c65",
           "role": "S5 JZero period-map foundation: proves the standard q-expansion product formula (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_UpperHalfPlane_sum_residue_div_card_stabilizer_eq_zero_of_slashInvariant.lean",
+          "blob_sha": "6e85b941bd5916831df29fc8a1bd4dadd155150d",
+          "role": "S5 Abel–Jacobi fibre support: unfolds orbit representatives, stabilizers and residue transport"
         },
         {
           "path": "P2M/Sol/S_ValuationSubring_addMonoidAlgebra_algHom_apply_mem_of_isOfFinAddOrder.lean",
@@ -5968,6 +6048,16 @@
           "role": "S5 Poincare/ideal-sheaf pullback subtree: cancel an equivalence from nonempty tensor-unit isomorphisms (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_Complex_circleIntegral_eq_sum_residue_of_simplePole.lean",
+          "blob_sha": "c460e427bc2ab7c15b7ac3bb3c3602da9abe2c62",
+          "role": "S5 Abel–Jacobi fibre support: circle-integral residue formula for finitely many simple poles"
+        },
+        {
+          "path": "Theorems/Thm_Complex_hasDerivAt_circleIntegral_mul_deriv_div_sub.lean",
+          "blob_sha": "de3ec9ee618d4f7cddae1d7c8cf1d4a2b5360bf7",
+          "role": "S5 Abel–Jacobi fibre support: differentiates a contour integral with moving simple poles"
+        },
+        {
           "path": "Theorems/Thm_CuspForm_finiteDimensional_Gamma0.lean",
           "blob_sha": "c459ac9c8b1bb810bb37c84e53b42d6c0ceadf95",
           "role": "S5 JZero period-map foundation: finite-dimensionality of cusp forms for Gamma0 (theorem wrapper)"
@@ -6898,6 +6988,11 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_card_primCosetReps_eq_dedekindPsi (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_card_projectiveLine_zmod.lean",
+          "blob_sha": "ade94587b253b2a8f8388e1750416428f1cdd602",
+          "role": "S5 Abel–Jacobi q-expansion support: counts projective-line classes over ZMod N using Dedekind psi"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_coeff_eq_zero_of_hasSum_of_slash_invariant.lean",
           "blob_sha": "c68718f5a8008d6ffd0ed168790d4c39f6cabbf9",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_coeff_eq_zero_of_hasSum_of_slash_invariant (theorem wrapper)"
@@ -7213,6 +7308,11 @@
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: existence of an irreducible modular-polynomial datum from the specified finite-rank identity (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_exists_smul_eq_of_E4_cube_div_discriminant_eq.lean",
+          "blob_sha": "d9baefe3ac480d8436a61581524de9cb778cd819",
+          "role": "S5 Abel–Jacobi j support: separates SL2Z orbits by the modular j-function"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_exists_tendsto_realize_smul_of_forall_ord_eq_zero.lean",
           "blob_sha": "98d86cd9a02cce02478959f5a8821d1b03c3de3a",
           "role": "S5 Abel–Jacobi necessity: theorem wrapper for nonzero cusp limits from vanishing orders away from the q-place"
@@ -7226,6 +7326,11 @@
           "path": "Theorems/Thm_ModularCurve_finite_componentGroup_of_pos.lean",
           "blob_sha": "390c01f64c92517f790f711d7558062cbc4d555e",
           "role": "S5 finiteness of the graph component group"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_finite_image_orbitRel_meromorphicOrderAt_sub_ne_zero.lean",
+          "blob_sha": "c864442c373c41312d6df5ee55c2a481556ee91f",
+          "role": "S5 Abel–Jacobi fibre support: finiteness of divisor support modulo Gamma0 orbits"
         },
         {
           "path": "Theorems/Thm_ModularCurve_finiteDimensional_adjoin_coeffEmb_jq_full.lean",
@@ -7301,6 +7406,11 @@
           "path": "Theorems/Thm_ModularCurve_functionFieldGeneration.lean",
           "blob_sha": "9553ab93b338fe725eb10918a65ca3629eac148e",
           "role": "S5 special-fibre separability dependency: ModularCurve_functionFieldGeneration (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_Gamma0_index.lean",
+          "blob_sha": "9498bc1fc5e33406c462abbe68d7514b5fb1557c",
+          "role": "S5 Abel–Jacobi q-expansion support: computes the index of Gamma0 by Dedekind psi"
         },
         {
           "path": "Theorems/Thm_ModularCurve_genus_eq_genusFF_modularFunctionFieldBar.lean",
@@ -8073,6 +8183,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_one_le_coeff_jq (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_period_apply_eq_sub_of_hasEquivariantPrimitive.lean",
+          "blob_sha": "f387084dc8865aeed193d89c87f3b443eb16e37e",
+          "role": "S5 Abel–Jacobi period support: identifies a modular period with the primitive's endpoint difference"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_periodAlong_smul_sub_periodAlong_eq_period.lean",
           "blob_sha": "81f36b36007ce9d3d03696e7816c454bc51597e5",
           "role": "S5 Abel–Jacobi period support: theorem wrapper for the modular transformation law of period integrals"
@@ -8363,6 +8478,16 @@
           "role": "S5 Abel–Jacobi point support: theorem wrapper separating two Gamma0-orbits by modular-form evaluations"
         },
         {
+          "path": "Theorems/Thm_ModularForm_exists_gamma0_qExpansion_div_eq_E4_cube_div_discriminant.lean",
+          "blob_sha": "b58e1b6d71d391a8921426a75f11e7448331f999",
+          "role": "S5 Abel–Jacobi q-expansion support: realizes E4 cubed over the discriminant as a Gamma0 modular-form quotient"
+        },
+        {
+          "path": "Theorems/Thm_ModularForm_exists_polynomial_aeval_qExpansion_div_eq_zero_of_isArithmetic.lean",
+          "blob_sha": "d4707208eed93eea561adf840becf6b872b0f5e3",
+          "role": "S5 Abel–Jacobi q-expansion support: algebraicity of arithmetic modular-form q-expansion quotients"
+        },
+        {
           "path": "Theorems/Thm_ModularForm_exists_qExpansion_eq_aeval_mul_pow_levelOne.lean",
           "blob_sha": "2956df4199967b162adddaf86a492885af310777",
           "role": "S5 complex-place point-identification support: theorem wrapper for the level-one q-expansion polynomial representation"
@@ -8491,6 +8616,11 @@
           "path": "Theorems/Thm_PadicInt_KummerCarrier_exists_antipode.lean",
           "blob_sha": "46bf7f7a4ffde39d6ec17e7ded120bb19913f11b",
           "role": "Kummer carrier antipode (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_PeriodPair_lattice_eq_of_g2_eq_of_g3_eq.lean",
+          "blob_sha": "67b7c4b7eea62434ecca8ff173a660a32cc55636",
+          "role": "S5 Abel–Jacobi uniformization support: equal Weierstrass invariants imply equal period lattices"
         },
         {
           "path": "Theorems/Thm_Polynomial_irreducible_of_transitive_ringAut.lean",
@@ -8688,6 +8818,21 @@
           "role": "S5 theorem wrapper: TwoChartCech_Mumford_projective_ker_of_fibre_surjective"
         },
         {
+          "path": "Theorems/Thm_UpperHalfPlane_eventually_forall_exists_smul_mem_of_meromorphicOrderAt_pos.lean",
+          "blob_sha": "3838f59d3585bc44eae7b70fc6d1b0a3e4b7811b",
+          "role": "S5 Abel–Jacobi fibre support: local stability of orbit representatives for nearby meromorphic values"
+        },
+        {
+          "path": "Theorems/Thm_UpperHalfPlane_exists_residue_cuspForm_div_sub.lean",
+          "blob_sha": "0769aa852d9ea6349e7b12ba89cc3e3e7354a220",
+          "role": "S5 Abel–Jacobi fibre support: residue data for a cusp form divided by a meromorphic function difference"
+        },
+        {
+          "path": "Theorems/Thm_UpperHalfPlane_levelOne_sum_residue_div_card_stabilizer_eq_zero.lean",
+          "blob_sha": "7196a9cb9b6b603d84a4992a40eda8e9c4ae4fbd",
+          "role": "S5 Abel–Jacobi fibre support: level-one residue theorem for slash-invariant meromorphic functions"
+        },
+        {
           "path": "Theorems/Thm_UpperHalfPlane_natCard_stabilizer_dvd_two_mul_of_meromorphicOrderAt_eq.lean",
           "blob_sha": "e7642c5282d95307c56c7d285923fd0a844ef7cd",
           "role": "S5 Abel–Jacobi ramification support: theorem wrapper bounding stabilizer cardinality by twice a meromorphic order"
@@ -8696,6 +8841,11 @@
           "path": "Theorems/Thm_UpperHalfPlane_qExpansion_prod.lean",
           "blob_sha": "ecf2a09c24f7bd7da6a9af51154a5c3b47389d51",
           "role": "S5 JZero period-map foundation: upper-half-plane q-expansion product identity (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_UpperHalfPlane_sum_residue_div_card_stabilizer_eq_zero_of_slashInvariant.lean",
+          "blob_sha": "cc3e03429945506c3c93055a36017e0e4ae3df77",
+          "role": "S5 Abel–Jacobi fibre support: reduces Gamma0 orbit-residue sums to the level-one residue theorem"
         },
         {
           "path": "Theorems/Thm_ValuationSubring_addMonoidAlgebra_algHom_apply_mem_of_isOfFinAddOrder.lean",
