@@ -1,0 +1,26 @@
+{
+  "upload_type": "software",
+  "title": "RFT-Fermat-Theorem: Source-Pinned Proof Audit and Classical Reconstruction",
+  "version": "0.1.0-pre",
+  "creators": [
+    {
+      "name": "Zaprudnov, Evgeny",
+      "affiliation": "RFT-SIRM Research",
+      "orcid": "0009-0007-8052-390X"
+    }
+  ],
+  "description": "Pre-release research edition for a source-pinned audit of the established proof of Fermat's Last Theorem. The repository records the Frey-Serre-Ribet-Wiles-Taylor-Wiles proof architecture, pins a published external Lean 4 formalization and its reported verification sources, and maintains a separate local Lean statement bridge and classical reconstruction programme. It does not claim a new proof of Fermat's Last Theorem. The complete external Lean proof has not been rebuilt or independently replayed by this repository; local CI checks only the statement-equivalence bridge and project integrity.",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "keywords": [
+    "Fermat's Last Theorem",
+    "Lean 4",
+    "formal verification",
+    "arithmetic geometry",
+    "elliptic curves",
+    "modular forms",
+    "Galois representations",
+    "proof audit",
+    "classical reconstruction"
+  ]
+}

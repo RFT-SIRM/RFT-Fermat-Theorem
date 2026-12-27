@@ -20,7 +20,7 @@
 
 <p align="center"><sub>RESEARCH SNAPSHOT · 27 DECEMBER 2026 · LOCAL STATEMENT BRIDGE CHECKED · CLASSICAL RECONSTRUCTION IN PROGRESS</sub></p>
 
-**Research snapshot: 27 December 2026** · **Status: foundation established; proof audit in progress**
+**Research snapshot: 27 December 2026** · **Status: local statement bridge checked; external proof audit in progress**
 
 RFT-Fermat-Theorem is a mathematical research and verification project devoted to Fermat's Last Theorem (FLT). Its starting point is the published proof architecture of Frey, Serre, Ribet, Wiles and Taylor–Wiles, together with the public Lean 4 formalization pinned in [references/PINNED_SOURCES.md](references/PINNED_SOURCES.md).
 
