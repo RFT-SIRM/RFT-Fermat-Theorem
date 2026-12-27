@@ -2168,6 +2168,11 @@
           "role": "S5 proof of the regular-local dimension formula"
         },
         {
+          "path": "P2M/Sol/S_LaurentSeries_eq_C_coeff_zero_of_isAlgebraic.lean",
+          "blob_sha": "2f6a1fcf17ad65a91bd1c68371e5d1a4513c9729",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_LaurentSeries_eq_C_coeff_zero_of_isAlgebraic (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_LinearMap_bijective_baseChange_baseChange_of_bijective_baseChange_fractionRing.lean",
           "blob_sha": "b97a8474432d091a0140ee0709dae46c55ae6135",
           "role": "Scalar-extension comparison proof"
@@ -2348,9 +2353,34 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_chartRing_le_span_coeffEmb_chartAlg.lean",
+          "blob_sha": "eb960ed0d078960f8b496d77e1e7c20337326f23",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_ModularCurve_IgusaScheme_chartRing_le_span_coeffEmb_chartAlg (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_connectedSpace_pullback_igusaTo_specMap.lean",
+          "blob_sha": "be8f99af79cbc20c64d63da7507f951b4d7f486a",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_ModularCurve_IgusaScheme_connectedSpace_pullback_igusaTo_specMap (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing.lean",
           "blob_sha": "1254016f2c6d63cad8cf8a79bb4ca620d48da274",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_algHom_tensor_chartAlg_injective_isIntegrallyClosed.lean",
+          "blob_sha": "b6b53b9eaa8ba9a1b7a4a726078aff11d290519e",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_ModularCurve_IgusaScheme_exists_algHom_tensor_chartAlg_injective_isIntegrallyClosed (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_eq_algebraMap_of_mem_chartAlgFin_of_mem_chartAlgInf.lean",
+          "blob_sha": "667f0f2e4ec6e955ec22fb1ea786fed667964b6a",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_ModularCurve_IgusaScheme_exists_eq_algebraMap_of_mem_chartAlgFin_of_mem_chartAlgInf (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_fibreModel_cuspChart_of_chartAlg.lean",
+          "blob_sha": "888966b2a5d8c4ebd6af73b80f1b6f7fac41cd2a",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_ModularCurve_IgusaScheme_exists_fibreModel_cuspChart_of_chartAlg (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf.lean",
@@ -2406,6 +2436,21 @@
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgInf_tensor.lean",
           "blob_sha": "09266b32245a68875dbc89583f18e439eb0cd5ea",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgInf_tensor (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_moduleFinite_chartAlgMid_quotient_range_inclFin_sup_range_inclInf.lean",
+          "blob_sha": "b95a5094daa18648fceac44915415f47db9ffed1",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_ModularCurve_IgusaScheme_moduleFinite_chartAlgMid_quotient_range_inclFin_sup_range_inclInf (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_nonempty_algHom_chartAlgInf.lean",
+          "blob_sha": "53bec09e381d19f0e367d9f60c0bcbdb5c10064d",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_ModularCurve_IgusaScheme_nonempty_algHom_chartAlgInf (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_nonempty_schemeHomOver_id_igusaTo.lean",
+          "blob_sha": "b6c975283cca26cd557fbee4dea00418f5b7e071",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_ModularCurve_IgusaScheme_nonempty_schemeHomOver_id_igusaTo (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_ringKrullDim_localization_chartAlgFin_tensor.lean",
@@ -2673,6 +2718,11 @@
           "role": "Comparison of complex modular-function field and the full modular-function field (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_modularFunctionFieldFullC_eq_modularFunctionFieldC_residueField.lean",
+          "blob_sha": "773d5b771f19c55892807fa360aaf0a1d26dce78",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_ModularCurve_modularFunctionFieldFullC_eq_modularFunctionFieldC_residueField (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
           "blob_sha": "e9e776579e5cd983151c88a29bc0d3d151caa68a",
           "role": "S3 source-level dependency audit"
@@ -2936,6 +2986,11 @@
           "path": "P2M/Sol/S_TateCurve_tpow_succ_point_eq_add.lean",
           "blob_sha": "9c7daae7b173968d7d5bedca03bbcc12223c4fa2",
           "role": "Addition along powers of the Tate q-parameter (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable.lean",
+          "blob_sha": "5849ade52317b4be812caedfe65650e1f5e309ca",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable (proof module)"
         },
         {
           "path": "P2M/Sol/S_TwoChartCech_Mumford_projective_ker_of_fibre_surjective.lean",
@@ -4508,6 +4563,11 @@
           "role": "S5 Krull-dimension formula for regular local quotients"
         },
         {
+          "path": "Theorems/Thm_LaurentSeries_eq_C_coeff_zero_of_isAlgebraic.lean",
+          "blob_sha": "26fe8dcc243c20ba6f173a27bbfca03cf18a4e1d",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_LaurentSeries_eq_C_coeff_zero_of_isAlgebraic (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_LinearMap_bijective_baseChange_baseChange_of_bijective_baseChange_fractionRing.lean",
           "blob_sha": "c7eb07b1e1e851ab1b2c42335fdcad9134ed0929",
           "role": "Compare fraction-field base-change bijectivity"
@@ -4688,9 +4748,34 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_chartRing_le_span_coeffEmb_chartAlg.lean",
+          "blob_sha": "d4b3f54401c2acfc86eb0409110a5c6bfdd5bd84",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_IgusaScheme_chartRing_le_span_coeffEmb_chartAlg (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_connectedSpace_pullback_igusaTo_specMap.lean",
+          "blob_sha": "0b8308ffdb6a3493281ada1a8fdeae357de76e12",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_IgusaScheme_connectedSpace_pullback_igusaTo_specMap (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing.lean",
           "blob_sha": "136d39bb86c07a93a03c379eabac96f7dcb8eb60",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_algHom_tensor_chartAlg_injective_isIntegrallyClosed.lean",
+          "blob_sha": "179aa15f4bddb62291a7fc4f9f5489c5c2e700d1",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_IgusaScheme_exists_algHom_tensor_chartAlg_injective_isIntegrallyClosed (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_eq_algebraMap_of_mem_chartAlgFin_of_mem_chartAlgInf.lean",
+          "blob_sha": "af66259526d68da085edaef95f1bb090dbcb64ff",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_IgusaScheme_exists_eq_algebraMap_of_mem_chartAlgFin_of_mem_chartAlgInf (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_fibreModel_cuspChart_of_chartAlg.lean",
+          "blob_sha": "a558090fdc20d9c5ab9d1f04d3613e23ce276372",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_IgusaScheme_exists_fibreModel_cuspChart_of_chartAlg (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf.lean",
@@ -4746,6 +4831,21 @@
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgInf_tensor.lean",
           "blob_sha": "c4e2a35e56a847537e86d25aa9ab39aa5f7d29c7",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgInf_tensor (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_moduleFinite_chartAlgMid_quotient_range_inclFin_sup_range_inclInf.lean",
+          "blob_sha": "5d6194d0e1c56e4a1c2c867a213b5965db2c7fac",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_IgusaScheme_moduleFinite_chartAlgMid_quotient_range_inclFin_sup_range_inclInf (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_nonempty_algHom_chartAlgInf.lean",
+          "blob_sha": "de3e99dfdebf63994c80676af819d62014cc27f1",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_IgusaScheme_nonempty_algHom_chartAlgInf (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_nonempty_schemeHomOver_id_igusaTo.lean",
+          "blob_sha": "bd7facc855aff9c4973082e3353f762c2514ade6",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_IgusaScheme_nonempty_schemeHomOver_id_igusaTo (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_ringKrullDim_localization_chartAlgFin_tensor.lean",
@@ -4996,6 +5096,11 @@
           "path": "Theorems/Thm_ModularCurve_modularFunctionFieldC_eq_modularFunctionFieldFullC.lean",
           "blob_sha": "26ba556dc6bdc0c9bbc72e303ee9dedeea0beffb",
           "role": "Comparison of complex modular-function field and the full modular-function field (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_modularFunctionFieldFullC_eq_modularFunctionFieldC_residueField.lean",
+          "blob_sha": "0f22f8d6fcde1b7e88f347f71eb587b94d29202b",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_modularFunctionFieldFullC_eq_modularFunctionFieldC_residueField (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
@@ -5261,6 +5366,11 @@
           "path": "Theorems/Thm_TateCurve_tpow_succ_point_eq_add.lean",
           "blob_sha": "d70dfefb35641fce63271ef1197f0edbf0da6078",
           "role": "Addition along powers of the Tate q-parameter (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable.lean",
+          "blob_sha": "22f5310b9973303d96e5cee512322ccd4ee724b7",
+          "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_TwoChartCech_Mumford_projective_ker_of_fibre_surjective.lean",
