@@ -357,3 +357,26 @@ The Cauchy–Pompeiu dbar formula is reduced to the two pinned identities: the d
 The locally-integrable simple-pole criterion used by the dbar proof is a direct local argument: near each point the function is a simple-pole model plus an analytic remainder; the model is integrable on a disk in complex dimension one. Its theorem and solution were already pinned in Section 6.38 and introduce no further custom imports.
 
 Thus the selected source graph from the Abel–Jacobi principal-divisor theorem through the Abel-fibre residue sum, level-one global dbar integral, simple-pole Cauchy formula and period-one interval integral has no remaining direct custom theorem import. This is a source-level closure of the selected necessity subtree only; it is not a Lean replay of the complete external project. The converse Abel–Jacobi direction and the remaining S5 gates remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
+
+## S5 forty-fourth-pass Abel–Jacobi converse audit
+
+Section 6.40 adds ten theorem-wrapper/solution pairs (20 exact upstream source pins) for the converse Abel–Jacobi implication. The target theorem is `ComplexPlaceDictionary.isPrincipal_of_abelJacobi_mem_periodLattice`: under the degree-zero condition and the period-lattice condition, the pushforward divisor on the modular-function curve is principal.
+
+The target proof first obtains a meromorphic function `F) with the specified ramification-weighted orders. Its construction has three major inputs: a weight-two slash-invariant residue system with the prescribed local residues; a meromorphic function whose Gamma0 transformation law has a multiplier character and whose local orders match those residues; and a cusp form whose exponential period correction kills that character under the Abel–Jacobi lattice condition. An equivariant primitive then converts the corrected function into a Gamma0-invariant meromorphic function.
+
+The target solution next represents that function by a quotient of modular forms and embeds the quotient into the Laurent-base-change modular-function field. The realization identity transfers its meromorphic orders to the algebraic function-field element. At places in the complex-place dictionary, the ramification/order formula gives the prescribed divisor coefficient. At places outside the dictionary image, the q-parameter condition would force the place into the dictionary by the already pinned Section 6.36 point-identification theorem; the separate off-dictionary order theorem then gives order zero. The divisor criterion therefore proves principality.
+
+The ten added pairs are:
+- the target principality theorem;
+- the meromorphic-function/order reconstruction theorem;
+- meromorphic-to-Laurent realization and off-dictionary order vanishing;
+- the slash-invariant residue system for a degree-zero divisor;
+- construction of a meromorphic function with multiplier character;
+- cusp-form exponential period correction;
+- meromorphic function as a quotient of modular forms;
+- quotient-to-Laurent realization;
+- cusp-slot decomposition used in the off-dictionary order proof.
+
+The next direct custom theorem imports below these solution bodies are recorded in `data/audit-status.json` and `docs/NEXT_SESSION.md`: Laurent-base-change curve-over; nonzero and zero residue-sum construction; logarithmic-derivative integration; parabolic-period existence and real-period rigidity; parabolic-hom finite-dimensionality; multiplier norm/Petersson correction; place ramification/inertia bounds; cusp-order characterization; and q-expansion order. The finite-dimensionality and multiplier children have further custom dependencies and must be traversed separately. Existing Section 6.36–6.39 pins are reused.
+
+This pass closes neither the entire custom dependency graph of the converse direction nor the parent S5 theorem. It records the immediate proof layer only. The remaining S5 Hecke, prime-level norm, constant-field, Frobenius, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet and full upstream Lean replay obligations remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.

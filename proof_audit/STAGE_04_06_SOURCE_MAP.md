@@ -281,3 +281,7 @@ Section 6.38 of the S5 dependency map records the selected recursive inputs for 
 ## S5 Abel–Jacobi analytic closure
 
 Section 6.39 of the S5 dependency map adds three theorem-wrapper/solution pairs (six file pins): holomorphic dbar-integral vanishing, the simple-pole dbar integral, and periodic interval-integral vanishing on the upper half-plane. These discharge the three direct custom theorem inputs left below the level-one residue calculation. The locally integrable simple-pole criterion is the already pinned local disk argument from §6.38. The selected direct custom theorem graph for the Abel–Jacobi necessity direction is now source-pinned through the residue calculation. This remains static source audit; the converse and broader S5 obligations remain open.
+
+## S5 Abel–Jacobi converse
+
+Section 6.40 pins the converse `isPrincipal_of_abelJacobi_mem_periodLattice` theorem and nine immediate proof dependencies: ten theorem-wrapper/solution pairs (20 file pins). The construction passes through a degree-zero slash-invariant residue form, a meromorphic function with multiplier character, a cusp-form exponential period correction, modular-form quotient representation, Laurent-base-change realization and vanishing order outside the complex-place dictionary. Twelve lower direct custom theorem/definition imports remain open for the next dependency pass; the complete converse proof graph and broader S5 are not yet closed.

@@ -1014,6 +1014,54 @@ The locally-integrable simple-pole criterion is already source-pinned in §6.38.
 Consequently, all direct custom theorem imports identified along the selected Abel–Jacobi necessity chain, including its Abel-fibre residue calculation and level-one dbar argument, now resolve to pinned source files. This closes only the selected source dependency graph for the necessity direction. It does not establish the converse implication from period-lattice membership to a principal divisor, nor the Hecke, prime-level norm, constant-field, Frobenius, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet or full-replay obligations. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.40 Abel–Jacobi converse: period-lattice membership implies principality
+
+The target is `ModularCurve.ComplexPlaceDictionary.isPrincipal_of_abelJacobi_mem_periodLattice`. It assumes the pushforward divisor has degree zero and the Abel–Jacobi sum lies in the period lattice, and concludes that the pushforward divisor is principal.
+
+The proof is constructive. It first obtains a meromorphic function `F) on the upper half-plane with the required local order formula, Gamma0 invariance and a nonzero cusp limit. The meromorphic-order reconstruction theorem proceeds in three stages:
+1. Build a weight-two slash-invariant form with prescribed residues from the degree-zero divisor. Its local residues are ramification index times the divisor coefficient.
+2. Integrate the logarithmic derivative of that residue form to obtain a meromorphic function transforming under Gamma0 by a multiplier character, with the required local meromorphic orders and cusp behaviour.
+3. Use the Abel–Jacobi period-lattice condition to construct a cusp form whose exponential period correction cancels the multiplier. An equivariant primitive then supplies the period transformation law, so the corrected function is Gamma0-invariant.
+
+The target solution represents the resulting invariant meromorphic function as a quotient of modular forms. Its q-expansion quotient is embedded into the Laurent-base-change modular-function field and the realization identity identifies its analytic realization with the meromorphic function away from isolated zeros. The Laurent element is nonzero: otherwise its realization would vanish identically near a point, contradicting the finite prescribed meromorphic order. At a dictionary point, the realization-order identity and the constructed local order formula give the desired divisor coefficient. At a place outside the dictionary image, if the q-parameter belonged to the valuation subring, the already pinned Section 6.36 point-identification theorem would put that place in the dictionary. Hence the q-parameter is not integral there, and the already selected off-dictionary order theorem gives order zero. The divisor criterion then proves principality.
+
+### 6.40.1 Exact new source slice
+
+Ten theorem-wrapper/solution pairs (20 file pins) are added:
+- `ComplexPlaceDictionary.isPrincipal_of_abelJacobi_mem_periodLattice`;
+- `ComplexPlaceDictionary.exists_meromorphic_meromorphicOrderAt_eq_of_abelJacobi_mem_periodLattice`;
+- `exists_realize_eventuallyEq_of_meromorphic`;
+- `ord_eq_zero_of_jq_not_mem_of_realize_tendsto`;
+- `ComplexPlaceDictionary.exists_slashInvariant_residue_eq_of_degree_eq_zero`;
+- `exists_meromorphic_smul_eq_mul_of_slashInvariant_residue`;
+- `ComplexPlaceDictionary.exists_cuspForm_mul_exp_period_eq_one_of_abelJacobi_mem_periodLattice`;
+- `exists_modularForm_eventuallyEq_div_of_meromorphic`;
+- `exists_modularForm_realize_eventuallyEq_div`;
+- `exists_slot_of_isCusp`.
+
+The already pinned `exists_pt_eq_of_mem`, `qExpansion_div_mem_laurentBaseChange`, `realize_eq_div`, primitive/period, modular-function-field and q-expansion inputs are reused.
+
+### 6.40.2 Remaining direct dependencies
+
+The selected solution bodies expose the following still-unpinned direct custom theorem/definition inputs:
+- `isCurveOver_laurentBaseChange_modularFunctionFieldFull`;
+- `exists_slashInvariant_residue_ne_zero_of_pt_ne`;
+- `sum_residue_eq_zero_of_slashInvariant`;
+- `exists_meromorphic_logDeriv_eq_of_int_residue`;
+- `exists_isParabolicHom_apply_eq_period`;
+- `eq_zero_of_forall_re_period_eq_zero`;
+- `finrank_parabolicHoms_le_two_mul_finrank_cuspForm`;
+- `multiplier_eq_one_of_norm_eq_one_of_abelJacobi_mem_periodLattice`;
+- `Place_sum_ramificationIndex_mul_inertiaDeg_le_finrank`;
+- `Place_inertiaDeg_pos`;
+- `isCusp_iff_ord_neg`;
+- `order_qExpand`.
+
+The `finrank_parabolicHoms` and multiplier-normalization branches have further custom children, including genus/cusp-form dimension comparison and the Petersson-period norm correction. Those children are to be inspected after the direct theorem pairs are read. The place ramification bounds and q-expansion order inputs belong to the cusp-slot decomposition used by the off-dictionary order proof. These are open dependencies, not included as completed source pins in this section.
+
+Section 6.40 therefore records the immediate converse proof layer only. The complete converse subtree, Hecke divisor action, prime-level norm/finiteness, constant-field, Frobenius, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet comparison and full upstream Lean replay remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

@@ -2958,9 +2958,29 @@
           "role": "S5 Abel–Jacobi necessity: reduces ramification-weighted divisor orders to orbit-stabilizer multiplicities"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_cuspForm_mul_exp_period_eq_one_of_abelJacobi_mem_periodLattice.lean",
+          "blob_sha": "40f55fc69ef6f8628f87afabc1a497150c0ac99b",
+          "role": "S5 Abel–Jacobi converse: uses the period-lattice condition, parabolic period homomorphisms and finite-dimensional cusp-form linear algebra"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_meromorphic_meromorphicOrderAt_eq_of_abelJacobi_mem_periodLattice.lean",
+          "blob_sha": "8002cba5530b6e0cb19cbeed40151ade531e9a22",
+          "role": "S5 Abel–Jacobi converse: builds a slash-invariant residue form, a meromorphic function with character, and an exponential cusp-form correction"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_pt_eq_of_mem.lean",
           "blob_sha": "5e5504805e65cf69d5f8798566883d6ec5fc884d",
           "role": "S5 complex-place point identification: proof that a place containing the coefficient-embedded j parameter is represented by an upper-half-plane point"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_slashInvariant_residue_eq_of_degree_eq_zero.lean",
+          "blob_sha": "936021accdea50c1d30ebd18358e46480e5d1d9f",
+          "role": "S5 Abel–Jacobi converse: constructs the residue form by finite-support interpolation, Riemann–Roch and the residue-sum condition"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_isPrincipal_of_abelJacobi_mem_periodLattice.lean",
+          "blob_sha": "4ae5d4d75f301761289afa3d3a5a45d2fe6430a4",
+          "role": "S5 Abel–Jacobi converse: constructs a meromorphic function and removes its multiplier using a cusp-form exponential correction"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_pt_eq_pt_iff.lean",
@@ -3193,6 +3213,16 @@
           "role": "S5 Neron and degeneracy map data construction"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_exists_meromorphic_smul_eq_mul_of_slashInvariant_residue.lean",
+          "blob_sha": "ea4b15eb2d55869f03b8fe3ccff4a508b3be527a",
+          "role": "S5 Abel–Jacobi converse: integrates the logarithmic derivative and controls meromorphic orders and cusp limits"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_modularForm_eventuallyEq_div_of_meromorphic.lean",
+          "blob_sha": "5e32dbc4014d3c23660cfb641e86ce552edc36f9",
+          "role": "S5 Abel–Jacobi converse: constructs numerator and denominator modular forms using compactness, divisor bounds and cusp growth"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_exists_modularForm_mul_qExpansion_eq_coeffEmb_qExpand_jq.lean",
           "blob_sha": "7a206d8c19b449592f6d3a484817e986fd6b3f59",
           "role": "S5 JZero complex-place construction: transports the level-one j q-expansion representation to Gamma0 by degeneracy (proof module)"
@@ -3201,6 +3231,11 @@
           "path": "P2M/Sol/S_ModularCurve_exists_modularForm_mul_qExpansion_eq_of_mem_laurentBaseChange.lean",
           "blob_sha": "d7819dc4a24604d82c3545a2cf524e11d92cf283",
           "role": "S5 JZero complex-place construction: reduces membership in the Laurent-base-change field to a ratio of modular forms (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_modularForm_realize_eventuallyEq_div.lean",
+          "blob_sha": "78c8a1b533d81aa9982703f8395e29887650ca3d",
+          "role": "S5 Abel–Jacobi converse: combines q-expansion quotient membership and the realization quotient identity"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_exists_modularPolynomialData_evalSymm.lean",
@@ -3221,6 +3256,16 @@
           "path": "P2M/Sol/S_ModularCurve_exists_phiIrreducible_of_finrank_eq.lean",
           "blob_sha": "3f8dda48416a4677ec997b62a2f1499639502194",
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: uses the pinned monic polynomial relation and injectivity of the PhiGen evaluation map"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_realize_eventuallyEq_of_meromorphic.lean",
+          "blob_sha": "ab1f0cb3d965abc7837cc0d4c3536a01f9d316d2",
+          "role": "S5 Abel–Jacobi converse: obtains a modular-form quotient and transfers it to the Laurent-base-change realization"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_slot_of_isCusp.lean",
+          "blob_sha": "a0c1e26b975f4f5d0469a19dc1f19fb2c715ab38",
+          "role": "S5 Abel–Jacobi converse: bounds cusp-form order data by the q-parameter minimal polynomial and ramification slots"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_exists_smul_eq_of_E4_cube_div_discriminant_eq.lean",
@@ -4111,6 +4156,11 @@
           "path": "P2M/Sol/S_ModularCurve_one_le_coeff_jq.lean",
           "blob_sha": "f15a7347a31aff90ffb85fd94af7c0082c7c5dda",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_one_le_coeff_jq (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ord_eq_zero_of_jq_not_mem_of_realize_tendsto.lean",
+          "blob_sha": "ed658df2ad6a9daf0bdf5178f17f3c35d4f0edec",
+          "role": "S5 Abel–Jacobi converse: reduces the off-dictionary order to modular-form orders and the cusp-slot decomposition"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_period_apply_eq_sub_of_hasEquivariantPrimitive.lean",
@@ -7068,9 +7118,29 @@
           "role": "S5 Abel–Jacobi necessity: theorem wrapper converting prescribed meromorphic orders into period-lattice membership"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_cuspForm_mul_exp_period_eq_one_of_abelJacobi_mem_periodLattice.lean",
+          "blob_sha": "7a46dc5d354dbe70a899c204b13d310c3b3f307f",
+          "role": "S5 Abel–Jacobi converse: theorem wrapper for a cusp form whose exponential period correction kills the multiplier character"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_meromorphic_meromorphicOrderAt_eq_of_abelJacobi_mem_periodLattice.lean",
+          "blob_sha": "a76f943f37ce9005d9b6b687335cf6316a5855ba",
+          "role": "S5 Abel–Jacobi converse: theorem wrapper for meromorphic realization with prescribed ramification-weighted divisor orders"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_pt_eq_of_mem.lean",
           "blob_sha": "abf70400e61c4802fee7586f405f862949c65997",
           "role": "S5 complex-place point identification: theorem wrapper matching a place to a complex upper-half-plane point"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_slashInvariant_residue_eq_of_degree_eq_zero.lean",
+          "blob_sha": "5eff3b829add7cb0c246986f48afc137326e3668",
+          "role": "S5 Abel–Jacobi converse: theorem wrapper constructing a weight-two slash-invariant form with prescribed residues from a degree-zero divisor"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_isPrincipal_of_abelJacobi_mem_periodLattice.lean",
+          "blob_sha": "e68aeefe1d93e0db0c4b3c0c9ea3aaf26909af8e",
+          "role": "S5 Abel–Jacobi converse: theorem wrapper proving that a degree-zero divisor with period-lattice Abel–Jacobi value is principal"
         },
         {
           "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_pt_eq_pt_iff.lean",
@@ -7303,6 +7373,16 @@
           "role": "S5 construction of J0(Np) Neron data"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_exists_meromorphic_smul_eq_mul_of_slashInvariant_residue.lean",
+          "blob_sha": "ad7ee914c067513f7d30cc4a90d20c5824f3033c",
+          "role": "S5 Abel–Jacobi converse: theorem wrapper constructing a meromorphic function with multiplier character from slash-invariant residues"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_modularForm_eventuallyEq_div_of_meromorphic.lean",
+          "blob_sha": "d4e45ab2a2a08887e20f364dfca77c598860b423",
+          "role": "S5 Abel–Jacobi converse: theorem wrapper expressing a meromorphic modular function as a quotient of modular forms"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_exists_modularForm_mul_qExpansion_eq_coeffEmb_qExpand_jq.lean",
           "blob_sha": "17f6d238a6b4595310aa1cee85fd76ff613da7c3",
           "role": "S5 JZero complex-place construction: modular-form quotient representation for the coefficient-embedded q-expansion of j (theorem wrapper)"
@@ -7311,6 +7391,11 @@
           "path": "Theorems/Thm_ModularCurve_exists_modularForm_mul_qExpansion_eq_of_mem_laurentBaseChange.lean",
           "blob_sha": "0ca7725374bca8b41b6bb3b391fa4ffdb9a55473",
           "role": "S5 JZero complex-place construction: realization of a Laurent-base-change element as a quotient of modular forms times its q-expansion (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_modularForm_realize_eventuallyEq_div.lean",
+          "blob_sha": "6800a1b18036d3ca7bebab54891305cceb847f80",
+          "role": "S5 Abel–Jacobi converse: theorem wrapper converting a modular-form quotient into a Laurent-base-change realization"
         },
         {
           "path": "Theorems/Thm_ModularCurve_exists_modularPolynomialData_evalSymm.lean",
@@ -7331,6 +7416,16 @@
           "path": "Theorems/Thm_ModularCurve_exists_phiIrreducible_of_finrank_eq.lean",
           "blob_sha": "eb9655ed9c0e74ce7a4ceed1a2c9d8091bd80f7b",
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: existence of an irreducible modular-polynomial datum from the specified finite-rank identity (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_realize_eventuallyEq_of_meromorphic.lean",
+          "blob_sha": "ecd844d621303db9dbcad79de3a0968466bd61b5",
+          "role": "S5 Abel–Jacobi converse: theorem wrapper representing a meromorphic Gamma0-invariant function by a Laurent-base-change element"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_slot_of_isCusp.lean",
+          "blob_sha": "abe5595c1ec3ab46d007f5c4c09a57c864d07b74",
+          "role": "S5 Abel–Jacobi converse: theorem wrapper producing a finite set of q-expansion slots for a cusp form"
         },
         {
           "path": "Theorems/Thm_ModularCurve_exists_smul_eq_of_E4_cube_div_discriminant_eq.lean",
@@ -8206,6 +8301,11 @@
           "path": "Theorems/Thm_ModularCurve_one_le_coeff_jq.lean",
           "blob_sha": "decc83d2d1c497807b746bb79505adba1b4bf77e",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_one_le_coeff_jq (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ord_eq_zero_of_jq_not_mem_of_realize_tendsto.lean",
+          "blob_sha": "2c06532ca2c2baab737f422e1bcc15b9b4afd5ae",
+          "role": "S5 Abel–Jacobi converse: theorem wrapper proving zero valuation order outside the q-parameter place"
         },
         {
           "path": "Theorems/Thm_ModularCurve_period_apply_eq_sub_of_hasEquivariantPrimitive.lean",
