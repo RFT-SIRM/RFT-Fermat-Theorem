@@ -233,9 +233,34 @@
           "role": "S5 proof of scheme-map gluing"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_IsSeparated_of_isClosedImmersion_mapDesc_openCover.lean",
+          "blob_sha": "b8124f6d7c5eb22cfb346eeb8dedb096833f46b0",
+          "role": "S5 proof of separatedness chart criterion"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_locallyOfFiniteType_and_quasiCompact_of_finite_openCover.lean",
+          "blob_sha": "68afc1e8e755a5aba104b762495c11303e5734d7",
+          "role": "S5 proof of local and quasi-compact properties"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_isOpenImmersion_isPullback_of_glue_cocycle.lean",
+          "blob_sha": "ba46dd5935023635b3e39a05963cb146078a039d",
+          "role": "S5 proof of scheme chart gluing"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_mem_closure_range.lean",
+          "blob_sha": "fd0192b238e01b9bc7fda16177e7cc67fc27d02f",
+          "role": "S5 proof of closure and section criterion"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_specMap_fixedField_comp_eq_of_forall_comp_eq.lean",
           "blob_sha": "60153f1779a571bc142c4d90c1a2e7c3228a52e4",
           "role": "S5 proof of fixed-field descent"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_isClosed_range_of_not_exists_section_comp_eq.lean",
+          "blob_sha": "6179009ca3e4b28328eee6c50705f9fc1e2ebaae",
+          "role": "S5 proof of closedness obstruction to extension"
         },
         {
           "path": "P2M/Sol/S_Bialgebra_existsUnique_counit_apply_eq_one_of_completeOrthogonalIdempotents.lean",
@@ -433,9 +458,39 @@
           "role": "S5 proof of smooth-section theorem"
         },
         {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_extension_of_diagonal_difference_extension.lean",
+          "blob_sha": "7b90f627ffa0872d6255a6f3f3ae66df82923e69",
+          "role": "S5 proof of global diagonal-difference extension"
+        },
+        {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_finitePart_schemeKer_of_henselianLocalRing.lean",
           "blob_sha": "e7b73012b247d0735792344e85e5774d654d7dde",
           "role": "S5 proof of finite-part Hopf algebra"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_iso_hom_comp_eq_and_comp_hom_eq_mul.lean",
+          "blob_sha": "d694ebf154627a7469968a91b985bcf0b0bc8747",
+          "role": "S5 proof of translation isomorphism compatibility"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_opens_diagonal_difference_extension.lean",
+          "blob_sha": "24e502dde556989c6e8407e70ba66c14a4f5063b",
+          "role": "S5 proof of open diagonal-difference extension"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_glued_charts_mul_eq.lean",
+          "blob_sha": "04ea7891f77f709cab10709ad754cf437872e753",
+          "role": "S5 construction and verification of glued relative group law"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_spec_glued_charts.lean",
+          "blob_sha": "58881787a2ab17ebe146b79e6a9aea163755d1dc",
+          "role": "S5 proof of component map, kernel and additivity"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_lift_fst_mul_of_not_exists_section.lean",
+          "blob_sha": "e89721f699a6a6e1ccc062fea7862fdaefac815d",
+          "role": "S5 proof of overlap closed immersion criterion"
         },
         {
           "path": "P2M/Sol/S_HenselianLocalRing_exists_completeOrthogonalIdempotents_forall_isLocalRing_quotient_of_moduleFinite.lean",
@@ -508,6 +563,11 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_componentGroup_subsingleton.lean",
+          "blob_sha": "3b2ca851072c5163e95e202ccc440502f122b9b1",
+          "role": "S5 empty-index component-group edge case"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_cuspidalClassSurvives_heckeModuleBar.lean",
           "blob_sha": "bbb63e7a99e806b6226f5e250df6e61b3fd3e064",
           "role": "S3 source-level dependency audit"
@@ -533,6 +593,11 @@
           "role": "S5 Neron and degeneracy map data construction"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_finite_componentGroup_of_pos.lean",
+          "blob_sha": "5647ba0515ed228ae4625c0beac18924d6757b91",
+          "role": "S5 component group finiteness from Kirchhoff count"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_hasJZeroNeronAtPDataCore.lean",
           "blob_sha": "12d22f97580f98b49c748edefdfc89378dd06a09",
           "role": "S5 core Neron data construction"
@@ -556,6 +621,16 @@
           "path": "P2M/Sol/S_ModularCurve_inertiaField_comap_isDVR_and_residue_surjective_and_place_fixed.lean",
           "blob_sha": "00b55fb6e3135b32c394ebea7800d8832976c516",
           "role": "S5 proof of residue extension and fixed place"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_comp_eq_zero_iff_exists_schemeHomOver_shGenLift_eq.lean",
+          "blob_sha": "a4b980a769fdd349cc1abecc599d165155da2e4c",
+          "role": "S5 proof of zero-class lift criterion"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_inertiaInvariants_to_schemeHomOver_specGenericFibreInclusion_bijective.lean",
+          "blob_sha": "4957d041a1aafc9640f6c1f59423b4cc3b3060f4",
+          "role": "S5 proof of chart-point and inertia-invariant correspondence"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_toric_eq_fin_eq_of_forall_smul_sub_mem.lean",
@@ -658,6 +733,11 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_natCard_componentGroup_eq_kirchhoffCount.lean",
+          "blob_sha": "e6f1d46e9c7f85c1b1c69caddb84828a17cf0380",
+          "role": "S5 component-group cardinality via Kirchhoff count"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_natCard_jZeroTorsion_mul_eq_pow_of_ssPlaces.lean",
           "blob_sha": "ab15f23f7424be1c5592b0928c5fe8dc9f7285ba",
           "role": "S5 proof of torsion cardinality and genus formula"
@@ -678,6 +758,21 @@
           "role": "S6 level-one auxiliary vanishing proof"
         },
         {
+          "path": "P2M/Sol/S_NeronModelInfra_exists_nhds_extension_of_surjective_genericFibreRestrict_of_smooth.lean",
+          "blob_sha": "2636b5a244fb84e8f39422ca28b7d0cd75aaff97",
+          "role": "S5 proof of local-neighbourhood extension"
+        },
+        {
+          "path": "P2M/Sol/S_NeronModelInfra_exists_opens_extension_of_forall_nhds_extension.lean",
+          "blob_sha": "5c8123a78fe73cfa3c223357369a762529cab8f2",
+          "role": "S5 proof of open-neighbourhood extension gluing"
+        },
+        {
+          "path": "P2M/Sol/S_NeronModelInfra_genericFibreRestrict_injective_of_flat_of_isSeparated.lean",
+          "blob_sha": "c6ea78dbbfc3f8236d024f0fb424ad0f8fe0fa7c",
+          "role": "S5 proof of generic-fibre uniqueness via scheme-theoretic dominance"
+        },
+        {
           "path": "P2M/Sol/S_NeronModelInfra_NeronModelPropertyBundle_exists_section_comp_eq.lean",
           "blob_sha": "5a46aca291cb444177bb3b37b4b2736eca7c9378",
           "role": "S5 proof of Neron mapping property extension"
@@ -686,6 +781,11 @@
           "path": "P2M/Sol/S_NeronModelInfra_neronModelPropertyBundle_of_surjective_genericFibreRestrict_of_henselian.lean",
           "blob_sha": "f6dcd1e672ac4d3cb40f425174673c232b92b34f",
           "role": "S5 proof of Neron mapping property"
+        },
+        {
+          "path": "P2M/Sol/S_NeronModelInfra_neronUniqueExtension_of_forall_quasiCompact.lean",
+          "blob_sha": "c547418ff019ff2b90507cfa58530610a00bf2a0",
+          "role": "S5 proof of Neron uniqueness from generic-fibre injectivity"
         },
         {
           "path": "P2M/Sol/S_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean",
@@ -803,9 +903,39 @@
           "role": "S5 gluing of scheme maps over idempotent components"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_IsSeparated_of_isClosedImmersion_mapDesc_openCover.lean",
+          "blob_sha": "b0495d3dfa193aa32188fc7f25942ec1610cb0d3",
+          "role": "S5 separatedness from closed chart map-descent"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_locallyOfFiniteType_and_quasiCompact_of_finite_openCover.lean",
+          "blob_sha": "6ab9976ae33cd9b662543b2601499a2ae9c03e64",
+          "role": "S5 local finite type and quasi-compactness from finite chart cover"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_isOpenImmersion_isPullback_of_glue_cocycle.lean",
+          "blob_sha": "87f61e2d2b4b33b0e9be54fd451467e0e9f068a8",
+          "role": "S5 gluing open scheme charts along a transition cocycle"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_mem_closure_range.lean",
+          "blob_sha": "0007195711d1e8adfe11a577475a89689786d474",
+          "role": "S5 valuative section from closure meeting the closed fibre"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_specMap_comp_eq_of_isLocalHom.lean",
+          "blob_sha": "45a7f52864594bd79db650bea0746b6f8e7dbfe6",
+          "role": "S5 section factorization through a local homomorphism"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_specMap_fixedField_comp_eq_of_forall_comp_eq.lean",
           "blob_sha": "955d9b37d8e31e88b31b061ead5c20df49ff100c",
           "role": "S5 descent of invariant scheme points to fixed field"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_isClosed_range_of_not_exists_section_comp_eq.lean",
+          "blob_sha": "e134a898a443e9c378453889600f094bffed1d2c",
+          "role": "S5 closed generic-point image when no valuation-ring extension exists"
         },
         {
           "path": "Theorems/Thm_Bialgebra_existsUnique_counit_apply_eq_one_of_completeOrthogonalIdempotents.lean",
@@ -953,9 +1083,39 @@
           "role": "S5 Henselian smooth-section theorem"
         },
         {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_extension_of_diagonal_difference_extension.lean",
+          "blob_sha": "2ad7b0032c5baea4496a123cb5cafe20a0d2cb39",
+          "role": "S5 global extension from diagonal-difference data"
+        },
+        {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_finitePart_schemeKer_of_henselianLocalRing.lean",
           "blob_sha": "fa287b3c5173f372eb06c27a8256db25ea1fb005",
           "role": "S5 Hopf algebra for finite part of special fibre"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_iso_hom_comp_eq_and_comp_hom_eq_mul.lean",
+          "blob_sha": "6f3ba76b3cd4990605eff537c52a4fdd3b8ef115",
+          "role": "S5 generic-fibre translation isomorphism compatibility"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_opens_diagonal_difference_extension.lean",
+          "blob_sha": "5d8bf4460d41dfe8796fe4b7f574946584340c82",
+          "role": "S5 extending diagonal-difference data over open subsets"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_glued_charts_mul_eq.lean",
+          "blob_sha": "0ff92d5b3a97a800e24dc08c50a15fe9b8b30c64",
+          "role": "S5 group law glued from chart multiplication"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_spec_glued_charts.lean",
+          "blob_sha": "94909211d02b1fb55209f9a99d92d5af09512f13",
+          "role": "S5 component-group map from glued chart indices"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_lift_fst_mul_of_not_exists_section.lean",
+          "blob_sha": "6a9e6bc11fadbd2855b2e519726aac569beb9ee1",
+          "role": "S5 non-extension criterion for overlap closed immersion"
         },
         {
           "path": "Theorems/Thm_HenselianLocalRing_exists_completeOrthogonalIdempotents_forall_isLocalRing_quotient_of_moduleFinite.lean",
@@ -1053,6 +1213,11 @@
           "role": "S5 construction of J0(Np) Neron data"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_finite_componentGroup_of_pos.lean",
+          "blob_sha": "390c01f64c92517f790f711d7558062cbc4d555e",
+          "role": "S5 finiteness of the graph component group"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_hasJZeroNeronAtPDataCore.lean",
           "blob_sha": "6bf442dececd2f50f53177f6f2e175a9ad2aaf7b",
           "role": "S5 Neron data core theorem wrapper"
@@ -1076,6 +1241,16 @@
           "path": "Theorems/Thm_ModularCurve_inertiaField_comap_isDVR_and_residue_surjective_and_place_fixed.lean",
           "blob_sha": "558363d242cd89e5cacb34286dab92e7a1b72745",
           "role": "S5 fixed-field residue extension and fixed place"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_comp_eq_zero_iff_exists_schemeHomOver_shGenLift_eq.lean",
+          "blob_sha": "4f4e9212ceddcf118e9d70212e746d4ada5fa483",
+          "role": "S5 zero component class criterion for existence of chart-zero lift"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_inertiaInvariants_to_schemeHomOver_specGenericFibreInclusion_bijective.lean",
+          "blob_sha": "3fc7c6352a4a6f0b6b85b870409bce3d4008eb70",
+          "role": "S5 generic-fibre chart points identified with inertia invariants"
         },
         {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_toric_eq_fin_eq_of_forall_smul_sub_mem.lean",
@@ -1163,6 +1338,21 @@
           "role": "S6 level-one weight-two vanishing"
         },
         {
+          "path": "Theorems/Thm_NeronModelInfra_exists_nhds_extension_of_surjective_genericFibreRestrict_of_smooth.lean",
+          "blob_sha": "51cf6baf2fdf78f638f97f6372623e037043b6a1",
+          "role": "S5 local extension around points using smoothness and generic-fibre surjectivity"
+        },
+        {
+          "path": "Theorems/Thm_NeronModelInfra_exists_opens_extension_of_forall_nhds_extension.lean",
+          "blob_sha": "1350d4d52c07caddfdc7da4e9da729a873732322",
+          "role": "S5 gluing local extensions to open-subscheme extensions"
+        },
+        {
+          "path": "Theorems/Thm_NeronModelInfra_genericFibreRestrict_injective_of_flat_of_isSeparated.lean",
+          "blob_sha": "a5514885afbdab525c14ae3dd16038bc6e5bac69",
+          "role": "S5 injectivity of generic-fibre restriction"
+        },
+        {
           "path": "Theorems/Thm_NeronModelInfra_NeronModelPropertyBundle_exists_section_comp_eq.lean",
           "blob_sha": "bd4ce87740df9987b3eb243c3abe5d1c014bd63d",
           "role": "S5 Neron mapping property extension theorem"
@@ -1171,6 +1361,11 @@
           "path": "Theorems/Thm_NeronModelInfra_neronModelPropertyBundle_of_surjective_genericFibreRestrict_of_henselian.lean",
           "blob_sha": "2bf6f657bf42c6a93b967a221ee7e4dabbb81125",
           "role": "S5 Henselian Neron model property theorem"
+        },
+        {
+          "path": "Theorems/Thm_NeronModelInfra_neronUniqueExtension_of_forall_quasiCompact.lean",
+          "blob_sha": "ec833230ff916797fc052f959480903f1accab8c",
+          "role": "S5 Neron uniqueness for quasi-compact smooth test schemes"
         },
         {
           "path": "Theorems/Thm_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean",

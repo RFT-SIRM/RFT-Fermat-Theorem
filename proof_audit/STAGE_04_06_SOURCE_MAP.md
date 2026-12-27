@@ -87,3 +87,8 @@ The p-step now has a dedicated [dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_M
 ## S5 Néron extension and finite-part route
 
 Section 6 of the [S5 p-step dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) distinguishes (i) descent of inertia-invariant points to the inertia-fixed field followed by the Néron mapping property, and (ii) extension of points from the finite-flat Hopf model through finite-scheme construction, Henselian idempotent decomposition, relative-group-law gluing and valuative lifting. finPts membership is exactly torsion plus ExtN, not finite order alone. All deeper transitive and literature obligations remain open; S5 remains partial.
+
+
+## S5 global Neron-glue construction
+
+Section 7 of the S5 dependency map tracks the finite component-indexed open charts, generic-fibre transition translations and cocycle, separatedness proof, glued relative group law, additive component map and Henselian mapping-property criterion. It distinguishes generic-fibre surjectivity of the glued model from the full Neron mapping property. Transitive graph and literature-comparison obligations remain open.

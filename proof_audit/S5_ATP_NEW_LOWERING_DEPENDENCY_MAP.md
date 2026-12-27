@@ -143,3 +143,75 @@ Combining Route B with the exact finPts membership theorem gives the formal impl
 ### 6.5 Remaining boundary under this map
 
 This pass closes the named interfaces and immediate proof mechanisms for fixed-field descent, Néron extension, finite Hopf-model gluing and the ExtN/finPts criterion. The complete transitive graphs below the idempotent-lifting and Hopf-character lemmas, the relative-group-law section machinery, the construction of exists_neronGlue, and all generic-fibre/special-fibre comparison infrastructure are not yet closed. The abq-fibre/degeneracy case split and the Chebotarev/Eisenstein support chain also remain open. S5 therefore remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 7. Construction of the global Neron extension by component charts
+
+### 7.1 The chart index is finite
+
+The gluing index is the formal component group Phi = componentGroup(O.width). Its finiteness is proved from the graph-theoretic Kirchhoff count: the cardinality of the component group equals a positive Kirchhoff count when the graph has vertices. The empty-index edge case is handled separately by a subsingleton result. Thus Phi is finite, and the construction uses a genuinely finite open cover rather than an assumed finite indexing set.
+
+### 7.2 Generic-fibre representatives and transition translations
+
+The construction first forms the base-changed Jacobian model X over the valuation ring of the inertia-fixed field and its generic fibre G_K. The fixed-field descent theorem identifies generic-fibre points of X with inertia-invariant points of J0(N0p), compatibly with addition. A choice of representative y'_phi for every class phi in Phi is made with O.comp(y'_phi)=phi; their generic-fibre images give chart representatives y_phi.
+
+For each pair (phi,psi), the difference of representatives has component class zero. The theorem comp_eq_zero_iff_exists_schemeHomOver_shGenLift_eq supplies a section c_{phi,psi} over the fixed-field valuation ring whose generic fibre is the correction term
+\[
+y_\phi+y_\psi-y_{\phi+\psi}.
+\]
+The generic transition from chart phi to chart psi is translation by y_phi-y_psi. The proof constructs an isomorphism t_{phi,psi} on the generic pullback and proves:
+- t_{phi,phi} is the identity;
+- t_{phi,psi} composed with t_{psi,chi} equals t_{phi,chi};
+- the transition is compatible with the chosen chart maps to the base.
+
+The scheme-gluing theorem then produces a scheme N and open immersions e_phi:X to N satisfying the transition pullback squares and covering N.
+
+### 7.3 Separatedness is proved across different component charts
+
+Separatedness is checked using the finite chart cover. For identical chart indices, the chart map is an open immersion. For phi not equal to psi, the difference point y_phi-y_psi has nonzero component class, so the earlier no-extension result rules out a section over the valuation ring extending that generic-fibre difference. The relative-group-law lemma converts this non-extension condition into a closed-immersion statement for the overlap map. The chartwise closed-immersion criterion then proves that the diagonal of N is closed, hence N to Spec(R_inv) is separated.
+
+The proof also checks that distinct charts cannot meet at the closed point: an intersection point would lift through the pullback square to the generic fibre, contradicting the fact that the generic-fibre inclusion of a DVR is not the closed point. This is the exact geometric input used later to define the component map.
+
+### 7.4 The relative group law is glued, not assumed
+
+The source module exists_relativeGroupLaw_glued_charts_mul_eq constructs the multiplication morphism by gluing the chartwise products corrected by c_{phi,psi}. It then constructs the identity chart and inverse charts. Associativity, commutativity, the identity laws and inverse cancellation are verified on the generic fibre and transported to the full model using flatness and separatedness (generic-fibre restriction is injective for these test schemes).
+
+The result is a commutative relative group law L_N on the glued model N, compatible with the original group law on the open chart e_0. Thus the global group structure is a proved output of the chart construction.
+
+### 7.5 The component map is recovered from unique chart membership
+
+After the chart cover is constructed, the auxiliary theorem exists_spec_glued_charts uses the local homomorphism from the fixed-field valuation ring into the original valuation ring and the fact that different charts do not meet the closed point. Every section over the valuation ring therefore belongs to a unique chart index phi. This defines
+\[
+\mathrm{specN}:N(R_{\mathrm{inv}})\longrightarrow\Phi.
+\]
+The theorem proves:
+- specN(s)=phi exactly when s factors through chart e_phi;
+- specN is additive for the glued group law;
+- specN is surjective.
+
+For the chart-zero index, the factorization criterion identifies the kernel with the sections coming from the original Jacobian model. The outer exists_neronGlue theorem packages this as the exact kernel statement in NeronExtension.
+
+### 7.6 Smoothness, finite type, quasi-compactness and the Neron mapping property
+
+Smoothness and locally finite type are checked locally on the open chart cover, since each chart is the original smooth Jacobian model after base change. Quasi-compactness is obtained from the finite open cover indexed by the finite component group and the quasi-compactness of each chart.
+
+The exists_neronGlue theorem also proves surjectivity of generic-fibre restriction for the identity test scheme: every generic-fibre point of the glued model is represented in one of the charts and hence comes from the original Jacobian model. This is a distinct property from the later Neron mapping property.
+
+The Henselian criterion then supplies the full Neron model property. Its proof is structured as follows:
+1. For a smooth quasi-compact test scheme, generic-fibre restriction is injective because the test scheme is flat and the target is separated; the proof uses scheme-theoretic dominance of the generic fibre.
+2. Surjectivity is first established locally around each point using smoothness, the assumed generic-fibre surjectivity, Henselianity and algebraic closedness of the residue field.
+3. A relative-group-law argument extends the diagonal difference of local lifts; the local lifts are thereby adjusted to agree and glue on open subsets.
+4. Quasi-compactness turns the local extensions into an extension over the whole test scheme.
+5. The Neron uniqueness predicate for arbitrary smooth test schemes is then obtained from the quasi-compact case.
+
+This separation is important: exists_neronGlue constructs the global group model and proves generic-fibre surjectivity; the Henselian criterion proves the Neron mapping property. The two claims are not conflated.
+
+### 7.7 Remaining transitive boundary
+
+This pass maps the immediate chart-gluing, component-map, group-law and Neron-property subproofs, including their named wrappers and solution modules. It does not close every imported transitive dependency beneath:
+- graph Kirchhoff counts and the detailed construction of the component group;
+- the relative-group-law correction and overlap closed-immersion lemmas;
+- smooth-neighbourhood extension, diagonal-difference extension and quasi-compact gluing for the Neron criterion;
+- the full construction of the original Jacobian chart model and its Hecke/monodromy data.
+
+The earlier open Neron-extension/Hopf/abq-fibre and Chebotarev/Eisenstein obligations also remain. S5 therefore remains **PARTIALLY_SOURCE_AUDITED**.

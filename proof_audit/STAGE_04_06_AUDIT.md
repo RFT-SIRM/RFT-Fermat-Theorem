@@ -128,3 +128,10 @@ This is still a source-level dependency map, not a completed transitive audit. S
 The [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md), Section 6, now records the precise fixed-field base, the repository's formal Néron mapping property, the definitions of ExtN and finPts, and the two distinct extension routes. Inertia-invariant points descend to the fixed field before applying Néron uniqueness; points supplied by the finite-flat Hopf model are extended by the finite-scheme/idempotent/gluing/valuative chain. The audit does not treat finite order by itself as enough for finite-part membership.
 
 S5 remains PARTIALLY_SOURCE_AUDITED. The transitive idempotent, Hopf-character, relative-group-law, Néron-glue and generic/special-fibre comparison dependencies remain open, as do the abq-fibre/degeneracy and Chebotarev/Eisenstein branches.
+
+
+## S5 fourth-pass Neron-glue and mapping-property audit
+
+Section 7 of the S5 dependency map records the actual construction of the global Neron extension: finite component-group chart indexing, generic-fibre representatives, transition translations and cocycle, scheme gluing, separatedness across distinct charts, construction of the relative group law, recovery of the additive component map and the later Henselian Neron mapping-property criterion.
+
+The audit distinguishes generic-fibre surjectivity supplied by exists_neronGlue from the full Neron mapping property supplied by the Henselian criterion. The latter uses generic-fibre injectivity, local smooth-neighbourhood extension, diagonal-difference correction and quasi-compact gluing. S5 remains PARTIALLY_SOURCE_AUDITED; the transitive imports beneath these named mechanisms remain explicit.
