@@ -10616,6 +10616,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_tateTraceCompat_of_isSeparable.lean",
           "blob_sha": "7015bbcb92a62f15e4d8d684912378a9c84a8337",
           "role": "S5 Tate residue/completion dependency: trace compatibility under integral separable extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_tateAgreement.lean",
+          "blob_sha": "028a8c30707a2afcf5ba1b7e5c408fc70e2f1d30",
+          "role": "S5 Tate residue/completion dependency: local Tate agreement theorem (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_tateAgreement.lean",
+          "blob_sha": "0cdb5dfb808b40299e6cb67b591f0f10c6a58887",
+          "role": "S5 Tate residue/completion dependency: local Tate agreement theorem (proof)"
         }
       ]
     },

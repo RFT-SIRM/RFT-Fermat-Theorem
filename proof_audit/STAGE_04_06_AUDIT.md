@@ -455,3 +455,8 @@ The `tateCommFinite` theorem is the finite-dimensionality input consumed by the 
 ### S5 Tate trace compatibility — §6.50
 
 The `tateTraceCompat_of_isSeparable` theorem assumes an integral separable tower, canonical local residue structures on both fields, finite residue fields at the relevant places, and `tateCommFinite` for both fields. Its 4,419-line solution constructs completion-level integral-basis compatibility and then derives the Tate trace-compatibility block-sum statement. The solution's fifteen direct custom definition imports were already pinned, including the commutator-finiteness theorem pair added in §6.49. The theorem wrapper and proof blob SHAs were verified against the fixed upstream source revision. This is a source-level audit of the theorem and its immediate imports, not a kernel replay of its internal helper proofs. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 local Tate agreement — §6.51
+
+The `tateAgreement` theorem assumes that the function-field extension is a curve over a perfect base, every place has finite residue, and the Tate commutator-finiteness statement holds. Its 4,817-line solution constructs a Cohen/Laurent completion section, derives a Tate kernel-data witness, and obtains the local Tate agreement statement from that data. Its fifteen direct custom definition imports were already pinned, including the §6.49 `tateCommFinite` pair. The wrapper and proof blob SHAs were checked against the fixed upstream source. This records source-level structure and direct imports only; it is not a Lean kernel replay of the large helper body. S5 remains **PARTIALLY_SOURCE_AUDITED**.

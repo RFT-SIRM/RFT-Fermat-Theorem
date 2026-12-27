@@ -326,3 +326,7 @@ Section 6.49 adds the theorem-wrapper/solution pair for `KwF4gRRTateCommFinite` 
 ## S5 Tate trace compatibility for separable extensions
 
 Section 6.50 adds the theorem-wrapper/solution pair for `tateTraceCompat_of_isSeparable` (two exact pins). The 4,419-line solution works under an integral separable extension and constructs local completion data, including compatible integral-basis data, to pass from finite-dimensional Tate commutator statements for the two fields to the trace-compatibility block-sum statement. Its fifteen direct custom definition imports are already pinned, and it consumes the §6.49 `tateCommFinite` result as an explicit hypothesis. Wrapper/solution mapping and upstream blob SHAs were checked against the fixed source revision. This closes the pair's direct import inventory only; the internal helper graph and external Lean replay remain open.
+
+## S5 local Tate agreement
+
+Section 6.51 adds the theorem-wrapper/solution pair for `tateAgreement` (two exact pins). Under the upstream `IsCurveOver`, perfect-base-field and finite-residue hypotheses, together with `tateCommFinite`, the 4,817-line solution constructs a Cohen/Laurent completion section, obtains the corresponding Tate kernel data, and applies the kernel-data agreement theorem. Its fifteen direct custom definition imports are already pinned; the required commutator-finiteness theorem was added in §6.49. The wrapper/solution mapping and blob SHAs were checked against the immutable upstream revision. The internal helper proof tree and full upstream replay remain open.

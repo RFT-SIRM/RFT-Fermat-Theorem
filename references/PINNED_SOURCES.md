@@ -2231,3 +2231,5 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_tateCommFinite.lean | 80ab88ad3a55fc859e63ee1501f844061b9239aa | finite-dimensional Tate commutator range (proof) |
 | Theorems/Thm_AlgebraicCurve_tateTraceCompat_of_isSeparable.lean | 1f64429da9cb4a86615a92c7928a3312a513fa77 | Tate trace compatibility under integral separable extension (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_tateTraceCompat_of_isSeparable.lean | 7015bbcb92a62f15e4d8d684912378a9c84a8337 | Tate trace compatibility under integral separable extension (proof) |
+| Theorems/Thm_AlgebraicCurve_tateAgreement.lean | 028a8c30707a2afcf5ba1b7e5c408fc70e2f1d30 | local Tate agreement theorem (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_tateAgreement.lean | 0cdb5dfb808b40299e6cb67b591f0f10c6a58887 | local Tate agreement theorem (proof) |
