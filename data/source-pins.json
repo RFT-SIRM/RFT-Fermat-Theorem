@@ -833,6 +833,21 @@
           "role": "Etale structure from perfect-field reducedness proof"
         },
         {
+          "path": "P2M/Sol/S_Algebra_exists_monoidHom_algebraMap_eq_norm_of_isIntegrallyClosed.lean",
+          "blob_sha": "b46989cf55d1bce65ff9c25d25101396771ba227",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_exists_monoidHom_algebraMap_eq_norm_of_isIntegrallyClosed (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_norm_algebraMap_eq_of_isPushout_of_isFractionRing.lean",
+          "blob_sha": "f63bc767837a7ea1896ad60ca95a30011b117dc3",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_norm_algebraMap_eq_of_isPushout_of_isFractionRing (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_norm_one_tmul_eq_algebraMap_norm.lean",
+          "blob_sha": "3776e415ce66cdb1f6af424f5f5b116aa9e2add8",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_norm_one_tmul_eq_algebraMap_norm (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean",
           "blob_sha": "53d2d9a205e298d929f0568ee49d47c63a9a2877",
           "role": "Tensor evaluation separation proof"
@@ -1003,6 +1018,11 @@
           "role": "S5 proof of scheme chart gluing"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_normSections_mul_map_eq_norm_of_isFinite_of_isIntegrallyClosed.lean",
+          "blob_sha": "4111165e275f4cdf5b0ce2ddfb30f85c4f791052",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_exists_normSections_mul_map_eq_norm_of_isFinite_of_isIntegrallyClosed (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_opens_extension_of_fromSpecStalk.lean",
           "blob_sha": "012057ebb58b406ced4f771116c7423cea709c20",
           "role": "S5 proof using germ-injectivity and finite presentation"
@@ -1026,6 +1046,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_specMap_fixedField_comp_eq_of_forall_comp_eq.lean",
           "blob_sha": "60153f1779a571bc142c4d90c1a2e7c3228a52e4",
           "role": "S5 proof of fixed-field descent"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq.lean",
+          "blob_sha": "ad32c6853d0cea9adb5889a1d1d8001209d8dc33",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq (proof module)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isDomain.lean",
@@ -1063,6 +1088,16 @@
           "role": "S5 proof of closedness obstruction to extension"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage.lean",
+          "blob_sha": "fc138458868f2a383aa58412f08dcb04bb1277c0",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_map_eq_norm_smul_of_isFrameOn_preimage.lean",
+          "blob_sha": "d43119454d874d3f5a72f7107b6f12b47842289c",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_map_eq_norm_smul_of_isFrameOn_preimage (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_of_pullback_iso_unit.lean",
           "blob_sha": "2595127844421eafd474b7bc1a53542a34d59c4a",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_of_pullback_iso_unit"
@@ -1073,9 +1108,19 @@
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_exists_iso_app_eq_of_isFrameOn_of_eq_smul"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_linearEquiv_sections_baseChange_of_locallyTrivial.lean",
+          "blob_sha": "a3619602c741271b5098b979f367f7c246bc9dd3",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exists_linearEquiv_sections_baseChange_of_locallyTrivial (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_normModule_frameKit_of_isClosedImmersion.lean",
           "blob_sha": "de88339ea1e40fb99614c34eb749bd6139a5584b",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_exists_normModule_frameKit_of_isClosedImmersion"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exteriorPower_map_app_unit_iotaMulti_eq_det_smul.lean",
+          "blob_sha": "3de4bfe7cf34594d23b4ef22da61350f4cf53408",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exteriorPower_map_app_unit_iotaMulti_eq_det_smul (proof module)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_finite_sections_of_locallyTrivial.lean",
@@ -1088,6 +1133,11 @@
           "role": "S5 recursive Picard/norm-module dependency: S_AlgebraicGeometry_Scheme_Modules_finrank_baseChange_sections_eq_one_of_locallyTrivial (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_dual_eq_of_ihomEval_eq.lean",
+          "blob_sha": "e716817da0766c9821c6fcb87593992d2479ee13",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_IsFrameOn_dual_eq_of_ihomEval_eq (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_existsUnique_ihomEval_eq.lean",
           "blob_sha": "7de15a9201f442c83da12924c3c69ef64a635be9",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsFrameOn_existsUnique_ihomEval_eq"
@@ -1096,6 +1146,16 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit.lean",
           "blob_sha": "461d760fc64f72861b61a138ac3072de2153fc34",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection.lean",
+          "blob_sha": "918a981753a3132a4fd8ffb62224a846053da9cf",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isFrameOn_sheafificationAdjunction_unit_iotaMulti.lean",
+          "blob_sha": "14f41c81c4caee2d7b24aa63be4deb4f9923f945",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_isFrameOn_sheafificationAdjunction_unit_iotaMulti (proof module)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections.lean",
@@ -1148,6 +1208,11 @@
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isIso_baseChange_sections_of_isIso_fromTildeGamma.lean",
+          "blob_sha": "cf430429acc4631cf8d58332bb8ad4a1ccb09423",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_isIso_baseChange_sections_of_isIso_fromTildeGamma (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isIso_baseChangeHom_of_isAffineHom.lean",
           "blob_sha": "aa93cbada658f65a782f4293bf00d3463af28d24",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isIso_baseChangeHom_of_isAffineHom"
@@ -1156,6 +1221,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_iff_isLocalizedModule.lean",
           "blob_sha": "b151d1ed425c599bcb3727c47041b15f2cf30cb9",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_iff_isLocalizedModule"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_of_locallyTrivial.lean",
+          "blob_sha": "03d08bf7eeab3709bc33e41d6d4bd5c851ab2dbc",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_of_locallyTrivial (proof module)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_pushforward_of_locallyTrivial.lean",
@@ -1258,14 +1328,54 @@
           "role": "S5 recursive Picard/norm-module dependency: S_AlgebraicGeometry_Scheme_Modules_projective_sections_of_locallyTrivial (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_pullbackLocalSection.lean",
+          "blob_sha": "7fa9229ea06aa12ac8bed01f8fed9eeabb2e5417",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_pullbackLocalSection (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection.lean",
+          "blob_sha": "75cc99eba4b60a02c373c0f486dc5878510c346b",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial.lean",
           "blob_sha": "f735af8821aa025d8a5e76f515e7994495f60c6a",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_sheafificationAdjunction_unit_iotaMulti_eq_det_smul_of_eq_sum_smul.lean",
+          "blob_sha": "4a7da97b2bf48439399a5446b2dfe6391f1f0724",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_sheafificationAdjunction_unit_iotaMulti_eq_det_smul_of_eq_sum_smul (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections.lean",
+          "blob_sha": "80517aec50fa4a388f5cf80d451be119fbced335",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections.lean",
+          "blob_sha": "fb10bf7f02b7260114e7a80716acb91882000ee4",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_RationalMap_exists_specializes_ringKrullDim_le_one_of_not_mem_domain.lean",
           "blob_sha": "1e640fdabcfd54f48294737290d88e25b2004b56",
           "role": "S5 proof of the dimension-one specialization lemma"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_cech_sectionsOf_baseChange_equiv_of_locallyTrivial.lean",
+          "blob_sha": "c8728c77f298689c7bf195e96a9f88ca384484fd",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_cech_sectionsOf_baseChange_equiv_of_locallyTrivial (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_sectionsOf_baseChange_equiv_of_locallyTrivial.lean",
+          "blob_sha": "388d8c2c7004a639fe684e665c5910bb1a6f0acb",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_sectionsOf_baseChange_equiv_of_locallyTrivial (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_finrank_H0_sectionsOf_baseChange_eq_and_subsingleton_H1_iff.lean",
+          "blob_sha": "9d4f4f84596ade0d4433ade53159704e68f6b1f8",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_TwoAffineOpenCover_finrank_H0_sectionsOf_baseChange_eq_and_subsingleton_H1_iff (proof module)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_sectionsOf_isInvertible_projective_finite_finrank.lean",
@@ -1311,6 +1421,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed.lean",
           "blob_sha": "3a2abf7d2ebc85a16f1aff3448fc2d4e7f0d5302",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_tilde_pullbackSpecIso_unit.lean",
+          "blob_sha": "430fb1226e975ab767d019738fa72a5a649e34e7",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_tilde_pullbackSpecIso_unit (proof module)"
         },
         {
           "path": "P2M/Sol/S_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean",
@@ -3258,6 +3373,11 @@
           "role": "S6 level-one auxiliary vanishing proof"
         },
         {
+          "path": "P2M/Sol/S_Module_exists_mumfordTruncation_of_flat_complex.lean",
+          "blob_sha": "47fef9a5177273fe910a79fee669644da3d69dbb",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Module_exists_mumfordTruncation_of_flat_complex (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_Module_finitePresentation_of_rankAtStalk_eq.lean",
           "blob_sha": "ef3a50d4923375cbbd6a424619ad28aee4388e1d",
           "role": "S5 solution module: Module_finitePresentation_of_rankAtStalk_eq"
@@ -3271,6 +3391,11 @@
           "path": "P2M/Sol/S_Module_Invertible_of_projective_of_forall_finrank_eq_one.lean",
           "blob_sha": "98a82afbd54131cad701a2bc7844741c5af6247c",
           "role": "S5 solution module: Module_Invertible_of_projective_of_forall_finrank_eq_one"
+        },
+        {
+          "path": "P2M/Sol/S_Module_ker_baseChange_le_range_and_finrank_eq_of_field_extension.lean",
+          "blob_sha": "3c3df22cd62cf358fa311f5cc3b1814e387bf67b",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Module_ker_baseChange_le_range_and_finrank_eq_of_field_extension (proof module)"
         },
         {
           "path": "P2M/Sol/S_NeronModelInfra_exists_nhds_extension_of_surjective_genericFibreRestrict_of_smooth.lean",
@@ -3478,9 +3603,49 @@
           "role": "Addition along powers of the Tate q-parameter (proof module)"
         },
         {
+          "path": "P2M/Sol/S_TopCat_Sheaf_isIso_of_isIso_app_of_isBasis.lean",
+          "blob_sha": "6467935a31229892150cb5be87370aff21e573e0",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TopCat_Sheaf_isIso_of_isIso_app_of_isBasis (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable.lean",
           "blob_sha": "5849ade52317b4be812caedfe65650e1f5e309ca",
           "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_TwoChartCech_finite_ker_baseChange_of_finite_ker_of_finite_coker.lean",
+          "blob_sha": "ae77e28c99fbd229e73c170c0e314cef7008e34a",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_finite_ker_baseChange_of_finite_ker_of_finite_coker (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_TwoChartCech_finrank_ker_baseChange_eq_of_field_extension.lean",
+          "blob_sha": "b50ee9c8105132fb4f14eb51ce3aab18183b4d78",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_finrank_ker_baseChange_eq_of_field_extension (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_TwoChartCech_Mumford_bijective_cokerMapBaseChange.lean",
+          "blob_sha": "7eea902a251c600347c124bca38b1d0e620356df",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_Mumford_bijective_cokerMapBaseChange (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_TwoChartCech_Mumford_bijective_kerMapBaseChange.lean",
+          "blob_sha": "5e012dd5fb214efda373e2bf096f1805bc4857ff",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_Mumford_bijective_kerMapBaseChange (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_TwoChartCech_Mumford_finite_K0.lean",
+          "blob_sha": "3414e37c389545328a1c0fd72a13b7d61faa3186",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_Mumford_finite_K0 (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_TwoChartCech_Mumford_flat_K0.lean",
+          "blob_sha": "f08fc555369e4d8b0db859b2351a27895462991f",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_Mumford_flat_K0 (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_TwoChartCech_Mumford_projective_K0.lean",
+          "blob_sha": "3966b1e15545c1d2f72ca75d121117d06cd7358c",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_Mumford_projective_K0 (proof module)"
         },
         {
           "path": "P2M/Sol/S_TwoChartCech_Mumford_projective_ker_of_fibre_surjective.lean",
@@ -3743,6 +3908,21 @@
           "role": "Etale structure from reducedness over a perfect field theorem wrapper"
         },
         {
+          "path": "Theorems/Thm_Algebra_exists_monoidHom_algebraMap_eq_norm_of_isIntegrallyClosed.lean",
+          "blob_sha": "f3f3ba0b7a90c61049f7de88446706e0a4059255",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_exists_monoidHom_algebraMap_eq_norm_of_isIntegrallyClosed (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_norm_algebraMap_eq_of_isPushout_of_isFractionRing.lean",
+          "blob_sha": "c455b00da16fbd330fd72a0c1fad0c0979115ff2",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_norm_algebraMap_eq_of_isPushout_of_isFractionRing (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_norm_one_tmul_eq_algebraMap_norm.lean",
+          "blob_sha": "86fcd98f288528f1632cc7c083b73d558e451dd0",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_norm_one_tmul_eq_algebraMap_norm (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean",
           "blob_sha": "470c99b3dab5bb7e7090b2b87b99fcadf0d0c9d9",
           "role": "Tensor-product vanishing wrapper"
@@ -3913,6 +4093,11 @@
           "role": "S5 gluing open scheme charts along a transition cocycle"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_normSections_mul_map_eq_norm_of_isFinite_of_isIntegrallyClosed.lean",
+          "blob_sha": "cfec627f23d42c6d8ce50b6718d6bee4cc9118ae",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_exists_normSections_mul_map_eq_norm_of_isFinite_of_isIntegrallyClosed (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_opens_extension_of_fromSpecStalk.lean",
           "blob_sha": "424df512a43549f2363ba1707902204874177d8a",
           "role": "S5 spreading out a morphism from a point stalk to an open neighbourhood"
@@ -3941,6 +4126,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_specMap_fixedField_comp_eq_of_forall_comp_eq.lean",
           "blob_sha": "955d9b37d8e31e88b31b061ead5c20df49ff100c",
           "role": "S5 descent of invariant scheme points to fixed field"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq.lean",
+          "blob_sha": "1acc360b8883845f8b78c3e0f8e7ccd2b8085429",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isDomain.lean",
@@ -3978,6 +4168,16 @@
           "role": "S5 closed generic-point image when no valuation-ring extension exists"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage.lean",
+          "blob_sha": "1692b09ce66d9f6b48f9fbf648fa623f7b4f3659",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_map_eq_norm_smul_of_isFrameOn_preimage.lean",
+          "blob_sha": "b4558959ec7f82db1af94871171ac25d7935707c",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_map_eq_norm_smul_of_isFrameOn_preimage (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_of_pullback_iso_unit.lean",
           "blob_sha": "0ebb8f65136d99576d946b2c7f74c97cf0d62476",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_of_pullback_iso_unit"
@@ -3988,9 +4188,19 @@
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_exists_iso_app_eq_of_isFrameOn_of_eq_smul"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_linearEquiv_sections_baseChange_of_locallyTrivial.lean",
+          "blob_sha": "7a86cdeaed8ca3d2f1c7b071f42a4a0c44ca79c6",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exists_linearEquiv_sections_baseChange_of_locallyTrivial (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_normModule_frameKit_of_isClosedImmersion.lean",
           "blob_sha": "2e9a1a92459adfd33e6fab52017b316818a17f1d",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_exists_normModule_frameKit_of_isClosedImmersion"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exteriorPower_map_app_unit_iotaMulti_eq_det_smul.lean",
+          "blob_sha": "0409b3230372bac612799d3cb8937cbccd71f946",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exteriorPower_map_app_unit_iotaMulti_eq_det_smul (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_finite_sections_of_locallyTrivial.lean",
@@ -4003,6 +4213,11 @@
           "role": "S5 recursive Picard/norm-module dependency: Thm_AlgebraicGeometry_Scheme_Modules_finrank_baseChange_sections_eq_one_of_locallyTrivial (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_dual_eq_of_ihomEval_eq.lean",
+          "blob_sha": "7ae31a24a482d610227f3bc56e1606b6e2fc8dcd",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_IsFrameOn_dual_eq_of_ihomEval_eq (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_existsUnique_ihomEval_eq.lean",
           "blob_sha": "a1571ffe71dc006f1298d98bf3c716bcb192dfe7",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsFrameOn_existsUnique_ihomEval_eq"
@@ -4011,6 +4226,16 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit.lean",
           "blob_sha": "99cc33d4f7c9cac3485373dd6ad925dc0a516761",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection.lean",
+          "blob_sha": "cb1611d8219d75d0873fd564e4b9f1b0dbc9eba6",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isFrameOn_sheafificationAdjunction_unit_iotaMulti.lean",
+          "blob_sha": "ea9acec2d6404562a13d6438384c70766fe441ed",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_isFrameOn_sheafificationAdjunction_unit_iotaMulti (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections.lean",
@@ -4063,6 +4288,11 @@
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isIso_baseChange_sections_of_isIso_fromTildeGamma.lean",
+          "blob_sha": "399d518802e34aa44eca0bd1ba30a9e569a0203a",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_isIso_baseChange_sections_of_isIso_fromTildeGamma (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isIso_baseChangeHom_of_isAffineHom.lean",
           "blob_sha": "4f63cf72c16498932010c30c9ca76ba80cb09253",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isIso_baseChangeHom_of_isAffineHom"
@@ -4071,6 +4301,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_iff_isLocalizedModule.lean",
           "blob_sha": "d9a800cd53bf7c8a522e6b0296727078f6a5c8d2",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_iff_isLocalizedModule"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_of_locallyTrivial.lean",
+          "blob_sha": "e159aafd11216606d68d8b9e4f583729d48d3ce9",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_of_locallyTrivial (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_pushforward_of_locallyTrivial.lean",
@@ -4173,14 +4408,54 @@
           "role": "S5 recursive Picard/norm-module dependency: Thm_AlgebraicGeometry_Scheme_Modules_projective_sections_of_locallyTrivial (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_pullbackLocalSection.lean",
+          "blob_sha": "7e12a47eb31cdbfabeee857aebb0d6fb77194cc2",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_pullbackLocalSection (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection.lean",
+          "blob_sha": "c1498536fa8794f3fe5c69b3d789d352e19e96d7",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial.lean",
           "blob_sha": "bd4a70bb946f47b4ab00a1c35dfbcaccb62d9e0b",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_sheafificationAdjunction_unit_iotaMulti_eq_det_smul_of_eq_sum_smul.lean",
+          "blob_sha": "86f51ecfc7b7fc2d8fececbaae9de638f8a1824a",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_sheafificationAdjunction_unit_iotaMulti_eq_det_smul_of_eq_sum_smul (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections.lean",
+          "blob_sha": "f322b2117ce74b2f943cfaa8cfc7d786d943af5f",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections.lean",
+          "blob_sha": "fdac5a425b1745e9c4b980875ca56b59a9984641",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_RationalMap_exists_specializes_ringKrullDim_le_one_of_not_mem_domain.lean",
           "blob_sha": "f4ae625b11f65166a00755fc95d2d8753f1013d5",
           "role": "S5 rational-map indeterminacy gives a specialization with dimension at most one"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_cech_sectionsOf_baseChange_equiv_of_locallyTrivial.lean",
+          "blob_sha": "bbd38e9386a33054491e4ed17a5d8a66af6a2008",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_cech_sectionsOf_baseChange_equiv_of_locallyTrivial (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_sectionsOf_baseChange_equiv_of_locallyTrivial.lean",
+          "blob_sha": "9ecbf892448ac238316cc65e3deebf9c565c9540",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_sectionsOf_baseChange_equiv_of_locallyTrivial (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_finrank_H0_sectionsOf_baseChange_eq_and_subsingleton_H1_iff.lean",
+          "blob_sha": "b29b9cf72419be6ebf6fd2bcfb7dd39e3eec64fb",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_TwoAffineOpenCover_finrank_H0_sectionsOf_baseChange_eq_and_subsingleton_H1_iff (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_sectionsOf_isInvertible_projective_finite_finrank.lean",
@@ -4226,6 +4501,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed.lean",
           "blob_sha": "3444b84f62a87d93240af52c588d941f21580520",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_tilde_pullbackSpecIso_unit.lean",
+          "blob_sha": "e8edec7fcf9027e913b6a4a1725decc10462aca9",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_tilde_pullbackSpecIso_unit (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean",
@@ -6108,6 +6388,11 @@
           "role": "S6 level-one weight-two vanishing"
         },
         {
+          "path": "Theorems/Thm_Module_exists_mumfordTruncation_of_flat_complex.lean",
+          "blob_sha": "b623c26d95d81dd778cf245981692926f139a64f",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Module_exists_mumfordTruncation_of_flat_complex (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_Module_finitePresentation_of_rankAtStalk_eq.lean",
           "blob_sha": "03b485a05922114c98957edaeb408a1959b11f64",
           "role": "S5 theorem wrapper: Module_finitePresentation_of_rankAtStalk_eq"
@@ -6121,6 +6406,11 @@
           "path": "Theorems/Thm_Module_Invertible_of_projective_of_forall_finrank_eq_one.lean",
           "blob_sha": "0693695bd0388d6fde1b045dfc5cee8081eccf2b",
           "role": "S5 theorem wrapper: Module_Invertible_of_projective_of_forall_finrank_eq_one"
+        },
+        {
+          "path": "Theorems/Thm_Module_ker_baseChange_le_range_and_finrank_eq_of_field_extension.lean",
+          "blob_sha": "044cc869f67c64300c1603bfb99e724d0f4068f8",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Module_ker_baseChange_le_range_and_finrank_eq_of_field_extension (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_NeronModelInfra_exists_nhds_extension_of_surjective_genericFibreRestrict_of_smooth.lean",
@@ -6328,9 +6618,49 @@
           "role": "Addition along powers of the Tate q-parameter (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_TopCat_Sheaf_isIso_of_isIso_app_of_isBasis.lean",
+          "blob_sha": "08c29c03c89a9ef929229e4db16a18123ffb67c4",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TopCat_Sheaf_isIso_of_isIso_app_of_isBasis (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable.lean",
           "blob_sha": "22f5310b9973303d96e5cee512322ccd4ee724b7",
           "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_TwoChartCech_finite_ker_baseChange_of_finite_ker_of_finite_coker.lean",
+          "blob_sha": "7b36fb22b78e03c2b41222fcdb88542d4c5b5e11",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_finite_ker_baseChange_of_finite_ker_of_finite_coker (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_TwoChartCech_finrank_ker_baseChange_eq_of_field_extension.lean",
+          "blob_sha": "05d519c9be5d44f8571a0e22983deddad1a3eba4",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_finrank_ker_baseChange_eq_of_field_extension (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_TwoChartCech_Mumford_bijective_cokerMapBaseChange.lean",
+          "blob_sha": "ae35a6b4342ae6b8f4cf8bbbcd3629656c5446ec",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_Mumford_bijective_cokerMapBaseChange (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_TwoChartCech_Mumford_bijective_kerMapBaseChange.lean",
+          "blob_sha": "6f7a9c7459c1c712c932690253d8b890aa5bed22",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_Mumford_bijective_kerMapBaseChange (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_TwoChartCech_Mumford_finite_K0.lean",
+          "blob_sha": "73b6a674fe19850d8366993259f28c89fabca9ad",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_Mumford_finite_K0 (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_TwoChartCech_Mumford_flat_K0.lean",
+          "blob_sha": "c6aa0d021bd6aa645bdd5b960ee27576b01fcc1d",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_Mumford_flat_K0 (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_TwoChartCech_Mumford_projective_K0.lean",
+          "blob_sha": "e8d5cc805e77747383684a3e760eaef98b72b77e",
+          "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TwoChartCech_Mumford_projective_K0 (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_TwoChartCech_Mumford_projective_ker_of_fibre_surjective.lean",

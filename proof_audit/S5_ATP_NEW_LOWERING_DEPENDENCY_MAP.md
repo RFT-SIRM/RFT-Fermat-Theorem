@@ -667,6 +667,40 @@ This pass adds **128 source pins**: 63 new theorem-wrapper/solution pairs plus t
 
 The pin graph is not the full transitive Mathlib graph, and the external project has not been replayed locally here. The still-open S5 branches are the third-level sheafification/frame/norm-product, affine-cover H0/base-change and finite/flat K0 dependencies; supersingular-place divisor finiteness; finite-flat norm-map rank and local DVR criteria; dual-number/Ribet-matrix reducedness; deeper Frobenius/decomposition; and the geometric abq-fibre/reduction-surjectivity/degeneracy case when both pushforwards vanish. The prime-selection/Chebotarev, Eisenstein-component and Ribet-theorem comparison also remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
 
+## 6.23 Sheafification, frame-dual/norm, norm multiplicativity and Mumford Cech base change
+
+This pass follows the third-level frame-kit and two-chart Cech/K0 dependencies at the immutable upstream revision. It records the selected theorem wrappers, proof modules and their immediate custom theorem imports; it does not claim a local replay of the external Lean project or closure of every transitive Mathlib dependency.
+
+### 6.23.1 Sheafification and determinant frames
+
+The frame construction is made explicit at the sheafification boundary. The sheafification-adjunction theorem shows that a local frame of a module induces the corresponding frame on the determinant/exterior-power sheaf. The companion exterior-power map identity identifies the image of the multi-section under the exterior-power map with the determinant scalar times the unit section. The dual-frame equality is then proved through the internal-Hom evaluation map: a candidate dual section is uniquely determined by its evaluation on the frame, and the local frame equivalence supplies the required inverse. These are separate proof steps rather than definitional rewrites.
+
+### 6.23.2 Pullback-local-section compatibility
+
+The pullback-local-section solution expands the construction for an open immersion through the restriction adjunction unit and the restriction/pullback isomorphism. The composition theorem compares the two iterated pullback sections with the section for the composite morphism by conjugating the pullback-pushforward adjunction units. The frame-preservation theorem then transports the frame criterion through restriction and the pullback monoidal unit. The unit comparison itself is proved from the presheaf pullback monoidal structure, the sheafified tensor map and the internal-Hom/tensor-section evaluation identities. Thus the frame statement is valid for the stated open/locally trivial context and is not used as a general claim for arbitrary pullbacks.
+
+### 6.23.3 Norm-section multiplication and norm-module frames
+
+The finite norm-section theorem constructs the norm map locally from the function-field norm at the generic point. It proves the generic-point map under the finite/surjective or flat hypotheses, compares germs with the field norm on affine opens, and glues the local norm sections using the pushout/pullback square. The germ-level norm is multiplicative, and the final uniqueness argument identifies the glued section with the required norm. The proof uses integral closedness of the target affine section rings; it is not asserting norm multiplicativity for arbitrary non-finite morphisms.
+
+The norm-module frame theorem constructs wedge sections from a local basis of the pushforward, passes through the determinant/exterior-power frame and its dual, and compares the restriction of the resulting norm-module section on the two affine charts. The displayed map identity reduces to the multiplicativity/scalar formula for the norm and the dual-frame evaluation. The companion “for all maps” version packages the local equality over the chosen cover. These are the direct bridge from the frame kit to the rigidified norm-module tensor construction.
+
+### 6.23.4 Two-affine-cover H0/H1 base change
+
+For a locally trivial module on the two-affine cover, the proof first obtains base-change linear equivalences for sections on the two opens and on their overlap. It then builds the product map on the three section modules and proves compatibility with the Cech difference map. The Cech H0 module is identified with the kernel of that difference map and H1 with its cokernel. Flatness of the field extension preserves the relevant exactness; the finite-rank theorem for kernels gives equality of H0 dimensions, while faithful flatness gives the equivalence of the H1-subquotient being subsingleton. The Cech-specific theorem is therefore a concrete kernel/cokernel argument.
+
+### 6.23.5 Mumford finite/flat K0 and truncation
+
+The Mumford truncation package represents K0 as the kernel of the auxiliary map dK on a product module. The finite-K0 proof identifies the kernel with the original differential kernel and controls the quotient by the range through the image of dK; finite generation follows from the finite kernel and finite cokernel assumptions. The flat-K0 proof realizes K0 as the kernel of a surjective map from a product of flat modules, using the equational criterion for flatness. Combining finite generation, flatness and finite presentation yields projectivity of K0.
+
+The separate base-change proofs establish bijectivity of the kernel and cokernel comparison maps using tensor-product exactness and flatness. The finite-kernel base-change theorem then transfers finiteness through the kernel comparison over a Noetherian target. Finally, the flat-complex Mumford truncation theorem reduces a bounded-below flat complex with finite cohomology to a three-step presentation: it truncates the complex, constructs a finite-flat K0 module, and tracks the kernel/quotient comparison maps after arbitrary base change. This is the structural K0 input, not merely a lemma about a single Cech differential.
+
+This pass adds **33 new theorem-wrapper/solution pairs (66 new file pins)**. It includes the directly consumed norm/frame, pullback, affine-section base-change, Cech H0/H1, Mumford finite/flat/projective K0, kernel/cokernel base-change and flat-complex truncation modules, together with their immediate norm/tilde/monoidal theorem helpers. Previously pinned pullback-localization, presheaf-monoidal, frame-cover and isIso-from-TildeGamma/localization criteria are reused without duplicate entries.
+
+### Remaining S5 boundary
+
+The selected direct custom theorem layer for this frame/norm/Cech/K0 slice is now source-pinned. The wider graph is still not a full transitive Mathlib replay. Remaining major S5 gates are supersingular-place divisor finiteness; finite-flat norm-map rank and local DVR criteria; dual-number/Ribet-matrix reducedness; deeper Frobenius/decomposition; the both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy case; and Chebotarev/Eisenstein/Ribet comparison. S5 stays **PARTIALLY_SOURCE_AUDITED**.
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite
