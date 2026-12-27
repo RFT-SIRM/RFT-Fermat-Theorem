@@ -72,3 +72,8 @@ Detailed record: [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDI
 - **S3 partially source-audited:** irreducibility predicate, cofixed-line conversion, special a mod 8 branch and small-prime dispatch. The 1,451-line p ≥ 17 proof and its complete dependency graph remain open.
 
 These statuses describe static source inspection. They do not mean the external formalization was rebuilt locally.
+
+
+## S3 large-prime proof inventory
+
+A mechanical identifier inventory has been extracted from the pinned 1,451-line source file [P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean](https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean). The local navigation record is [S3_LARGE_PRIME_CALL_INVENTORY.md](proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md). It is explicitly an extracted call inventory, not a completed audit of the imported theorem types or proofs. S3 remains partial.
