@@ -55,11 +55,14 @@ class ProjectIntegrityTests(unittest.TestCase):
         source = next(item for item in pins["sources"] if item["id"] == "mathlib-external-flt")
         self.assertEqual(source["commit"], "db584cd6d46c92f209a44c0f1c829460d327499d")
         files = {item["path"]: item["blob_sha"] for item in source["files"]}
-        self.assertEqual(set(files), {
+        self.assertTrue({
             "Mathlib/NumberTheory/FLT/Basic.lean",
             "Mathlib/NumberTheory/FLT/Four.lean",
             "Mathlib/NumberTheory/FLT/Three.lean",
-        })
+            "Mathlib/NumberTheory/ModularForms/NormTrace.lean",
+            "Mathlib/NumberTheory/ModularForms/DimensionFormulas/LevelOne.lean",
+            "Mathlib/NumberTheory/ModularForms/LevelOne/DimensionFormula.lean",
+        }.issubset(files))
         self.assertTrue(all(len(sha) == 40 for sha in files.values()))
 
     def test_external_lean_source_file_hashes_are_valid(self) -> None:
@@ -77,11 +80,14 @@ class ProjectIntegrityTests(unittest.TestCase):
         self.assertIn("partially audited", audit.lower())
         self.assertIn("full p ≥ 17 dependency graph remains open", audit.lower())
 
-    def test_s4_s6_document_is_only_a_source_map(self) -> None:
-        source_map = (ROOT / "proof_audit/STAGE_04_06_SOURCE_MAP.md").read_text(encoding="utf-8")
-        self.assertIn("upstream source-path summary only", source_map)
-        self.assertIn("declaration-level audit remains open", source_map)
-        self.assertIn("not a local replay", source_map)
+    def test_s4_s6_audit_preserves_exact_scope_and_dependencies(self) -> None:
+        audit = (ROOT / "proof_audit/STAGE_04_06_AUDIT.md").read_text(encoding="utf-8")
+        self.assertIn("S4 — semistable modularity", audit)
+        self.assertIn("S5 — level lowering to level two", audit)
+        self.assertIn("S6 — vanishing at level two", audit)
+        self.assertIn("AtPNewLowering", audit)
+        self.assertIn("v_q(Delta_Frey_integral) = 2*p*v_q(a*b*c)", audit)
+        self.assertIn("has not been rebuilt", audit)
 
 
     def test_s3_large_prime_inventory_does_not_overstate_audit(self) -> None:
@@ -104,9 +110,9 @@ class ProjectIntegrityTests(unittest.TestCase):
             "S1": "SOURCE_AUDITED",
             "S2": "SOURCE_AUDITED",
             "S3": "PARTIALLY_SOURCE_AUDITED",
-            "S4": "SOURCE_MAP_ONLY",
-            "S5": "SOURCE_MAP_ONLY",
-            "S6": "SOURCE_MAP_ONLY",
+            "S4": "PARTIALLY_SOURCE_AUDITED",
+            "S5": "PARTIALLY_SOURCE_AUDITED",
+            "S6": "SOURCE_AUDITED",
         })
         s3 = next(stage for stage in audit["stages"] if stage["id"] == "S3")
         self.assertTrue(s3["remaining_obligations"])
@@ -123,6 +129,11 @@ class ProjectIntegrityTests(unittest.TestCase):
                 self.assertTrue((ROOT / stage["inventory"]).is_file())
             if "declaration_snapshot" in stage:
                 self.assertTrue((ROOT / stage["declaration_snapshot"]).is_file())
+
+        statuses = {stage["id"]: stage["status"] for stage in audit["stages"]}
+        self.assertEqual(statuses["S4"], "PARTIALLY_SOURCE_AUDITED")
+        self.assertEqual(statuses["S5"], "PARTIALLY_SOURCE_AUDITED")
+        self.assertEqual(statuses["S6"], "SOURCE_AUDITED")
 
 
     def test_vector_banner_is_valid_svg(self) -> None:

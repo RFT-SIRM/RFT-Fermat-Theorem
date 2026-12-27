@@ -53,6 +53,7 @@ REQUIRED_FILES = (
     "proof_audit/PROOF_SPINE.md",
     "proof_audit/STAGE_01_03_AUDIT.md",
     "proof_audit/STAGE_04_06_SOURCE_MAP.md",
+    "proof_audit/STAGE_04_06_AUDIT.md",
     "proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md",
     "RFTFermat/Target.lean",
     "CITATION.cff",
@@ -120,6 +121,30 @@ def validate_release_metadata(root: Path, errors: list[str]) -> None:
         errors.append(f"Release metadata validation failed: {exc}")
 
 
+
+def validate_audit_status(root: Path, errors: list[str]) -> None:
+    """Keep the published six-stage status aligned with its source-audit record."""
+    try:
+        audit = load_json(root / "data/audit-status.json")
+        stages = audit.get("stages", [])
+        statuses = {stage.get("id"): stage.get("status") for stage in stages}
+        expected = {
+            "S1": "SOURCE_AUDITED",
+            "S2": "SOURCE_AUDITED",
+            "S3": "PARTIALLY_SOURCE_AUDITED",
+            "S4": "PARTIALLY_SOURCE_AUDITED",
+            "S5": "PARTIALLY_SOURCE_AUDITED",
+            "S6": "SOURCE_AUDITED",
+        }
+        if statuses != expected:
+            errors.append("data/audit-status.json must preserve the acceptance-gated S1-S6 status map.")
+        for stage in stages:
+            document = stage.get("document")
+            if not isinstance(document, str) or not (root / document).is_file():
+                errors.append(f"Audit stage {stage.get('id')} references a missing document: {document}")
+    except (OSError, ValueError, TypeError) as exc:
+        errors.append(f"Audit-status validation failed: {exc}")
+
 def validate_project(root: Path = ROOT) -> list[str]:
     errors: list[str] = []
 
@@ -128,6 +153,7 @@ def validate_project(root: Path = ROOT) -> list[str]:
             errors.append(f"Missing required file: {relative}")
 
     validate_release_metadata(root, errors)
+    validate_audit_status(root, errors)
 
     try:
         pins_doc = load_json(root / "data/source-pins.json")
