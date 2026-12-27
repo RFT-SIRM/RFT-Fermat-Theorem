@@ -11681,6 +11681,136 @@
           "path": "P2M/Sol/S_AlgebraicCurve_exists_pairedCellFamily.lean",
           "blob_sha": "96b238f2c5fd6bb881555eed0671d5ee16aef31e",
           "role": "existence of a paired finite cell family with compatible edges, coverage and Euler count (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_sum_fiber_ord_eq_finrank.lean",
+          "blob_sha": "bf14e5b484531eb237d0d3b46aa6dadea0ff7cea",
+          "role": "sum of place orders over a fibre equals the residue-degree-weighted field degree (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_sum_fiber_ord_eq_finrank.lean",
+          "blob_sha": "dee656785cc6bde897047e0f1b765f4819fc6826",
+          "role": "sum of place orders over a fibre equals the residue-degree-weighted field degree (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_sum_ramification_evalAt_eq.lean",
+          "blob_sha": "1a2e07daf5ce9a15f34df8c826b54d4fd8175666",
+          "role": "sum of ramification-weighted local evaluations over a place fibre (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_sum_ramification_evalAt_eq.lean",
+          "blob_sha": "57eff9a5769c6de7c78c22d0810a88a2d3270a19",
+          "role": "sum of ramification-weighted local evaluations over a place fibre (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_CellDissection_euler_count_grid.lean",
+          "blob_sha": "d941cd48ac795619b49b0bcf4686641a33194c50",
+          "role": "Euler count identity for the radial cell grid (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_CellDissection_euler_count_grid.lean",
+          "blob_sha": "8eaee314da6903c8313c789bd2551dd39eb1ddde",
+          "role": "Euler count identity for the radial cell grid (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_analyticCoord_of_center.lean",
+          "blob_sha": "fd0e40d1bc8950716e129f2c7c670038c0476fa2",
+          "role": "analytic coordinate chart centred at a place (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_analyticCoord_of_center.lean",
+          "blob_sha": "0cd75437040b513e0fde0c5643c17e7386878537",
+          "role": "analytic coordinate chart centred at a place (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_analyticCoord_of_agree.lean",
+          "blob_sha": "fe1786f3e44daa113cf3c5f13b1341b3d24ba18e",
+          "role": "compatibility of analytic coordinates for places agreeing on an overlap (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_analyticCoord_of_agree.lean",
+          "blob_sha": "dab4891a172c18e3b870693659868dde8bf4e164",
+          "role": "compatibility of analytic coordinates for places agreeing on an overlap (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RadialRegion_exists_rect_sixArcs.lean",
+          "blob_sha": "223ea71c31a1f6aa9273cca92a41d6ab747d2a40",
+          "role": "radial region with six-arc rectangular boundary (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_rect_sixArcs.lean",
+          "blob_sha": "a2ac6e541a10fc033514517923d97ed327dfa921",
+          "role": "radial region with six-arc rectangular boundary (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RadialRegion_exists_recip.lean",
+          "blob_sha": "e337dcfc80e8559692fd15a91974ff2fb9dd8f74",
+          "role": "reciprocal radial-region chart construction (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_recip.lean",
+          "blob_sha": "29c59148e40ddaeff45f83cf58d40f5562a1dd02",
+          "role": "reciprocal radial-region chart construction (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RadialRegion_exists_pow_pullback_laps.lean",
+          "blob_sha": "1e40c599f8952565c7bbfada720b6e9f3f4ef03d",
+          "role": "radial-region pullback under a power map with lap control (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_pow_pullback_laps.lean",
+          "blob_sha": "d8a11c97b9ee59f74b622851f5c1c5b67ee2c562",
+          "role": "radial-region pullback under a power map with lap control (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RadialRegion_exists_window_perimeter.lean",
+          "blob_sha": "f2d1a5e7a3a85767bed594d3558d3f33d748e271",
+          "role": "radial-region window with controlled perimeter and boundary parametrization (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_window_perimeter.lean",
+          "blob_sha": "1021dcb1c71b3cda6341391b454ca70efc03b46f",
+          "role": "radial-region window with controlled perimeter and boundary parametrization (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RadialRegion_exists_reparam_across_edge.lean",
+          "blob_sha": "af6baa8a293343e21d1401d7cf02720f23955672",
+          "role": "radial-region reparametrization across a shared edge (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_reparam_across_edge.lean",
+          "blob_sha": "101e4c3403fa42e376bc1871972c9a02dc862d2d",
+          "role": "radial-region reparametrization across a shared edge (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RadialRegion_exists_reparam_same_side.lean",
+          "blob_sha": "4c4476c92bc22958ec0ac4cc0d821658bf839fae",
+          "role": "radial-region reparametrization on the same side (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_reparam_same_side.lean",
+          "blob_sha": "5d6665778123965b9cbe11c7292cab95aba94de7",
+          "role": "radial-region reparametrization on the same side (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_dissectionScaleData.lean",
+          "blob_sha": "4cc3ebe8fc1b82214fa5c73c178a9a5a1dff22aa",
+          "role": "finite scale and local-coordinate data for a global cell dissection (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_dissectionScaleData.lean",
+          "blob_sha": "9ffb04fe0c0b197fa25b40f60a649c42bf6ceda9",
+          "role": "finite scale and local-coordinate data for a global cell dissection (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RadialRegion_exists_grid_geometry.lean",
+          "blob_sha": "d64346950d1386e6bb95679fbbc288ae262d0a8a",
+          "role": "global radial grid geometry with compatible local regions (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_grid_geometry.lean",
+          "blob_sha": "06cf929b5a64dfdb45df188e1d0132773c4cfff4",
+          "role": "global radial grid geometry with compatible local regions (proof)"
         }
       ]
     },

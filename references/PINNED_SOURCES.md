@@ -2444,3 +2444,29 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_Place_readDifferential_eventuallyEq_div_add_of_ordDifferential.lean | b395d31b2a03ad17a847857eca7948e9703e8894 | local Laurent expansion of a differential with residue term and analytic remainder (proof) |
 | Theorems/Thm_AlgebraicCurve_exists_pairedCellFamily.lean | 8cb8b8fbcb0f04a1926d1590cb2e2436e343e752 | existence of a paired finite cell family with compatible edges, coverage and Euler count (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_exists_pairedCellFamily.lean | 96b238f2c5fd6bb881555eed0671d5ee16aef31e | existence of a paired finite cell family with compatible edges, coverage and Euler count (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_sum_fiber_ord_eq_finrank.lean | bf14e5b484531eb237d0d3b46aa6dadea0ff7cea | sum of place orders over a fibre equals the residue-degree-weighted field degree (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_sum_fiber_ord_eq_finrank.lean | dee656785cc6bde897047e0f1b765f4819fc6826 | sum of place orders over a fibre equals the residue-degree-weighted field degree (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_sum_ramification_evalAt_eq.lean | 1a2e07daf5ce9a15f34df8c826b54d4fd8175666 | sum of ramification-weighted local evaluations over a place fibre (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_sum_ramification_evalAt_eq.lean | 57eff9a5769c6de7c78c22d0810a88a2d3270a19 | sum of ramification-weighted local evaluations over a place fibre (proof) |
+| Theorems/Thm_AlgebraicCurve_CellDissection_euler_count_grid.lean | d941cd48ac795619b49b0bcf4686641a33194c50 | Euler count identity for the radial cell grid (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_CellDissection_euler_count_grid.lean | 8eaee314da6903c8313c789bd2551dd39eb1ddde | Euler count identity for the radial cell grid (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_analyticCoord_of_center.lean | fd0e40d1bc8950716e129f2c7c670038c0476fa2 | analytic coordinate chart centred at a place (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_analyticCoord_of_center.lean | 0cd75437040b513e0fde0c5643c17e7386878537 | analytic coordinate chart centred at a place (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_analyticCoord_of_agree.lean | fe1786f3e44daa113cf3c5f13b1341b3d24ba18e | compatibility of analytic coordinates for places agreeing on an overlap (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_analyticCoord_of_agree.lean | dab4891a172c18e3b870693659868dde8bf4e164 | compatibility of analytic coordinates for places agreeing on an overlap (proof) |
+| Theorems/Thm_AlgebraicCurve_RadialRegion_exists_rect_sixArcs.lean | 223ea71c31a1f6aa9273cca92a41d6ab747d2a40 | radial region with six-arc rectangular boundary (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_rect_sixArcs.lean | a2ac6e541a10fc033514517923d97ed327dfa921 | radial region with six-arc rectangular boundary (proof) |
+| Theorems/Thm_AlgebraicCurve_RadialRegion_exists_recip.lean | e337dcfc80e8559692fd15a91974ff2fb9dd8f74 | reciprocal radial-region chart construction (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_recip.lean | 29c59148e40ddaeff45f83cf58d40f5562a1dd02 | reciprocal radial-region chart construction (proof) |
+| Theorems/Thm_AlgebraicCurve_RadialRegion_exists_pow_pullback_laps.lean | 1e40c599f8952565c7bbfada720b6e9f3f4ef03d | radial-region pullback under a power map with lap control (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_pow_pullback_laps.lean | d8a11c97b9ee59f74b622851f5c1c5b67ee2c562 | radial-region pullback under a power map with lap control (proof) |
+| Theorems/Thm_AlgebraicCurve_RadialRegion_exists_window_perimeter.lean | f2d1a5e7a3a85767bed594d3558d3f33d748e271 | radial-region window with controlled perimeter and boundary parametrization (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_window_perimeter.lean | 1021dcb1c71b3cda6341391b454ca70efc03b46f | radial-region window with controlled perimeter and boundary parametrization (proof) |
+| Theorems/Thm_AlgebraicCurve_RadialRegion_exists_reparam_across_edge.lean | af6baa8a293343e21d1401d7cf02720f23955672 | radial-region reparametrization across a shared edge (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_reparam_across_edge.lean | 101e4c3403fa42e376bc1871972c9a02dc862d2d | radial-region reparametrization across a shared edge (proof) |
+| Theorems/Thm_AlgebraicCurve_RadialRegion_exists_reparam_same_side.lean | 4c4476c92bc22958ec0ac4cc0d821658bf839fae | radial-region reparametrization on the same side (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_reparam_same_side.lean | 5d6665778123965b9cbe11c7292cab95aba94de7 | radial-region reparametrization on the same side (proof) |
+| Theorems/Thm_AlgebraicCurve_exists_dissectionScaleData.lean | 4cc3ebe8fc1b82214fa5c73c178a9a5a1dff22aa | finite scale and local-coordinate data for a global cell dissection (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_exists_dissectionScaleData.lean | 9ffb04fe0c0b197fa25b40f60a649c42bf6ceda9 | finite scale and local-coordinate data for a global cell dissection (proof) |
+| Theorems/Thm_AlgebraicCurve_RadialRegion_exists_grid_geometry.lean | d64346950d1386e6bb95679fbbc288ae262d0a8a | global radial grid geometry with compatible local regions (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_grid_geometry.lean | 06cf929b5a64dfdb45df188e1d0132773c4cfff4 | global radial grid geometry with compatible local regions (proof) |

@@ -570,3 +570,8 @@ The cell-dissection structure and its graph/topology prerequisites are now sourc
 ### S5 local differential Laurent expansion and paired cell family — §6.73
 
 The local differential readout identity is now pinned, closing its direct import. The paired-cell-family theorem is pinned at the source level, but its large construction still depends on thirteen unpinned theorem modules covering place-fibre counts, analytic coordinates and radial cell geometry. This is not a completed topological proof or a Lean replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 paired-cell-family geometry and fibre counts — §6.74
+
+The paired-cell-family proof's thirteen immediate geometry/fibre modules are now pinned. This covers the ramification/fibre counts and the local-to-global radial grid construction. Six additional direct imports remain: place negative-order existence, the finite ramification-index sum identity, exact radial-region refinement, the local power-coordinate covering model, sheet decomposition and star-convex trivialization. The raw path-integral reciprocity proof still has further boundary/jump/residue/cycle identities. S5 remains **PARTIALLY_SOURCE_AUDITED**.
