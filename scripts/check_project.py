@@ -42,6 +42,7 @@ REQUIRED_FILES = (
     "proof_audit/PROOF_SPINE.md",
     "proof_audit/STAGE_01_03_AUDIT.md",
     "proof_audit/STAGE_04_06_SOURCE_MAP.md",
+    "proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md",
     "RFTFermat/Target.lean",
     "CITATION.cff",
     "pyproject.toml",
