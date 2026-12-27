@@ -2251,3 +2251,19 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeAlphaBar.lean | b4a0da0b5100a49ae09054f95148f38df2a53ad3 | S5 Hecke divisor-map dependency: alpha degeneracy restriction of complex places (proof) |
 | Theorems/Thm_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeBetaBar.lean | a0c77b7eca8b2bae5742f69d3b4f4dc0780ff903 | S5 Hecke divisor-map dependency: beta degeneracy restriction and ramification identity (theorem wrapper) |
 | P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeBetaBar.lean | 31b65034b3ea594130d054fbfab99d7afd48d6c9 | S5 Hecke divisor-map dependency: beta degeneracy restriction and ramification identity (proof) |
+| Theorems/Thm_ModularCurve_heckeAlphaBarIntegral_of_prime.lean | c3528929e4e289680c0866372ce0af896dc5ee7b | S5 prime-level Hecke input: alpha degeneracy integrality (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_heckeAlphaBarIntegral_of_prime.lean | 793237adac75a425bda25317892618c5b0834f70 | S5 prime-level Hecke input: alpha degeneracy integrality (proof) |
+| Theorems/Thm_ModularCurve_heckeBetaBarIntegral_of_prime.lean | 35371eb043a6c0003fb15dfb55e0167e85f53e21 | S5 prime-level Hecke input: beta degeneracy integrality (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_heckeBetaBarIntegral_of_prime.lean | b92dd5b36e76b4ea7c09e3f93649ef843bee7dc6 | S5 prime-level Hecke input: beta degeneracy integrality (proof) |
+| Theorems/Thm_ModularCurve_finiteAlong_heckeAlphaBar_of_prime.lean | 1703888914151ef125e5b5da7842c66ba5d7ef4c | S5 prime-level Hecke input: alpha degeneracy finite extension (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_finiteAlong_heckeAlphaBar_of_prime.lean | 66c3caab6b21a1b21d4ac48702b734104088469f | S5 prime-level Hecke input: alpha degeneracy finite extension (proof) |
+| Theorems/Thm_ModularCurve_finiteAlong_heckeBetaBar_of_prime.lean | aae9a4b4fbee01d09b6d9277ff0ff46f347b9893 | S5 prime-level Hecke input: beta degeneracy finite extension (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_finiteAlong_heckeBetaBar_of_prime.lean | 02a93f011502a9e7c9dcaccbbec481087b73345d | S5 prime-level Hecke input: beta degeneracy finite extension (proof) |
+| Theorems/Thm_AlgebraicCurve_fundamentalIdentityAlong.lean | 39a531a418d12611aef26316434857a385385c50 | S5 prime-level Hecke input: fundamental ramification–inertia identity along an extension (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_fundamentalIdentityAlong.lean | 1b5bf79601d9684d83af71531e04bf16f33d9f80 | S5 prime-level Hecke input: fundamental ramification–inertia identity along an extension (proof) |
+| Theorems/Thm_AlgebraicCurve_normFormulaAlong.lean | 5a40329645e673b71e8b076219cb8c4e56bb381a | S5 prime-level Hecke input: divisor norm formula along an extension (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_normFormulaAlong.lean | a0db2a7c9c0af94793083f99c87dad6b4a8a6297 | S5 prime-level Hecke input: divisor norm formula along an extension (proof) |
+| Theorems/Thm_AlgebraicCurve_separableAlong_of_charZero.lean | f008435579263a853ea53e28ea9f0612692238e2 | S5 prime-level Hecke input: separability in characteristic zero (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_separableAlong_of_charZero.lean | fbcc420afbaf8a5c522e629aaa9226a926100571 | S5 prime-level Hecke input: separability in characteristic zero (proof) |
+| Theorems/Thm_ModularCurve_heckeInputsAlong_of_prime.lean | 52cbaa6bda004f4ac6d6e720a573d341c412c6e5 | S5 prime-level Hecke input: assemble integral, finite, norm and separability data (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_heckeInputsAlong_of_prime.lean | 9c2deb496e1e13365af909163147eca27451f278 | S5 prime-level Hecke input: assemble integral, finite, norm and separability data (proof) |

@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.57 pins the Hecke divisor-map period-compatibility theorem, its single-place Hecke divisor formula, and the alpha/beta place-restriction and ramification identities (four theorem-wrapper/solution pairs, eight exact pins). The top proof's direct custom imports are now all pinned; the single-place formula's direct imports are pinned, including the complex-place restriction and point-place identities. Next inspect `heckeInputsAlong_of_prime`, whose six Hecke-integrality/finiteness/norm outputs feed the Hecke-equivariant Pic0/period-lattice theorem. Continue with its direct dependencies, then constant-field, Frobenius, abq-fibre/degeneracy and Chebotarev/Eisenstein/Ribet branches. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.58 pins the prime-level `heckeInputsAlong_of_prime` assembly theorem and its six immediate input pairs (seven theorem-wrapper/solution pairs, fourteen exact pins). The assembly constructs alpha/beta integrality and finiteness, the fundamental ramification–inertia identity, the divisor norm formula and characteristic-zero separability. The six input solution bodies expose the next direct frontier: the four modular-polynomial-data integrality/finiteness pairs, the Place positive-order witness and the Place order-zero/adically-unit criterion. The 977-line ramification/inertia and 1,252-line norm-formula proofs also require their lower valuation and ideal-norm dependencies. Continue recursively; S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2185,7 +2185,23 @@
         "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeAlphaBar.lean",
         "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeAlphaBar.lean",
         "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeBetaBar.lean",
-        "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeBetaBar.lean"
+        "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeBetaBar.lean",
+        "Theorems/Thm_ModularCurve_heckeAlphaBarIntegral_of_prime.lean",
+        "P2M/Sol/S_ModularCurve_heckeAlphaBarIntegral_of_prime.lean",
+        "Theorems/Thm_ModularCurve_heckeBetaBarIntegral_of_prime.lean",
+        "P2M/Sol/S_ModularCurve_heckeBetaBarIntegral_of_prime.lean",
+        "Theorems/Thm_ModularCurve_finiteAlong_heckeAlphaBar_of_prime.lean",
+        "P2M/Sol/S_ModularCurve_finiteAlong_heckeAlphaBar_of_prime.lean",
+        "Theorems/Thm_ModularCurve_finiteAlong_heckeBetaBar_of_prime.lean",
+        "P2M/Sol/S_ModularCurve_finiteAlong_heckeBetaBar_of_prime.lean",
+        "Theorems/Thm_AlgebraicCurve_fundamentalIdentityAlong.lean",
+        "P2M/Sol/S_AlgebraicCurve_fundamentalIdentityAlong.lean",
+        "Theorems/Thm_AlgebraicCurve_normFormulaAlong.lean",
+        "P2M/Sol/S_AlgebraicCurve_normFormulaAlong.lean",
+        "Theorems/Thm_AlgebraicCurve_separableAlong_of_charZero.lean",
+        "P2M/Sol/S_AlgebraicCurve_separableAlong_of_charZero.lean",
+        "Theorems/Thm_ModularCurve_heckeInputsAlong_of_prime.lean",
+        "P2M/Sol/S_ModularCurve_heckeInputsAlong_of_prime.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

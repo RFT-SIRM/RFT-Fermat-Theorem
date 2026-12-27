@@ -10716,6 +10716,86 @@
           "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_restrictAlong_pt_heckeBetaBar.lean",
           "blob_sha": "31b65034b3ea594130d054fbfab99d7afd48d6c9",
           "role": "S5 Hecke divisor-map dependency: beta degeneracy restriction and ramification identity (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_heckeAlphaBarIntegral_of_prime.lean",
+          "blob_sha": "c3528929e4e289680c0866372ce0af896dc5ee7b",
+          "role": "S5 prime-level Hecke input: alpha degeneracy integrality (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_heckeAlphaBarIntegral_of_prime.lean",
+          "blob_sha": "793237adac75a425bda25317892618c5b0834f70",
+          "role": "S5 prime-level Hecke input: alpha degeneracy integrality (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_heckeBetaBarIntegral_of_prime.lean",
+          "blob_sha": "35371eb043a6c0003fb15dfb55e0167e85f53e21",
+          "role": "S5 prime-level Hecke input: beta degeneracy integrality (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_heckeBetaBarIntegral_of_prime.lean",
+          "blob_sha": "b92dd5b36e76b4ea7c09e3f93649ef843bee7dc6",
+          "role": "S5 prime-level Hecke input: beta degeneracy integrality (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_finiteAlong_heckeAlphaBar_of_prime.lean",
+          "blob_sha": "1703888914151ef125e5b5da7842c66ba5d7ef4c",
+          "role": "S5 prime-level Hecke input: alpha degeneracy finite extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_finiteAlong_heckeAlphaBar_of_prime.lean",
+          "blob_sha": "66c3caab6b21a1b21d4ac48702b734104088469f",
+          "role": "S5 prime-level Hecke input: alpha degeneracy finite extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_finiteAlong_heckeBetaBar_of_prime.lean",
+          "blob_sha": "aae9a4b4fbee01d09b6d9277ff0ff46f347b9893",
+          "role": "S5 prime-level Hecke input: beta degeneracy finite extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_finiteAlong_heckeBetaBar_of_prime.lean",
+          "blob_sha": "02a93f011502a9e7c9dcaccbbec481087b73345d",
+          "role": "S5 prime-level Hecke input: beta degeneracy finite extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_fundamentalIdentityAlong.lean",
+          "blob_sha": "39a531a418d12611aef26316434857a385385c50",
+          "role": "S5 prime-level Hecke input: fundamental ramification–inertia identity along an extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_fundamentalIdentityAlong.lean",
+          "blob_sha": "1b5bf79601d9684d83af71531e04bf16f33d9f80",
+          "role": "S5 prime-level Hecke input: fundamental ramification–inertia identity along an extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_normFormulaAlong.lean",
+          "blob_sha": "5a40329645e673b71e8b076219cb8c4e56bb381a",
+          "role": "S5 prime-level Hecke input: divisor norm formula along an extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_normFormulaAlong.lean",
+          "blob_sha": "a0db2a7c9c0af94793083f99c87dad6b4a8a6297",
+          "role": "S5 prime-level Hecke input: divisor norm formula along an extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_separableAlong_of_charZero.lean",
+          "blob_sha": "f008435579263a853ea53e28ea9f0612692238e2",
+          "role": "S5 prime-level Hecke input: separability in characteristic zero (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_separableAlong_of_charZero.lean",
+          "blob_sha": "fbcc420afbaf8a5c522e629aaa9226a926100571",
+          "role": "S5 prime-level Hecke input: separability in characteristic zero (proof)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_heckeInputsAlong_of_prime.lean",
+          "blob_sha": "52cbaa6bda004f4ac6d6e720a573d341c412c6e5",
+          "role": "S5 prime-level Hecke input: assemble integral, finite, norm and separability data (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_heckeInputsAlong_of_prime.lean",
+          "blob_sha": "9c2deb496e1e13365af909163147eca27451f278",
+          "role": "S5 prime-level Hecke input: assemble integral, finite, norm and separability data (proof)"
         }
       ]
     },
