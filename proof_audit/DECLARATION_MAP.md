@@ -2,9 +2,9 @@
 
 **Source:** anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2  
 **Navigation source:** upstream PROOF-PATH.md  
-**Status:** source-reported entry points mapped; individual elaborated theorem types remain to be inspected.
+**Status:** S1 and S2 source-audited; S3 partially source-audited; S4–S6 remain entry-point maps. Detailed record: [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
 
-This map records declaration names cited by the pinned upstream proof-path document. A name in this file is not an audit of its full type. The next audit pass must open the source file, read the complete declaration, and record all assumptions and imported dependencies.
+This index records pinned upstream declaration names and the current source-audit depth. A name in this file is not an audit of its full type. Completed and partial source checks are distinguished in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
 
 ## Final theorem and target bridge
 
@@ -117,6 +117,11 @@ The pinned upstream `PROOF-PATH.md` states the source convention explicitly: a t
 
 The regular-prime source is not just incidental bibliography. The upstream metadata and NOTICE state that `P2M/Sol/S_flt_regular.lean` ports the regular-prime result and is used for p = 7, 11, 13. The corresponding source repository and immutable snapshot are recorded in PINNED_SOURCES.md.
 
-## What this audit does not yet establish
+## Current declaration-level audit coverage
 
-This declaration map has captured the upstream route and source-reported declaration names. It is **not yet** a declaration-by-declaration audit of the elaborated types, imports or proof terms. The next audit pass must inspect each exact declaration and record its full hypotheses, not infer a theorem statement from its name or from PROOF-PATH.md.
+- **S1 — target and exponent reduction:** exact target types, Mathlib exponent-divisor split, exponent 3/4 branches and p >= 5 hand-off are source-audited.
+- **S2 — Frey package:** package fields, constructor normalization, two Weierstrass models, discriminant, c4 and semistability criterion are source-audited.
+- **S3 — residual irreducibility:** exact representation predicate, cofixed-line reduction, mod-8 branch and small-prime exceptions are inspected; the p >= 17 proof is only partially inspected.
+- **S4–S6:** proof-path entry points are mapped but their detailed declaration-level dependency audits remain open.
+
+The external formalization has not been rebuilt by this repository. The declaration map records static source inspection and does not promote that evidence to local kernel verification.
