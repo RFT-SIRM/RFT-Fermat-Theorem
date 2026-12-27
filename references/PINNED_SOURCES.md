@@ -2241,3 +2241,5 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_AlgebraicCurve_SemilinearAut_ord_algebraMap_smul.lean | 897594e804e314ceb32c3d905baa2784c6f0fae4 | valuation transport under intertwined semilinear action (proof) |
 | Theorems/Thm_AlgebraicCurve_SemilinearAut_ramificationIndex_smul.lean | 535b8e9b10721c0053d5bf319b22b46083e0250a | ramification-index invariance under semilinear place action (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_SemilinearAut_ramificationIndex_smul.lean | c45f1ad2987d81977981d8686dc57d17d67edd39 | ramification-index invariance under semilinear place action (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_ord_dvd_of_hahnSeries_embedding_of_isGalois.lean | c69faea8946e29d0478421962f7ee23e5c437e7c | Galois Hahn-series ramification divisibility (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_ord_dvd_of_hahnSeries_embedding_of_isGalois.lean | cc8f0db191e1508afacc98e2346e5b99e01d853a | Galois Hahn-series ramification divisibility (proof) |

@@ -480,3 +480,8 @@ The `SemilinearAut.ord_algebraMap_smul` theorem expresses how a place valuation 
 ### S5 semilinear ramification-index invariance — §6.55
 
 The `SemilinearAut.ramificationIndex_smul` theorem proves that the ramification index of a place is invariant under a semilinear automorphism compatible with the field embedding. Its short solution unfolds the ramification-index condition and maps order witnesses forward and backward with the semilinear action; it relies on `SemilinearAut.ord_algebraMap_smul`, added in §6.54. The theorem wrapper and proof blob SHAs were verified against the immutable upstream revision. Together §§6.53–6.55 close the direct custom imports beneath the selected Hahn-series ramification-index/divisibility route. This is still source auditing, not external Lean replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 Galois Hahn-series ramification divisibility — §6.56
+
+The `Place.ord_dvd_of_hahnSeries_embedding_of_isGalois` theorem assumes a finite Galois extension of `RatFunc K`, an irreducible polynomial with a simple root in the coefficient field, an embedding into Hahn series whose image of the rational-function parameter has the specified linear expansion, and a uniform ramification bound on the image. Its 239-line solution builds an auxiliary Galois extension and extends the Hahn embedding, applies the general ramification-bound divisibility result, and transfers the conclusion through equality of restricted places and ramification-index invariance. All nine direct custom imports are now pinned, including the semilinear ramification-index chain. The pair's blob SHAs were verified against the immutable upstream revision. This remains source inspection, not Lean replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.

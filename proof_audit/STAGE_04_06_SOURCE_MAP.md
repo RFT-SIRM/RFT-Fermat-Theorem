@@ -346,3 +346,7 @@ Section 6.54 adds the theorem-wrapper/solution pair for `SemilinearAut.ord_algeb
 ## S5 semilinear ramification-index invariance
 
 Section 6.55 adds the theorem-wrapper/solution pair for `SemilinearAut.ramificationIndex_smul` (two exact pins). The 24-line solution unfolds the ramification-index predicate and transports its order witnesses in both directions using the inverse and forward semilinear actions; the key valuation transport is `SemilinearAut.ord_algebraMap_smul`, pinned in §6.54. Its only custom definition import is the correspondence structure, already pinned. This closes the direct custom-import chain below `Place.ramificationIndex_eq_of_restrict_eq` and the selected Hahn-series divisibility proof.
+
+## S5 Galois Hahn-series ramification divisibility
+
+Section 6.56 adds the theorem-wrapper/solution pair for `Place.ord_dvd_of_hahnSeries_embedding_of_isGalois` (two exact pins). Under a finite Galois extension of the rational-function field and a Hahn-series embedding with the stated linear coefficient and ramification bound, the 239-line proof constructs an auxiliary Galois extension, extends the embedding, applies the ramification-bound theorem there, and transfers the divisibility back by comparing restricted places and ramification indices. Its nine direct custom imports are now all pinned, including the §§6.53–6.55 ramification-index/semilinear-action chain. This closes the direct custom-import boundary of the selected Galois Hahn-series lemma; the parent bounded-ramification proof remains the next check.

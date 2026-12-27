@@ -10666,6 +10666,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_SemilinearAut_ramificationIndex_smul.lean",
           "blob_sha": "c45f1ad2987d81977981d8686dc57d17d67edd39",
           "role": "S5 Hahn-series ramification dependency: invariance of ramification index under semilinear place action (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ord_dvd_of_hahnSeries_embedding_of_isGalois.lean",
+          "blob_sha": "c69faea8946e29d0478421962f7ee23e5c437e7c",
+          "role": "S5 Hahn-series ramification dependency: valuation order divides the ramification bound in a finite Galois extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_dvd_of_hahnSeries_embedding_of_isGalois.lean",
+          "blob_sha": "cc8f0db191e1508afacc98e2346e5b99e01d853a",
+          "role": "S5 Hahn-series ramification dependency: valuation order divides the ramification bound in a finite Galois extension (proof)"
         }
       ]
     },
