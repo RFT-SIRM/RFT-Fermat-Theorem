@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.86 adds ten theorem-wrapper/solution pairs (20 pins) for generic-point stalk maps, scheme-theoretic image, vanishing ideals, DVR-local open immersions, dense affine opens and proper-flat fraction-field criteria. Their proof bodies expose six helper theorem/proof pairs (12 paths): AlgebraicGeometry_IsIntegral_isIntegrallyClosed_sections_of_forall_isIntegrallyClosed_stalk; IsDiscreteValuationRing_bijective_algebraMap_of_flat_of_isLocalHom_of_isFractionRing; AlgebraicGeometry_exists_isOpenImmersion_of_isIso_stalkMap_of_locallyOfFiniteType; AlgebraicGeometry_finite_appTop_of_isProper_of_isNoetherianRing; AlgebraicGeometry_isPushout_appTop_pullback_fst_appTop_pullback_snd_of_flat; AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper. They also require the definition Definitions/Def_AlgebraicGeometry_OrderedAffineCoverCech.lean for the proper global-sections/Cech finiteness branch. The pre-existing TwoAffineOpenCover definition is reused. Inspect these six pairs and the Cech definition; then follow the cechFinite_of_isProper pair into its integral/pushforward/preimage induction helpers. Continue afterwards with remaining affine Hartogs/sheaf gluing, fppf descent, Chebotarev/Eisenstein/Ribet comparison and full upstream Lean replay. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.87 adds six theorem-wrapper/solution pairs and the OrderedAffineCoverCech definition (13 exact pins). Their proof bodies expose one next theorem-wrapper/solution pair: AlgebraicGeometry_OModulePresheaf_cechFinite_of_isProper. That Cech finite-proper theorem and its solution import four additional Cech induction/helper theorem pairs plus the OModulePresheafConstructions definition; inspect and pin those after §6.88. The already pinned TwoAffineOpenCover definition is reused. Then continue remaining Hartogs/sheaf-extension, scheme-theoretic image, fppf kernel-pair descent and independent Chebotarev/Eisenstein/Ribet comparison; full upstream Lean 4.33.1 replay remains separate. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2654,7 +2654,20 @@
         "Theorems/Thm_AlgebraicGeometry_isIntegral_pullback_specMap_algebraMap_of_isFractionRing_of_flat.lean",
         "P2M/Sol/S_AlgebraicGeometry_isIntegral_pullback_specMap_algebraMap_of_isFractionRing_of_flat.lean",
         "Theorems/Thm_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_bijective_appTop_pullback_fractionRing.lean",
-        "P2M/Sol/S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_bijective_appTop_pullback_fractionRing.lean"
+        "P2M/Sol/S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_bijective_appTop_pullback_fractionRing.lean",
+        "Theorems/Thm_AlgebraicGeometry_IsIntegral_isIntegrallyClosed_sections_of_forall_isIntegrallyClosed_stalk.lean",
+        "P2M/Sol/S_AlgebraicGeometry_IsIntegral_isIntegrallyClosed_sections_of_forall_isIntegrallyClosed_stalk.lean",
+        "Theorems/Thm_IsDiscreteValuationRing_bijective_algebraMap_of_flat_of_isLocalHom_of_isFractionRing.lean",
+        "P2M/Sol/S_IsDiscreteValuationRing_bijective_algebraMap_of_flat_of_isLocalHom_of_isFractionRing.lean",
+        "Theorems/Thm_AlgebraicGeometry_exists_isOpenImmersion_of_isIso_stalkMap_of_locallyOfFiniteType.lean",
+        "P2M/Sol/S_AlgebraicGeometry_exists_isOpenImmersion_of_isIso_stalkMap_of_locallyOfFiniteType.lean",
+        "Theorems/Thm_AlgebraicGeometry_finite_appTop_of_isProper_of_isNoetherianRing.lean",
+        "P2M/Sol/S_AlgebraicGeometry_finite_appTop_of_isProper_of_isNoetherianRing.lean",
+        "Theorems/Thm_AlgebraicGeometry_isPushout_appTop_pullback_fst_appTop_pullback_snd_of_flat.lean",
+        "P2M/Sol/S_AlgebraicGeometry_isPushout_appTop_pullback_fst_appTop_pullback_snd_of_flat.lean",
+        "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean",
+        "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean",
+        "Definitions/Def_AlgebraicGeometry_OrderedAffineCoverCech.lean"
       ],
       "remaining_obligations": [
         "Run the full upstream Lean 4.33.1 replay for the character-lattice/Gram-map/component-group/Kirchhoff-count chain; the source-level Mathlib PID/free-module/dual-basis/determinant/quotient-cardinality layer is now mapped and pinned but has not been independently compiled here.",

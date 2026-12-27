@@ -474,3 +474,7 @@ Section 6.85 adds seven proper-flat bridge theorem/solution pairs and thirteen h
 ## S5 generic-point, scheme-theoretic image and DVR fraction-field layer (§6.86)
 
 Section 6.86 adds ten theorem-wrapper/solution pairs (20 exact pins). The layer covers generic-point stalk maps, scheme-theoretic images and vanishing ideals, stalk residue/specialization, dense-range open immersions, dense affine opens in dimension one, formally smooth DVR/fraction-field criteria, integrality after flat generic base change and proper-flat global-sections criteria. The selected wrappers retain their explicit reducedness, Noetherian, integrally closed, locally finite type, DVR and proper/flat hypotheses. Their direct custom imports expose six helper theorem/proof pairs and the OrderedAffineCoverCech definition.
+
+## S5 Cech and proper global-sections support (§6.87)
+
+Section 6.87 adds six theorem-wrapper/solution pairs (12 pins) and OrderedAffineCoverCech (one pin). The slice covers integrally closed sections, DVR/fraction-field flatness, local open immersions, proper global-sections finiteness, flat global-sections pushout and Cech finiteness of the unit module. The next direct dependency is CechFinite_of_isProper and its four integral/pushforward/preimage helper pairs plus OModulePresheafConstructions.

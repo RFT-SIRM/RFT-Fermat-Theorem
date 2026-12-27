@@ -1190,6 +1190,24 @@ The wrapper statements retain their explicit hypotheses. In particular, the loca
 
 All 20 wrapper/solution mappings are unique and all blob SHAs match the fixed upstream source tree. Their solution bodies expose six helper theorem/proof pairs and one supporting definition. The helper set includes stalkwise integrally-closed sections, a local flat/DVR fraction-field map criterion, open immersion from an isomorphism on a stalk, proper global-sections finiteness, flat pushout of global sections, and the Cech finite-unit theorem for proper schemes. The Cech definition is OrderedAffineCoverCech; it reuses the already pinned TwoAffineOpenCover. These are the next source-audit items. This is source-import coverage only, not a replay of the external Lean build. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
+## 6.87 Cech and proper global-sections helpers for generic-image criteria
+
+Section 6.86 exposed six theorem/proof pairs and one definition beneath its proper/fraction-field and open-immersion criteria (13 source pins).
+
+The six theorem pairs provide:
+- integrally closed affine sections from integrally closed stalks on an integral scheme;
+- bijectivity of a flat local algebra map between fraction-ring models of a DVR;
+- an open-immersion neighbourhood from an isomorphism on a stalk and local finite type;
+- finite global sections for a proper scheme over a Noetherian ring;
+- the global-sections pushout for a flat base change over a compact quasi-separated scheme;
+- Cech finiteness of the unit O-module presheaf for a proper morphism.
+
+The supporting definition OrderedAffineCoverCech records the finite ordered affine cover, its finite intersections, face maps and restriction data; it reuses the already pinned TwoAffineOpenCover definition.
+
+The theorem statements retain their hypotheses. The DVR map lemma assumes a Noetherian local source, a DVR domain target, compatible fraction fields, a local flat algebra map, injectivity and a nonzero prime principal ideal. The Cech finite-unit theorem assumes a Noetherian base, a proper morphism to its affine spectrum and a finite ordered affine cover. The finite-global-sections theorem assumes properness over a Noetherian ring; the flat pushout theorem assumes the scheme is compact and quasi-separated and the base algebra is flat.
+
+All 13 source paths and blob SHAs match the fixed upstream tree, and each theorem wrapper has one unique solution file. The six solution bodies and the Cech definition contain no sorry/admit or project-local axiom declarations. Their only next unpinned custom import is the theorem/proof pair CechFinite_of_isProper; that pair in turn exposes four induction/helper pairs and the OModulePresheafConstructions definition. These are the next source-audit items. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

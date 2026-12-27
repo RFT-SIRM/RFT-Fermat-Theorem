@@ -283,6 +283,11 @@
           "role": "Neron-model special-fibre restriction"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_OrderedAffineCoverCech.lean",
+          "blob_sha": "501e7295345c1073611e607326fd5e4b555bcda6",
+          "role": "S5 generic-image/Hartogs supporting definition: Ordered finite affine covers and their Cech intersections, faces and restriction data"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_ProjSpace.lean",
           "blob_sha": "61587d9d7e498e5ca026f0531ca368b4d3c5cc6b",
           "role": "S5 proper-map dependency: Proj-space scheme and morphism interface (definition)"
@@ -2523,6 +2528,11 @@
           "role": "S5 generic-image/Hartogs dependency: Local open-immersion neighbourhood from a formally smooth DVR/fraction-field stalk map (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_isOpenImmersion_of_isIso_stalkMap_of_locallyOfFiniteType.lean",
+          "blob_sha": "f95c6fa7b2076c469f5152ed4e4af7234d8b812c",
+          "role": "S5 generic-image/Hartogs recursive dependency: Local open immersion near a point where the stalk map is an isomorphism (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_isProper_surjective_isOpenImmersion_comp_eq_of_isIntegral.lean",
           "blob_sha": "33308a126ed8e588e88e54cc2e7c9f4de068fb1e",
           "role": "S5 proper-map dependency: factor an integral proper map as a proper surjection followed by an open immersion (proof)"
@@ -2588,6 +2598,11 @@
           "role": "S5 proof: use geometric-point detection under flatness"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_finite_appTop_of_isProper_of_isNoetherianRing.lean",
+          "blob_sha": "ac03f9c78e5ba93f99a72daaa1c8d247a3e29d6f",
+          "role": "S5 generic-image/Hartogs recursive dependency: Finiteness of global sections for a proper scheme over a Noetherian ring (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_GeometricallyConnected_descendsAlong_surjective.lean",
           "blob_sha": "b7fc9ba9ee8d8ce919b885986047a99a769dc7ee",
           "role": "S5 geometric connectedness descends along a surjective morphism (proof)"
@@ -2623,6 +2638,11 @@
           "role": "S5 proper-flat dependency: closed immersion descends to a finite subalgebra pullback (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_IsIntegral_isIntegrallyClosed_sections_of_forall_isIntegrallyClosed_stalk.lean",
+          "blob_sha": "f3f5c0e39c4d11f67fbca5890225ab932f45ed42",
+          "role": "S5 generic-image/Hartogs recursive dependency: Integrally closed affine sections from integrally closed stalks on an integral scheme (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_isIntegral_of_flat_of_isIntegral_pullback_specMap_of_isFractionRing.lean",
           "blob_sha": "6447f2414a2d5aa4ba94deb4f43c2925a01e3e45",
           "role": "S5 generic-image/Hartogs dependency: Integrality descends from the fraction-field pullback along a flat morphism (proof)"
@@ -2651,6 +2671,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_isOpenImmersion_of_locallyQuasiFinite_of_isIntegrallyClosed_stalk_of_denseRange.lean",
           "blob_sha": "0afcdd7b4cbfd2a3a2b967c9aeb81d28ea1f7368",
           "role": "S5 generic-image/Hartogs dependency: Open immersion from dense-range section, locally quasi-finite map and integrally closed stalks (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_isPushout_appTop_pullback_fst_appTop_pullback_snd_of_flat.lean",
+          "blob_sha": "60280a2441d46929564cc3a16a46d068c8d7f8c3",
+          "role": "S5 generic-image/Hartogs recursive dependency: Global-sections pushout for a flat base change over a compact quasi-separated scheme (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_isReduced_of_smooth_over_field.lean",
@@ -2691,6 +2716,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_mem_of_ringKrullDim_stalk_le_one_of_isDiscreteValuationRing.lean",
           "blob_sha": "94c69a2c0435a85b5bd12d045d1a583ba94cf36f",
           "role": "S5 proof of the dimension-one stalk membership criterion"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean",
+          "blob_sha": "3102ea0682f6ac53e798a35301d49867d508b1ac",
+          "role": "S5 generic-image/Hartogs recursive dependency: Cech finiteness of the unit O-module presheaf for a proper morphism (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_ProjSpace_exists_algHom_away_apply_ratio_eq.lean",
@@ -4241,6 +4271,11 @@
           "path": "P2M/Sol/S_IsDedekindDomain_HeightOneSpectrum_isAdicComplete_adicCompletionIntegers.lean",
           "blob_sha": "ca803cc832215a3b8e69c222e7f1ac31211b909e",
           "role": "Height-one completion proof"
+        },
+        {
+          "path": "P2M/Sol/S_IsDiscreteValuationRing_bijective_algebraMap_of_flat_of_isLocalHom_of_isFractionRing.lean",
+          "blob_sha": "a473342f439f7146fffe078fd56f1f44b74ae4fb",
+          "role": "S5 generic-image/Hartogs recursive dependency: Bijectivity of a flat local algebra map between fraction-ring models of a DVR (proof)"
         },
         {
           "path": "P2M/Sol/S_IsDiscreteValuationRing_exists_finite_etale_isAdicComplete_residueField_algHom.lean",
@@ -8528,6 +8563,11 @@
           "role": "S5 generic-image/Hartogs dependency: Local open-immersion neighbourhood from a formally smooth DVR/fraction-field stalk map (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_isOpenImmersion_of_isIso_stalkMap_of_locallyOfFiniteType.lean",
+          "blob_sha": "7e99c5415f6aff2275f39c6a3459255c73ab0d67",
+          "role": "S5 generic-image/Hartogs recursive dependency: Local open immersion near a point where the stalk map is an isomorphism (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_isProper_surjective_isOpenImmersion_comp_eq_of_isIntegral.lean",
           "blob_sha": "8906ffbbcaaf924c9cec0469c553a125ff7b60a7",
           "role": "S5 proper-map dependency: factor an integral proper map as a proper surjection followed by an open immersion (theorem wrapper)"
@@ -8593,6 +8633,11 @@
           "role": "S5 wrapper: extensionality on geometric points for flat scheme morphisms"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_finite_appTop_of_isProper_of_isNoetherianRing.lean",
+          "blob_sha": "6d7e01881a86f8273f6dc2bdd1f4c7217f3a4eb1",
+          "role": "S5 generic-image/Hartogs recursive dependency: Finiteness of global sections for a proper scheme over a Noetherian ring (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_GeometricallyConnected_descendsAlong_surjective.lean",
           "blob_sha": "e044a6b33e275f4d6654e851ef2fd05594a3b7aa",
           "role": "S5 geometric connectedness descends along a surjective morphism (wrapper)"
@@ -8628,6 +8673,11 @@
           "role": "S5 proper-flat dependency: closed immersion descends to a finite subalgebra pullback (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_IsIntegral_isIntegrallyClosed_sections_of_forall_isIntegrallyClosed_stalk.lean",
+          "blob_sha": "0255e57e03cf6cd7dc7ba56bb6dce220bae6709b",
+          "role": "S5 generic-image/Hartogs recursive dependency: Integrally closed affine sections from integrally closed stalks on an integral scheme (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_isIntegral_of_flat_of_isIntegral_pullback_specMap_of_isFractionRing.lean",
           "blob_sha": "a43ac64a3cf54c4cf95e52a1ae1f472d84894022",
           "role": "S5 generic-image/Hartogs dependency: Integrality descends from the fraction-field pullback along a flat morphism (theorem wrapper)"
@@ -8656,6 +8706,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_isOpenImmersion_of_locallyQuasiFinite_of_isIntegrallyClosed_stalk_of_denseRange.lean",
           "blob_sha": "f271734fbe6bb416679c444271ecc6a10e21673a",
           "role": "S5 generic-image/Hartogs dependency: Open immersion from dense-range section, locally quasi-finite map and integrally closed stalks (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_isPushout_appTop_pullback_fst_appTop_pullback_snd_of_flat.lean",
+          "blob_sha": "9b3ab48de94da0e21a10eb47141327a7d7f0f326",
+          "role": "S5 generic-image/Hartogs recursive dependency: Global-sections pushout for a flat base change over a compact quasi-separated scheme (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_isReduced_of_smooth_over_field.lean",
@@ -8696,6 +8751,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_mem_of_ringKrullDim_stalk_le_one_of_isDiscreteValuationRing.lean",
           "blob_sha": "fe92109c0adeb40949f6cdd351ee55879d816ffd",
           "role": "S5 membership in opens from stalk Krull dimension at most one"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean",
+          "blob_sha": "c428c9cb03ad16e1fc2273124940b1a4380483b4",
+          "role": "S5 generic-image/Hartogs recursive dependency: Cech finiteness of the unit O-module presheaf for a proper morphism (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_ProjSpace_exists_algHom_away_apply_ratio_eq.lean",
@@ -10201,6 +10261,11 @@
           "path": "Theorems/Thm_IsDedekindDomain_HeightOneSpectrum_isAdicComplete_adicCompletionIntegers.lean",
           "blob_sha": "d56d9e869a0aace9d9003dbedcf300e17b5173e6",
           "role": "Height-one adic completion wrapper"
+        },
+        {
+          "path": "Theorems/Thm_IsDiscreteValuationRing_bijective_algebraMap_of_flat_of_isLocalHom_of_isFractionRing.lean",
+          "blob_sha": "014f3400c1ab0e410a94cec9c1ed37f7d3c79681",
+          "role": "S5 generic-image/Hartogs recursive dependency: Bijectivity of a flat local algebra map between fraction-ring models of a DVR (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_IsDiscreteValuationRing_exists_finite_etale_isAdicComplete_residueField_algHom.lean",
