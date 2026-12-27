@@ -63,24 +63,9 @@
           "role": "S5 IsNewAt coefficient condition and level-raising witness"
         },
         {
-          "path": "Definitions/Def_FreyPackage_LevelRaising.lean",
-          "blob_sha": "b6ab3b3e799c95bc4fecdbe220e022691e3bc0c6",
-          "role": "S5 IsNewAt coefficient condition and level-raising witness"
-        },
-        {
           "path": "Definitions/Def_FreyPackage_LoweringAtUniform.lean",
           "blob_sha": "77cd6c9e6362cad42a69604702729db763427a9f",
           "role": "S5 uniform-level and p-new lowering predicates"
-        },
-        {
-          "path": "Definitions/Def_FreyPackage_LoweringAtUniform.lean",
-          "blob_sha": "77cd6c9e6362cad42a69604702729db763427a9f",
-          "role": "S5 uniform-level and p-new lowering predicates"
-        },
-        {
-          "path": "Definitions/Def_FreyPackage_MazurPrincipleAtPStep.lean",
-          "blob_sha": "16e84fdff4b7a5bf58fb2a37d10f4c29820d945a",
-          "role": "S5 characteristic-p Mazur principle interface"
         },
         {
           "path": "Definitions/Def_FreyPackage_MazurPrincipleAtPStep.lean",
@@ -96,11 +81,6 @@
           "path": "Definitions/Def_ModularCurve_AtkinLehner.lean",
           "blob_sha": "2388ea8e65b0b038aa87afc72b7f8a2c9c6aee8b",
           "role": "S3 source-level dependency audit"
-        },
-        {
-          "path": "Definitions/Def_ModularCurve_AtPPackage.lean",
-          "blob_sha": "44bc2140bf3dffb30de2ef0ae22de23521f0afdf",
-          "role": "S5 inertia filtration and Eisenstein component predicates"
         },
         {
           "path": "Definitions/Def_ModularCurve_AtPPackage.lean",
@@ -138,24 +118,9 @@
           "role": "S5 J0 Neron reduction data and level-lowering detector"
         },
         {
-          "path": "Definitions/Def_ModularCurve_JZeroNeronAtPData.lean",
-          "blob_sha": "231b7ae9dac8b4447db5e2c073b6c7613e73df1f",
-          "role": "S5 J0 Neron reduction data and level-lowering detector"
-        },
-        {
           "path": "Definitions/Def_ModularCurve_JZeroNeronAtPDataCore.lean",
           "blob_sha": "a3b5f025d97261fa88c86e8e0788d115ff2176a3",
           "role": "S5 core Neron data: specialization, Raynaud, Eisenstein component and descent"
-        },
-        {
-          "path": "Definitions/Def_ModularCurve_JZeroNeronAtPDataCore.lean",
-          "blob_sha": "a3b5f025d97261fa88c86e8e0788d115ff2176a3",
-          "role": "S5 core Neron data: specialization, Raynaud, Eisenstein component and descent"
-        },
-        {
-          "path": "Definitions/Def_ModularCurve_JZeroNeronAtPDataOrdV22.lean",
-          "blob_sha": "10b39788ae7e5acfa5d9bc3ee117d94b6c4ae911",
-          "role": "S5 refined Neron toric/finite torsion data"
         },
         {
           "path": "Definitions/Def_ModularCurve_JZeroNeronAtPDataOrdV22.lean",
@@ -168,24 +133,9 @@
           "role": "S5 Neron data: toric, finite and finite-part torsion, component module"
         },
         {
-          "path": "Definitions/Def_ModularCurve_JZeroNeronData.lean",
-          "blob_sha": "5329bc8a3afb4a8c7fd1c1e77bbe443565d1b70e",
-          "role": "S5 Neron data: toric, finite and finite-part torsion, component module"
-        },
-        {
           "path": "Definitions/Def_ModularCurve_JZeroNeronObjectAtP.lean",
           "blob_sha": "de9d11d096be26ee2ff83743efb9cc457422e4ea",
           "role": "S5 Neron object and finite/toric subgroups in J0(Np)"
-        },
-        {
-          "path": "Definitions/Def_ModularCurve_JZeroNeronObjectAtP.lean",
-          "blob_sha": "de9d11d096be26ee2ff83743efb9cc457422e4ea",
-          "role": "S5 Neron object and finite/toric subgroups in J0(Np)"
-        },
-        {
-          "path": "Definitions/Def_ModularCurve_MazurPrincipleCore.lean",
-          "blob_sha": "1e8755d4fcfe3d6a9ba07d87c062d808fd54e51c",
-          "role": "S5 abstract Mazur principle and lower-level Hecke torsion target"
         },
         {
           "path": "Definitions/Def_ModularCurve_MazurPrincipleCore.lean",
@@ -208,16 +158,6 @@
           "role": "S5 toric descent, abelian quotient and degeneracy maps"
         },
         {
-          "path": "Definitions/Def_ModularCurve_ToricDescentData.lean",
-          "blob_sha": "a9607ddca574da5104f7a29f7404952108b72834",
-          "role": "S5 toric descent, abelian quotient and degeneracy maps"
-        },
-        {
-          "path": "Definitions/Def_RibetLevelLowering_CharacterGroupApparatusV2.lean",
-          "blob_sha": "c886c838762fc63f90be219da93cc3d4d35b87b4",
-          "role": "S5 trace-based ModularRepOfLevelAt interface"
-        },
-        {
           "path": "Definitions/Def_RibetLevelLowering_CharacterGroupApparatusV2.lean",
           "blob_sha": "c886c838762fc63f90be219da93cc3d4d35b87b4",
           "role": "S5 trace-based ModularRepOfLevelAt interface"
@@ -226,16 +166,6 @@
           "path": "Definitions/Def_TateCurve_TateParameter.lean",
           "blob_sha": "9e7ebe3390183aaf21a4a803a5527d7dc93daeac",
           "role": "S5 Tate curve and Tate parameter definitions"
-        },
-        {
-          "path": "Definitions/Def_TateCurve_TateParameter.lean",
-          "blob_sha": "9e7ebe3390183aaf21a4a803a5527d7dc93daeac",
-          "role": "S5 Tate curve and Tate parameter definitions"
-        },
-        {
-          "path": "Definitions/Def_TateCurve_TorsionParametrization.lean",
-          "blob_sha": "d29904af79fd41798963051b58b4e80fd41f86b7",
-          "role": "S5 Tate-curve p-torsion parametrization"
         },
         {
           "path": "Definitions/Def_TateCurve_TorsionParametrization.lean",
@@ -288,24 +218,9 @@
           "role": "S5 proof assembling Atkin-Lehner and U-operator coefficient cases"
         },
         {
-          "path": "P2M/Sol/S_CuspForm_newformBadPrimeCoeff.lean",
-          "blob_sha": "cb2521499b743fe2b3226d15f5c9fa86ce331003",
-          "role": "S5 proof assembling Atkin-Lehner and U-operator coefficient cases"
-        },
-        {
           "path": "P2M/Sol/S_CuspForm_qCoeff_eq_zero_of_isNewform_of_sq_dvd.lean",
           "blob_sha": "a208815048d9c8d6803ecefed199f2fae878784d",
           "role": "S5 U-operator descent proof of bad-prime coefficient vanishing"
-        },
-        {
-          "path": "P2M/Sol/S_CuspForm_qCoeff_eq_zero_of_isNewform_of_sq_dvd.lean",
-          "blob_sha": "a208815048d9c8d6803ecefed199f2fae878784d",
-          "role": "S5 U-operator descent proof of bad-prime coefficient vanishing"
-        },
-        {
-          "path": "P2M/Sol/S_CuspForm_qCoeff_sq_eq_one_of_isNewform.lean",
-          "blob_sha": "85b63e3c53a05d11426c166b83e6015cdd2aa2ba",
-          "role": "S5 Atkin-Lehner proof of coefficient-square identity"
         },
         {
           "path": "P2M/Sol/S_CuspForm_qCoeff_sq_eq_one_of_isNewform.lean",
@@ -351,11 +266,6 @@
           "path": "P2M/Sol/S_FreyCurve_isPeuRamifieeAt_odd_of_integralForm.lean",
           "blob_sha": "95f9c4f1ee4e8faa98b93d7da07390007e3752e8",
           "role": "S5 valuation-divisibility proof"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_atPNewLoweringAtUniform.lean",
-          "blob_sha": "e9313210fb9ecc891bb90a0aac2f720d53d9fad3",
-          "role": "S5 proof reducing uniform p-step to Mazur principle"
         },
         {
           "path": "P2M/Sol/S_FreyPackage_atPNewLoweringAtUniform.lean",
@@ -463,19 +373,9 @@
           "role": "S5 proof invoking finite-flat residual modularity lowering"
         },
         {
-          "path": "P2M/Sol/S_FreyPackage_mazurPrincipleAtPStep.lean",
-          "blob_sha": "f55474b5c945e20b78b2eae123f7bd52b0f30d0e",
-          "role": "S5 proof invoking finite-flat residual modularity lowering"
-        },
-        {
           "path": "P2M/Sol/S_FreyPackage_modularRepOfConductorLevel.lean",
           "blob_sha": "4bb9b0ba45106d3195d208cc4706fb3f2a44a26f",
           "role": "S5 conductor-level trace-congruence construction"
-        },
-        {
-          "path": "P2M/Sol/S_FreyPackage_modularRepOfLevelNewAtPinned_of_newAt.lean",
-          "blob_sha": "2e618e1841087797464a7fb2302cf5f2f8f34ce1",
-          "role": "S5 proof of pinned new-at trace conversion and integral-model comparison"
         },
         {
           "path": "P2M/Sol/S_FreyPackage_modularRepOfLevelNewAtPinned_of_newAt.lean",
@@ -491,11 +391,6 @@
           "path": "P2M/Sol/S_FreyPackage_of_counterexample.lean",
           "blob_sha": "2edb80666d3cfc3015c61690df854f0697b34a1c",
           "role": "inspected source"
-        },
-        {
-          "path": "P2M/Sol/S_HopfAlgebra_exists_finiteFlat_ratLocalizedAt_of_padicInt_of_withConv_equiv.lean",
-          "blob_sha": "9cb5decc13a0e3d523d820610772bb6bd79d47c0",
-          "role": "S5 Hopf algebra finite-flat base-change proof"
         },
         {
           "path": "P2M/Sol/S_HopfAlgebra_exists_finiteFlat_ratLocalizedAt_of_padicInt_of_withConv_equiv.lean",
@@ -553,16 +448,6 @@
           "role": "S5 Neron and degeneracy map data construction"
         },
         {
-          "path": "P2M/Sol/S_ModularCurve_exists_jZeroNeronAtPDataOrdV22_pNew.lean",
-          "blob_sha": "2c76831e6c653eef8409ebc6b6a487d7f34cc910",
-          "role": "S5 Neron and degeneracy map data construction"
-        },
-        {
-          "path": "P2M/Sol/S_ModularCurve_hasJZeroNeronAtPDataCore.lean",
-          "blob_sha": "12d22f97580f98b49c748edefdfc89378dd06a09",
-          "role": "S5 core Neron data construction"
-        },
-        {
           "path": "P2M/Sol/S_ModularCurve_hasJZeroNeronAtPDataCore.lean",
           "blob_sha": "12d22f97580f98b49c748edefdfc89378dd06a09",
           "role": "S5 core Neron data construction"
@@ -571,16 +456,6 @@
           "path": "P2M/Sol/S_ModularCurve_hasJZeroNeronAtPDataOrdV22.lean",
           "blob_sha": "9fec9d99b0aa8f81b0069e9ab4cb086f166f3688",
           "role": "S5 refined Neron data proof"
-        },
-        {
-          "path": "P2M/Sol/S_ModularCurve_hasJZeroNeronAtPDataOrdV22.lean",
-          "blob_sha": "9fec9d99b0aa8f81b0069e9ab4cb086f166f3688",
-          "role": "S5 refined Neron data proof"
-        },
-        {
-          "path": "P2M/Sol/S_ModularCurve_hasLowerLevelTorsion_of_finiteFlat_rankTwo_heckeTorsion.lean",
-          "blob_sha": "6cdb2a60b21cf6b5cfe584d7cabeb1be1af302b4",
-          "role": "S5 proof using Raynaud finite part, Eisenstein component module and inertia action"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_hasLowerLevelTorsion_of_finiteFlat_rankTwo_heckeTorsion.lean",
@@ -598,16 +473,6 @@
           "role": "S5 construction of toric and finite torsion subgroups"
         },
         {
-          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_toric_eq_fin_eq_of_forall_smul_sub_mem.lean",
-          "blob_sha": "cd9690a4269c4b750cc51ec73c510141276ec071",
-          "role": "S5 construction of toric and finite torsion subgroups"
-        },
-        {
-          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_nsmul_mem_toricPts_of_mem_finPts.lean",
-          "blob_sha": "bb71723d560d3a8f6f04cf0b350d8850eec91c51",
-          "role": "S5 finite-to-toric multiple proof via finite fixed points and coset representatives"
-        },
-        {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_nsmul_mem_toricPts_of_mem_finPts.lean",
           "blob_sha": "bb71723d560d3a8f6f04cf0b350d8850eec91c51",
           "role": "S5 finite-to-toric multiple proof via finite fixed points and coset representatives"
@@ -618,24 +483,9 @@
           "role": "S5 degeneracy-map case split and lower-level torsion proof"
         },
         {
-          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_hasLowerLevelTorsion_of_mem_finPts_of_not_mem_toricPts.lean",
-          "blob_sha": "aa3548b5028d29af804aaab95e999fe0a253e2aa",
-          "role": "S5 degeneracy-map case split and lower-level torsion proof"
-        },
-        {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean",
           "blob_sha": "4caa41c66c3a5a39b153966d5d786e4802a83925",
           "role": "S5 proof of nonzero lower-level torsion"
-        },
-        {
-          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean",
-          "blob_sha": "4caa41c66c3a5a39b153966d5d786e4802a83925",
-          "role": "S5 proof of nonzero lower-level torsion"
-        },
-        {
-          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_toricPts_le_ker_degeneracyPushforwardPair.lean",
-          "blob_sha": "44846ad8a3bb32ab5c6c4982807de7ebc83d6ebd",
-          "role": "S5 proof of degeneracy kernel for toric subgroup"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_toricPts_le_ker_degeneracyPushforwardPair.lean",
@@ -651,11 +501,6 @@
           "path": "P2M/Sol/S_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
           "blob_sha": "e9e776579e5cd983151c88a29bc0d3d151caa68a",
           "role": "S3 source-level dependency audit"
-        },
-        {
-          "path": "P2M/Sol/S_ModularCurve_natCard_jZeroTorsion_mul_eq_pow_of_ssPlaces.lean",
-          "blob_sha": "ab15f23f7424be1c5592b0928c5fe8dc9f7285ba",
-          "role": "S5 proof of torsion cardinality and genus formula"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_natCard_jZeroTorsion_mul_eq_pow_of_ssPlaces.lean",
@@ -688,24 +533,9 @@
           "role": "S5 construction of finite-flat Kummer Hopf algebra"
         },
         {
-          "path": "P2M/Sol/S_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation_of_five_le.lean",
-          "blob_sha": "d7bf1599007a17ba56b9102d4bb94897f09e82ba",
-          "role": "S5 construction of finite-flat Kummer Hopf algebra"
-        },
-        {
           "path": "P2M/Sol/S_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation.lean",
           "blob_sha": "fef0d01b56f579b45f56675a5412bf31b821ea7c",
           "role": "S5 p-adic Tate finite-flat torsion proof"
-        },
-        {
-          "path": "P2M/Sol/S_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation.lean",
-          "blob_sha": "fef0d01b56f579b45f56675a5412bf31b821ea7c",
-          "role": "S5 p-adic Tate finite-flat torsion proof"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_exists_addEquiv_torsion_tateCurve_signTwist_of_tateParameter.lean",
-          "blob_sha": "b1088d2448498f9bb2b5455bcd59924d15f95ed3",
-          "role": "S5 sign-twist equivariance proof"
         },
         {
           "path": "P2M/Sol/S_WeierstrassCurve_exists_addEquiv_torsion_tateCurve_signTwist_of_tateParameter.lean",
@@ -718,16 +548,6 @@
           "role": "S5 Tate-parameter reduction of multiplicative model"
         },
         {
-          "path": "P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_multiplicativeReduction_of_peuRamifiee.lean",
-          "blob_sha": "c9065e67f9056160de7b02677ad969df3dde95ce",
-          "role": "S5 Tate-parameter reduction of multiplicative model"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_semistable_of_isPeuRamifieeAt.lean",
-          "blob_sha": "fa4521e36c21ab065b9eb7758d0e61271a8dec88",
-          "role": "S5 good and multiplicative reduction branches for finite-flat torsion"
-        },
-        {
           "path": "P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_semistable_of_isPeuRamifieeAt.lean",
           "blob_sha": "fa4521e36c21ab065b9eb7758d0e61271a8dec88",
           "role": "S5 good and multiplicative reduction branches for finite-flat torsion"
@@ -736,16 +556,6 @@
           "path": "P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_signTwist_addEquiv.lean",
           "blob_sha": "48d5fdf2adcca34f8f429af2da781d4edd6e72df",
           "role": "S5 sign-twist finite-flat transfer proof"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_signTwist_addEquiv.lean",
-          "blob_sha": "48d5fdf2adcca34f8f429af2da781d4edd6e72df",
-          "role": "S5 sign-twist finite-flat transfer proof"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_exists_hopfAlgebra_rat_torsionBy_withConv_equiv.lean",
-          "blob_sha": "5abf577137f8b4bdb229bc07d12cf4eac37c6bf5",
-          "role": "S5 rational torsion Hopf algebra proof"
         },
         {
           "path": "P2M/Sol/S_WeierstrassCurve_exists_hopfAlgebra_rat_torsionBy_withConv_equiv.lean",
@@ -756,11 +566,6 @@
           "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModular_three_and_noInertiaFixedTorsion_and_not_cube_dvd_of_isSemistableModel.lean",
           "blob_sha": "11b61893921a0c8c9bdbb3700c51efa394efa209",
           "role": "S4 residual modular form and local conditions proof"
-        },
-        {
-          "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isPeuRamifieeAt_of_five_le.lean",
-          "blob_sha": "17d83a76178b2dcc79cb17e43522725b4e1c1e8d",
-          "role": "S5 proof from finite-flat model to lower-level Hecke torsion"
         },
         {
           "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isPeuRamifieeAt_of_five_le.lean",
@@ -818,16 +623,6 @@
           "role": "S5 q^2"
         },
         {
-          "path": "Theorems/Thm_CuspForm_qCoeff_eq_zero_of_isNewform_of_sq_dvd.lean",
-          "blob_sha": "419da2ba5278987c71143dd45418cb25bca326b4",
-          "role": "S5 q^2"
-        },
-        {
-          "path": "Theorems/Thm_CuspForm_qCoeff_sq_eq_one_of_isNewform.lean",
-          "blob_sha": "558c73e4e48220bdb2f83980e78567c703c8f940",
-          "role": "S5 q"
-        },
-        {
           "path": "Theorems/Thm_CuspForm_qCoeff_sq_eq_one_of_isNewform.lean",
           "blob_sha": "558c73e4e48220bdb2f83980e78567c703c8f940",
           "role": "S5 q"
@@ -876,11 +671,6 @@
           "path": "Theorems/Thm_FreyPackage_atPNewLowering.lean",
           "blob_sha": "077d19eada8d9a516ee71ad4dcdb2195d7c44755",
           "role": "S5 packaged p-step theorem"
-        },
-        {
-          "path": "Theorems/Thm_FreyPackage_atPNewLoweringAtUniform.lean",
-          "blob_sha": "47ee8ffb109c8017cd2421e33df145838d780c74",
-          "role": "S5 uniform-level p-step theorem wrapper"
         },
         {
           "path": "Theorems/Thm_FreyPackage_atPNewLoweringAtUniform.lean",
@@ -943,11 +733,6 @@
           "role": "S5 characteristic-p Mazur principle wrapper"
         },
         {
-          "path": "Theorems/Thm_FreyPackage_mazurPrincipleAtPStep.lean",
-          "blob_sha": "67fd10f2331e74f4b8490f4357f9e58608c77ccb",
-          "role": "S5 characteristic-p Mazur principle wrapper"
-        },
-        {
           "path": "Theorems/Thm_FreyPackage_modularRepOfConductorLevel.lean",
           "blob_sha": "2902b2532b3d1e60b5bff50d8de4b928b425e987",
           "role": "S5 conductor-level modular representation theorem"
@@ -956,16 +741,6 @@
           "path": "Theorems/Thm_FreyPackage_modularRepOfLevelNewAtPinned_of_newAt.lean",
           "blob_sha": "b8074d03f067010a98dc159d9f4aa594fd96fd08",
           "role": "S5 conversion to pinned new-at trace package"
-        },
-        {
-          "path": "Theorems/Thm_FreyPackage_modularRepOfLevelNewAtPinned_of_newAt.lean",
-          "blob_sha": "b8074d03f067010a98dc159d9f4aa594fd96fd08",
-          "role": "S5 conversion to pinned new-at trace package"
-        },
-        {
-          "path": "Theorems/Thm_HopfAlgebra_exists_finiteFlat_ratLocalizedAt_of_padicInt_of_withConv_equiv.lean",
-          "blob_sha": "da1a0b791b01172c26d42dc4159d20a901be66ec",
-          "role": "S5 base change of finite-flat Hopf model to ratLocalizedAt p"
         },
         {
           "path": "Theorems/Thm_HopfAlgebra_exists_finiteFlat_ratLocalizedAt_of_padicInt_of_withConv_equiv.lean",
@@ -1023,16 +798,6 @@
           "role": "S5 construction of J0(Np) Neron data"
         },
         {
-          "path": "Theorems/Thm_ModularCurve_exists_jZeroNeronAtPDataOrdV22_pNew.lean",
-          "blob_sha": "187986023d21d70229b8dffec8e1c075b111d6e2",
-          "role": "S5 construction of J0(Np) Neron data"
-        },
-        {
-          "path": "Theorems/Thm_ModularCurve_hasJZeroNeronAtPDataCore.lean",
-          "blob_sha": "6bf442dececd2f50f53177f6f2e175a9ad2aaf7b",
-          "role": "S5 Neron data core theorem wrapper"
-        },
-        {
           "path": "Theorems/Thm_ModularCurve_hasJZeroNeronAtPDataCore.lean",
           "blob_sha": "6bf442dececd2f50f53177f6f2e175a9ad2aaf7b",
           "role": "S5 Neron data core theorem wrapper"
@@ -1041,16 +806,6 @@
           "path": "Theorems/Thm_ModularCurve_hasJZeroNeronAtPDataOrdV22.lean",
           "blob_sha": "25836eef2746960c04a68b17b14f6a48d41d7090",
           "role": "S5 refined Neron data theorem wrapper"
-        },
-        {
-          "path": "Theorems/Thm_ModularCurve_hasJZeroNeronAtPDataOrdV22.lean",
-          "blob_sha": "25836eef2746960c04a68b17b14f6a48d41d7090",
-          "role": "S5 refined Neron data theorem wrapper"
-        },
-        {
-          "path": "Theorems/Thm_ModularCurve_hasLowerLevelTorsion_of_finiteFlat_rankTwo_heckeTorsion.lean",
-          "blob_sha": "1ed38b2127098d6647e432cc4b4ed0f64114e3bc",
-          "role": "S5 finite-flat rank-two torsion descent theorem"
         },
         {
           "path": "Theorems/Thm_ModularCurve_hasLowerLevelTorsion_of_finiteFlat_rankTwo_heckeTorsion.lean",
@@ -1068,16 +823,6 @@
           "role": "S5 finite/toric decomposition theorem"
         },
         {
-          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_toric_eq_fin_eq_of_forall_smul_sub_mem.lean",
-          "blob_sha": "dbdc98f1cfaf0b40279d3b864ebe1ce034f65ba0",
-          "role": "S5 finite/toric decomposition theorem"
-        },
-        {
-          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_nsmul_mem_toricPts_of_mem_finPts.lean",
-          "blob_sha": "64ab1fbe5c6b9594038f8d0df8a32c3742e79cc2",
-          "role": "S5 finite-to-toric multiple lemma"
-        },
-        {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_nsmul_mem_toricPts_of_mem_finPts.lean",
           "blob_sha": "64ab1fbe5c6b9594038f8d0df8a32c3742e79cc2",
           "role": "S5 finite-to-toric multiple lemma"
@@ -1088,24 +833,9 @@
           "role": "S5 lower-level torsion from finite non-toric point"
         },
         {
-          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_hasLowerLevelTorsion_of_mem_finPts_of_not_mem_toricPts.lean",
-          "blob_sha": "c891652bb74d3612b6943c04554b6ac52dc81b44",
-          "role": "S5 lower-level torsion from finite non-toric point"
-        },
-        {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean",
           "blob_sha": "5ce86127d5ce666115157f63010f446eebc9eae6",
           "role": "S5 nonzero lower-level Hecke torsion from finite non-toric point"
-        },
-        {
-          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean",
-          "blob_sha": "5ce86127d5ce666115157f63010f446eebc9eae6",
-          "role": "S5 nonzero lower-level Hecke torsion from finite non-toric point"
-        },
-        {
-          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_toricPts_le_ker_degeneracyPushforwardPair.lean",
-          "blob_sha": "10d7d8f6ea56091dd4fbe769451b9458612bfceb",
-          "role": "S5 toric points lie in both degeneracy pushforward kernels"
         },
         {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_toricPts_le_ker_degeneracyPushforwardPair.lean",
@@ -1121,11 +851,6 @@
           "path": "Theorems/Thm_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
           "blob_sha": "fb10d2f9caca49fd2e816757bf92393ebc70f701",
           "role": "S3 source-level dependency audit"
-        },
-        {
-          "path": "Theorems/Thm_ModularCurve_natCard_jZeroTorsion_mul_eq_pow_of_ssPlaces.lean",
-          "blob_sha": "4859df2fa30ad307b247e55ba53cccd9182bf115",
-          "role": "S5 torsion cardinality from supersingular node places"
         },
         {
           "path": "Theorems/Thm_ModularCurve_natCard_jZeroTorsion_mul_eq_pow_of_ssPlaces.lean",
@@ -1158,16 +883,6 @@
           "role": "S5 p>=5 Kummer-Hopfalgebra finite-flat theorem"
         },
         {
-          "path": "Theorems/Thm_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation_of_five_le.lean",
-          "blob_sha": "8cb55b454b5b3dbb070dfd59f6cf45f64680763a",
-          "role": "S5 p>=5 Kummer-Hopfalgebra finite-flat theorem"
-        },
-        {
-          "path": "Theorems/Thm_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation.lean",
-          "blob_sha": "33edd357c4f9f2754c9db37d39694d49d5d28af6",
-          "role": "S5 Tate-curve finite-flat torsion theorem"
-        },
-        {
           "path": "Theorems/Thm_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation.lean",
           "blob_sha": "33edd357c4f9f2754c9db37d39694d49d5d28af6",
           "role": "S5 Tate-curve finite-flat torsion theorem"
@@ -1183,16 +898,6 @@
           "role": "S5 transport of p-torsion through Tate-curve sign twist"
         },
         {
-          "path": "Theorems/Thm_WeierstrassCurve_exists_addEquiv_torsion_tateCurve_signTwist_of_tateParameter.lean",
-          "blob_sha": "632bc4fdfdc60ecba899abe04ff1d4179a96245d",
-          "role": "S5 transport of p-torsion through Tate-curve sign twist"
-        },
-        {
-          "path": "Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_multiplicativeReduction_of_peuRamifiee.lean",
-          "blob_sha": "17486554e8952f513767a25a68273a78cf2d6008",
-          "role": "S5 multiplicative-reduction finite-flat torsion theorem"
-        },
-        {
           "path": "Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_multiplicativeReduction_of_peuRamifiee.lean",
           "blob_sha": "17486554e8952f513767a25a68273a78cf2d6008",
           "role": "S5 multiplicative-reduction finite-flat torsion theorem"
@@ -1203,24 +908,9 @@
           "role": "S5 finite-flat p-torsion prolongation theorem"
         },
         {
-          "path": "Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_semistable_of_isPeuRamifieeAt.lean",
-          "blob_sha": "6f98e1835d0a4acdc047f952ac46292d5e601b7d",
-          "role": "S5 finite-flat p-torsion prolongation theorem"
-        },
-        {
           "path": "Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_signTwist_addEquiv.lean",
           "blob_sha": "a5dbbf59df957bea08c534f4157601293795c9f1",
           "role": "S5 finite-flat transport across sign-twist equivalence"
-        },
-        {
-          "path": "Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_signTwist_addEquiv.lean",
-          "blob_sha": "a5dbbf59df957bea08c534f4157601293795c9f1",
-          "role": "S5 finite-flat transport across sign-twist equivalence"
-        },
-        {
-          "path": "Theorems/Thm_WeierstrassCurve_exists_hopfAlgebra_rat_torsionBy_withConv_equiv.lean",
-          "blob_sha": "353e1ae82c15e64ed71ceea7a98514a8074ab0c0",
-          "role": "S5 rational Hopf algebra model for torsion"
         },
         {
           "path": "Theorems/Thm_WeierstrassCurve_exists_hopfAlgebra_rat_torsionBy_withConv_equiv.lean",
@@ -1236,11 +926,6 @@
           "path": "Theorems/Thm_WeierstrassCurve_isResiduallyModular_three_and_noInertiaFixedTorsion_and_not_cube_dvd_of_isSemistableModel.lean",
           "blob_sha": "744bd32a2ceb13ef38a9ee75c670a3d608105225",
           "role": "S4 exact residual modularity and inertia condition"
-        },
-        {
-          "path": "Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isPeuRamifieeAt_of_five_le.lean",
-          "blob_sha": "0549f60a55fb291a9a0c807bf2a4b9c474b8cbc0",
-          "role": "S5 residual modularity level-division theorem wrapper"
         },
         {
           "path": "Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isPeuRamifieeAt_of_five_le.lean",
