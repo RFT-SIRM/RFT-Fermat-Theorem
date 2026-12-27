@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "source_snapshot": {
+    "repository": "anthropics/fermats-last-theorem",
+    "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+    "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "recorded_at": "2026-12-27"
+  },
+  "status_vocabulary": {
+    "SOURCE_AUDITED": "Pinned declarations and proof files were opened and their stated hypotheses and dependencies were cross-referenced.",
+    "PARTIALLY_SOURCE_AUDITED": "Some definitions and proof branches were inspected, but a material dependency graph remains open.",
+    "SOURCE_MAP_ONLY": "The upstream proof-path and exact source entry points are mapped; full theorem declarations and dependencies have not been audited.",
+    "NOT_STARTED": "No source-level inspection has been recorded."
+  },
+  "stages": [
+    {
+      "id": "S1",
+      "title": "FLT target and exponent reduction",
+      "status": "SOURCE_AUDITED",
+      "document": "proof_audit/STAGE_01_03_AUDIT.md",
+      "source_paths": [
+        "Theorems/Thm_fermat_last_theorem.lean",
+        "P2M/Sol/S_FLT_fermatLastTheorem.lean",
+        "Mathlib/NumberTheory/FLT/Basic.lean",
+        "Mathlib/NumberTheory/FLT/Four.lean",
+        "Mathlib/NumberTheory/FLT/Three.lean"
+      ],
+      "next_action": "Retain as source-audited; reopen only if the pinned external source changes."
+    },
+    {
+      "id": "S2",
+      "title": "Frey package and semistable integral model",
+      "status": "SOURCE_AUDITED",
+      "document": "proof_audit/STAGE_01_03_AUDIT.md",
+      "source_paths": [
+        "Definitions/Def_FLTPrelim_FreyPackage.lean",
+        "P2M/Sol/S_FreyPackage_of_counterexample.lean",
+        "P2M/Sol/S_FreyPackage_freyCurve_discriminant.lean",
+        "P2M/Sol/S_FreyPackage_freyCurveInt_discr_ne_zero.lean",
+        "P2M/Sol/S_FreyPackage_frey_isSemistableModel.lean",
+        "Definitions/Def_FLTPrelim_Modularity.lean"
+      ],
+      "next_action": "Conductor and modularity-lifting details remain in the S4/S5 audit; do not silently extend S2's scope."
+    },
+    {
+      "id": "S3",
+      "title": "Residual irreducibility",
+      "status": "PARTIALLY_SOURCE_AUDITED",
+      "document": "proof_audit/STAGE_01_03_AUDIT.md",
+      "inventory": "proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md",
+      "source_paths": [
+        "Definitions/Def_FLTPrelim_GaloisRep.lean",
+        "Definitions/Def_FLTPrelim_CofixedLine.lean",
+        "P2M/Sol/S_FreyPackage_frey_reducible_hasCofixedLine.lean",
+        "P2M/Sol/S_FreyPackage_frey_no_cofixed_of_a_mod_eight.lean",
+        "P2M/Sol/S_FreyPackage_frey_no_cofixed_small.lean",
+        "P2M/Sol/S_FreyPackage_frey_no_cofixed_eleven.lean",
+        "P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean"
+      ],
+      "remaining_obligations": [
+        "Audit the complete 1,451-line p >= 17 proof and all immediate dependencies.",
+        "Inspect WeierstrassCurve.mazurStepThree_not_inZeroComponentAt and trace its modular-curve and Neron-model dependencies.",
+        "Complete the stable-submodule fixed/cofixed dichotomy and local inertia argument at 2.",
+        "Inspect the exact Kummer and cyclotomic PID prerequisites for p = 7, 11, 13."
+      ],
+      "next_action": "Close the large-prime and exceptional-case dependency graph before starting a full S4 audit."
+    },
+    {
+      "id": "S4",
+      "title": "Semistable modularity",
+      "status": "SOURCE_MAP_ONLY",
+      "document": "proof_audit/STAGE_04_06_SOURCE_MAP.md",
+      "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
+      "next_action": "Audit exact residual modularity, two restricted modularity-lifting theorems and the 3-5 switch; preserve all level and inertia hypotheses."
+    },
+    {
+      "id": "S5",
+      "title": "Level lowering",
+      "status": "SOURCE_MAP_ONLY",
+      "document": "proof_audit/STAGE_04_06_SOURCE_MAP.md",
+      "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
+      "next_action": "Audit squarefree conductor support, odd-prime removal, p-removal and the finite-flat / peu-ramifiee condition. Preserve trace-congruence rather than representation-isomorphism semantics."
+    },
+    {
+      "id": "S6",
+      "title": "Level-two cusp-form contradiction",
+      "status": "SOURCE_MAP_ONLY",
+      "document": "proof_audit/STAGE_04_06_SOURCE_MAP.md",
+      "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
+      "next_action": "Inspect the exact theorem and type of S2(Gamma0(2)) = 0 and the nonzero form produced by S5."
+    }
+  ],
+  "global_boundaries": [
+    "The classical Fermat Last Theorem is established; no new proof is claimed here.",
+    "The external Lean formalization has not been rebuilt or replayed locally by this repository.",
+    "The local Lean package checks statement equivalence only.",
+    "SOURCE_AUDITED describes static source inspection, not a local kernel build."
+  ]
+}
