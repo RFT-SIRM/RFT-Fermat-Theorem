@@ -93,3 +93,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Traversed direct imports of the new solution files and recorded the next recursive frontier.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; the external Lean 4.33.1 replay remains a separate gate.
 
+### S5 source-audit update — 27 December 2026
+
+- Added three regular-local quotient/regular-sequence support definitions and three separability/TensorProduct theorem-wrapper/solution pairs.
+- Added the SubalgebraStages definition and its nonempty limit-cone theorem-wrapper/solution pair.
+- Re-fetched and matched all twelve upstream blob SHAs; recorded the closed direct custom-import chains and left the broader proper-flat dependency graph open.
+- S5 remains PARTIALLY_SOURCE_AUDITED; no full external Lean replay or FLT proof claim is made.
+

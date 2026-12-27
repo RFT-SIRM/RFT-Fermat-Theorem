@@ -3085,3 +3085,22 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | Definitions/Def_Mathlib_RingTheory_SmoothFieldFiberRegularStalksStandardSmoothReduction.lean | 61c31a698b00f78cc6e0bb142e9e297c1d77a6bf | S5 standard-smooth dependency: regular local stalks of smooth field fibres and standard-smooth reduction (definition) |
 | Definitions/Def_Mathlib_RingTheory_KmfloorsFiberPolynomialRegularAscent.lean | 35f61b668bd6f230cf6699c61e9274ae4bca51d0 | S5 standard-smooth dependency: regularity ascent through the K_m-floors polynomial fibre (definition) |
 | Definitions/Def_Mathlib_RingTheory_RegularLocalRingFlatLocalAscent.lean | 4da8d296eebb7932df4a08ce5744541cb38912ca | S5 standard-smooth dependency: regular-local ascent under flat local maps (definition) |
+
+## 60. File-level source pins for S5 regular-local, separability and SubalgebraStages foundations (§6.84)
+
+All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Definitions/Def_AlgebraicGeometry_RegularLocalRingQuotientNonZeroDivisorAscent.lean | 15786e4f2c3463aeffebe8421df2e794bef5f9f8 | S5 regular-local dependency: quotient ascent from a non-zero-divisor in the maximal ideal (definition) |
+| Definitions/Def_Mathlib_RingTheory_RegularLocalRingQuotientRegular.lean | f0767a31dc0f9d096943f8b8237bfed69088a75a | S5 regular-local dependency: regularity and dimension formulas for regular local quotients (definition) |
+| Definitions/Def_AlgebraicGeometry_RegularLocalRingRegularSequenceAscent.lean | 616c4a4c67af6fb48f18c0c18355f4699d74693a | S5 regular-local dependency: ascent along regular sequences and quotient lists (definition) |
+| Theorems/Thm_Algebra_TensorProduct_isField_of_isSeparable_of_forall_isSeparable_mem_range.lean | 9bfa81d800cf9899b0a2f5da8a179a60c2632d2b | S5 separability dependency: tensor product is a field under the separability-range criterion (theorem wrapper) |
+| P2M/Sol/S_Algebra_TensorProduct_isField_of_isSeparable_of_forall_isSeparable_mem_range.lean | 029d320bfb3f99931e46ec1adc8743bf94bcf3fb | S5 separability dependency: tensor product is a field under the separability-range criterion (proof) |
+| Theorems/Thm_Algebra_TensorProduct_nilradical_isPrime_of_isAlgebraic_of_forall_isSeparable_mem_range.lean | de026d788abf7d443145c6508d90ccd3323875b7 | S5 separability dependency: tensor-product nilradical is prime for algebraic extensions (theorem wrapper) |
+| P2M/Sol/S_Algebra_TensorProduct_nilradical_isPrime_of_isAlgebraic_of_forall_isSeparable_mem_range.lean | 3423103985c45f398da30aad1ab0452a37d8bc78 | S5 separability dependency: tensor-product nilradical is prime for algebraic extensions (proof) |
+| Theorems/Thm_Polynomial_irreducible_map_map_algebraicClosure_of_separable_of_forall_isSeparable_mem_range.lean | b5a8ae4fdf3846dbc31fab98158e32e9e2eb8c79 | S5 separability dependency: preserve polynomial irreducibility under algebraic-closure specialization (theorem wrapper) |
+| P2M/Sol/S_Polynomial_irreducible_map_map_algebraicClosure_of_separable_of_forall_isSeparable_mem_range.lean | bb4e16097b411d26a4de607958b65025fdc2c1a2 | S5 separability dependency: preserve polynomial irreducibility under algebraic-closure specialization (proof) |
+| Definitions/Def_AlgebraicGeometry_SubalgebraStages.lean | cef35b73e8cae219d11072afd6f43bd691d1e502 | S5 proper-flat dependency: inverse system of finitely generated subalgebra stages and pullback maps (definition) |
+| Theorems/Thm_AlgebraicGeometry_SubalgebraStages_nonempty_isLimit_cone.lean | 0194d19e1ec6105c2870fed60a32e9095c199710 | S5 proper-flat dependency: nonempty inverse-limit cone of subalgebra stages (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_SubalgebraStages_nonempty_isLimit_cone.lean | 47dacb88dbd5d0eca621743124254e263698c1b4 | S5 proper-flat dependency: nonempty inverse-limit cone of subalgebra stages (proof) |

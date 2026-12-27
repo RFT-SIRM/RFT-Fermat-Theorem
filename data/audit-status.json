@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.83 adds eighteen theorem-wrapper/solution pairs (36 pins) and four Mathlib-support definition files in the curve-model, associated-prime, component-group, and standard-smooth regular-local subgraphs. This closes the immediate direct-import layer for curve-model nonemptiness, the principal-divisor/relative-group-law extension, the associated-prime radical criterion, and the standard-smooth localization theorem; the four imported polynomial/height/monic-irreducible helper pairs are now present. Recursive imports remain under the regular-local flat-ascent definitions (regular-local quotient and regular-sequence ascent), the monic polynomial theorem (finite-type/algebraic-independence and hypersurface-model lemmas), the greatest-open and diagonal-difference gluing branch, and proper-flat subalgebra stages (compactness, faithfully-flat pullbacks and Noetherian-local criteria). Continue through these helpers, then Hartogs/generic-image and fppf descent, followed by Chebotarev/Eisenstein/Ribet. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.84 adds three regular-local support definitions, three separability/TensorProduct theorem-wrapper/solution pairs, and the SubalgebraStages definition plus its limit-cone theorem/solution (12 exact source files). Their direct project imports close within this slice: regular-sequence ascent imports the included quotient/non-zero-divisor ascent definition; tensor-product nilradical and polynomial irreducibility form a three-pair chain; the SubalgebraStages theorem and solution both import the included definition. This closes the immediate import layer for regular-local flat ascent, monic irreducible/separability, and the proper-flat subalgebra-stage cone. Continue with the remaining proper-flat helpers: direct-limit finite-presentation, compact-open preimage and pullback gluing, closed-immersion/flat/proper subalgebra pullbacks, flat localization tensors, separated/integral proper-open factorization, adic-completion Noetherianity, and the affine/proj-space support. Then recurse through Hartogs/generic-image and fppf descent, followed by Chebotarev/Eisenstein/Ribet comparison. Keep full upstream Lean 4.33.1 replay separate. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2580,7 +2580,19 @@
         "Definitions/Def_Mathlib_RingTheory_SmoothAlgebraOverFieldRegularStalks.lean",
         "Definitions/Def_Mathlib_RingTheory_SmoothFieldFiberRegularStalksStandardSmoothReduction.lean",
         "Definitions/Def_Mathlib_RingTheory_KmfloorsFiberPolynomialRegularAscent.lean",
-        "Definitions/Def_Mathlib_RingTheory_RegularLocalRingFlatLocalAscent.lean"
+        "Definitions/Def_Mathlib_RingTheory_RegularLocalRingFlatLocalAscent.lean",
+        "Definitions/Def_AlgebraicGeometry_RegularLocalRingQuotientNonZeroDivisorAscent.lean",
+        "Definitions/Def_Mathlib_RingTheory_RegularLocalRingQuotientRegular.lean",
+        "Definitions/Def_AlgebraicGeometry_RegularLocalRingRegularSequenceAscent.lean",
+        "Theorems/Thm_Algebra_TensorProduct_isField_of_isSeparable_of_forall_isSeparable_mem_range.lean",
+        "P2M/Sol/S_Algebra_TensorProduct_isField_of_isSeparable_of_forall_isSeparable_mem_range.lean",
+        "Theorems/Thm_Algebra_TensorProduct_nilradical_isPrime_of_isAlgebraic_of_forall_isSeparable_mem_range.lean",
+        "P2M/Sol/S_Algebra_TensorProduct_nilradical_isPrime_of_isAlgebraic_of_forall_isSeparable_mem_range.lean",
+        "Theorems/Thm_Polynomial_irreducible_map_map_algebraicClosure_of_separable_of_forall_isSeparable_mem_range.lean",
+        "P2M/Sol/S_Polynomial_irreducible_map_map_algebraicClosure_of_separable_of_forall_isSeparable_mem_range.lean",
+        "Definitions/Def_AlgebraicGeometry_SubalgebraStages.lean",
+        "Theorems/Thm_AlgebraicGeometry_SubalgebraStages_nonempty_isLimit_cone.lean",
+        "P2M/Sol/S_AlgebraicGeometry_SubalgebraStages_nonempty_isLimit_cone.lean"
       ],
       "remaining_obligations": [
         "Run the full upstream Lean 4.33.1 replay for the character-lattice/Gram-map/component-group/Kirchhoff-count chain; the source-level Mathlib PID/free-module/dual-basis/determinant/quotient-cardinality layer is now mapped and pinned but has not been independently compiled here.",

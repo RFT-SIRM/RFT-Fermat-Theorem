@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.79: `2d876a9a5a1846ea75ec6201fdddfc37cafb15b4`, Actions run [52135297528](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52135297528) succeeded on this exact SHA. This is registry/tests and local statement-bridge validation, not external Lean 4.33.1 replay.
+- Last verified green baseline before §6.84: `cee2162aafbeaf1a2926ee6143e4a045c16ebf8a`, Actions run [52139479325](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52139479325) succeeded on this exact HEAD. This validates the repository registry/tests and local Lean statement bridge, not the external upstream Lean 4.33.1 replay.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -31,7 +31,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 | S2 | SOURCE_AUDITED | Do not extend to conductor or lifting claims. |
 | S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs and the p=2 valuation/critical-centre graph. The p=5 and p=7,11,13 proof bodies and their main descent/PID certificates are mapped; finish the literature/hypothesis comparison. See the S3 dependency map. |
 | S4 | PARTIALLY_SOURCE_AUDITED | Trace both restricted modularity-lifting proofs through deformation, Hecke/Galois and patching dependencies; compare primary hypotheses. |
-| S5 | PARTIALLY_SOURCE_AUDITED | §§6.22–6.83 cover selected Abel–Jacobi, Hecke, valuation/residue, Tate, Hahn-series, modular-polynomial/Frobenius, component-group/Eisenstein and overlap/local algebraic-geometry layers. §6.81 pins relative group laws and local component foundations; §6.82 adds 14 overlap/proper-flat pairs; §6.83 adds eighteen curve-model/associated-prime/standard-smooth theorem pairs and four support definitions. Recursive regular-local quotient/regular-sequence, finite-type hypersurface, greatest-open diagonal gluing and proper-flat subalgebra-stage imports remain open. Hartogs/generic-image, fppf descent, Chebotarev/Eisenstein/Ribet and full external Lean 4.33.1 replay remain open. |
+| S5 | PARTIALLY_SOURCE_AUDITED | §§6.22–6.84 cover selected Abel–Jacobi, Hecke, valuation/residue, Tate, Hahn-series, modular-polynomial/Frobenius, component-group/Eisenstein, overlap and local algebraic-geometry layers. §6.84 closes the direct source-import layer for regular-local quotient/regular-sequence ascent, the separability/TensorProduct polynomial chain and the SubalgebraStages limit cone (12 exact pins). Proper-flat finite-presentation, affine-open/compactness, pullback gluing, closed-immersion, flat/proper, faithfully-flat and adic-completion dependencies remain open, as do Hartogs/generic-image, fppf descent, the Chebotarev/Eisenstein/Ribet comparison and full external Lean 4.33.1 replay. |
 | S6 | SOURCE_AUDITED | Keep the exact level-two weight-two type aligned with S5 output. |
 
 Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call inventory](../proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md), [S4–S6 audit](../proof_audit/STAGE_04_06_AUDIT.md), [source pins](../references/PINNED_SOURCES.md).
@@ -53,3 +53,5 @@ Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call
 - Keep source inspection, external verification, local kernel verification and classical reconstruction as separate evidence categories.
 - Continue from the current `main`; do not create a side branch or change branch configuration unless explicitly requested. Do not mark S5 complete until all dependency, literature-comparison and full-replay acceptance gates are met.
 
+
+5. Continue the proper-flat subalgebra graph from §6.84: direct-limit finite-presentation, affine pullback, compact-open preimage and pullback gluing, closed-immersion and flat subalgebra reductions, separated/proper pullbacks, flat localization tensor lemmas, integral proper-open factorization, adic-completion Noetherianity and affine/Proj-space support. Recurse through direct imports, then complete Hartogs/generic-image, fppf descent, Chebotarev/Eisenstein/Ribet comparison and full upstream Lean 4.33.1 replay separately.

@@ -12691,6 +12691,66 @@
           "path": "Definitions/Def_Mathlib_RingTheory_RegularLocalRingFlatLocalAscent.lean",
           "blob_sha": "4da8d296eebb7932df4a08ce5744541cb38912ca",
           "role": "S5 standard-smooth dependency: regular-local ascent under flat local maps (definition)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RegularLocalRingQuotientNonZeroDivisorAscent.lean",
+          "blob_sha": "15786e4f2c3463aeffebe8421df2e794bef5f9f8",
+          "role": "S5 regular-local dependency: quotient ascent from a non-zero-divisor in the maximal ideal (definition)"
+        },
+        {
+          "path": "Definitions/Def_Mathlib_RingTheory_RegularLocalRingQuotientRegular.lean",
+          "blob_sha": "f0767a31dc0f9d096943f8b8237bfed69088a75a",
+          "role": "S5 regular-local dependency: regularity and dimension formulas for regular local quotients (definition)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RegularLocalRingRegularSequenceAscent.lean",
+          "blob_sha": "616c4a4c67af6fb48f18c0c18355f4699d74693a",
+          "role": "S5 regular-local dependency: ascent along regular sequences and quotient lists (definition)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_TensorProduct_isField_of_isSeparable_of_forall_isSeparable_mem_range.lean",
+          "blob_sha": "9bfa81d800cf9899b0a2f5da8a179a60c2632d2b",
+          "role": "S5 separability dependency: tensor product is a field under the separability-range criterion (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_TensorProduct_isField_of_isSeparable_of_forall_isSeparable_mem_range.lean",
+          "blob_sha": "029d320bfb3f99931e46ec1adc8743bf94bcf3fb",
+          "role": "S5 separability dependency: tensor product is a field under the separability-range criterion (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_TensorProduct_nilradical_isPrime_of_isAlgebraic_of_forall_isSeparable_mem_range.lean",
+          "blob_sha": "de026d788abf7d443145c6508d90ccd3323875b7",
+          "role": "S5 separability dependency: tensor-product nilradical is prime for algebraic extensions (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_TensorProduct_nilradical_isPrime_of_isAlgebraic_of_forall_isSeparable_mem_range.lean",
+          "blob_sha": "3423103985c45f398da30aad1ab0452a37d8bc78",
+          "role": "S5 separability dependency: tensor-product nilradical is prime for algebraic extensions (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Polynomial_irreducible_map_map_algebraicClosure_of_separable_of_forall_isSeparable_mem_range.lean",
+          "blob_sha": "b5a8ae4fdf3846dbc31fab98158e32e9e2eb8c79",
+          "role": "S5 separability dependency: preserve polynomial irreducibility under algebraic-closure specialization (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Polynomial_irreducible_map_map_algebraicClosure_of_separable_of_forall_isSeparable_mem_range.lean",
+          "blob_sha": "bb4e16097b411d26a4de607958b65025fdc2c1a2",
+          "role": "S5 separability dependency: preserve polynomial irreducibility under algebraic-closure specialization (proof)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_SubalgebraStages.lean",
+          "blob_sha": "cef35b73e8cae219d11072afd6f43bd691d1e502",
+          "role": "S5 proper-flat dependency: inverse system of finitely generated subalgebra stages and pullback maps (definition)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SubalgebraStages_nonempty_isLimit_cone.lean",
+          "blob_sha": "0194d19e1ec6105c2870fed60a32e9095c199710",
+          "role": "S5 proper-flat dependency: nonempty inverse-limit cone of subalgebra stages (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SubalgebraStages_nonempty_isLimit_cone.lean",
+          "blob_sha": "47dacb88dbd5d0eca621743124254e263698c1b4",
+          "role": "S5 proper-flat dependency: nonempty inverse-limit cone of subalgebra stages (proof)"
         }
       ]
     },
