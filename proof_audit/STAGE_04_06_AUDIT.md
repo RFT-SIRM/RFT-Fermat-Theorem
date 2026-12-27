@@ -170,3 +170,8 @@ Section 6.6 of the S5 dependency map now follows the direct custom import graph 
 ## S5 eleventh-pass Hopf-order and prime-power uniqueness audit
 
 Section 6.7 of the S5 dependency map now follows the integral Hopf-order construction over the fraction field, including finite spanning, counit, antipode and comultiplication closure; the transfer of convolution powers through base change; and the characteristic-zero etale/evaluation route for prime-power Hopf-character uniqueness. The Hopf-kernel bijectivity wrappers are also pinned. Their remaining FVect/faithfully-flat and finite-projective Hopf-kernel imports are explicitly open. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 twelfth-pass FVect and faithfully-flat devissage audit
+
+Section 6.8 of the S5 dependency map now follows the FVectStructure/HasFVectDevissage predicates, the finite etale Galois p-extension and commutator condition, representation-theoretic one-dimensional quotients, point-character Hopf quotient, equivariant point-action FVect construction, faithfully-flat base change and bijectivity descent. The finite-projective Hopf-kernel theorem and the directly used adic/Henselian, integral-closure and valuation-subgroup wrappers are pinned. The deeper Hopf-order greatest/least and profile comparison, Tate/Kummer finite-flat prolongation and ExtN valuative bridge remain open. S5 remains PARTIALLY_SOURCE_AUDITED.

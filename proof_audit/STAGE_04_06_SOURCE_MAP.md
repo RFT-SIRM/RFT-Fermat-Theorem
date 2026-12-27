@@ -127,3 +127,8 @@ Section 6.6 of the S5 dependency map records the finite torsion kernel scheme, i
 ## S5 Hopf-order and prime-power uniqueness source chain
 
 Section 6.7 of the S5 dependency map now records the integral Hopf-order construction, closure under the Hopf structure maps, convolution-power descent and the characteristic-zero etale/evaluation proof route for prime-power character uniqueness. The immediate definitions and theorem/proof pairs are pinned in data/source-pins.json. The FVect/faithfully-flat base-change and finite-projective Hopf-kernel imports remain open.
+
+
+## S5 faithfully-flat FVect and point-action source chain
+
+Section 6.8 maps the FVect devissage data from the DVR/Galois p-extension through representation subquotients, the point-character Hopf quotient, construction of a field action on the Hopf algebra, and faithful-flat base-change bijectivity. The direct imported definitions and theorem/proof pairs are pinned in data/source-pins.json. The Hopf-order greatest/least and profile comparison is a separately open layer; finite-flat Tate/Kummer and ExtN remain open.

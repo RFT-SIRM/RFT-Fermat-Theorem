@@ -330,3 +330,76 @@ These 38 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_HopfAlgebra_surjective_of_bijective_of_bijOn_hopfKer.lean | 4b0f4b4c4c0cd26749ea4c240ef0eb023ba2b5e2 | Hopf-Galois and finite-projective kernel surjectivity proof |
 | Theorems/Thm_HopfAlgebra_surjective_of_injective_of_surjective_baseChange_of_pow_eq_one_of_simple.lean | 961762b62f6fd26bfd32c000a1b914c6fac9df4d | Simplified finite-exponent base-change surjectivity theorem wrapper |
 | P2M/Sol/S_HopfAlgebra_surjective_of_injective_of_surjective_baseChange_of_pow_eq_one_of_simple.lean | aa3c9c8e6fa843c65119cb9a4ebbada87ed2a8f0 | Finite-dimensional vector-space devissage and faithfully-flat base-change proof |
+
+
+## 12. File-level pins for the S5 FVect and faithfully-flat devissage audit
+
+These 65 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. They record the FVectStructure/HasFVectDevissage definitions, finite-projective Hopf kernel, DVR/Galois p-extension, point-character Hopf quotient, FVect point action and faithfully-flat base-change bijectivity route.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| Definitions/Def_HopfAlgebra_FVectStructure.lean | 87ae2cea05ff27ec935f254b4c3a4f487cca3b37 | FVectStructure action |
+| Definitions/Def_HopfAlgebra_HasFVectDevissage.lean | ea0e6752eb2aa19ac9eba5cd83f9abd91ccf915a | Inductive FVect devissage |
+| Definitions/Def_HopfAlgebra_CharacterClosure.lean | 48e3cdafa4719d944634bce8bff03019089a46a8 | Point-character closure |
+| Definitions/Def_HopfAlgebra_CartierDual.lean | da4378988e315f010bd13ac01d8b4e9c2e25a250 | Cartier duality |
+| Definitions/Def_FiniteFlat_SchematicClosure.lean | 2932d3ed138b34640cd990a7bba3a79ed05a4549 | Finite-flat schematic closure |
+| Theorems/Thm_HopfAlgebra_finite_projective_hopfKer_of_surjective.lean | c183783f14316f90d649db0df24b5f27350ee942 | Finite-projective Hopf-kernel theorem wrapper |
+| P2M/Sol/S_HopfAlgebra_finite_projective_hopfKer_of_surjective.lean | 10a529400a03c6fced92e77622b9b8e24cf27242 | Finite projectivity via left integral and canonical map |
+| Theorems/Thm_HopfAlgebra_exists_faithfullyFlat_hasFVectDevissage_baseChange_of_pow_eq_one.lean | 2f779c6435db3996b3e8243c2eba56a1f12b69d9 | Faithfully-flat FVect-devissage theorem wrapper |
+| P2M/Sol/S_HopfAlgebra_exists_faithfullyFlat_hasFVectDevissage_baseChange_of_pow_eq_one.lean | 789bcc1b4707ffb55c48034e88c6b4335d4d3c84 | Construct faithful-flat DVR extension and devissage |
+| Theorems/Thm_HopfAlgebra_bijective_of_faithfullyFlat_baseChange_bijective.lean | ea4d97770eff0d75f70a7d22d729daf8567094a8 | Faithfully-flat bijectivity descent wrapper |
+| P2M/Sol/S_HopfAlgebra_bijective_of_faithfullyFlat_baseChange_bijective.lean | 3c1a62e8479d1ef7120a1b3d911034309c3da620 | Descend bijectivity through faithful flatness |
+| Theorems/Thm_HopfAlgebra_bijective_baseChange_of_hasFVectDevissage.lean | 3b76b8d1783a4c91dddb4217a038b5f2ade56373 | Base-change bijectivity via FVect devissage wrapper |
+| P2M/Sol/S_HopfAlgebra_bijective_baseChange_of_hasFVectDevissage.lean | 6016a61166337e23e6ab626ac8e3caf8bfcb0dc5 | FVect devissage and Hopf-order comparison proof |
+| Theorems/Thm_HopfAlgebra_exists_faithfullyFlat_isGalois_isPGroup_commutator_le_baseChange_of_pow_eq_one.lean | 5b86c3f3ae3716ae3d94f8bb64cf74eec34566a9 | Finite Galois p-extension with commutator bound wrapper |
+| P2M/Sol/S_HopfAlgebra_exists_faithfullyFlat_isGalois_isPGroup_commutator_le_baseChange_of_pow_eq_one.lean | a73b59bce871e0b98bf30d0b97a6d0e41d65f5a4 | Finite etale Galois and p-group construction |
+| Theorems/Thm_HopfAlgebra_hasFVectDevissage_of_bijective_evalPoints_of_isPGroup_of_commutator_le_of_perfectField.lean | df8c29e8c8b961a28ff25c936170ea121adab83f | FVect devissage from point evaluation wrapper |
+| P2M/Sol/S_HopfAlgebra_hasFVectDevissage_of_bijective_evalPoints_of_isPGroup_of_commutator_le_of_perfectField.lean | b80fad59c65b1498d4da3a422a8540dcfb9557bc | Recursive FVect layers from point actions |
+| Theorems/Thm_HopfAlgebra_Raynaud_hopfOrder_eq_of_le_of_hasFVectDevissage.lean | db033d2e1ef8100e6969e847db9b2f51cd868647 | Raynaud Hopf-order comparison wrapper |
+| P2M/Sol/S_HopfAlgebra_Raynaud_hopfOrder_eq_of_le_of_hasFVectDevissage.lean | ed259b978c4bd8746aab9b06859369c7931699da | Hopf-order equality from comap and FVect |
+| Theorems/Thm_LinearMap_bijective_baseChange_baseChange_of_bijective_baseChange_fractionRing.lean | c7eb07b1e1e851ab1b2c42335fdcad9134ed0929 | Compare fraction-field base-change bijectivity |
+| P2M/Sol/S_LinearMap_bijective_baseChange_baseChange_of_bijective_baseChange_fractionRing.lean | b97a8474432d091a0140ee0709dae46c55ae6135 | Scalar-extension comparison proof |
+| Theorems/Thm_IsDedekindDomain_HeightOneSpectrum_isAdicComplete_adicCompletionIntegers.lean | d56d9e869a0aace9d9003dbedcf300e17b5173e6 | Height-one adic completion wrapper |
+| P2M/Sol/S_IsDedekindDomain_HeightOneSpectrum_isAdicComplete_adicCompletionIntegers.lean | ca803cc832215a3b8e69c222e7f1ac31211b909e | Height-one completion proof |
+| Theorems/Thm_Algebra_Etale_natCard_algHom_eq_finrank_of_isAlgClosed.lean | 732731bc8ac093bfa3f5e9817df678f3e9ebe785 | Finite etale algebra map count wrapper |
+| P2M/Sol/S_Algebra_Etale_natCard_algHom_eq_finrank_of_isAlgClosed.lean | 9336e426143c0a0124911ee89115cafd432d5449 | Geometric points/rank proof |
+| Theorems/Thm_IsDiscreteValuationRing_exists_finite_etale_isAdicComplete_units_monoidHom_residue_eq.lean | 4a5d5c812cd38e18635c62197af9285d0b81378f | Finite etale complete DVR residue units wrapper |
+| P2M/Sol/S_IsDiscreteValuationRing_exists_finite_etale_isAdicComplete_units_monoidHom_residue_eq.lean | 024603854935e09cde849181b8fb4f9b9ee62cea | Finite etale DVR and residue-unit construction |
+| Theorems/Thm_IsDiscreteValuationRing_exists_finite_etale_isAdicComplete_residueField_algHom.lean | 915eae85ccdcef3a8907954a729602d162f78f3b | Finite etale residue-field lift wrapper |
+| P2M/Sol/S_IsDiscreteValuationRing_exists_finite_etale_isAdicComplete_residueField_algHom.lean | 8195a2a7d24cc7da48164b60d89c378695f3b80e | Residue-field lift proof |
+| Theorems/Thm_ValuationSubring_exists_normal_isPGroup_commutator_le_inertiaSubgroup.lean | aa706d7e1affef025fd4605c9b63d4e035d3d5ab | Normal p-subgroup with inertia commutator wrapper |
+| P2M/Sol/S_ValuationSubring_exists_normal_isPGroup_commutator_le_inertiaSubgroup.lean | 4e6650d7830791c647d559ce61d6615ff80ab994 | Normal p-group and inertia commutator proof |
+| Theorems/Thm_IntermediateField_finiteDimensional_and_isGalois_adjoin_of_forall_algEquiv_apply_mem.lean | 3c5d634e1f1b3bc175cfce2046f5b55faf2a2cdc | Finite-dimensional Galois extension wrapper |
+| P2M/Sol/S_IntermediateField_finiteDimensional_and_isGalois_adjoin_of_forall_algEquiv_apply_mem.lean | 4fbf0407a1c7e95da59330ecc338b70bcd1426f9 | Galoisness from algebra-equivalence invariance proof |
+| Theorems/Thm_integralClosure_exists_valuationSubring_toSubring_eq_decompositionSubgroup_eq_top.lean | c2ab39c99b78e1df4a28a4ac4f3c449d1ba534b1 | Valuation subring decomposition subgroup wrapper |
+| P2M/Sol/S_integralClosure_exists_valuationSubring_toSubring_eq_decompositionSubgroup_eq_top.lean | 8badd76aa6e4a0253fe8edf55819ad7b131184c4 | Integral closure and decomposition action proof |
+| Theorems/Thm_Representation_centralizer_eq_adjoin_and_isField_of_isSimple_of_forall_commute.lean | 66601e1a6fd7bb33be3e5322056841ad2eec138d | Simple representation centralizer field wrapper |
+| P2M/Sol/S_Representation_centralizer_eq_adjoin_and_isField_of_isSimple_of_forall_commute.lean | 292b18dca9fb21f27846f347ce29e279459d79a8 | Commuting endomorphism algebra proof |
+| Theorems/Thm_IsLocalRing_isAdicComplete_of_module_finite.lean | 2beb0097143462e86350e0678a9ceedb21416ceb | Adic completeness over a finite module wrapper |
+| P2M/Sol/S_IsLocalRing_isAdicComplete_of_module_finite.lean | 7269f33b40e715ba6339cb3a4b91396d89a7711c | Finite-module adic completeness proof |
+| Theorems/Thm_HenselianLocalRing_of_isAdicComplete_maximalIdeal.lean | 87130001e47775168455ce172a503a7a9c912dc9 | Henselianity from adic completeness wrapper |
+| P2M/Sol/S_HenselianLocalRing_of_isAdicComplete_maximalIdeal.lean | 8c70bce6ee5b6f5a02ed19941bf7073453c5934c | Henselian local-ring proof |
+| Theorems/Thm_ValuationSubring_exists_normal_commutator_mem_of_isDiscreteValuationRing.lean | b296f4e92614d083ba828ad21d5102a6f6c21671 | DVR normal-subgroup commutator bound wrapper |
+| P2M/Sol/S_ValuationSubring_exists_normal_commutator_mem_of_isDiscreteValuationRing.lean | ab71d9174a9c3e074ea4165fe58fa1a33bbd433d | DVR normal-subgroup commutator proof |
+| Theorems/Thm_ValuationSubring_isPGroup_of_forall_mem_iff_smul_sub_mem_sq.lean | a72247cc95bec8dddbae6eb57b7591c2340ccf08 | p-group criterion wrapper |
+| P2M/Sol/S_ValuationSubring_isPGroup_of_forall_mem_iff_smul_sub_mem_sq.lean | f67f790e1334e09f3ad917de60cbf80fdae46d9e | First filtration layer p-group proof |
+| Theorems/Thm_integralClosure_finite_and_isDiscreteValuationRing_and_isAdicComplete_maximalIdeal.lean | b9f656c48a2ed0ad038f3f9ab4922ea321910efc | Finite integral closure complete DVR wrapper |
+| P2M/Sol/S_integralClosure_finite_and_isDiscreteValuationRing_and_isAdicComplete_maximalIdeal.lean | 80ef716adea40c6ecb1c1bf6d6a0362f54aabca7 | Integral closure and valuation completeness proof |
+| Theorems/Thm_Representation_existsUnique_mem_centralizer_apply_eq_of_forall_commute.lean | dda4064d070fc5a1d0fc93b4c131b0f0f003dae4 | Unique centralizer value wrapper |
+| P2M/Sol/S_Representation_existsUnique_mem_centralizer_apply_eq_of_forall_commute.lean | 2018135a264a3668f0f86af612e0871853681320 | Centralizer uniqueness proof |
+| Theorems/Thm_HopfAlgebra_lift_liftPoint_bijective_of_forall_exists_comp_eq.lean | a1a7ea3a20db6b85c4218ab6d5b454cc45238a55 | Point-character lifting wrapper |
+| P2M/Sol/S_HopfAlgebra_lift_liftPoint_bijective_of_forall_exists_comp_eq.lean | ca3bdfabca0ba39c78a46df803a135b431d4df30 | Character-closure point lift proof |
+| Theorems/Thm_HopfAlgebra_map_mk_comul_eq_zero_and_counit_eq_zero_and_antipode_mem_of_mem_vanishingIdealOfPoints_ptSet.lean | 9e2eaaae4a2afe5a5e38f96d1aac6f78188732e5 | Hopf stability of the point-vanishing ideal wrapper |
+| P2M/Sol/S_HopfAlgebra_map_mk_comul_eq_zero_and_counit_eq_zero_and_antipode_mem_of_mem_vanishingIdealOfPoints_ptSet.lean | f6465bd0694d5a3ace7e70c768b9e2458bfaa65f | Point-vanishing ideal Hopf-structure proof |
+| Theorems/Thm_HopfAlgebra_exists_hopfAlgebra_bialgHom_surjective_ker_eq_of_hopfIdeal.lean | c5d175f4b91361865d38c931a817a53a43aeb816 | Quotient Hopf algebra wrapper |
+| P2M/Sol/S_HopfAlgebra_exists_hopfAlgebra_bialgHom_surjective_ker_eq_of_hopfIdeal.lean | bc0d211e98f8f89979dcb524f07b3797d99fbd91 | Hopf structure on the point-character quotient proof |
+| Theorems/Thm_HopfAlgebra_toConv_comp_hopfKer_val_mul_and_eq_iff_existsUnique.lean | f09c6bb69a9c14a69afc26dcda484002b03642eb | Convolution and Hopf-kernel uniqueness wrapper |
+| P2M/Sol/S_HopfAlgebra_toConv_comp_hopfKer_val_mul_and_eq_iff_existsUnique.lean | 2a8b28c1783b8a11181dfc16d44b3a1704686c72 | Hopf-kernel value-map proof |
+| Theorems/Thm_HopfAlgebra_exists_algHom_comp_hopfKer_val_eq_of_surjective_of_isAlgClosed.lean | a51bdefe302db27628ed7ecea3b63f270e635fc8 | Hopf-kernel value factorization wrapper |
+| P2M/Sol/S_HopfAlgebra_exists_algHom_comp_hopfKer_val_eq_of_surjective_of_isAlgClosed.lean | 35a76de5fea411252875163bcc5729dd41790cb4 | Algebra factorization over algebraic-closed field proof |
+| Theorems/Thm_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean | 470c99b3dab5bb7e7090b2b87b99fcadf0d0c9d9 | Tensor-product vanishing wrapper |
+| P2M/Sol/S_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean | 53d2d9a205e298d929f0568ee49d47c63a9a2877 | Tensor evaluation separation proof |
+| Theorems/Thm_HopfAlgebra_exists_bialgHom_forall_comp_eq_of_equivariant_of_forall_fixed_mem_range.lean | 0a1c637a25efa31bf0f922a64c517075f2e7b104 | Equivariant bialgebra map wrapper |
+| P2M/Sol/S_HopfAlgebra_exists_bialgHom_forall_comp_eq_of_equivariant_of_forall_fixed_mem_range.lean | 98517b8da77edce2e2fe575bf52c1c86997b6a66 | Equivariant point-action bialgebra map proof |
+| Theorems/Thm_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean | 1e8597005755511ab8c355522876152bb7dbf9c3 | Injective-lift extensionality wrapper |
+| P2M/Sol/S_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean | 8f3f64543b3a77ffd226f68e7bb413df2dfb553e | Lifted algebra-map extensionality proof |

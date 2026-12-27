@@ -211,6 +211,39 @@ The Hopf-kernel Hopf structure and the theorems reducing bijectivity to a biject
 This pass pins the Hopf-order and prime-power uniqueness interfaces plus their direct theorem/proof pairs. It does not close the finite-projective Hopf-kernel theorem, the FVectStructure/HasFVectDevissage and faithfully-flat base-change chain, the complete Tate/Kummer finite-flat prolongation, or the finite-flat-to-ExtN valuative lift. The deeper Mathlib algebra and the abq-fibre/degeneracy and Chebotarev/Eisenstein branches also remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.8 Faithfully-flat FVect devissage and point-action construction
+
+### 6.8.1 The devissage datum has explicit local representation hypotheses
+
+The formal predicate `FVectStructure F R H` is not just a group action: it is an action of a field F on a bialgebra H by bialgebra endomorphisms, with multiplication compatibility and the additive law expressed in the convolution monoid. This supplies an additive character into the convolution monoid. The inductive predicate `HasFVectDevissage R K p A` has two constructors. The base case is a rank-one Hopf algebra. The step case is a surjective cocommutative Hopf map to a smaller Hopf algebra; its Hopf kernel has rank p^r, a finite field F of cardinality p^r acts through an FVect structure, the residue-field character agrees with the specified multiplicative character, and p^r-1 is a unit in R. The quotient then has the devissage property recursively.
+
+This records the exact modular data consumed by the base-change theorem; it is stronger and more structured than a bare finite-dimensionality hypothesis.
+
+### 6.8.2 From the convolution exponent to a finite Galois p-extension
+
+The Galois-side construction begins with a DVR R, a prime p not equal to 2, and a finite flat cocommutative Hopf algebra whose convolution maps have exponent p^n. A faithfully-flat extension R₂ is built with a complete DVR structure and a finite etale Galois extension of fraction fields. Its Galois group is a p-group with a specified commutator bound into inertia. The direct proof route passes through the completion of the height-one integer ring, residue maps for finite etale extensions, decomposition subgroups in integral closures, and the valuation-subgroup p-group/commutator lemmas.
+
+The formal statement therefore supplies the field and residue data needed by the FVect step; it does not merely assume that a suitable p-extension exists without construction.
+
+### 6.8.3 Point evaluation constructs the FVect layers
+
+The representation-theoretic step takes the p-group with commutator bound and produces a one-dimensional submodule/quotient. A centralizer lemma identifies the commuting endomorphism field and the unique-map-on-a-generator principle. On the Hopf side, algebraic-closure-valued points and the point-vanishing ideal are used to construct the quotient Hopf algebra. The theorem wrappers establish stability of that ideal under comultiplication, counit and antipode, then quotient it to a Hopf algebra. A Hopf-kernel value map and convolution relation identify the resulting point action. The equivariant bialgebra-map theorem and lifted-map extensionality provide the FVectStructure, while the bijective-evaluation theorem identifies the Hopf-kernel points required by the inductive step.
+
+This records the actual path from a finite field action on geometric points to the algebraic FVect structure, including the kernel quotient and tensor-evaluation separation lemmas.
+
+### 6.8.4 Faithfully-flat base change and bijectivity descent
+
+The FVect theorem produces a faithfully-flat extension of DVRs with a fraction field K₂ and a finite-field devissage datum for the scalar-extended Hopf algebra. The next theorem uses the devissage to prove bijectivity after base change. A separate faithfully-flat descent theorem returns bijectivity to the original map. A linear-map comparison lemma aligns the fraction-field base change with the additional DVR extension.
+
+The finite-projective Hopf-kernel theorem is also pinned: it derives finite projectivity from a surjective Hopf map, a left integral, and canonical-map surjectivity. These are direct inputs to the Hopf-kernel surjectivity argument, not generic consequences of finite dimensionality.
+
+### 6.8.5 Direct source closure and remaining boundary
+
+This pass pins the immediate definitions and theorem/proof pairs beneath the FVect predicate, the faithful-flat/Galois extension, the p-group commutator condition, the representation subquotient, the point-character Hopf quotient, and the point-action FVect construction. It also pins the Henselian/adic and integral-closure wrappers used in the finite-etale Galois path.
+
+The Raynaud Hopf-order comparison theorem is pinned at its outer interface, but the deeper greatest/least Hopf-order, Cartier-dual/predual, FVect profile/generator, and map/comap equality proof graph remains a separate open layer. The broader finite-flat Tate/Kummer prolongation and the valuative bridge from the finite-flat model to ExtN also remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite
