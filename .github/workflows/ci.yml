@@ -1,0 +1,81 @@
+name: Project integrity
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  integrity:
+    name: Registry, source pins and documentation
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: \${{ matrix.python-version }}
+
+      - name: Validate project registry and local links
+        run: python scripts/check_project.py
+
+      - name: Run project tests
+        run: python -m unittest discover -s tests -v
+
+  lean-target:
+    name: Lean target and statement bridge
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install pinned Lean toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          elan_init="$RUNNER_TEMP/elan-init.sh"
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors \
+            --retry-delay 2 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            --output "$elan_init"
+          sh "$elan_init" -y --default-toolchain none --no-modify-path
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          elan toolchain install "$(cat lean-toolchain)"
+          lean --version
+          lake --version
+
+      - name: Restore the pinned Lake cache
+        id: lean-cache
+        uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25
+        with:
+          path: .lake
+          key: lake-\${{ runner.os }}-\${{ runner.arch }}-\${{ hashFiles('lean-toolchain') }}-\${{ hashFiles('lake-manifest.json') }}-\${{ github.sha }}
+          restore-keys: |
+            lake-\${{ runner.os }}-\${{ runner.arch }}-\${{ hashFiles('lean-toolchain') }}-\${{ hashFiles('lake-manifest.json') }}-
+
+      - name: Fetch the pinned Mathlib cache
+        run: lake exe cache get
+
+      - name: Build the local FLT statement library
+        run: lake build RFTFermat
+
+      - name: Audit local statement-bridge axioms
+        run: lake env lean RFTFermat/AxiomAudit.lean
+
+      - name: Save the pinned Lake cache
+        if: \${{ success() && steps.lean-cache.outputs.cache-hit != 'true' }}
+        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25
+        with:
+          path: .lake
+          key: lake-\${{ runner.os }}-\${{ runner.arch }}-\${{ hashFiles('lean-toolchain') }}-\${{ hashFiles('lake-manifest.json') }}-\${{ github.sha }}
