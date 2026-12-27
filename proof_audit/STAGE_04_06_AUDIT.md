@@ -205,3 +205,7 @@ Section 6.13 of the S5 dependency map records the direct support layer for the a
 ## S5 eighteenth-pass geometric abq fibre audit
 
 Section 6.14 of the S5 dependency map traces the relative Picard representation of the glued special fibre, the torus as the restriction-pair kernel, the abq fibre and its flat-surjective degeneracy morphism, pullback compatibility, and scheme-kernel/kernel-pair identifications for both JZero and JHNeron. Forty-three source pins were added: 27 supporting definitions and eight theorem/proof pairs. Picard restriction/closed-immersion/flat-surjectivity, supersingular-place, Igusa, reducedness, finite-flat norm-module and Frobenius-pushforward helper imports remain a separate recursive layer. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+## S5 sixteenth-pass geometric abq helper audit
+
+Section 6.15 pins the direct theorem/proof interfaces beneath the geometric abq-fibre construction: reduced pullback kernels, Igusa smoothness/geometric integrality, supersingular-place finiteness, Picard base-change composition, finite-flat norm-module classification, Frobenius norm-module comparison and degeneracy decomposition. Sixteen wrapper/proof pairs and the modular-unit definition were added. Deeper Picard transform, norm-module, Igusa chart, supersingular divisor, finite-flat rank/DVR, dual-number/Ribet-matrix and Frobenius/decomposition imports remain open. S5 remains PARTIALLY_SOURCE_AUDITED.

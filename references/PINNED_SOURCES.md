@@ -751,3 +751,43 @@ These 43 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_ModularCurve_JHNeronObjectAtP_exists_abqFibre_descent_zmodp.lean | 7c64468f97c3ad4ae8ba12bf49715023159ade6b | Descend the JHNeron abq fibre through the residue-field model (proof module) |
 | Theorems/Thm_ModularCurve_JHNeronObjectAtP_exists_iso_pullback_schemeKer_torus_of_abqFibre.lean | 9feafc904c2550bbf6b990acdec9d43195af20b1 | JHNeron analogue of pullback scheme-kernel identification (theorem wrapper) |
 | P2M/Sol/S_ModularCurve_JHNeronObjectAtP_exists_iso_pullback_schemeKer_torus_of_abqFibre.lean | 644b1ae65016f2d774db8f73917ffe62159dd026 | JHNeron analogue of pullback scheme-kernel identification (proof module) |
+
+## 16. File-level pins for the S5 geometric abq Picard/Igusa/norm-module layer
+
+These 33 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e75355538c7f80bab5b956861e86c4eacc2. They record the immediate wrapper/proof interfaces for reduced pullback kernels, Igusa smoothness and geometric integrality, supersingular-place finiteness, Picard base-change composition, norm-module classification, Frobenius pushforward and degeneracy decomposition, together with the modular-unit definition used by the connected-component argument.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| Theorems/Thm_ModularCurve_DRModelPackageLevel_isReduced_pullback_ker_fibreRestrictAlong_normHom_of_comp_eq.lean | aa28173a9081471e0d9779ea8c9b8798e3483343 | S5 wrapper: reducedness of the pullback kernel along the norm homomorphism |
+| P2M/Sol/S_ModularCurve_DRModelPackageLevel_isReduced_pullback_ker_fibreRestrictAlong_normHom_of_comp_eq.lean | 3950fb895051657bd95ed05d689678eecc30fdfa | S5 proof: reduce the pullback kernel to etale and dual-number criteria |
+| Theorems/Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_residue.lean | 4e50d63a3dc68460de25163d33218dd4b8d9f0db | S5 wrapper: smoothness of the Igusa pullback on the residue fibre |
+| P2M/Sol/S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_residue.lean | 60111e47db039bce981cb4c95b66a18879813220 | S5 proof: combine finite chart, infinite chart and residue-field smoothness |
+| Theorems/Thm_ModularCurve_IgusaScheme_geometricallyIntegral_igusaTo.lean | 6075200e0d39d8d6b88f1040d7c943621c86a5b7 | S5 wrapper: geometric integrality of the Igusa morphism |
+| P2M/Sol/S_ModularCurve_IgusaScheme_geometricallyIntegral_igusaTo.lean | 4bbd39e8bdf1329b35b465316dcb96fd310129dc | S5 proof: split the characteristic-zero and characteristic-p integrality arguments |
+| Theorems/Thm_ModularCurve_ssPlaces_finite.lean | c3f8c5e5ab465eaa6a645ebbbbe51f4411948f10 | S5 wrapper: finiteness of supersingular places |
+| P2M/Sol/S_ModularCurve_ssPlaces_finite.lean | 1326b9faaddb90b82ebafafd362ebae08c6bc07b | S5 proof: derive supersingular-place finiteness from finite divisor support |
+| Theorems/Thm_ModularCurve_DRModelPackageLevel_mem_smoothLocus_and_mem_connectedComponentIn_of_mem_range_comp_zero.lean | b8ec5522e24c740c8aa67ddd7e9ee719dc18250b | S5 wrapper: smooth-locus and connected-component membership for the level model |
+| P2M/Sol/S_ModularCurve_DRModelPackageLevel_mem_smoothLocus_and_mem_connectedComponentIn_of_mem_range_comp_zero.lean | a46f8d47676e343f7eba4d4a39d818e72d8da9f8 | S5 proof: use Picard smooth-locus, Igusa integrality and finite-crossing conditions |
+| Theorems/Thm_ModularCurve_DRModelPackageLevel_ptsSp_symm_abq_reduction_eq_toPic0Pair_of_isGluedSpecialization.lean | 81bab29026b2738b3288a10df3b7feb690670ba5 | S5 wrapper: identify the abq specialization with the Pic0 pair for glued specializations |
+| P2M/Sol/S_ModularCurve_DRModelPackageLevel_ptsSp_symm_abq_reduction_eq_toPic0Pair_of_isGluedSpecialization.lean | a5d56348fe0ae6db8b9de0db75d2cd7f3e456c9c | S5 proof: descend the two coordinate specialization identities through the glued model |
+| Theorems/Thm_ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_comp_one_pi.lean | 0f3bdad114d94c65bfbbf649412933697b3a880b | S5 wrapper: finite-flatness and rank-one fibre of the level-model norm map |
+| P2M/Sol/S_ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_comp_one_pi.lean | 341201c48bdff6991a386dd0dee4711b69c69434 | S5 proof: use chart restrictions, finite crossings and local DVR structure |
+| Theorems/Thm_ModularCurve_DRModelPackageLevel_exists_frobHom_classifies_normModule_baseChange.lean | fbfea9d33ba068916b967fd924a6f1bbddbccc74 | S5 wrapper: classify the norm module after Frobenius base change |
+| P2M/Sol/S_ModularCurve_DRModelPackageLevel_exists_frobHom_classifies_normModule_baseChange.lean | b1eb0083970184d10d0c82799b87e53b66bce5c1 | S5 proof: construct the Frobenius norm-module homomorphism using rigidified Picard functors |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_LevelModel_symm_fibreMap_frobeniusNormHom_eq_frobeniusPushforwardModL_symm.lean | 46061d046bec7dafea4acd7bffb50d6af22f94c7 | S5 wrapper: identify the Frobenius norm-module map with Frobenius pushforward on reduction |
+| P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_LevelModel_symm_fibreMap_frobeniusNormHom_eq_frobeniusPushforwardModL_symm.lean | 93681f27af8bad7e51861041e800b58936f52dbc | S5 proof: compare norm-module, reduction and Frobenius maps on the Picard model |
+| Theorems/Thm_ModularCurve_DRModelPackageLevel_symm_schemeHomOverComp_degeneracyHom_eq_add_frobeniusPushforwardModL_of_dictionary.lean | dee280fa28f0f2e195beb6c416a510bdeae7d7fe | S5 wrapper: express degeneracy through Frobenius pushforward using the level dictionary |
+| P2M/Sol/S_ModularCurve_DRModelPackageLevel_symm_schemeHomOverComp_degeneracyHom_eq_add_frobeniusPushforwardModL_of_dictionary.lean | a5e1576c74f7e2d6be3868f1b202a67bfd1a436f | S5 proof: identify degeneracy as the sum of the norm/Frobenius pushforward components |
+| Theorems/Thm_AlgebraicGeometry_RelPicard_baseChangeSnd_comp_restrictHom_eq_of_baseChangeSnd_comp.lean | 5bd9f3a7c1a67f459c1c75d6b3e2d7f4b41dd7f6 | S5 wrapper: compatibility of the second base-change projection with restriction of Picard homomorphisms |
+| P2M/Sol/S_AlgebraicGeometry_RelPicard_baseChangeSnd_comp_restrictHom_eq_of_baseChangeSnd_comp.lean | 6db75d72dbbf5434bb8f150095eb8eebf813487e | S5 proof: descend the Picard morphism identity through base-change projections |
+| Theorems/Thm_ModularCurve_DRModelPackageLevel_baseChangeSnd_comp_comp.lean | 70e50bd84e849178e5910c0780af2c2b2def1c3e | S5 wrapper: composition law for the level-model second base-change projection |
+| P2M/Sol/S_ModularCurve_DRModelPackageLevel_baseChangeSnd_comp_comp.lean | 569ec9e88c112c8eeb082069c2d85493fdce2fc9 | S5 proof: combine the Picard base-change law with Igusa geometric integrality |
+| Theorems/Thm_AlgebraicGeometry_ext_of_forall_geometricPoint_comp_eq_of_flat.lean | 056a613b4c383f41411fd382577d772dd2446357 | S5 wrapper: extensionality on geometric points for flat scheme morphisms |
+| P2M/Sol/S_AlgebraicGeometry_ext_of_forall_geometricPoint_comp_eq_of_flat.lean | ef40812c11e0ad5986e433ceec1bf358eeab2cb7 | S5 proof: use geometric-point detection under flatness |
+| Theorems/Thm_AlgebraicGeometry_exists_unique_eq_pullback_map_of_forall_galois_twist_comp_eq.lean | ed2232f75dec9c9ac94717314509dba86501adb9 | S5 wrapper: unique pullback map from equality under Galois twists |
+| P2M/Sol/S_AlgebraicGeometry_exists_unique_eq_pullback_map_of_forall_galois_twist_comp_eq.lean | f4c6e449459059919bd9548f0a8d7c25dacf659b | S5 proof: reduce the Galois-twist case to finite-dimensional intermediate fields and separatedness |
+| Theorems/Thm_AlgebraicGeometry_isReduced_of_smooth_over_field.lean | 475cb177d579e9b07738de806ea2a46a1d78d973 | S5 wrapper: reducedness of a smooth scheme over a field |
+| P2M/Sol/S_AlgebraicGeometry_isReduced_of_smooth_over_field.lean | f99481ef8a7bd2ac5c2dd6439327c089563008cc | S5 proof: use smoothness to obtain reduced local rings |
+| Theorems/Thm_AlgebraicGeometry_eq_of_forall_specMap_comp_eq_of_flat_of_isReduced_of_isSeparated.lean | 4bc56e6597319a9b5e4ad2f5a6013cf6f85b6e22 | S5 wrapper: equality of scheme maps from special-point equality under flatness and reducedness |
+| P2M/Sol/S_AlgebraicGeometry_eq_of_forall_specMap_comp_eq_of_flat_of_isReduced_of_isSeparated.lean | 8b3a924b53e5e0364e738982b67b2f9f46423bfd | S5 proof: combine flatness, reducedness and separatedness |
+| Definitions/Def_ModularCurve_ModularUnit.lean | 6b6e7287598b28d032cc296cd39e12801ce1b8a8 | S5 definition: modular units used in the level-model component argument |

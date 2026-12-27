@@ -31,7 +31,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 | S2 | SOURCE_AUDITED | Do not extend to conductor or lifting claims. |
 | S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs, close the imported valuation/critical-centre chain at 2, and cross-check regular-prime/PID and exponent-5 proofs. See the S3 dependency map. |
 | S4 | PARTIALLY_SOURCE_AUDITED | Trace both restricted modularity-lifting proofs through deformation, Hecke/Galois and patching dependencies; compare primary hypotheses. |
-| S5 | PARTIALLY_SOURCE_AUDITED | Continue below the pinned component-group/Neron glue, finite-part Hopf, FVect/Hopf-order, Tate/Kummer, ExtN/finPts, algebraic abq and geometric torus/degeneracy chains; next close recursive Picard/Igusa/norm-module/Frobenius helpers, then Chebotarev/Eisenstein and Ribet comparison. See the S5 p-step dependency map. |
+| S5 | PARTIALLY_SOURCE_AUDITED | Continue below the pinned geometric abq, Igusa, Picard and norm-module wrappers; close recursive transform/norm-module/chart/DVR/dual-number/Frobenius imports, then remaining abq reduction/Hecke support, Chebotarev/Eisenstein and Ribet comparison. See the S5 p-step dependency map. |
 | S6 | SOURCE_AUDITED | Keep the exact level-two weight-two type aligned with S5 output. |
 
 Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call inventory](../proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md), [S4–S6 audit](../proof_audit/STAGE_04_06_AUDIT.md), [source pins](../references/PINNED_SOURCES.md).

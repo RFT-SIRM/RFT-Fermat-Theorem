@@ -450,6 +450,16 @@ This pass pins 27 definitions for the level-model, relative Picard, torus, divis
 
 The theorem solutions still import a further set of Picard restriction/closed-immersion/flat-surjectivity theorems, supersingular-place existence/finiteness, Igusa smoothness/geometric integrality, reducedness and finite-flat norm-module lemmas, base-change identities and Frobenius-pushforward compatibility. Those recursive helper imports remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
 
+## 6.15 Recursive Picard, Igusa, norm-module and Frobenius helper interfaces
+
+The geometric abq-fibre construction now has its immediate theorem/proof dependencies pinned for the reduced pullback kernel, Igusa smoothness and geometric integrality, supersingular-place finiteness, smooth-locus membership, glued specialization, finite-flat norm map, Frobenius norm-module classification, Frobenius pushforward comparison, degeneracy decomposition and Picard base-change restriction.
+
+The reduced-kernel route is supported by the Picard representability/pullback interfaces and the dual-number/etale criteria. The Igusa route separates residue smoothness into its finite-chart and infinite-chart cases, then proves geometric integrality by the characteristic-zero and characteristic-p pullback cases. The level-model map uses Picard base-change composition and a norm-module classification; the Frobenius comparison identifies the norm homomorphism with Frobenius pushforward, after which the degeneracy morphism is expressed as the sum of its dictionary-defined Frobenius components.
+
+The descent variant for the JH-Neron model uses uniqueness of pullback maps under Galois twists, reducedness of smooth schemes over a field, and equality of maps from special-point data under flatness/reducedness/separatedness. The definition of the modular unit used by the smooth-locus and connected-component argument is also pinned.
+
+This pass adds 33 source pins: 16 theorem-wrapper/solution pairs and one supporting definition. The solution modules expose the next recursive boundary: Picard representability and transform identities, norm-module invertibility/tensor/pullback lemmas, Igusa chart properness/finite type and characteristic-specific integrality, supersingular divisor finiteness, finite-flat norm-map rank and local DVR statements, the dual-number/Ribet-matrix reducedness chain, and the Frobenius/decomposition identities. Those dependencies are not treated as proved by merely pinning their consumers. S5 remains PARTIALLY_SOURCE_AUDITED.
+
 
 ## 7. Construction of the global Neron extension by component charts
 

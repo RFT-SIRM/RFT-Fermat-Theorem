@@ -4211,6 +4211,171 @@
           "path": "P2M/Sol/S_ModularCurve_JHNeronObjectAtP_exists_iso_pullback_schemeKer_torus_of_abqFibre.lean",
           "blob_sha": "644b1ae65016f2d774db8f73917ffe62159dd026",
           "role": "JHNeron analogue of pullback scheme-kernel identification (proof module)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_isReduced_pullback_ker_fibreRestrictAlong_normHom_of_comp_eq.lean",
+          "blob_sha": "aa28173a9081471e0d9779ea8c9b8798e3483343",
+          "role": "S5 wrapper: reducedness of the pullback kernel along the norm homomorphism"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_isReduced_pullback_ker_fibreRestrictAlong_normHom_of_comp_eq.lean",
+          "blob_sha": "3950fb895051657bd95ed05d689678eecc30fdfa",
+          "role": "S5 proof: reduce the pullback kernel to etale and dual-number criteria"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_residue.lean",
+          "blob_sha": "4e50d63a3dc68460de25163d33218dd4b8d9f0db",
+          "role": "S5 wrapper: smoothness of the Igusa pullback on the residue fibre"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_residue.lean",
+          "blob_sha": "60111e47db039bce981cb4c95b66a18879813220",
+          "role": "S5 proof: combine finite chart, infinite chart and residue-field smoothness"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_geometricallyIntegral_igusaTo.lean",
+          "blob_sha": "6075200e0d39d8d6b88f1040d7c943621c86a5b7",
+          "role": "S5 wrapper: geometric integrality of the Igusa morphism"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_geometricallyIntegral_igusaTo.lean",
+          "blob_sha": "4bbd39e8bdf1329b35b465316dcb96fd310129dc",
+          "role": "S5 proof: split the characteristic-zero and characteristic-p integrality arguments"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ssPlaces_finite.lean",
+          "blob_sha": "c3f8c5e5ab465eaa6a645ebbbbe51f4411948f10",
+          "role": "S5 wrapper: finiteness of supersingular places"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ssPlaces_finite.lean",
+          "blob_sha": "1326b9faaddb90b82ebafafd362ebae08c6bc07b",
+          "role": "S5 proof: derive supersingular-place finiteness from finite divisor support"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_mem_smoothLocus_and_mem_connectedComponentIn_of_mem_range_comp_zero.lean",
+          "blob_sha": "b8ec5522e24c740c8aa67ddd7e9ee719dc18250b",
+          "role": "S5 wrapper: smooth-locus and connected-component membership for the level model"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_mem_smoothLocus_and_mem_connectedComponentIn_of_mem_range_comp_zero.lean",
+          "blob_sha": "a46f8d47676e343f7eba4d4a39d818e72d8da9f8",
+          "role": "S5 proof: use Picard smooth-locus, Igusa integrality and finite-crossing conditions"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_ptsSp_symm_abq_reduction_eq_toPic0Pair_of_isGluedSpecialization.lean",
+          "blob_sha": "81bab29026b2738b3288a10df3b7feb690670ba5",
+          "role": "S5 wrapper: identify the abq specialization with the Pic0 pair for glued specializations"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_ptsSp_symm_abq_reduction_eq_toPic0Pair_of_isGluedSpecialization.lean",
+          "blob_sha": "a5d56348fe0ae6db8b9de0db75d2cd7f3e456c9c",
+          "role": "S5 proof: descend the two coordinate specialization identities through the glued model"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_comp_one_pi.lean",
+          "blob_sha": "0f3bdad114d94c65bfbbf649412933697b3a880b",
+          "role": "S5 wrapper: finite-flatness and rank-one fibre of the level-model norm map"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_isFinite_flat_finrank_comp_one_pi.lean",
+          "blob_sha": "341201c48bdff6991a386dd0dee4711b69c69434",
+          "role": "S5 proof: use chart restrictions, finite crossings and local DVR structure"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_exists_frobHom_classifies_normModule_baseChange.lean",
+          "blob_sha": "fbfea9d33ba068916b967fd924a6f1bbddbccc74",
+          "role": "S5 wrapper: classify the norm module after Frobenius base change"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_exists_frobHom_classifies_normModule_baseChange.lean",
+          "blob_sha": "b1eb0083970184d10d0c82799b87e53b66bce5c1",
+          "role": "S5 proof: construct the Frobenius norm-module homomorphism using rigidified Picard functors"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_LevelModel_symm_fibreMap_frobeniusNormHom_eq_frobeniusPushforwardModL_symm.lean",
+          "blob_sha": "46061d046bec7dafea4acd7bffb50d6af22f94c7",
+          "role": "S5 wrapper: identify the Frobenius norm-module map with Frobenius pushforward on reduction"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_LevelModel_symm_fibreMap_frobeniusNormHom_eq_frobeniusPushforwardModL_symm.lean",
+          "blob_sha": "93681f27af8bad7e51861041e800b58936f52dbc",
+          "role": "S5 proof: compare norm-module, reduction and Frobenius maps on the Picard model"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_symm_schemeHomOverComp_degeneracyHom_eq_add_frobeniusPushforwardModL_of_dictionary.lean",
+          "blob_sha": "dee280fa28f0f2e195beb6c416a510bdeae7d7fe",
+          "role": "S5 wrapper: express degeneracy through Frobenius pushforward using the level dictionary"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_symm_schemeHomOverComp_degeneracyHom_eq_add_frobeniusPushforwardModL_of_dictionary.lean",
+          "blob_sha": "a5e1576c74f7e2d6be3868f1b202a67bfd1a436f",
+          "role": "S5 proof: identify degeneracy as the sum of the norm/Frobenius pushforward components"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_baseChangeSnd_comp_restrictHom_eq_of_baseChangeSnd_comp.lean",
+          "blob_sha": "5bd9f3a7c1a67f459c1c75d6b3e2d7f4b41dd7f6",
+          "role": "S5 wrapper: compatibility of the second base-change projection with restriction of Picard homomorphisms"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_baseChangeSnd_comp_restrictHom_eq_of_baseChangeSnd_comp.lean",
+          "blob_sha": "6db75d72dbbf5434bb8f150095eb8eebf813487e",
+          "role": "S5 proof: descend the Picard morphism identity through base-change projections"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_baseChangeSnd_comp_comp.lean",
+          "blob_sha": "70e50bd84e849178e5910c0780af2c2b2def1c3e",
+          "role": "S5 wrapper: composition law for the level-model second base-change projection"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_baseChangeSnd_comp_comp.lean",
+          "blob_sha": "569ec9e88c112c8eeb082069c2d85493fdce2fc9",
+          "role": "S5 proof: combine the Picard base-change law with Igusa geometric integrality"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_ext_of_forall_geometricPoint_comp_eq_of_flat.lean",
+          "blob_sha": "056a613b4c383f41411fd382577d772dd2446357",
+          "role": "S5 wrapper: extensionality on geometric points for flat scheme morphisms"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_ext_of_forall_geometricPoint_comp_eq_of_flat.lean",
+          "blob_sha": "ef40812c11e0ad5986e433ceec1bf358eeab2cb7",
+          "role": "S5 proof: use geometric-point detection under flatness"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_unique_eq_pullback_map_of_forall_galois_twist_comp_eq.lean",
+          "blob_sha": "ed2232f75dec9c9ac94717314509dba86501adb9",
+          "role": "S5 wrapper: unique pullback map from equality under Galois twists"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_unique_eq_pullback_map_of_forall_galois_twist_comp_eq.lean",
+          "blob_sha": "f4c6e449459059919bd9548f0a8d7c25dacf659b",
+          "role": "S5 proof: reduce the Galois-twist case to finite-dimensional intermediate fields and separatedness"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_isReduced_of_smooth_over_field.lean",
+          "blob_sha": "475cb177d579e9b07738de806ea2a46a1d78d973",
+          "role": "S5 wrapper: reducedness of a smooth scheme over a field"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_isReduced_of_smooth_over_field.lean",
+          "blob_sha": "f99481ef8a7bd2ac5c2dd6439327c089563008cc",
+          "role": "S5 proof: use smoothness to obtain reduced local rings"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_eq_of_forall_specMap_comp_eq_of_flat_of_isReduced_of_isSeparated.lean",
+          "blob_sha": "4bc56e6597319a9b5e4ad2f5a6013cf6f85b6e22",
+          "role": "S5 wrapper: equality of scheme maps from special-point equality under flatness and reducedness"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_eq_of_forall_specMap_comp_eq_of_flat_of_isReduced_of_isSeparated.lean",
+          "blob_sha": "8b3a924b53e5e0364e738982b67b2f9f46423bfd",
+          "role": "S5 proof: combine flatness, reducedness and separatedness"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_ModularUnit.lean",
+          "blob_sha": "6b6e7287598b28d032cc296cd39e12801ce1b8a8",
+          "role": "S5 definition: modular units used in the level-model component argument"
         }
       ]
     },

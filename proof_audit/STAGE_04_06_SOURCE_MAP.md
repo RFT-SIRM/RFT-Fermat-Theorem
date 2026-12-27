@@ -162,3 +162,7 @@ Section 6.13 maps the direct reduction/torsion support, exact subgroup cardinali
 ## S5 geometric abq fibre and degeneracy chain
 
 Section 6.14 maps the relative Picard/torus special-fibre construction, flat-surjective degeneracy morphism, pullback compatibility, and the JZero/JHNeron kernel-pair and pullback-scheme-kernel identifications. Twenty-seven definitions and eight theorem/proof pairs are pinned. The deeper Picard, supersingular-place, Igusa and Frobenius/norm-module helper proofs remain open.
+
+## S5 geometric abq Picard/Igusa/norm-module source layer
+
+Section 6.15 maps the direct wrappers and proofs below the geometric abq construction for reduced kernel pullbacks, Igusa smoothness/integrality, supersingular places, Picard base change, norm modules, Frobenius pushforward and degeneracy decomposition. The 33 source blobs are pinned in data/source-pins.json. Recursive transform, chart, norm-module and dual-number imports remain open.
