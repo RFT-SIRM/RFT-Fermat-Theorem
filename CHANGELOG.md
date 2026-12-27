@@ -45,3 +45,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Synchronized the complete file-level pin reference against the machine-readable registry: all 2,404 source paths now appear in `references/PINNED_SOURCES.md`.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; the raw reciprocity boundary/jump/residue/cycle chain and full upstream Lean replay remain open.
 
+### S5 source-audit update — 27 December 2026
+
+- Added thirteen theorem-wrapper/solution pairs (26 exact pins) for the raw path-integral reciprocity boundary, edge-orientation, jump, residue, cycle and period-decomposition layer.
+- Closed the nine direct custom theorem imports of `exists_loops_pathIntegral_reciprocity_raw` and the four recursively required support pairs at source-header level.
+- Updated the source map, audit status, complete pin reference, current status and continuation handoff. S5 remains PARTIALLY_SOURCE_AUDITED; proof-body review and upstream Lean replay remain open.
+

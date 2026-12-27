@@ -22,7 +22,7 @@ An external MIT verification record reports successful checks of three equivalen
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.75 cover q-expansion/Hecke/PhiGen, geometric and JZero foundations, Abel–Jacobi, place valuation/residue, Tate, Hahn-series ramification, modular-polynomial/Frobenius, constant-field/Pic0 divisibility, local complex charts, path periods and cell-dissection geometry. §§6.72–6.74 establish the cell-dissection and paired-cell-family layers; §6.75 adds 22 theorem-wrapper/solution pairs (44 pins) and closes the paired-cell-family dependency graph at source-import-header level. The raw path-integral reciprocity proof still has boundary, edge, jump, residue and cycle identities to audit. Complete proof-body review, external Lean replay, Chebotarev/Eisenstein/Ribet comparison and the remaining abq/Frobenius acceptance gates remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.76 cover q-expansion/Hecke/PhiGen, geometric/JZero foundations, Abel–Jacobi, place valuation/residue, Tate, Hahn-series ramification, modular-polynomial/Frobenius, constant-field/Pic0, local complex charts, path periods and cell-dissection topology. §6.75 closes the paired-cell-family custom import graph at source-header level (22 pairs, 44 pins). §6.76 adds thirteen theorem/solution pairs (26 pins) and closes the direct custom import graph of `exists_loops_pathIntegral_reciprocity_raw`, including residue-loop, star-convex primitive, edge-boundary, jump, cycle and period/residue helpers. The 2,389-line raw reciprocity proof and helper bodies have not been replayed; precise theorem statements, orientation conventions and the final period/residue combination still need audit. Full external Lean replay and Chebotarev/Eisenstein/Ribet/abq/Frobenius acceptance gates remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
 Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- The last verified green `main` baseline is commit `53ef8041725e01bad7b20ea85d6199821e8c49c0`, verified by [Actions run 52132346639](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52132346639) on this exact SHA. This validates the repository integrity checks; it is not the external upstream Lean 4.33.1 replay.
+- Last verified green baseline: `53ef8041725e01bad7b20ea85d6199821e8c49c0`, Actions run [52132346639](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52132346639) succeeded on this exact SHA. The immediately preceding §6.75 run on `5c1b146ba2d5d04fdb158be87e405b1303515911` is [52133708982](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52133708982) and was still in progress at the latest check.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates
@@ -44,4 +44,4 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 The external source reports resource requirements well beyond an ordinary hosted runner. Those are upstream-reported observations, not measurements made here. No independent RFT-SIRM proof of FLT is claimed.
 
-- Current source inventory: 2,404 immutable source pins and 2,295 S5 paths. These are separate inventories and must not be treated as interchangeable.
+- Current source inventory: 2,430 immutable source pins and 2,321 S5 paths. These are separate inventories and must not be treated as interchangeable counts.

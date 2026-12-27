@@ -588,3 +588,17 @@ Section 6.75 adds 22 theorem-wrapper/solution pairs (44 exact source pins) benea
 The 15 additional recursive pairs close the helper imports exposed by the seven §6.74 direct dependencies. In particular, the negative-order proof now has its two place-construction/valuation-scaling helpers; the finite ramification sum has the principal-divisor, genus and canonical-divisor/Riemann–Roch layer; the covering-map proof has the fibre-cardinality theorem; and that theorem has the algebra-map/restriction evaluation identity. The remaining helper imports are either already pinned or occur within this §6.75 set. All 44 source blob SHAs were obtained from `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`; the new solution import headers contain no unpinned custom theorem or definition paths.
 
 This closes the selected paired-cell-family dependency graph at the direct source-import-header level, including the 4,731-line paired-cell-family solution and its 22 newly pinned theorem/solution support nodes. It does not validate the proof bodies by an independent Lean replay or establish the raw path-integral reciprocity theorem. The next direct frontier is `exists_loops_pathIntegral_reciprocity_raw`: map its cell-boundary, edge-integral, jump, residue and cycle identities, then audit those helpers recursively. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+### S5 raw path-integral reciprocity boundary, jump, residue and cycle dependencies — §6.76
+
+Section 6.76 adds thirteen theorem-wrapper/solution pairs (26 exact source pins) beneath `AlgebraicCurve.exists_loops_pathIntegral_reciprocity_raw`. The nine missing direct imports of the 2,389-line raw reciprocity solution are now represented, together with four recursively required pairs:
+
+- **Residue and radial integration:** the radial loop integral equals (2\pi i) times the sum of local residues; the radial loop integral is also expressed as twice (i) times a radial set integral.
+- **Boundary and edge orientation:** the oriented interval boundary integral equals the signed edge integral; finite sums and scalar multiples commute with path integration.
+- **Cell jumps and cycle coordinates:** cell-edge integral minus a primitive equals the accumulated jump; loop path integrals are represented by cycle coefficients times edge integrals; dual-tree primitives have zero jump; Kirchhoff balance and the polygon-word edge formula follow from prescribed arc values.
+- **Period/residue decomposition:** a cell path integral decomposes into period-lattice and residue contributions.
+- **Analytic local support:** existence of a holomorphic primitive on a star-convex domain and construction of an open star-convex radial neighbourhood.
+
+The raw reciprocity solution's imports now resolve against the existing registry or this §6.76 set. The residue-loop proof's additional radial set-integral theorem is included; the star-convex primitive and arc-value Kirchhoff helpers have no further custom theorem imports. All 26 blob SHAs match the immutable upstream revision `6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+This closes the direct custom-import-header graph of the raw reciprocity theorem and the selected 13 helper pairs, but it is not a Lean replay or a mathematical verification of the 2,389-line proof body. The next audit must read the precise theorem statements and proof arguments for the residue, jump, edge-orientation, cycle and period identities, then check the final combination of period-lattice and residue terms. S5 remains **PARTIALLY_SOURCE_AUDITED**.

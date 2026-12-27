@@ -2817,3 +2817,36 @@ This supplement completes the file-level table against the machine-readable exte
 | P2M/Sol/S_AlgebraicCurve_genus_ratFunc_eq_zero_of_perfectField.lean | a7d52b68151ba03cf97c9b6166ef2cc01840c569 | S5 paired-cell-family: genus-zero rational-function field over a perfect field (proof) |
 | Theorems/Thm_AlgebraicCurve_Place_evalAt_algebraMap_eq_evalAt_restrict.lean | 5c3c6ad57320edad1c39d3fc4fe8ce28d1e9c4b5 | S5 paired-cell-family: evaluation at an algebra-map element agrees with restriction evaluation (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_Place_evalAt_algebraMap_eq_evalAt_restrict.lean | 7d4fa43667c12fb23a0af1ac3a3cf17047dae628 | S5 paired-cell-family: evaluation at an algebra-map element agrees with restriction evaluation (proof) |
+
+## 53. File-level pins for S5 raw path-integral reciprocity boundary, jump, residue and cycle dependencies (§6.76)
+
+All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicCurve_CellDissection_two_pi_I_mul_sum_residue_mul_primitive_eq_sum_jump_mul_edgeInt.lean | 3327a1f3d9b33c41ee2210adcee9f9657eb7a22e | S5 raw reciprocity: residue–primitive integral sum equals jump–edge integral sum (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_CellDissection_two_pi_I_mul_sum_residue_mul_primitive_eq_sum_jump_mul_edgeInt.lean | 5cbb744bcd045dae1b1f68e1c4a2c91cd33649e9 | S5 raw reciprocity: residue–primitive integral sum equals jump–edge integral sum (proof) |
+| Theorems/Thm_AlgebraicCurve_CellDissection_exists_int_pathIntegral_sub_primitive_eq_sum_jump.lean | 1c0db139983f2e61dbacfca3d0fb1d0ed7046377 | S5 raw reciprocity: cell-edge integral minus primitive equals accumulated jumps (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_CellDissection_exists_int_pathIntegral_sub_primitive_eq_sum_jump.lean | 50ca7e709d5b5ad5d94931d1befbd8411844b266 | S5 raw reciprocity: cell-edge integral minus primitive equals accumulated jumps (proof) |
+| Theorems/Thm_AlgebraicCurve_CellDissection_exists_loop_pathIntegral_eq_sum_cycle_mul_edgeInt.lean | fecfc9933881d0122149c548060f10fa2ad3847d | S5 raw reciprocity: loop path integral represented by cycle coefficients and edge integrals (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_CellDissection_exists_loop_pathIntegral_eq_sum_cycle_mul_edgeInt.lean | e51503caaa3848828e2d2c5666fc9e60463e4ecf | S5 raw reciprocity: loop path integral represented by cycle coefficients and edge integrals (proof) |
+| Theorems/Thm_AlgebraicCurve_pathIntegral_finset_sum_smul.lean | 5e1caba9ede374be944b257ed3e7f21ed3befd99 | S5 raw reciprocity: path integration commutes with finite sums and scalar multiplication (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_pathIntegral_finset_sum_smul.lean | b7150723df2d042015284e261eddc0eab4de15fe | S5 raw reciprocity: path integration commutes with finite sums and scalar multiplication (proof) |
+| Theorems/Thm_AlgebraicCurve_CellDissection_intervalIntegral_bdryIntegrand_neg_eq_neg_edgeInt.lean | 3ccba30669224354a55328fe4a41f7558472a1eb | S5 raw reciprocity: oriented interval boundary integral equals the signed edge integral (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_CellDissection_intervalIntegral_bdryIntegrand_neg_eq_neg_edgeInt.lean | 9b4f53425768c42f6553553eee7d4b7de0c838f6 | S5 raw reciprocity: oriented interval boundary integral equals the signed edge integral (proof) |
+| Theorems/Thm_AlgebraicCurve_RadialRegion_exists_isOpen_starConvex_subset.lean | 2823b51e44eb6993f9ba90ffdeadc41aa650e283 | S5 raw reciprocity: open star-convex radial neighbourhood inside a prescribed region (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_RadialRegion_exists_isOpen_starConvex_subset.lean | dd454de0491d9d5dc64c9506ffcd69b070720776 | S5 raw reciprocity: open star-convex radial neighbourhood inside a prescribed region (proof) |
+| Theorems/Thm_AlgebraicCurve_CellDissection_exists_int_pathIntegral_eq_sum_periods_add_sum_residues.lean | c59cb611fcf9f62a427d405ecd6f8a62f5999579 | S5 raw reciprocity: cell path integral decomposes into period and residue contributions (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_CellDissection_exists_int_pathIntegral_eq_sum_periods_add_sum_residues.lean | e65bf495a6fde248bc92a630a860f8affdcd967d | S5 raw reciprocity: cell path integral decomposes into period and residue contributions (proof) |
+| Theorems/Thm_AlgebraicCurve_CellDissection_exists_primitives_jump_eq_zero_of_dualTree.lean | 03e51eba856154281de1e2323f8474856d5ac20e | S5 raw reciprocity: dual-tree primitive construction has zero jump (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_CellDissection_exists_primitives_jump_eq_zero_of_dualTree.lean | e921c073a16117519a949af46608c33b99313eb4 | S5 raw reciprocity: dual-tree primitive construction has zero jump (proof) |
+| Theorems/Thm_AlgebraicCurve_CellDissection_jump_kirchhoff_and_wordFormula_of_primitives.lean | 1c55a704a5cda722020643c38dcf337a5529f273 | S5 raw reciprocity: Kirchhoff jump balance and polygon-word edge formula (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_CellDissection_jump_kirchhoff_and_wordFormula_of_primitives.lean | 8e449d9ac5e2e776370afd0d5a5850cdc47d2c1a | S5 raw reciprocity: Kirchhoff jump balance and polygon-word edge formula (proof) |
+| Theorems/Thm_Complex_integral_radial_loop_eq_two_pi_I_mul_sum_residue.lean | b2a05c53165324648a62ec7ba58bc59b664403e3 | S5 raw reciprocity: radial loop integral equals two-pi-i times the residue sum (theorem wrapper) |
+| P2M/Sol/S_Complex_integral_radial_loop_eq_two_pi_I_mul_sum_residue.lean | cfb51a8f04a38c24e57aa4b5398abf920e819615 | S5 raw reciprocity: radial loop integral equals two-pi-i times the residue sum (proof) |
+| Theorems/Thm_Complex_exists_hasDerivAt_of_starConvex.lean | eae4bb03ff9c08b86c454f9075714b06baafbeea | S5 raw reciprocity: existence of a holomorphic primitive on a star-convex domain (theorem wrapper) |
+| P2M/Sol/S_Complex_exists_hasDerivAt_of_starConvex.lean | c00c9229974f7bed8c96d1273a07ca57e17774c7 | S5 raw reciprocity: existence of a holomorphic primitive on a star-convex domain (proof) |
+| Theorems/Thm_AlgebraicCurve_CellDissection_kirchhoff_and_jump_formula_of_arc_values.lean | 1daa6ee0fead022b605c4996d3d4f4196b67ac1a | S5 raw reciprocity: Kirchhoff and jump formula from prescribed arc values (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_CellDissection_kirchhoff_and_jump_formula_of_arc_values.lean | 4c24e28f3a2983bf08e4d940bcb448bc06e7eff3 | S5 raw reciprocity: Kirchhoff and jump formula from prescribed arc values (proof) |
+| Theorems/Thm_Complex_integral_radial_loop_eq_two_mul_I_mul_setIntegral.lean | 50fb7dba26942e14090edf6c51f23b6d91f8a02d | S5 raw reciprocity: radial loop integral as twice-i times the radial set integral (theorem wrapper) |
+| P2M/Sol/S_Complex_integral_radial_loop_eq_two_mul_I_mul_setIntegral.lean | 18019b5d80c7d3edd0e55e5bd469c1b324e96566 | S5 raw reciprocity: radial loop integral as twice-i times the radial set integral (proof) |
