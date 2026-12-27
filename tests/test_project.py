@@ -42,5 +42,32 @@ class ProjectIntegrityTests(unittest.TestCase):
         self.assertEqual(zenodo["license"], "Apache-2.0")
 
 
+    def test_source_audit_claim_is_scoped(self) -> None:
+        claims = json.loads((ROOT / "data/claims.json").read_text(encoding="utf-8"))
+        claim = next(item for item in claims["claims"] if item["id"] == "FLT-SOURCE-001")
+        self.assertEqual(claim["status"], "SOURCE_AUDITED")
+        self.assertIn("anthropic-flt-lean", claim["sources"])
+        self.assertIn("mathlib-external-flt", claim["sources"])
+        self.assertIn("S3 is partial", claim["scope"])
+
+    def test_external_mathlib_dependency_is_pinned(self) -> None:
+        pins = json.loads((ROOT / "data/source-pins.json").read_text(encoding="utf-8"))
+        source = next(item for item in pins["sources"] if item["id"] == "mathlib-external-flt")
+        self.assertEqual(source["commit"], "db584cd6d46c92f209a44c0f1c829460d327499d")
+        files = {item["path"]: item["blob_sha"] for item in source["files"]}
+        self.assertEqual(set(files), {
+            "Mathlib/NumberTheory/FLT/Basic.lean",
+            "Mathlib/NumberTheory/FLT/Four.lean",
+            "Mathlib/NumberTheory/FLT/Three.lean",
+        })
+        self.assertTrue(all(len(sha) == 40 for sha in files.values()))
+
+    def test_external_lean_source_file_hashes_are_valid(self) -> None:
+        pins = json.loads((ROOT / "data/source-pins.json").read_text(encoding="utf-8"))
+        source = next(item for item in pins["sources"] if item["id"] == "anthropic-flt-lean")
+        self.assertGreater(len(source["files"]), 25)
+        self.assertTrue(all(len(item["blob_sha"]) == 40 for item in source["files"]))
+
+
 if __name__ == "__main__":
     unittest.main()
