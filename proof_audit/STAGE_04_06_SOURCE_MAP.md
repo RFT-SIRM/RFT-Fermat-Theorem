@@ -180,3 +180,8 @@ Section 6.16 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) t
 ## S5 Igusa properness and two-chart smoothness layer
 
 Section 6.18 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) follows the two-chart valuative criterion, finite-type proof for the finite and inverse chart algebras, residue-field chart-ring equivalences, dimension-one local regularity and glued relative smoothness. The characteristic-zero integrality and geometrically-connected pullback entry points, together with the separate characteristic-`p` domain-tensor route, are also source-pinned. Forty-six additional file pins (23 theorem/proof pairs) are recorded in `data/source-pins.json`; the chart integral-closedness, Subalgebra/Krull-dimension, valuation-root, smooth-stalk, connected-Cech and chart-ring-equivalence imports remain transitive open obligations.
+
+
+## S5 Igusa chart normality and dimension-one fibre layer
+
+Section 6.19 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) traces both chart algebras' integral-closedness proofs and the one-dimensional fibre argument: quotient/base-change to k[X], finite torsion-free hence flat modules, the associated-prime/height-under-integral-extension divisibility step, and the flat finite-algebra PID dimension criterion. Twenty-two additional file pins (eleven theorem/proof pairs) are recorded in `data/source-pins.json`; earlier associated-prime and DVR-localization pins are reused.
