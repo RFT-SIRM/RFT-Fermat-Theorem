@@ -2,7 +2,7 @@
 
 ## 1. Classical statement
 
-For every integer exponent n greater than two, there are no positive integers a, b, c such that a^n + b^n = c^n.
+For every natural-number exponent n greater than two, there are no positive integers a, b, c such that a^n + b^n = c^n.
 
 The theorem concerns all exponents greater than two. It is not restricted to prime exponents in its final statement.
 
