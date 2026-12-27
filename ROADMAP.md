@@ -79,3 +79,7 @@ Any new number-theoretic contribution must begin with an exact proposition, lite
 - [ ] S3: complete the p ≥ 17 cofixed-line dependency audit. The representation definition, fixed/cofixed reduction, special mod-8 branch and small-prime cases have been inspected; the large-prime proof's complete imported dependency graph remains open.
 
 See [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md) and [references/PINNED_SOURCES.md](references/PINNED_SOURCES.md).
+
+## S4–S6 declaration-level audit
+
+The upstream proof-path is mapped in [proof_audit/STAGE_04_06_SOURCE_MAP.md](proof_audit/STAGE_04_06_SOURCE_MAP.md). This is a navigation map, not a completed audit. Acceptance requires opening each theorem declaration and proof file, recording its complete hypotheses and output type, and pinning the file blob SHA. Only then may S4, S5 or S6 be marked SOURCE_AUDITED.
