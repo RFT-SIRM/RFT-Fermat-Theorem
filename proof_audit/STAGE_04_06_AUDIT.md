@@ -110,3 +110,14 @@ S6 is source-audited at declaration/proof level for the final contradiction. Thi
 - S5: audit complete AtPNewLowering and newform bad-prime coefficient proofs; compare formal hypotheses with Ribet's level-lowering statement.
 - S7: write the self-contained classical reconstruction with every hypothesis and cited source page.
 - Rerun local CI after each source update. The external full proof build remains outside ordinary CI.
+
+
+## S5 second-pass dependency audit
+
+The detailed [S5 p-step dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) traces the characteristic-p path from conductor squarefreeness and genuine newform descent through the bad-prime coefficient identity, the finite-flat model of E[p], the J0(Np) Néron/toric/finite decomposition, and the lower-level Hecke-torsion output in J0(N).
+
+The definitions of CuspForm.IsNewform and CuspForm.IsNewAt are recorded separately. The former is a global no-descent condition; the latter is the coefficient condition a_p(f)^2=1. The outer p-step first obtains a genuine newform and then uses NewformBadPrimeCoeff with squarefree conductor level to obtain the local coefficient condition.
+
+The finite-flat input is built from the valuation predicate p|v_p(Delta), Tate uniformization, the p>=5 Kummer/Hopf-algebra construction, sign-twist transport and base change to ratLocalizedAt p. The geometric middle layer is traced through the Néron data, the finite component module, Raynaud's finite-part input, inertia/cyclotomic action and the two degeneracy pushforwards.
+
+This is still a source-level dependency map, not a completed transitive audit. S5 remains PARTIALLY_SOURCE_AUDITED; the unclosed Néron, finite-flat and abq-fibre imports and the line-by-line Ribet comparison remain explicit acceptance obligations.

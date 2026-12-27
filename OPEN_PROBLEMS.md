@@ -20,10 +20,13 @@ The current source-level map and its limits are recorded in [S3 dependency map](
 
 ## S5 — level lowering
 
-1. Audit the complete AtPNewLowering proof and its finite-flat/newform dependencies.
-2. Audit the complete newform bad-prime coefficient theorem and its imports.
-3. Compare the odd-prime and residual-characteristic level-lowering hypotheses with Ribet's 1990 result.
-4. Trace every S3/S4 assumption into the final theorem without strengthening trace congruence to representation isomorphism.
+1. Continue below the mapped Néron-extension, component-group, specialization and relative-Jacobian dependencies.
+2. Close the transitive finite-flat Hopf-algebra descent: Tate/Kummer construction, sign twist and base-change machinery.
+3. Complete the abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.
+4. Finish the prime-selection/Chebotarev and Eisenstein-component support chain; compare all local hypotheses against Ribet Theorem 6.1 and the cited Néron-model lemmas.
+5. Trace every S3/S4 hypothesis into the final theorem without strengthening trace congruence to representation isomorphism.
+
+The inspected source route and its current boundary are recorded in [S5 p-step dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). S5 remains partially source-audited.
 
 ## S7–S8 — literature comparison and classical reconstruction
 

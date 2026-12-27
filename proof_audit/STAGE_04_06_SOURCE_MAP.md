@@ -77,3 +77,8 @@ Useful local records:
 - A pinned source hash confirms source identity, not the mathematical correctness of a proof body.
 - The external Lean formalization has not been rebuilt or replayed locally here.
 - The local Lean target checks statement equivalence only.
+
+
+## S5 characteristic-p dependency map
+
+The p-step now has a dedicated [dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). It records the distinction between global newness and the local IsNewAt coefficient condition, the construction of the finite-flat model of E[p], the Néron/toric/finite argument on J0(Np), and the trace-congruence package obtained at J0(N). The map intentionally leaves the remaining transitive Néron, Hopf-algebra and abq-fibre imports open; S5 remains partial.
