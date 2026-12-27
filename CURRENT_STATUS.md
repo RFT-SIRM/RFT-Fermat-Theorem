@@ -50,3 +50,15 @@ The ordinary GitHub-hosted CI checks this repository's small local Lean target, 
 ## 6. Next acceptance gate
 
 Complete the declaration-level audit of exponent reduction, Frey-package construction and residual irreducibility. The exact entry points are collected in proof_audit/DECLARATION_MAP.md; the next-session handoff is docs/NEXT_SESSION.md.
+
+
+## S1–S3 source audit
+
+Detailed record: [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md).
+
+- **S1 complete at source-inspection level:** theorem type, Mathlib divisor reduction, exponent 3 and 4 exceptions, and p ≥ 5 hand-off were inspected.
+- **S2 complete at source-inspection level:** Frey package fields, constructor normalization, Weierstrass models, discriminant, c₄ and the exact semistability predicate were inspected.
+- **S3 partially audited:** F_p irreducibility predicate, cofixed-line conversion, special a mod 8 branch and small-prime exceptions were inspected. The 1,451-line p ≥ 17 proof and its imported dependency graph remain open.
+- File-level hashes for the opened external Lean and Mathlib files are recorded in data/source-pins.json and references/PINNED_SOURCES.md.
+
+This is source inspection, not a local rebuild of the external proof and not a new proof of FLT.
