@@ -195,3 +195,8 @@ Section 6.20 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) t
 ## S5 special-fibre separability and reduced tensor products
 
 Section 6.21 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) follows the finite/inverse chart reducedness proof through modular-polynomial separability, primitive-coset root identification, Dedekind-ψ degree, q-expansion inputs, squarefree minimal polynomial, DVR adjoin-root reducedness and generic-fibre normality. The 31 theorem/solution pairs and two definitions were resolved against the immutable upstream tree; missing registry entries were added to `data/source-pins.json`. Deeper q-expansion/Hecke, PhiGen and function-field-generation imports remain open.
+
+
+## S5 q-expansion, Hecke, PhiGen and squarefree function-field generation layer
+
+Section 6.22 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the inspected analytic q-expansion/product proofs, Hecke `HasSum` transforms, slash-invariant coefficient vanishing, cyclotomic PhiGen descent and integrality, prime-level root splitting, q-twist irreducibility, `jqN` minimal-polynomial/relative-rank formulas, modular-polynomial uniqueness and squarefree function-field generation. The current pass adds 128 file pins: 63 theorem-wrapper/solution pairs and two supporting definitions. The two existing `exists_phiIrreducible_evalSymm` and `functionFieldGeneration_iff_full_eq` pairs are reused. This is direct custom-source coverage, not an upstream Lean replay or a full transitive Mathlib audit. The remaining S5 boundary is recorded in the dependency map and `OPEN_PROBLEMS.md`.
