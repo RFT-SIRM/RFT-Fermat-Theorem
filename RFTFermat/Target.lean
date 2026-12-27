@@ -1,7 +1,5 @@
 module
 
-module
-
 import Mathlib.NumberTheory.FLT.Basic
 
 namespace RFTFermat
