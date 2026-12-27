@@ -1174,6 +1174,22 @@ The ten new definitions provide inline Dedekind adic valuation, Tate residue cur
 
 The 39 wrappers each have a unique solution file, and the 88 source SHAs were resolved from the upstream trees at commit 6e837e75355538c7f80bab5b956861e86c4eacc2. The newly pinned proofs and definitions must now be traversed recursively. This section does not close the Abel–Jacobi converse graph or S5. S5 remains PARTIALLY_SOURCE_AUDITED.
 
+## 6.86 Generic-point stalk maps, scheme-theoretic image and DVR fraction-field criteria
+
+Section 6.86 adds ten theorem-wrapper/solution pairs (20 exact source pins). The selected slice covers:
+- generic-point stalk-map surjectivity and isomorphism from quotient representations by sections and reducedness;
+- the kernel of a scheme morphism as the vanishing ideal of the closure of its generic image;
+- point-specialization and residue-field criteria for prime ideals in stalks;
+- open-immersion criteria from dense-range sections, locally quasi-finite morphisms and integrally closed local stalks;
+- affine-open criteria for dense opens in Noetherian spectra of dimension at most one;
+- local open-immersion neighbourhoods from formally smooth DVR stalk maps and fraction-field hypotheses;
+- integrality of flat schemes and generic-fibre pullbacks;
+- proper-flat global-sections bijectivity detected after fraction-field base change.
+
+The wrapper statements retain their explicit hypotheses. In particular, the locally quasi-finite open-immersion criterion assumes separated, locally finite type and quasi-compact morphism, reduced source, locally Noetherian target with domain/integrally closed stalks, and a section over a dense open with dense image. The DVR criterion assumes a locally finite type morphism to a locally Noetherian scheme, a DVR source stalk, a nonzero prime uniformizer ideal in the target stalk, a fraction-field identification and formal smoothness. The proper-flat criterion assumes a Noetherian integrally closed domain and a proper flat morphism.
+
+All 20 wrapper/solution mappings are unique and all blob SHAs match the fixed upstream source tree. Their solution bodies expose six helper theorem/proof pairs and one supporting definition. The helper set includes stalkwise integrally-closed sections, a local flat/DVR fraction-field map criterion, open immersion from an isomorphism on a stalk, proper global-sections finiteness, flat pushout of global sections, and the Cech finite-unit theorem for proper schemes. The Cech definition is OrderedAffineCoverCech; it reuses the already pinned TwoAffineOpenCover. These are the next source-audit items. This is source-import coverage only, not a replay of the external Lean build. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite
