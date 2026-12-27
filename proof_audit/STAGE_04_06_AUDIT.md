@@ -209,3 +209,7 @@ Section 6.14 of the S5 dependency map traces the relative Picard representation 
 ## S5 sixteenth-pass geometric abq helper audit
 
 Section 6.15 pins the direct theorem/proof interfaces beneath the geometric abq-fibre construction: reduced pullback kernels, Igusa smoothness/geometric integrality, supersingular-place finiteness, Picard base-change composition, finite-flat norm-module classification, Frobenius norm-module comparison and degeneracy decomposition. Sixteen wrapper/proof pairs and the modular-unit definition were added. Deeper Picard transform, norm-module, Igusa chart, supersingular divisor, finite-flat rank/DVR, dual-number/Ribet-matrix and Frobenius/decomposition imports remain open. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+## S5 eighteenth-pass sheaf/module frame-kit and Cech source audit
+
+Section 6.17 pins fifty direct theorem/proof pairs and nineteen supporting definitions beneath the norm-module frame-kit layer. The interfaces cover invertible-module tensor/dual/determinant rules, frame existence and evaluation, locally-free rank and basis, finite/projective sections, basic-open localisation, tilde-Gamma/base-change comparisons, Mumford two-chart Cech projectivity, and presheaf monoidal/sheaf properties. The recursive frame/sheafification, affine-cover base-change and Mumford finite/flat K0 imports remain open. S5 remains PARTIALLY_SOURCE_AUDITED.

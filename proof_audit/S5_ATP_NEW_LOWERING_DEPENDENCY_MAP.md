@@ -460,6 +460,18 @@ The descent variant for the JH-Neron model uses uniqueness of pullback maps unde
 
 This pass adds 33 source pins: 16 theorem-wrapper/solution pairs and one supporting definition. The solution modules expose the next recursive boundary: Picard representability and transform identities, norm-module invertibility/tensor/pullback lemmas, Igusa chart properness/finite type and characteristic-specific integrality, supersingular divisor finiteness, finite-flat norm-map rank and local DVR statements, the dual-number/Ribet-matrix reducedness chain, and the Frobenius/decomposition identities. Those dependencies are not treated as proved by merely pinning their consumers. S5 remains PARTIALLY_SOURCE_AUDITED.
 
+## 6.17 Sheaf/module frame kits, norm-module tensors and two-chart Cech support
+
+This pass pins the direct source interfaces used by the norm-module frame-kit construction and its two-chart Cech support. The 50 theorem-wrapper/solution pairs cover Picard/norm-module base change; pullback, tensor, dual and determinant rules for invertible modules; internal-Hom evaluation and frame existence; locally-free rank and basis; basic-open localisation; finite/projective sections on locally trivial covers; tilde-Gamma and base-change comparison; the Mumford two-chart projective kernel; and the presheaf monoidal/sheaf properties used by these constructions.
+
+The 19 definitions pin the data layer beneath these proofs: internal-Hom and pullback monoidal structures; module tensor powers (including the V2 structure), sections and ihom sections; determinant/exterior-power carriers; locally-free rank; pullback-local sections; base-change homomorphisms; tilde and pushforward/restriction modules; two-chart Cech sections and complexes; Mumford truncation; and the V2 sheaf monoidal structure. Existing pins for the ordinary SheafOfModules.Monoidal, TwoAffineOpenCover, ModulesNormModule, and related Picard/Neron carriers are reused rather than duplicated.
+
+The frame-kit proof path now has explicit wrappers for the local frame condition, tensor-section evaluation, determinant pullback, exterior-power identities, locally-free pushforward and the rank-one stalk criterion. The Cech path has explicit wrappers for the Mumford two-chart projective kernel and the presheaf/tilde-Gamma localisation criteria. The presheaf path includes the internal-Hom sheaf property and the monoidal inverse-image comparison.
+
+### Remaining nested imports
+
+The solution modules still import a further theorem layer that is not included in this pass. The norm-module frame-kit path still needs the sheafification-adjunction/frame-dual/frame-norm identities, pullback-local-section compatibility and the norm-product identity. The affine-module base-change path still needs the two-affine-cover flat-section and H0 comparison lemmas, locally-trivial section base change, tilde-pullback top-unit compatibility, and the pullback criteria for base-change homomorphisms. The Mumford Cech path still needs the finite-K0, flat-K0 and kernel/cokernel base-change wrappers. These are explicit next tasks, not assumed consequences of the pinned consumer modules. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
 
 ## 7. Construction of the global Neron extension by component charts
 

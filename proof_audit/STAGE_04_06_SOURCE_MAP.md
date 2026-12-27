@@ -166,3 +166,7 @@ Section 6.14 maps the relative Picard/torus special-fibre construction, flat-sur
 ## S5 geometric abq Picard/Igusa/norm-module source layer
 
 Section 6.15 maps the direct wrappers and proofs below the geometric abq construction for reduced kernel pullbacks, Igusa smoothness/integrality, supersingular places, Picard base change, norm modules, Frobenius pushforward and degeneracy decomposition. The 33 source blobs are pinned in data/source-pins.json. Recursive transform, chart, norm-module and dual-number imports remain open.
+
+## S5 sheaf/module frame-kit and Cech source layer
+
+Section 6.17 records the direct theorem/proof interfaces and definitions beneath the norm-module frame kit and two-chart Mumford Cech argument. The 119 file-level pins are in data/source-pins.json. Deeper sheafification/frame-dual/norm-product, affine-cover base-change and finite/flat K0 imports remain open.

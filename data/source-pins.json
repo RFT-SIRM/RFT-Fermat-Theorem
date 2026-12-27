@@ -4376,6 +4376,601 @@
           "path": "Definitions/Def_ModularCurve_ModularUnit.lean",
           "blob_sha": "6b6e7287598b28d032cc296cd39e12801ce1b8a8",
           "role": "S5 definition: modular units used in the level-model component argument"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_baseChange_normHom_eq_restrict_mul_frob_restrict_points.lean",
+          "blob_sha": "91f921c4f5c1f8603528a740662548da6fed6f9a",
+          "role": "S5 theorem wrapper: ModularCurve_DRModelPackageLevel_baseChange_normHom_eq_restrict_mul_frob_restrict_points"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_baseChange_normHom_eq_restrict_mul_frob_restrict_points.lean",
+          "blob_sha": "7d56e68ff1a66fe67f86aa592a89b1aba7eec16f",
+          "role": "S5 solution module: ModularCurve_DRModelPackageLevel_baseChange_normHom_eq_restrict_mul_frob_restrict_points"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_ext_of_forall_comp_eq_of_isAlgClosed.lean",
+          "blob_sha": "a75977fcd34fc4bb6581869b873479940b414bd6",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_ext_of_forall_comp_eq_of_isAlgClosed"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_ext_of_forall_comp_eq_of_isAlgClosed.lean",
+          "blob_sha": "e742a272c0f8696cdadbef71c3bd54b5444495d8",
+          "role": "S5 solution module: AlgebraicGeometry_ext_of_forall_comp_eq_of_isAlgClosed"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_isReduced_pullback_of_etale_of_forall_isReduced_pullback.lean",
+          "blob_sha": "cd8c27892c4cc147828f8a368420cec0a466c03a",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_isReduced_pullback_of_etale_of_forall_isReduced_pullback"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_isReduced_pullback_of_etale_of_forall_isReduced_pullback.lean",
+          "blob_sha": "d8c32e54a22dcab9e271fc5ba9bcc0ca912834e6",
+          "role": "S5 solution module: AlgebraicGeometry_isReduced_pullback_of_etale_of_forall_isReduced_pullback"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_etale_of_forall_dualNumber_eq_comp.lean",
+          "blob_sha": "888e33f8efa750b76808542467a1e67f84d88072",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_etale_of_forall_dualNumber_eq_comp"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_etale_of_forall_dualNumber_eq_comp.lean",
+          "blob_sha": "21a488c1d3a58034218953ed0762ad4bbd442bcd",
+          "role": "S5 solution module: AlgebraicGeometry_etale_of_forall_dualNumber_eq_comp"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_schemeHomOverComp_frob_eq_of_dualNumber.lean",
+          "blob_sha": "f24b1090c186432298d913e9307ee0ba757ad9ce",
+          "role": "S5 theorem wrapper: ModularCurve_DRModelPackageLevel_schemeHomOverComp_frob_eq_of_dualNumber"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_schemeHomOverComp_frob_eq_of_dualNumber.lean",
+          "blob_sha": "99f41f8cc5c0e8eba82eac76932837c2a6e0658f",
+          "role": "S5 solution module: ModularCurve_DRModelPackageLevel_schemeHomOverComp_frob_eq_of_dualNumber"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_isProper_igusaTo.lean",
+          "blob_sha": "769788392a600e235a6c8818046fb54622671ea8",
+          "role": "S5 theorem wrapper: ModularCurve_IgusaScheme_isProper_igusaTo"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isProper_igusaTo.lean",
+          "blob_sha": "806faa58fff112137e5113a5b2b24e5aff7fa9e1",
+          "role": "S5 solution module: ModularCurve_IgusaScheme_isProper_igusaTo"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf.lean",
+          "blob_sha": "b2954b781738d4f8cd17c2090641e583efa58475",
+          "role": "S5 theorem wrapper: ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf.lean",
+          "blob_sha": "eee63c45e2f9bb1b59550ed52d138a992668baf7",
+          "role": "S5 solution module: ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_fibreRestrictAlong_normHom_eq_lift_abq_comp_ribetMatrix.lean",
+          "blob_sha": "acbcb3df87c5f963762673ee81aaee32d85da2ce",
+          "role": "S5 theorem wrapper: ModularCurve_DRModelPackageLevel_fibreRestrictAlong_normHom_eq_lift_abq_comp_ribetMatrix"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_fibreRestrictAlong_normHom_eq_lift_abq_comp_ribetMatrix.lean",
+          "blob_sha": "938611460190d967c665de518d5bb6eb2f48e605",
+          "role": "S5 solution module: ModularCurve_DRModelPackageLevel_fibreRestrictAlong_normHom_eq_lift_abq_comp_ribetMatrix"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_nonempty_normModule_iso_normModule_tensor_normModule_of_isClosedImmersion.lean",
+          "blob_sha": "75bd0efd1b2d31e9757fc6c27d6e01486e59197d",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_nonempty_normModule_iso_normModule_tensor_normModule_of_isClosedImmersion"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_normModule_iso_normModule_tensor_normModule_of_isClosedImmersion.lean",
+          "blob_sha": "34117f378698532ce98e52b1b7c3974495e2fe64",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_nonempty_normModule_iso_normModule_tensor_normModule_of_isClosedImmersion"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_IsClosedImmersion_app_injective_and_exists_of_app_pullback_eq_of_isReduced.lean",
+          "blob_sha": "a11f1833dfa433c7b377e2584bebd4880c47e95f",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_IsClosedImmersion_app_injective_and_exists_of_app_pullback_eq_of_isReduced"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_IsClosedImmersion_app_injective_and_exists_of_app_pullback_eq_of_isReduced.lean",
+          "blob_sha": "6764d038633855343e9d51aab2dddfa1402341e8",
+          "role": "S5 solution module: AlgebraicGeometry_IsClosedImmersion_app_injective_and_exists_of_app_pullback_eq_of_isReduced"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charP.lean",
+          "blob_sha": "1478e1b778381435dde694070d99a0102ca946e4",
+          "role": "S5 theorem wrapper: ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charP"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charP.lean",
+          "blob_sha": "84eed91ab2b0f2dd6a7effdca548b1206a6b33e1",
+          "role": "S5 solution module: ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charP"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_one_iso_id.lean",
+          "blob_sha": "72437834e0cf37778a67247bcabcd44384fc51e1",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_one_iso_id"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_one_iso_id.lean",
+          "blob_sha": "0eca481d780083679f43dde0a989fed64777142c",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_one_iso_id"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso.lean",
+          "blob_sha": "45508bbb38eac281a2ac787b37751f5169813f5d",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso.lean",
+          "blob_sha": "fbca45d3b8b07b5603670d979376d30bb765ea52",
+          "role": "S5 solution module: AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_nonempty_pullback_normModule_iso.lean",
+          "blob_sha": "1d1ca823afb61b5f2da36c878d60f8e9a279628e",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_nonempty_pullback_normModule_iso"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_pullback_normModule_iso.lean",
+          "blob_sha": "182e224065692ac87875129736742983afb83d22",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_nonempty_pullback_normModule_iso"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_normModule.lean",
+          "blob_sha": "065d86eb7a7c52f8136d0e89877ab8f7f79317ba",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_normModule"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_normModule.lean",
+          "blob_sha": "0b25704a041804caa77634776f6a28415341ca09",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_normModule"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_nonempty_pullback_rigidify_iso.lean",
+          "blob_sha": "fc5ab91b00cff0ad686429dce881382104396952",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_nonempty_pullback_rigidify_iso"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_nonempty_pullback_rigidify_iso.lean",
+          "blob_sha": "9daa94c2837885d015d893f3f414a510df6902ad",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_nonempty_pullback_rigidify_iso"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_nonempty_iso_tensorUnit_of_field.lean",
+          "blob_sha": "904e9b5324b3096d17146c25dc34ee2b8dac7d68",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_nonempty_iso_tensorUnit_of_field"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_nonempty_iso_tensorUnit_of_field.lean",
+          "blob_sha": "2012f9101711def39ff896948b91d074b0d9e54b",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_nonempty_iso_tensorUnit_of_field"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_dual.lean",
+          "blob_sha": "60aab48a26eb42827c18600352cc95b5cbf12527",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_dual"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_dual.lean",
+          "blob_sha": "7f0bc70b837f0e72eb76a4a12091175bdbaa58d0",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_dual"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor.lean",
+          "blob_sha": "4917d0b1db51f8a82e847a6c651e8161ae7f63b5",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor.lean",
+          "blob_sha": "333086341a21c12183e6b06ff9a253c707486764",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_iso_app_eq_of_isFrameOn_of_eq_smul.lean",
+          "blob_sha": "8336c5e8274a89d113cbd26cca0dba2281ff0001",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_exists_iso_app_eq_of_isFrameOn_of_eq_smul"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_iso_app_eq_of_isFrameOn_of_eq_smul.lean",
+          "blob_sha": "f912b5ef9009b40d3e0532e18305c233f81eddc9",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_exists_iso_app_eq_of_isFrameOn_of_eq_smul"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_normModule_frameKit_of_isClosedImmersion.lean",
+          "blob_sha": "2e9a1a92459adfd33e6fab52017b316818a17f1d",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_exists_normModule_frameKit_of_isClosedImmersion"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_normModule_frameKit_of_isClosedImmersion.lean",
+          "blob_sha": "de88339ea1e40fb99614c34eb749bd6139a5584b",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_exists_normModule_frameKit_of_isClosedImmersion"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_nonempty_pullback_det_iso_det_pullback.lean",
+          "blob_sha": "570a3de868389ab634473c5a686a3dce3ed8143c",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_nonempty_pullback_det_iso_det_pullback"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_pullback_det_iso_det_pullback.lean",
+          "blob_sha": "3549610efaf23503b8b7ff911b351d263d62fe81",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_nonempty_pullback_det_iso_det_pullback"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_pullback_dual.lean",
+          "blob_sha": "21e2f7610aaaeaa7ae4ac6868f03722f066e7bad",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_pullback_dual"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_pullback_dual.lean",
+          "blob_sha": "019503dc809f1761655d5b4bb4f1fe3ce0b6d5c4",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_pullback_dual"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isIso_baseChangeHom_of_isAffineHom.lean",
+          "blob_sha": "4f63cf72c16498932010c30c9ca76ba80cb09253",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isIso_baseChangeHom_of_isAffineHom"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isIso_baseChangeHom_of_isAffineHom.lean",
+          "blob_sha": "aa93cbada658f65a782f4293bf00d3463af28d24",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isIso_baseChangeHom_of_isAffineHom"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_nonempty_pullback_preimage_iso_tensorUnit_of_isFinite.lean",
+          "blob_sha": "279e138ce37343fe32c8f67199dd6a8c7e03ef19",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_nonempty_pullback_preimage_iso_tensorUnit_of_isFinite"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_nonempty_pullback_preimage_iso_tensorUnit_of_isFinite.lean",
+          "blob_sha": "3612e99d8b497dd4b31ba655ecac1aed69ddc2cf",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_nonempty_pullback_preimage_iso_tensorUnit_of_isFinite"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_pushforward_of_isFinite_of_flat_of_locallyTrivialOver.lean",
+          "blob_sha": "4079fb67f5041fe6dec8fe105d02068b4d2a5033",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_pushforward_of_isFinite_of_flat_of_locallyTrivialOver"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_pushforward_of_isFinite_of_flat_of_locallyTrivialOver.lean",
+          "blob_sha": "536d0d907cf1310ea5974e2152595466322bcdb9",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_pushforward_of_isFinite_of_flat_of_locallyTrivialOver"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isInvertible_det_of_isLocallyFreeOfRank.lean",
+          "blob_sha": "9ff65c2f65e098fe974f96581dbd8530a294a365",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isInvertible_det_of_isLocallyFreeOfRank"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isInvertible_det_of_isLocallyFreeOfRank.lean",
+          "blob_sha": "f2ea83a5172a9b20d0bc0ec49a2a3008d2dccd63",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isInvertible_det_of_isLocallyFreeOfRank"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections.lean",
+          "blob_sha": "e1b765cec10d622c67ae180346eb00d6fd3bb558",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections.lean",
+          "blob_sha": "227face81705ddd1aa48dad9f870602a2927b189",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_of_pullback_iso_unit.lean",
+          "blob_sha": "0ebb8f65136d99576d946b2c7f74c97cf0d62476",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_of_pullback_iso_unit"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_of_pullback_iso_unit.lean",
+          "blob_sha": "2595127844421eafd474b7bc1a53542a34d59c4a",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_of_pullback_iso_unit"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_existsUnique_ihomEval_eq.lean",
+          "blob_sha": "a1571ffe71dc006f1298d98bf3c716bcb192dfe7",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsFrameOn_existsUnique_ihomEval_eq"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_existsUnique_ihomEval_eq.lean",
+          "blob_sha": "7de15a9201f442c83da12924c3c69ef64a635be9",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsFrameOn_existsUnique_ihomEval_eq"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isIso_of_isFrameOn_of_iSup_eq_top.lean",
+          "blob_sha": "6ab82c212d996a3476c9d17f6d2408684476b01d",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isIso_of_isFrameOn_of_iSup_eq_top"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isIso_of_isFrameOn_of_iSup_eq_top.lean",
+          "blob_sha": "3e5770c2c9c668ed30804a0af76c5313fbab4bab",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isIso_of_isFrameOn_of_iSup_eq_top"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsLocallyFreeOfRank_exists_basis.lean",
+          "blob_sha": "c7edd082c244940cd3c2ec1886f6642880fc13bc",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsLocallyFreeOfRank_exists_basis"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsLocallyFreeOfRank_exists_basis.lean",
+          "blob_sha": "c2fba7d4aa057a541fc4f56b68d3979aaf49403c",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsLocallyFreeOfRank_exists_basis"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit.lean",
+          "blob_sha": "99cc33d4f7c9cac3485373dd6ad925dc0a516761",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit.lean",
+          "blob_sha": "461d760fc64f72861b61a138ac3072de2153fc34",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn.lean",
+          "blob_sha": "aafdc3c0e1c655ec72a104c55f9d67c5d751ec7a",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn.lean",
+          "blob_sha": "c917f2cedae2c1ac9996d11588b4902012aa411e",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_locallyTrivial.lean",
+          "blob_sha": "f376f197ba62576eba9fba91f7d0b03528680e9c",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_locallyTrivial"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_locallyTrivial.lean",
+          "blob_sha": "67d919dc8623745baa93ad6ae17db8119fd76c62",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_locallyTrivial"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_sectionsOf_isInvertible_projective_finite_finrank.lean",
+          "blob_sha": "55805f88f4b8ab1697f72a1f63c9890f50b2823e",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_TwoAffineOpenCover_sectionsOf_isInvertible_projective_finite_finrank"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_sectionsOf_isInvertible_projective_finite_finrank.lean",
+          "blob_sha": "37e19acb70b4643fa5f5bc5477e8a0078f6a6c04",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_TwoAffineOpenCover_sectionsOf_isInvertible_projective_finite_finrank"
+        },
+        {
+          "path": "Theorems/Thm_Module_Invertible_of_projective_of_forall_finrank_eq_one.lean",
+          "blob_sha": "0693695bd0388d6fde1b045dfc5cee8081eccf2b",
+          "role": "S5 theorem wrapper: Module_Invertible_of_projective_of_forall_finrank_eq_one"
+        },
+        {
+          "path": "P2M/Sol/S_Module_Invertible_of_projective_of_forall_finrank_eq_one.lean",
+          "blob_sha": "98a82afbd54131cad701a2bc7844741c5af6247c",
+          "role": "S5 solution module: Module_Invertible_of_projective_of_forall_finrank_eq_one"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_pushforward_of_forall_exists_isPullback.lean",
+          "blob_sha": "fae711320c8eed3554b38dca702eaf0e67f1bf76",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_pushforward_of_forall_exists_isPullback"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_pushforward_of_forall_exists_isPullback.lean",
+          "blob_sha": "4fe82c2e4ac19b9759c22f83aab860c69e123628",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_pushforward_of_forall_exists_isPullback"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_pushforward_of_locallyTrivial.lean",
+          "blob_sha": "986bf3902c8d3d3e582ad5557e250fcf54aeab3d",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_pushforward_of_locallyTrivial"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_pushforward_of_locallyTrivial.lean",
+          "blob_sha": "8ae85a56568cbd8f71c0f86802b50f1a400d095c",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_pushforward_of_locallyTrivial"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_tilde.lean",
+          "blob_sha": "226fcaf8e67f863f9b299eaca97fe0f25b1b07d4",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_tilde"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_tilde.lean",
+          "blob_sha": "e01e22a8522a29fea51eb09e797f6558dbfd1bbf",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_tilde"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_nonempty_pullback_exteriorPower_iso_exteriorPower_pullback.lean",
+          "blob_sha": "52cba9ee0743b6b06583b71a7f6a19f4086dea02",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_nonempty_pullback_exteriorPower_iso_exteriorPower_pullback"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_pullback_exteriorPower_iso_exteriorPower_pullback.lean",
+          "blob_sha": "e47bb3daecab8d7662c8a2b338e40471f9e18e79",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_nonempty_pullback_exteriorPower_iso_exteriorPower_pullback"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_free_iso_unit.lean",
+          "blob_sha": "c596773c951dd8b95e071a34a6c0359ac1521416",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_free_iso_unit"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_free_iso_unit.lean",
+          "blob_sha": "d852f6d382d37bac83479ae421e9921ee5afe203",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_free_iso_unit"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_iff_isLocalizedModule.lean",
+          "blob_sha": "d9a800cd53bf7c8a522e6b0296727078f6a5c8d2",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_iff_isLocalizedModule"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_iff_isLocalizedModule.lean",
+          "blob_sha": "b151d1ed425c599bcb3727c47041b15f2cf30cb9",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isIso_fromTildeGamma_iff_isLocalizedModule"
+        },
+        {
+          "path": "Theorems/Thm_TwoChartCech_Mumford_projective_ker_of_fibre_surjective.lean",
+          "blob_sha": "86aa131746e07c0000c6ce332a5f9f9ef6d58d04",
+          "role": "S5 theorem wrapper: TwoChartCech_Mumford_projective_ker_of_fibre_surjective"
+        },
+        {
+          "path": "P2M/Sol/S_TwoChartCech_Mumford_projective_ker_of_fibre_surjective.lean",
+          "blob_sha": "0f398dbbec3c1f041158da5b7636d37386f8ee42",
+          "role": "S5 solution module: TwoChartCech_Mumford_projective_ker_of_fibre_surjective"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial.lean",
+          "blob_sha": "bd4a70bb946f47b4ab00a1c35dfbcaccb62d9e0b",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial.lean",
+          "blob_sha": "f735af8821aa025d8a5e76f515e7994495f60c6a",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_finite_basicOpen_cover.lean",
+          "blob_sha": "f0213d1f3ca26e88c1f26ad214bc421ab5b7dd26",
+          "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_finite_basicOpen_cover"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_finite_basicOpen_cover.lean",
+          "blob_sha": "f89ccccdb7b96423a1900d9f1e13e1c400cdd908",
+          "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_finite_basicOpen_cover"
+        },
+        {
+          "path": "Theorems/Thm_Module_finitePresentation_of_rankAtStalk_eq.lean",
+          "blob_sha": "03b485a05922114c98957edaeb408a1959b11f64",
+          "role": "S5 theorem wrapper: Module_finitePresentation_of_rankAtStalk_eq"
+        },
+        {
+          "path": "P2M/Sol/S_Module_finitePresentation_of_rankAtStalk_eq.lean",
+          "blob_sha": "ef3a50d4923375cbbd6a424619ad28aee4388e1d",
+          "role": "S5 solution module: Module_finitePresentation_of_rankAtStalk_eq"
+        },
+        {
+          "path": "Theorems/Thm_Module_finrank_baseChange_eq_one_of_rankAtStalk_eq_one.lean",
+          "blob_sha": "bb92134e3d9b0e80478ccc790618d04d9290a6d4",
+          "role": "S5 theorem wrapper: Module_finrank_baseChange_eq_one_of_rankAtStalk_eq_one"
+        },
+        {
+          "path": "P2M/Sol/S_Module_finrank_baseChange_eq_one_of_rankAtStalk_eq_one.lean",
+          "blob_sha": "138aa2498209f1d37c53744bf00f169f2c86954a",
+          "role": "S5 solution module: Module_finrank_baseChange_eq_one_of_rankAtStalk_eq_one"
+        },
+        {
+          "path": "Theorems/Thm_PresheafOfModules_isMonoidal_inverseImage_W_toPresheaf.lean",
+          "blob_sha": "06c7a33b00c3f4dec7da8f50b44861bc03955723",
+          "role": "S5 theorem wrapper: PresheafOfModules_isMonoidal_inverseImage_W_toPresheaf"
+        },
+        {
+          "path": "P2M/Sol/S_PresheafOfModules_isMonoidal_inverseImage_W_toPresheaf.lean",
+          "blob_sha": "d4a2044614cd1f4cfaf8afe5c59bdc698b00bc50",
+          "role": "S5 solution module: PresheafOfModules_isMonoidal_inverseImage_W_toPresheaf"
+        },
+        {
+          "path": "Theorems/Thm_PresheafOfModules_isSheaf_ihomObj.lean",
+          "blob_sha": "88ebc276ca087e1146239a2d0b6094575ab0e71f",
+          "role": "S5 theorem wrapper: PresheafOfModules_isSheaf_ihomObj"
+        },
+        {
+          "path": "P2M/Sol/S_PresheafOfModules_isSheaf_ihomObj.lean",
+          "blob_sha": "18892a7ae90825fc1e37282d255cb9675a1047fb",
+          "role": "S5 solution module: PresheafOfModules_isSheaf_ihomObj"
+        },
+        {
+          "path": "Definitions/Def_PresheafOfModules_InternalHom.lean",
+          "blob_sha": "01f53078eeb6e18fe390d9f5907a443e8de710aa",
+          "role": "S5 supporting definition: Def_PresheafOfModules_InternalHom.lean"
+        },
+        {
+          "path": "Definitions/Def_PresheafOfModules_PullbackMonoidal.lean",
+          "blob_sha": "717c291bc14a0503044137e833f62ad1e0d9a443",
+          "role": "S5 supporting definition: Def_PresheafOfModules_PullbackMonoidal.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesTensorPow.lean",
+          "blob_sha": "8e349d1fb3afa03a91bd271e6fc18e280d795740",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesTensorPow.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesSectionsTensor.lean",
+          "blob_sha": "b8bca2121579625bb6b374ca59c43785c51a8c7f",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesSectionsTensor.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesIhomSections.lean",
+          "blob_sha": "e7dba5500e51dfe7bc296ce878894d5b8437af13",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesIhomSections.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesDet.lean",
+          "blob_sha": "7b27ea33b176eb2fb41789c6636758cdfb2dfb89",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesDet.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesLocallyFreeOfRank.lean",
+          "blob_sha": "8f5dfdfb70bcebc229df5fafc673d41da15ba200",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesLocallyFreeOfRank.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesPullbackLocalSection.lean",
+          "blob_sha": "90abe59a47b487ce11c5e8e7efac2f097c9cfa44",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesPullbackLocalSection.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesBaseChangeHom.lean",
+          "blob_sha": "d9335da1d84435895aa69f2b82b9819d5bfa7cd5",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesBaseChangeHom.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesPullbackMonoidal.lean",
+          "blob_sha": "a59f2450a96a8836cca3d485c6eac512bce2e0fb",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesPullbackMonoidal.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesTildePullback.lean",
+          "blob_sha": "4ea8baf65a02118540ed3614c4ee579e82dd2385",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesTildePullback.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesPushforwardRestrict.lean",
+          "blob_sha": "da977e135ba81e6fb7ac366db1857e7bd9a2fa36",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesPushforwardRestrict.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesRestrictOpen.lean",
+          "blob_sha": "13c754459bbe58aa5bbe5e7b73c65685b37a20b9",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesRestrictOpen.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_TwoChartCechSectionsOf.lean",
+          "blob_sha": "74c44a58f38e230ad3f663cd7189397cc1b8d040",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_TwoChartCechSectionsOf.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_TwoChartCech.lean",
+          "blob_sha": "519f4254f434b9387ff8941b5d2c8e28534938c8",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_TwoChartCech.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_MumfordTruncation.lean",
+          "blob_sha": "526264ccbea4e43d2f3524ed54c578588ce0d6ed",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_MumfordTruncation.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesTensorPowV2.lean",
+          "blob_sha": "e7994b3eda16c160ed05ffdc5114927992660959",
+          "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesTensorPowV2.lean"
+        },
+        {
+          "path": "Definitions/Def_PresheafOfModules_ExteriorPower.lean",
+          "blob_sha": "01739614d64dc080865bb002f8dcc9bfc87095d6",
+          "role": "S5 supporting definition: Def_PresheafOfModules_ExteriorPower.lean"
+        },
+        {
+          "path": "Definitions/Def_SheafOfModules_MonoidalV2.lean",
+          "blob_sha": "e92ef70d42a8dd4edf71668390e0142b9bce55a9",
+          "role": "S5 supporting definition: Def_SheafOfModules_MonoidalV2.lean"
         }
       ]
     },
