@@ -92,6 +92,24 @@
         "No proof is proposed under this claim."
       ],
       "next_step": "Keep this claim NOT_ESTABLISHED unless a complete proof is actually developed and kernel-checked locally."
+    },
+    {
+      "id": "FLT-SOURCE-001",
+      "title": "The source-level crosswalk for exponent reduction and Frey-package construction is recorded against immutable external files.",
+      "status": "SOURCE_AUDITED",
+      "scope": "S1 and S2 are source-audited. S3 is partial: representation/cofixed-line definitions, special branch and small-prime dispatch are inspected; the complete p >= 17 proof dependency graph remains open.",
+      "sources": [
+        "anthropic-flt-lean",
+        "mathlib-external-flt",
+        "flt-regular"
+      ],
+      "revision": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+      "remaining_obligations": [
+        "Finish the 1,451-line p >= 17 cofixed-line proof and its imported dependencies.",
+        "Complete the full source audit of modularity, the 3-5 switch, level lowering and the level-two contradiction.",
+        "Write and check the complete independent classical reconstruction."
+      ],
+      "next_step": "Continue S3 by auditing the stable-submodule fixed/cofixed dichotomy and the exact dependencies of WeierstrassCurve.mazurStepThree_not_inZeroComponentAt."
     }
   ]
 }
