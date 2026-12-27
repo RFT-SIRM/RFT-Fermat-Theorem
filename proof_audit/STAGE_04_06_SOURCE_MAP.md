@@ -289,3 +289,7 @@ Section 6.40 pins the converse `isPrincipal_of_abelJacobi_mem_periodLattice` the
 ## S5 Abel–Jacobi converse direct dependencies
 
 Section 6.41 adds 12 theorem-wrapper/solution pairs (24 file pins) for the direct curve-over, residue, logarithmic-derivative, parabolic-period, multiplier, place, cusp and q-order imports below §6.40. Their proof bodies expose 13 additional theorem imports and two definitions in canonical-divisor/Riemann–Roch/differential, realization-growth, parabolic-dimension and Petersson-multiplier branches. These remain the next open dependencies; S5 remains partially source-audited.
+
+## S5 Abel–Jacobi converse canonical-divisor and Petersson support
+
+Section 6.42 adds 13 theorem-wrapper/solution pairs (26 pins) and two definitions (28 pins total). The slice covers canonical-divisor and Kähler-differential structure, function-field Riemann–Roch, realization derivative/growth, parabolic dimension and Petersson-period multiplier support. Its direct proof-body imports expose 17 further theorem modules and four definitions; these are left open for the next source pass.

@@ -298,6 +298,11 @@
           "role": "S5 supporting definition: Def_AlgebraicGeometry_TwoChartCechSectionsOf.lean"
         },
         {
+          "path": "Definitions/Def_AutomorphicForm_Gamma0FundamentalSet.lean",
+          "blob_sha": "0102f65cae422e008c59df36582550874f96092f",
+          "role": "S5 Abel–Jacobi converse supporting definition: finite-covolume Gamma0 fundamental set and compact truncations"
+        },
+        {
           "path": "Definitions/Def_Compat_Mathlib430.lean",
           "blob_sha": "223d485d38257f10578cc48c37a733df666c1e08",
           "role": "Compatibility definitions imported by the EDS engine"
@@ -506,6 +511,11 @@
           "path": "Definitions/Def_ModularCurve_CanonicalDivisor.lean",
           "blob_sha": "592313fa7e42917c4f386a2e9d87d6161977f170",
           "role": "Canonical-divisor data for modular curves"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_CanonicalDivisorUniformizer.lean",
+          "blob_sha": "b2db50f06dfcc8bcf5550d375051c6f59d57cd95",
+          "role": "S5 Abel–Jacobi converse supporting definition: place uniformizer, order-one property and Kähler dCoord identity"
         },
         {
           "path": "Definitions/Def_ModularCurve_CoeffSemilinearAut.lean",
@@ -958,9 +968,34 @@
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_dCoordGenerates_of_isCurveOver.lean",
+          "blob_sha": "38dc88742da16f1bb6da9eacefe62a4a6835d81b",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Generation of the Kähler differential module by dCoord (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_essFiniteType_of_transcendental_of_finiteDimensional.lean",
+          "blob_sha": "ba4f112461b9ea9ba8d2303eb4a6bdf19b897cc0",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Essential finite type from transcendence and finite dimensionality (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_ordDifferential_eq_neg_one_of_ne.lean",
+          "blob_sha": "affe948a10d6844c2b86c01c1f9b91491ee49ed2",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Existence of a differential with prescribed negative order away from a point (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_finiteDimensional_adjoin_of_transcendental.lean",
           "blob_sha": "aada242d6582806405e5b7a17b94839cdd915cb9",
           "role": "S5 Igusa generic-fibre field input: proves the finite-dimensional adjoin statement using transcendence-basis and algebraic-closure arguments (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed_of_transcendental.lean",
+          "blob_sha": "550cb3a597ba124278ec36b7c850afb020d9da4a",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Function-field Riemann–Roch over an algebraically closed constant field (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_hasCanonicalDivisor_of_isCurveOver.lean",
+          "blob_sha": "b48049e67ca9cdce07d3007e14b72a3367256065",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Existence of a canonical divisor for a curve-over field (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_hasPrincipalDivisors_adjoin_of_transcendental.lean",
@@ -1938,6 +1973,11 @@
           "role": "S5 JZero period-map foundation: reduces to finite-dimensionality of modular forms on arithmetic subgroups (proof module)"
         },
         {
+          "path": "P2M/Sol/S_CuspForm_genusFormula_le_finrank_gamma0_weight_two.lean",
+          "blob_sha": "77556e01937c58325793dd2afbcb5be2f7ecca00",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Genus-formula lower bound for the Gamma0 weight-two cusp-form dimension (proof)"
+        },
+        {
           "path": "P2M/Sol/S_CuspForm_newformBadPrimeCoeff.lean",
           "blob_sha": "cb2521499b743fe2b3226d15f5c9fa86ce331003",
           "role": "S5 proof assembling Atkin-Lehner and U-operator coefficient cases"
@@ -2843,6 +2883,11 @@
           "role": "S5 curve-over Laurent/Kähler dependency: constructs an explicit one-element basis for the Kähler differential module (proof module)"
         },
         {
+          "path": "P2M/Sol/S_KaehlerDifferential_exists_unique_smul_D_of_transcendental.lean",
+          "blob_sha": "964b3d172f319794fdd552abdd35ff59c68a6011",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Unique generator of Kähler differentials under transcendence (proof)"
+        },
+        {
           "path": "P2M/Sol/S_KaehlerDifferential_span_D_eq_top_of_transcendental.lean",
           "blob_sha": "62cebec749ca25bd32466347f9a29aee5e5ab11c",
           "role": "S5 curve-over Laurent/Kähler dependency: constructs a one-element basis and identifies its span with the top submodule (proof module)"
@@ -2978,9 +3023,19 @@
           "role": "S5 Abel–Jacobi converse: builds a slash-invariant residue form, a meromorphic function with character, and an exponential cusp-form correction"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_norm_multiplier_eq_one_and_abelJacobi_add_petersson_mem_periodLattice.lean",
+          "blob_sha": "91d289fabfc40aa416a4cd7578d5d5ce1923a310",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Norm-one multiplier and Petersson-period correction from the Abel–Jacobi lattice condition (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_pt_eq_of_mem.lean",
           "blob_sha": "5e5504805e65cf69d5f8798566883d6ec5fc884d",
           "role": "S5 complex-place point identification: proof that a place containing the coefficient-embedded j parameter is represented by an upper-half-plane point"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_realize_mul_deriv_realize_eq_div_add.lean",
+          "blob_sha": "119fddb8cc379a076f32b06889c69d66f29bbd8c",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Realization identity for a quotient derivative on the complex-place dictionary (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_slashInvariant_residue_eq_of_degree_eq_zero.lean",
@@ -3228,6 +3283,11 @@
           "role": "S5 JZero complex-place construction: builds the valuation/meromorphic-order dictionary from Laurent q-expansions and realizations (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_exists_eq_const_of_norm_multiplier_eq_one.lean",
+          "blob_sha": "766ee6b30463876e4239da61addc525bd26d6b4a",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Constancy of a multiplier with unit norm (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_exists_gamma0_qExpansion_div_eq_jqNModC.lean",
           "blob_sha": "05d33cecca697c06204e197fab05156f829baed0",
           "role": "S5 JZero complex-place construction: uses the E4/discriminant expression, degeneracy of modular forms and Laurent q-parameter coefficient uniqueness (proof module)"
@@ -3236,6 +3296,11 @@
           "path": "P2M/Sol/S_ModularCurve_exists_hasEquivariantPrimitive.lean",
           "blob_sha": "ce6d4675ca9bde12ff65a7a0e9a6b5a564c58f6f",
           "role": "S5 JZero period-map foundation: constructs the primitive using periodicity and the equivariance cocycle (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_isBigO_slash_realize_mul_deriv_realize_of_forall_ordDifferential_nonneg.lean",
+          "blob_sha": "0509558c77ec5fcbff4037a2375a926bc6fee6c7",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Growth bound for the slash-realized derivative under nonnegative differential orders (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_exists_isParabolicHom_apply_eq_period.lean",
@@ -3376,6 +3441,11 @@
           "path": "P2M/Sol/S_ModularCurve_finrank_parabolicHoms_le_two_mul_finrank_cuspForm.lean",
           "blob_sha": "5af7d506728673567e440479decd4fa5e3afbd3d",
           "role": "S5 Abel–Jacobi converse direct dependency: parabolic-hom/cusp-form dimension comparison (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_finrank_parabolicHoms_le_two_mul_genusFormula.lean",
+          "blob_sha": "100376ea7247b11bb281b75784a29e32092185e7",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Parabolic-hom dimension bound in terms of the genus formula (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_finrank_periodLattice_eq_two_mul_genusFF.lean",
@@ -4236,6 +4306,11 @@
           "path": "P2M/Sol/S_ModularCurve_periodLatticeHeckeStable.lean",
           "blob_sha": "3dbd89d006493191ce1c4f19bb7fe3af9bbac3e0",
           "role": "S5 JZero period-map foundation: compares period functionals with the Hecke matrix families (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_petersson_mem_periodLattice_iff_re_period_int.lean",
+          "blob_sha": "dd37159d05baaaa6fcb04a94c5f6122d2e268082",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Petersson period-lattice membership characterized by integral real periods (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_PhiGen_aeval_jq_intCoeffs_descent.lean",
@@ -5223,9 +5298,34 @@
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_dCoordGenerates_of_isCurveOver.lean",
+          "blob_sha": "1fd6eb6207dd3e5f14422ecc2f808348d3d54b7e",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Generation of the Kähler differential module by dCoord (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_essFiniteType_of_transcendental_of_finiteDimensional.lean",
+          "blob_sha": "d04352e154ad4173514225c813044550445db5b6",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Essential finite type from transcendence and finite dimensionality (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_ordDifferential_eq_neg_one_of_ne.lean",
+          "blob_sha": "e767af3a5b429c4c2a37d6efa5b662339cfee3897d",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Existence of a differential with prescribed negative order away from a point (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_finiteDimensional_adjoin_of_transcendental.lean",
           "blob_sha": "ef244d8a2107b6ecb930fdf4111aa099007aaf97",
           "role": "S5 Igusa generic-fibre field input: finite-dimensionality of the field extension generated by a transcendental element's algebraic context (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed_of_transcendental.lean",
+          "blob_sha": "ab6ea45bd16899ba44899843fee7736989204dee",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Function-field Riemann–Roch over an algebraically closed constant field (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_hasCanonicalDivisor_of_isCurveOver.lean",
+          "blob_sha": "70c40761854cd1eedc8f4785699a5f2aebe12c55",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Existence of a canonical divisor for a curve-over field (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_hasPrincipalDivisors_adjoin_of_transcendental.lean",
@@ -6208,6 +6308,11 @@
           "role": "S5 JZero period-map foundation: finite-dimensionality of cusp forms for Gamma0 (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_CuspForm_genusFormula_le_finrank_gamma0_weight_two.lean",
+          "blob_sha": "300acfa6558d6355d8b91bb9b425510110f08f89",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Genus-formula lower bound for the Gamma0 weight-two cusp-form dimension (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_CuspForm_newformBadPrimeCoeff.lean",
           "blob_sha": "8eb4467e7a013ba2d83e50fd8989718872d39608",
           "role": "S5 newform bad-prime coefficient theorem"
@@ -7063,6 +7168,11 @@
           "role": "S5 curve-over Laurent/Kähler dependency: the Kähler differential of a transcendental generator is nonzero (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_KaehlerDifferential_exists_unique_smul_D_of_transcendental.lean",
+          "blob_sha": "832c90da07fc4cb7975777517491eb4640fb7609",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Unique generator of Kähler differentials under transcendence (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_KaehlerDifferential_span_D_eq_top_of_transcendental.lean",
           "blob_sha": "ec27f54c7d6f7fcaf2b873f3bbd43bfcc4ed0640",
           "role": "S5 curve-over Laurent/Kähler dependency: the Kähler differential of a transcendental generator spans the full module (theorem wrapper)"
@@ -7198,9 +7308,19 @@
           "role": "S5 Abel–Jacobi converse: theorem wrapper for meromorphic realization with prescribed ramification-weighted divisor orders"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_norm_multiplier_eq_one_and_abelJacobi_add_petersson_mem_periodLattice.lean",
+          "blob_sha": "d7ac04ad37e32ebd7a2e461e77af0eca0ed111ca",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Norm-one multiplier and Petersson-period correction from the Abel–Jacobi lattice condition (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_pt_eq_of_mem.lean",
           "blob_sha": "abf70400e61c4802fee7586f405f862949c65997",
           "role": "S5 complex-place point identification: theorem wrapper matching a place to a complex upper-half-plane point"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_realize_mul_deriv_realize_eq_div_add.lean",
+          "blob_sha": "8e268caf87bb0a79eb1c51e8c2268704be54d5b4",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Realization identity for a quotient derivative on the complex-place dictionary (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_slashInvariant_residue_eq_of_degree_eq_zero.lean",
@@ -7448,6 +7568,11 @@
           "role": "S5 JZero complex-place construction: construction of the complex-place dictionary on the modular function field (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_exists_eq_const_of_norm_multiplier_eq_one.lean",
+          "blob_sha": "1217e670173fb01ec6a43798da01ea5f4b244647",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Constancy of a multiplier with unit norm (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_exists_gamma0_qExpansion_div_eq_jqNModC.lean",
           "blob_sha": "ee508a50189b12e08ce8356c220b8a3f197229b3",
           "role": "S5 JZero complex-place construction: modular-form representation of the level-N j-series as a quotient of q-expansions (theorem wrapper)"
@@ -7456,6 +7581,11 @@
           "path": "Theorems/Thm_ModularCurve_exists_hasEquivariantPrimitive.lean",
           "blob_sha": "114a7422011212dce8139eba361be0a82eb23ebb",
           "role": "S5 JZero period-map foundation: equivariant primitive for a weight-two cusp form with cusp limits (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_isBigO_slash_realize_mul_deriv_realize_of_forall_ordDifferential_nonneg.lean",
+          "blob_sha": "886aac1043291a373b853da6cce2a9e5c6982224",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Growth bound for the slash-realized derivative under nonnegative differential orders (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_exists_isParabolicHom_apply_eq_period.lean",
@@ -7596,6 +7726,11 @@
           "path": "Theorems/Thm_ModularCurve_finrank_parabolicHoms_le_two_mul_finrank_cuspForm.lean",
           "blob_sha": "e9966496de29c4c63dc3a093931b8b52845d93b3",
           "role": "S5 Abel–Jacobi converse direct dependency: parabolic-hom/cusp-form dimension comparison (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_finrank_parabolicHoms_le_two_mul_genusFormula.lean",
+          "blob_sha": "1e523890e7cae3700fd6302cda9424694bc7e6e4",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Parabolic-hom dimension bound in terms of the genus formula (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_finrank_periodLattice_eq_two_mul_genusFF.lean",
@@ -8441,6 +8576,11 @@
           "path": "Theorems/Thm_ModularCurve_periodLatticeHeckeStable.lean",
           "blob_sha": "a41a06cbddd99e0180c09898f8a06eb9f3064e34",
           "role": "S5 JZero period-map foundation: Hecke stability of the period lattice (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_petersson_mem_periodLattice_iff_re_period_int.lean",
+          "blob_sha": "b00178475b5e7b21fe8fb3d5b5cd6cdf631cae3e",
+          "role": "S5 Abel–Jacobi converse recursive dependency: Petersson period-lattice membership characterized by integral real periods (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_PhiGen_aeval_jq_intCoeffs_descent.lean",

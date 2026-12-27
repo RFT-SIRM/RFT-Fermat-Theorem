@@ -1094,6 +1094,47 @@ Supporting definitions:
 
 These are not included in the 24 pins of this section. Their theorem wrappers and solution bodies must be inspected and pinned in the next pass before the Abel–Jacobi converse dependency graph can be called complete. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
+## 6.42 Abel–Jacobi converse: canonical-divisor, differential, realization and period-norm support
+
+Section 6.41 left direct custom imports beneath the converse proof. Section 6.42 pins 13 theorem-wrapper/solution pairs and two supporting definitions (28 source pins).
+
+The new theorem pairs cover:
+- canonical-divisor existence and Kähler differential generation;
+- essential finite type and function-field Riemann–Roch over an algebraically closed constant field;
+- a distinguished meromorphic differential with prescribed order;
+- realization of the modular-form quotient derivative and its growth bound;
+- parabolic-hom dimension and weight-two cusp-form genus/dimension comparison;
+- multiplier constancy, norm/Petersson-period correction and the Petersson real-period criterion.
+
+The two definitions supply a place uniformizer with order one and its Kähler dCoord identity, and a finite-covolume Gamma0 fundamental set with compact truncations.
+
+The direct custom imports below these 13 solution bodies are 17 theorem modules and four definitions:
+- `AlgebraicCurve.exists_separating_transcendental_of_perfectField`
+- `AlgebraicCurve.isCurveOver_ratFunc`
+- `AlgebraicCurve.functionFieldRiemannRoch_of_isAlgClosed_of_isCurveOver`
+- `ModularCurve.Period_six_mul_finrank_parabolicHoms_add_le_index`
+- `ModularCurve.natCard_fixedPoints_S_cosets_Gamma0_eq_nuTwo`
+- `ModularCurve.natCard_fixedPoints_ST_cosets_Gamma0_eq_nuThree`
+- `ModularCurve.CuspSpace_card_cuspSpace_eq_cuspCount`
+- `ModularCurve.exists_cuspForm_coeffMap_diffQExpBar_eq_qExpansion_of_mem_regularDifferentialsBar`
+- `ModularCurve.diffQExpBar_injective_of_neZero`
+- `AlgebraicCurve.finite_and_finrank_regularDifferentials_eq_genus`
+- `CongruenceSubgroup.one_mem_strictPeriods_Gamma0`
+- `ModularCurve.exists_cuspForm_petersson_eq`
+- `ModularCurve.ComplexPlaceDictionary_multiplier_eq_exp_of_abelJacobi_add_petersson_eq_zero`
+- `ModularCurve.integral_petersson_gammaFundamentalSet_eq_sum_conj_period_mul_edgeIntegral`
+- `ModularCurve.sum_period_mul_edgeIntegral_eq_zero`
+- `ModularCurve.exists_mem_periodLattice_eq_sum_intCast_mul_edgeIntegral_of_isParabolicHom`
+- `ModularCurve.exists_isParabolicHom_sum_intCast_mul_edgeIntegral_eq_period`
+
+Supporting definitions:
+- `AlgebraicCurve.CanonicalDivisor`
+- `AlgebraicCurve.RiemannRochRows`
+- `ModularCurve.CuspSpace`
+- `ModularCurve.HeckeDifferential`
+
+These imports are listed in data/audit-status.json and remain open for the next pass. Section 6.42 closes only the selected direct layer; it does not close the entire Abel–Jacobi converse graph or S5. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite
