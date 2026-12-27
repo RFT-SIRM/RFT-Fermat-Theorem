@@ -62,3 +62,7 @@ The local statement bridge was checked on commit `6a5c252302f43c586bf27d3ae22b3a
 | FLT-SOURCE-001 | The exponent reduction and Frey-package construction are documented against immutable external source files. | SOURCE_AUDITED | S1 and S2 source-audited; S3 partially audited. The p ≥ 17 dependency graph and S4–S6 remain open. |
 
 The detailed record is [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md).
+
+### Machine-readable stage boundary
+
+The six-stage status is maintained in [data/audit-status.json](data/audit-status.json). It deliberately separates local kernel verification from external source inspection and proof-path navigation.
