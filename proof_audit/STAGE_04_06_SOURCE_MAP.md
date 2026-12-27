@@ -137,3 +137,8 @@ Section 6.8 maps the FVect devissage data from the DVR/Galois p-extension throug
 ## S5 greatest/least Hopf-order and FVect comparison chain
 
 Section 6.9 records the greatest integral Hopf order, Cartier-dual/predual least order, FVect generator/profile normal form, Raynaud valuation-profile bound and map/comap order equality. Their direct theorem/proof imports are pinned in data/source-pins.json. Broader Mathlib algebra and Noetherian foundations remain a separate transitive boundary.
+
+
+## S5 Tate/Kummer finite-flat p-torsion chain
+
+Section 6.10 maps the Kummer carrier and its Hopf/convolution-character proofs, the Tate p-torsion finite-flat prolongation split into p≥5 and p<5, the underlying Tate torsion parametrization, and the sign-twisted Weierstrass transfer to rational localization. The immediate inspected theorem/proof modules are pinned in data/source-pins.json. The NeronExtension ExtN finite-point, valuation and Galois-stability chain remains open.

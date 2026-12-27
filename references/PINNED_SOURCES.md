@@ -453,3 +453,117 @@ These 42 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_HopfOrder_isHopfOrder_comap_hopfKer.lean | b5f726929f3d2231c961ae5dda47ff9e429692f5 | Hopf-kernel comap Hopf-order proof |
 | Theorems/Thm_HopfAlgebra_FVect_hopfOrder_eq_of_le.lean | 645b1c9a7f65e6681b8804d908243050ce25f242 | FVect Hopf-order equality theorem wrapper |
 | P2M/Sol/S_HopfAlgebra_FVect_hopfOrder_eq_of_le.lean | 3c9386ac7a20d1b2c438366773a37a1c740ec9df | Greatest/least FVect Hopf-order equality proof |
+
+
+## 14. File-level pins for the S5 Tate/Kummer finite-flat p-torsion audit
+
+These 106 external FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. They cover the Kummer carrier and Hopf/convolution-character proofs, the Tate p-torsion branches for p≥5 and p=2,3, the Tate torsion parametrization and the peu-ramifiée Weierstrass transfer through sign twist and rational localization.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| Definitions/Def_PadicInt_KummerCarrier.lean | 3215ba0e0cc6c7f65dfd5a18c25babe93ddfb9a6 | Kummer carrier: product of finite root algebras over Z_p |
+| Definitions/Def_WeierstrassCurve_EDSEngine.lean | 1baedebf5d82fbcf4a1d543f7a7582ac96edcfc5 | EDS infrastructure used for torsion-point integrality and cardinality |
+| Definitions/Def_EllipticCurve_DivisionPolynomialOmega.lean | b42206dba71cd434cd2ed50ed72520822b7c0192 | Division-polynomial data for elliptic-curve torsion detection |
+| Definitions/Def_Compat_Mathlib430.lean | 223d485d38257f10578cc48c37a733df666c1e08 | Compatibility definitions imported by the EDS engine |
+| Definitions/Def_WeierstrassCurve_VariableChangePointEquiv.lean | 93376fed97aefdb39c2ff3173013fbb5c1288d12 | Point-level equivalence induced by Weierstrass variable change |
+| Definitions/Def_TateCurve_QSeries.lean | fa57bb4b6aca04d32cbe6afa79b02dac09eaa21b | Tate-curve q-series and norm estimates |
+| Theorems/Thm_PadicInt_exists_finiteFlat_kummerHopf_withConv_aeval.lean | d491bea62f4a53f0f32d3a28c50c3a0cf3828811 | finite-flat Kummer Hopf carrier from evaluation maps (theorem wrapper) |
+| P2M/Sol/S_PadicInt_exists_finiteFlat_kummerHopf_withConv_aeval.lean | fa4f69e454c9b1f632589214e1ae85a2ed13c15b | finite-flat Kummer Hopf carrier from evaluation maps (proof module) |
+| Theorems/Thm_PadicInt_exists_finiteFlat_kummerHopf_withConv_equiv_of_nnnorm_eq_one.lean | b7d1297987c3eb9fac9c5646af49b4554836ece7 | Kummer convolution characters and Galois action (theorem wrapper) |
+| P2M/Sol/S_PadicInt_exists_finiteFlat_kummerHopf_withConv_equiv_of_nnnorm_eq_one.lean | b3ac46614bc18bf56a6344a8da243404080a8ea2 | Kummer convolution characters and Galois action (proof module) |
+| Theorems/Thm_PadicInt_KummerCarrier_bialgebra_axioms.lean | 51185585dce45ead1abb2599704251fc9f34e36a | Kummer carrier bialgebra structure (theorem wrapper) |
+| P2M/Sol/S_PadicInt_KummerCarrier_bialgebra_axioms.lean | 43f9e6227c0f8b3cdd9b3a6df02b9baec5d46fe1 | Kummer carrier bialgebra structure (proof module) |
+| Theorems/Thm_PadicInt_KummerCarrier_exists_antipode.lean | 46bf7f7a4ffde39d6ec17e7ded120bb19913f11b | Kummer carrier antipode (theorem wrapper) |
+| P2M/Sol/S_PadicInt_KummerCarrier_exists_antipode.lean | be2af3f76f9680e4445e8197abb00c1d3a55ed32 | Kummer carrier antipode (proof module) |
+| Theorems/Thm_PadicInt_KummerCarrier_evalAt_bijective_convHom.lean | 03e52c8314527030bc1d31977c8d5148d4aa3145 | Evaluation classification of Kummer convolution homomorphisms (theorem wrapper) |
+| P2M/Sol/S_PadicInt_KummerCarrier_evalAt_bijective_convHom.lean | 817ad81b0dd57b9e98add1c8b6057a0898a81e19 | Evaluation classification of Kummer convolution homomorphisms (proof module) |
+| Theorems/Thm_PadicInt_KummerCarrier_comul_coassoc.lean | 005ac8d68c21a6c73c4e983f2f7d54615b4fecb3 | Kummer carrier comultiplication coassociativity (theorem wrapper) |
+| P2M/Sol/S_PadicInt_KummerCarrier_comul_coassoc.lean | 7db0e6576b3ef87e6a6b9a8a2413ffcd4f2fed6b | Kummer carrier comultiplication coassociativity (proof module) |
+| Theorems/Thm_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation_of_lt_five.lean | 793edf6ef551fecb77318b042ed4f19122819401 | Small-prime Tate finite-flat prolongation, p<5 (theorem wrapper) |
+| P2M/Sol/S_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation_of_lt_five.lean | 0da1192db984c5f3065b3015fcca69939b9cfbd7 | Small-prime Tate finite-flat prolongation, p<5 (proof module) |
+| Theorems/Thm_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation_of_eq_two.lean | 88327dd86ca8a8a12a2aebd82415529f865765e6 | Tate finite-flat prolongation at p=2 (theorem wrapper) |
+| P2M/Sol/S_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation_of_eq_two.lean | a6e0e791fe60f0cfbe8d3f88027c21511df0a8e5 | Tate finite-flat prolongation at p=2 (proof module) |
+| Theorems/Thm_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation_of_eq_three.lean | 2e3dacffaa441d5a964001defcbf320a844ca412 | Tate finite-flat prolongation at p=3 (theorem wrapper) |
+| P2M/Sol/S_TateCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_dvd_valuation_of_eq_three.lean | 31051aa4f499a613b091207f86d1b00ca831daaf | Tate finite-flat prolongation at p=3 (proof module) |
+| Theorems/Thm_Padic_exists_complete_algClosed_isometry_algebraicClosure.lean | 233d8e505ff176bf673a40a1ed26c8a3e388e0db | Completion/isometry construction for the p-adic algebraic closure (theorem wrapper) |
+| P2M/Sol/S_Padic_exists_complete_algClosed_isometry_algebraicClosure.lean | 0e58bd1ccc11944988b09e6d2052fe570cb57e57 | Completion/isometry construction for the p-adic algebraic closure (proof module) |
+| Theorems/Thm_WeierstrassCurve_Affine_Point_isIntegral_of_smul_eq_zero.lean | 99223ffab2020458692d0f5f1cdda8932a0036b4 | Integrality of a torsion point from scalar annihilation (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_Affine_Point_isIntegral_of_smul_eq_zero.lean | 74caa54014e62e93bf5e93b8a775fd2742e3f3ca | Integrality of a torsion point from scalar annihilation (proof module) |
+| Theorems/Thm_WeierstrassCurve_card_torsion_of_isAlgClosed.lean | 8d52dba039388d1dcf54433585432ebc2c883e8a | Elliptic-curve torsion cardinality over an algebraically closed field (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_card_torsion_of_isAlgClosed.lean | 865709609f50e0e2ef445df7c01d01768ca731c5 | Elliptic-curve torsion cardinality over an algebraically closed field (proof module) |
+| Theorems/Thm_TateCurve_exists_primitiveRoot_equiv_torsion_algebraicClosure_padic_of_five_le.lean | 36aff633baf88a2df314dd7adc3ddf9d6c67fc14 | Galois-equivariant Tate p-torsion parametrization for p≥5 (theorem wrapper) |
+| P2M/Sol/S_TateCurve_exists_primitiveRoot_equiv_torsion_algebraicClosure_padic_of_five_le.lean | 02797c799313918cd07c869356c9e4a325339570 | Galois-equivariant Tate p-torsion parametrization for p≥5 (proof module) |
+| Theorems/Thm_TateCurve_tateTorsionEquiv_add.lean | 8d9e511b0ba968aedea4bd4a774f3ced39ca1633 | Additivity of the Tate torsion parametrization (theorem wrapper) |
+| P2M/Sol/S_TateCurve_tateTorsionEquiv_add.lean | 25d9bda1964fa327695a873e09806b469d4b47ec | Additivity of the Tate torsion parametrization (proof module) |
+| Theorems/Thm_TateCurve_tateTorsionPoint_decomp.lean | a070ab017aa62f6067eb0d6dc11306096f6f011b | Decomposition of Tate torsion into root-of-unity and q directions (theorem wrapper) |
+| P2M/Sol/S_TateCurve_tateTorsionPoint_decomp.lean | 02f8de469deecdfe7b3c944292f7d70fc773bfa4 | Decomposition of Tate torsion into root-of-unity and q directions (proof module) |
+| Theorems/Thm_TateCurve_tateTorsionPoint_snd_eq_nsmul.lean | d2945de9e9131b61251e1d0ef05078eca846f806 | Cyclic second coordinate of Tate torsion parametrization (theorem wrapper) |
+| P2M/Sol/S_TateCurve_tateTorsionPoint_snd_eq_nsmul.lean | da0f2239aa59bf8c3c04d9d21631db46e37385b7 | Cyclic second coordinate of Tate torsion parametrization (proof module) |
+| Theorems/Thm_TateCurve_tateTorsionPoint_map.lean | 667c150ff00ffa11688c427bf4a0dc7be13aa21c | Galois action on Tate torsion parametrization (theorem wrapper) |
+| P2M/Sol/S_TateCurve_tateTorsionPoint_map.lean | 2ead3820e76afbb988992cece7d5e71fa54942b3 | Galois action on Tate torsion parametrization (proof module) |
+| Theorems/Thm_TateCurve_torsionBy_baseChange_bijective_algebraicClosure_padic.lean | 09e7c44ab549e3325b3387ba5dbf214d8c1f3b24 | Base-change bijectivity on Tate p-torsion (theorem wrapper) |
+| P2M/Sol/S_TateCurve_torsionBy_baseChange_bijective_algebraicClosure_padic.lean | f1963db1171d221486000f2bdeaf6a0947e98110 | Base-change bijectivity on Tate p-torsion (proof module) |
+| Theorems/Thm_TateCurve_tpow_succ_point_eq_add.lean | d70dfefb35641fce63271ef1197f0edbf0da6078 | Addition along powers of the Tate q-parameter (theorem wrapper) |
+| P2M/Sol/S_TateCurve_tpow_succ_point_eq_add.lean | 9c7daae7b173968d7d5bedca03bbcc12223c4fa2 | Addition along powers of the Tate q-parameter (proof module) |
+| Theorems/Thm_WeierstrassCurve_Affine_Point_smul_some_eq_zero_iff.lean | 8c28fe9d7b96d256c47d841e3e244e68452f2851 | Point scalar-annihilation criterion (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_Affine_Point_smul_some_eq_zero_iff.lean | 5ac92645c81846438891fe1c002b42f5bb870d05 | Point scalar-annihilation criterion (proof module) |
+| Theorems/Thm_WeierstrassCurve_Affine_Point_eval_psiSq_eq_zero_of_smul_eq_zero.lean | 363914be5fb9df71d86a8879db7cca0df7960154 | Division-polynomial vanishing from torsion (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_Affine_Point_eval_psiSq_eq_zero_of_smul_eq_zero.lean | 38bd3a6985038db45e734c289a05dd51ef40585e | Division-polynomial vanishing from torsion (proof module) |
+| Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_tateParameter_of_peuRamifiee.lean | 938fefb7f8d49be7e4267032fee9370d7a43a135 | Transfer of Tate finite-flat torsion to a peu-ramifiée Weierstrass model (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_tateParameter_of_peuRamifiee.lean | 01c0c00cd48505e0130b666e548eccbccaea7b2a | Transfer of Tate finite-flat torsion to a peu-ramifiée Weierstrass model (proof module) |
+| Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_ratLocalizedAt_of_padicInt.lean | d0ded046dea920a0432f953ba678d40e5184df79 | Transport of the p-adic finite-flat model to rational localization (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_ratLocalizedAt_of_padicInt.lean | 26e890c97c9173c015d16649094ac74f4a8ecf89 | Transport of the p-adic finite-flat model to rational localization (proof module) |
+| Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_signTwist_addEquiv_of_odd_of_not_isSquare.lean | 4f7b9e73c108002336bd271956b7e1a67885ccb2 | Finite-flat torsion transfer through the odd nonsquare sign twist (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_padicInt_of_signTwist_addEquiv_of_odd_of_not_isSquare.lean | 6ec434cec77a955a2aefeb2816d8390b55d6c5c2 | Finite-flat torsion transfer through the odd nonsquare sign twist (proof module) |
+| Theorems/Thm_WeierstrassCurve_exists_addEquiv_point_tateCurve_signTwist_of_variableChange_galois_signBehavior.lean | b2a9974b838ad1e16d7eb40827797055485dc178 | Point-level Weierstrass/Tate sign-twist equivalence (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_exists_addEquiv_point_tateCurve_signTwist_of_variableChange_galois_signBehavior.lean | b8ea3d87468079bf4a3304b2fa9b7610461324cd | Point-level Weierstrass/Tate sign-twist equivalence (proof module) |
+| Theorems/Thm_WeierstrassCurve_exists_addEquiv_torsion_tateCurve_signTwist_of_variableChange_galois_signBehavior.lean | 91a549461b7788c3294372b1db276f4b1a181f8c | Torsion-level Weierstrass/Tate sign-twist equivalence (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_exists_addEquiv_torsion_tateCurve_signTwist_of_variableChange_galois_signBehavior.lean | b41c21a63497c6755090a47efbca2da0cceb009e | Torsion-level Weierstrass/Tate sign-twist equivalence (proof module) |
+| Theorems/Thm_WeierstrassCurve_exists_variableChange_tateCurve_algebraicClosure_galois_signBehavior.lean | 191b0e9fbb5f9b4d666dfe42b7ce48f037726f06 | Galois sign behaviour of Tate-curve variable change (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_exists_variableChange_tateCurve_algebraicClosure_galois_signBehavior.lean | cf3119eb5d497968ce39a5ee83b5b9b01c6a51bd | Galois sign behaviour of Tate-curve variable change (proof module) |
+| Theorems/Thm_WeierstrassCurve_exists_variableChange_tateCurve_galois_signBehavior_of_stabilizer.lean | 2e1c306cb3a816d5ad459c3110c73333d70b5d8e | Galois stabilizer criterion for Tate variable change (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_exists_variableChange_tateCurve_galois_signBehavior_of_stabilizer.lean | dc2ef84ee4b8bcaaf54ce7b61bdff2724d81b1c6 | Galois stabilizer criterion for Tate variable change (proof module) |
+| Theorems/Thm_WeierstrassCurve_variableChange_smul_eq_self_iff_of_tateNormalForm.lean | d379dd17a62b3bff80a46b5fe39796ed04f08d1e | Tate normal-form stabilizer criterion (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_variableChange_smul_eq_self_iff_of_tateNormalForm.lean | e14f8c12a2985745cfd1b35adce220f4a20d38eb | Tate normal-form stabilizer criterion (proof module) |
+| Theorems/Thm_TateCurve_nnnorm_c_six.lean | 9a4c9837df05c61f6c80ede8016c88ed321e9b06 | Tate c6 norm lemma (theorem wrapper) |
+| P2M/Sol/S_TateCurve_nnnorm_c_six.lean | aa6f14c4cc19c6b327b313fe85aca2418290c22e | Tate c6 norm lemma (proof module) |
+| Theorems/Thm_WeierstrassCurve_exists_variableChange_map_of_j_eq_of_sq_factored.lean | ad46eef936a8f8e7564c09ffc81dcec1d53138b4 | Variable-change map from j-invariant equality (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_exists_variableChange_map_of_j_eq_of_sq_factored.lean | 457cddbfc432be0be37c9ef88ea96d565ca8bb72 | Variable-change map from j-invariant equality (proof module) |
+| Theorems/Thm_TateCurve_nnnorm_twistParam_curve_eq_one.lean | e2b1d3443c1c9ae69a00d704ea46f68908806c1a | Tate twist-parameter norm relation (theorem wrapper) |
+| P2M/Sol/S_TateCurve_nnnorm_twistParam_curve_eq_one.lean | 7edb1be9dcb13e8a4a19dea05a7d74fcb74c10ee | Tate twist-parameter norm relation (proof module) |
+| Theorems/Thm_WeierstrassCurve_nnnorm_twistParam_eq_one.lean | 7925480f36a330b1b1ab8785e86d1f3ffa144798 | Weierstrass twist-parameter norm relation (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_nnnorm_twistParam_eq_one.lean | dccc6dd5888ad509fd7202b410aab91fd6d2b564 | Weierstrass twist-parameter norm relation (proof module) |
+| Theorems/Thm_TateCurve_nnnorm_c4.lean | 82d90b36d74babe8598913879cb8130d152f9139 | Tate c4 norm lemma (theorem wrapper) |
+| P2M/Sol/S_TateCurve_nnnorm_c4.lean | 42ab8c953e0199504cc801748379daac76266e91 | Tate c4 norm lemma (proof module) |
+| Theorems/Thm_TateCurve_nnnorm_Delta.lean | b69b1aea4f10001b266390ec3c9ddd10940c58f5 | Tate discriminant norm lemma (theorem wrapper) |
+| P2M/Sol/S_TateCurve_nnnorm_Delta.lean | f61e3cf97cfeb39574b0522d9467d4f38dc66ae0 | Tate discriminant norm lemma (proof module) |
+| Theorems/Thm_WeierstrassCurve_Affine_Point_vcInvFun_add.lean | 9aa1a0da8e0c821ff697c01058333ba1683bd122 | Additivity of the inverse variable-change point map (theorem wrapper) |
+| P2M/Sol/S_WeierstrassCurve_Affine_Point_vcInvFun_add.lean | 1f15a16634107da49dcfd4ffe712cd5beeb61138 | Additivity of the inverse variable-change point map (proof module) |
+| Theorems/Thm_HopfAlgebra_exists_signTwist_linearEquiv_padicInt_of_odd.lean | 9c9d6649459f8e2cd0ac999b3034b63d83d60134 | Linear sign-twist equivalence over Z_p for odd p (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_exists_signTwist_linearEquiv_padicInt_of_odd.lean | 550fc582f0d4cd40cbfb951fa417d3d34d719a7e | Linear sign-twist equivalence over Z_p for odd p (proof module) |
+| Theorems/Thm_HopfAlgebra_exists_signTwist_withConv_mulEquiv_of_linearEquiv_padicInt.lean | 23656a45545a752eff47294f98d5b165ea18b893 | Convolution-multiplicative sign-twist equivalence (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_exists_signTwist_withConv_mulEquiv_of_linearEquiv_padicInt.lean | 4e24f1235e40086396cc8ab762c2a47d2d598197 | Convolution-multiplicative sign-twist equivalence (proof module) |
+| Theorems/Thm_HopfAlgebra_exists_signTwist_withConv_equiv_formula_of_linearEquiv_padicInt.lean | 4705d17b0248aea67d506ecdab70aa5922f0ba6f | Explicit formula for the sign-twist convolution equivalence (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_exists_signTwist_withConv_equiv_formula_of_linearEquiv_padicInt.lean | 794500acafcb8ede28127db5a20923ba34ac4f60 | Explicit formula for the sign-twist convolution equivalence (proof module) |
+| Theorems/Thm_HopfAlgebra_withConv_mul_signTwist_of_formula_of_linearEquiv_padicInt.lean | 9436002773be4623ed0025d512e5d50f7a51c0d5 | Convolution multiplication compatibility for sign twist (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_withConv_mul_signTwist_of_formula_of_linearEquiv_padicInt.lean | eeba81e28a8b15197dae8dcee1da02ef5a3c7e0e | Convolution multiplication compatibility for sign twist (proof module) |
+| Theorems/Thm_HopfAlgebra_signTwist_galois_of_formula_of_linearEquiv_padicInt.lean | 760b0222b3737ca0936ade66427ec62e58def0c1 | Galois compatibility of the sign twist (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_signTwist_galois_of_formula_of_linearEquiv_padicInt.lean | 49d6d600381a4af8ebe211ca92a03bb7bab87214 | Galois compatibility of the sign twist (proof module) |
+| Theorems/Thm_HopfAlgebra_signTwist_comul_coassoc_padicInt.lean | 6730480de5f9996232f889ebed068d83de277e8c | Coassociativity of sign-twisted comultiplication (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_signTwist_comul_coassoc_padicInt.lean | ab91b569fb81b08a465720bdd63208eee6414b56 | Coassociativity of sign-twisted comultiplication (proof module) |
+| Theorems/Thm_HopfAlgebra_signTwist_comul_mul_padicInt.lean | 0cd6b4d4e7b417dfd0d236780a4977bd02220065 | Multiplicativity of sign-twisted comultiplication (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_signTwist_comul_mul_padicInt.lean | f2d6578fb8b172e1d3ec5494bde0ccce0af6d0ec | Multiplicativity of sign-twisted comultiplication (proof module) |
+| Theorems/Thm_HopfAlgebra_signTwist_antipode_mul_comul_padicInt.lean | bd9d0ab333028e2685d5fc2eadf3c21b29b7f6dd | Antipode identity for sign-twisted comultiplication (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_signTwist_antipode_mul_comul_padicInt.lean | c2cbdfcc3ab7b627d57a93aa663491740f162fbd | Antipode identity for sign-twisted comultiplication (proof module) |
+| Theorems/Thm_HopfAlgebra_signTwist_coassoc_linearTerm_padicInt.lean | 249226902d25b8fb0b8f6df07f1ba7dff06835f9 | Linear-term coassociativity for sign twist (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_signTwist_coassoc_linearTerm_padicInt.lean | 3102af8835dc21d389b1c29c88cef3c0d16163c0 | Linear-term coassociativity for sign twist (proof module) |
+| Theorems/Thm_HopfAlgebra_map_antipode_comul_of_isCocomm.lean | b27bb62d44af2091c8d04d328a03eef3504046e2 | Antipode/comultiplication compatibility for cocommutative Hopf algebras (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_map_antipode_comul_of_isCocomm.lean | 0dbaf96b1bb40db723a8a83bd9c332c4441d4a5c | Antipode/comultiplication compatibility for cocommutative Hopf algebras (proof module) |
+| Theorems/Thm_HopfAlgebra_comul_antipode.lean | 617923428eb529e73814c7c3af34fee3a6a66b1e | Comultiplication/antipode convolution identity (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_comul_antipode.lean | 4060e1e95af322e1ea3150ddfdc050d771827f7d | Comultiplication/antipode convolution identity (proof module) |
+| Theorems/Thm_HopfAlgebra_antipode_antipode.lean | 40351e49b8f38c1d56d4d146757c927253d5cd6f | Involutivity of the antipode (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_antipode_antipode.lean | 0a2654a72ac279f7d8b5376becfe0195f3a67d89 | Involutivity of the antipode (proof module) |
+| Theorems/Thm_HopfAlgebra_exists_signTwist_withConv_equiv_padicInt_of_odd_of_not_isSquare.lean | 65f605fd83e10192a804ee6299248e4831e6fc9d | Galois-equivariant sign-twist convolution equivalence for odd nonsquare case (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_exists_signTwist_withConv_equiv_padicInt_of_odd_of_not_isSquare.lean | efe8ab777ca4b67c461972c1a7467033df766ecc | Galois-equivariant sign-twist convolution equivalence for odd nonsquare case (proof module) |
+| Theorems/Thm_HopfAlgebra_exists_signTwist_withConv_mulEquiv_padicInt_of_odd_of_not_isSquare.lean | b36105c528cf7edf7b4e9a067c281f063559337d | Odd-prime nonsquare sign-twist convolution multiplication equivalence (theorem wrapper) |
+| P2M/Sol/S_HopfAlgebra_exists_signTwist_withConv_mulEquiv_padicInt_of_odd_of_not_isSquare.lean | 757a39bb1e8b7123520d0f25e2f25c21bfda90cb | Odd-prime nonsquare sign-twist convolution multiplication equivalence (proof module) |

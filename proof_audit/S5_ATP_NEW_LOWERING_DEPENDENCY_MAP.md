@@ -271,6 +271,37 @@ All direct custom theorem imports in this greatest/least, dual/predual, FVect-pr
 The direct custom Hopf-order comparison chain is source-pinned through greatest/least orders, Cartier dual/predual, FVect profiles, Raynaud's valuation-profile result, and map/comap equality. The next independent acceptance gate is the Tate/Kummer construction of the finite-flat torsion model and its valuative passage to ExtN. The abq-fibre/reduction-surjectivity/degeneracy branch, the Chebotarev/Eisenstein support chain and the line-by-line Ribet Theorem 6.1 comparison also remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.10 Tate/Kummer finite-flat prolongation of p-torsion
+
+### 6.10.1 The Kummer Hopf carrier over Z_p
+
+For a unit u in Z_p and each j in Z/p, the carrier is the product of the root algebras defined by X^p - u^j. Each factor is a finite free Z_p-module. The distinguished root satisfies z_j^p = u^j; the counit evaluates the zero-index factor at 1. The comultiplication is defined componentwise using the carry factor u^{-floor((a+b)/p)} and the tensor-product root z_a ⊗ z_b. The proof set establishes coassociativity, multiplicativity, counit and antipode, then proves that evaluation at a compatible p-th root gives the full set of convolution characters.
+
+The resulting Hopf algebra is finite, flat and cocommutative. When the norm of u is one and compatible primitive-root and p-th-root data are fixed, its convolution character group is identified with (Z/p × Z/p), with multiplication in the convolution monoid corresponding to addition in the parameter group. The solution also tracks the action of algebraic-closure automorphisms on the two coordinates.
+
+### 6.10.2 Tate-curve p-torsion: the valuation-divisibility condition
+
+The Tate-curve theorem assumes q ≠ 0, ‖q‖ < 1 in Q_p, and p divides the p-adic valuation of q. Under these hypotheses it constructs a finite-flat cocommutative Hopf algebra over Z_p together with an equivalence from its convolution characters to the p-torsion subgroup of the Tate curve over the algebraic closure of Q_p. The equivalence is additive and compatible with the Galois action.
+
+The proof is split into p ≥ 5 and p < 5. For p ≥ 5, the route uses the primitive-root parametrization of Tate torsion and the Kummer Hopf carrier. For p < 5, the proof dispatches the two possible prime cases p=2 and p=3, using the completed algebraic-closure isometry, the Kummer Hopf construction and the corresponding elliptic-curve point/torsion lemmas. The top-level theorem is the case split; it does not conceal one uniform argument for all primes.
+
+The Tate torsion parametrization dependencies are separately mapped: decomposition into root-of-unity and q directions, additivity, the cyclic second-coordinate identity, the q-power addition identity, Galois action, and bijectivity under base change to the algebraic closure.
+
+### 6.10.3 Transfer to a peu-ramifiée Weierstrass model
+
+The Weierstrass transfer theorem assumes a nonzero discriminant, p dividing the discriminant, p not dividing c4, a compatible p-adic valuation condition, and a Tate parameter q with the specified norm and c4 relation. It transports the Tate finite-flat p-torsion object through the sign-twisted additive equivalence to the p-torsion of the Weierstrass curve over the algebraic closure of Q_p.
+
+The sign-twist subgraph is explicit. It constructs the linear equivalence over Z_p for odd p, proves the sign-twisted comultiplication and antipode identities, obtains the corresponding convolution equivalence and Galois compatibility, and then transfers the point/torsion equivalence through the variable change. The supporting variable-change and twist-parameter norm lemmas are source-pinned alongside the main theorem/proof pairs.
+
+A second theorem transports the p-adic finite-flat Hopf algebra to the rational localization. It uses the previously pinned rational torsion Hopf algebra equivalence and the Hopf-order/base-change finite-flat theorem. This is the interface from the p-adic construction to the global arithmetic model.
+
+### 6.10.4 Direct source closure and remaining boundary
+
+This pass pins the Kummer carrier definitions, its Hopf structure and convolution-character classification; the p≥5 and p<5 Tate branches including p=2 and p=3; the Tate torsion parametrization and Galois/base-change lemmas; and the Weierstrass peu-ramifiée/sign-twist/rational-localization transfer.
+
+The source closure here concerns the inspected direct custom theorem/proof imports. It does not assert that every underlying Mathlib analytic estimate, division-polynomial theorem or full Tate-curve library dependency has been recursively audited. The next independent S5 boundary is the Neron-extension ExtN argument: construction of the finite ptsN Hopf quotient, factorization through the valuative model, Galois stability and the finPts closure/assembly chain. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

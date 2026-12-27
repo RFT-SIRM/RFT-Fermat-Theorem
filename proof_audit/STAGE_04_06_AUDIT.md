@@ -180,3 +180,8 @@ Section 6.8 of the S5 dependency map now follows the FVectStructure/HasFVectDevi
 ## S5 thirteenth-pass Hopf-order comparison audit
 
 Section 6.9 of the S5 dependency map traces the greatest integral Hopf order, Cartier-dual and predual construction of the least order, the dual-evaluation membership criterion, FVect generator/profile normal form, Raynaud valuation-profile vanishing, restriction of the FVect action, rank equality and map/comap comparison. The immediate theorem/proof import chain is pinned. Broad Mathlib algebra/Noetherian dependencies remain outside this direct custom-source closure. The remaining independent S5 gates are the Tate/Kummer finite-flat-to-ExtN bridge, abq-fibre/degeneracy, Chebotarev/Eisenstein and Ribet comparison.
+
+
+## S5 fourteenth-pass Tate/Kummer finite-flat torsion audit
+
+Section 6.10 of the S5 dependency map records the Kummer root-algebra carrier over Z_p, its finite-flat cocommutative Hopf structure and convolution-character classification; the Tate p-torsion finite-flat prolongation split into p≥5, p=2 and p=3; the additive/Galois Tate torsion parametrization; and the transfer to peu-ramifiée Weierstrass models through sign twist and rational localization. The direct theorem/proof imports inspected for this chain are pinned. Deeper analytic/Mathlib foundations are not claimed as recursively closed. The next open S5 gate is the NeronExtension ExtN finite-point/valuation/Galois closure.
