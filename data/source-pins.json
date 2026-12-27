@@ -166,6 +166,116 @@
           "path": "P2M/Sol/S_flt_regular.lean",
           "blob_sha": "f47730f496b45af69f5bfec5e065a1ee1816316b",
           "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyCurve_isPeuRamifieeAt_odd_of_integralForm.lean",
+          "blob_sha": "95f9c4f1ee4e8faa98b93d7da07390007e3752e8",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_level_lowering_at_p_of_conductorLevel.lean",
+          "blob_sha": "fa782521b86875598f9f707dbc43f85de34001f0",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_level_lowering_odd_prime_of_conductorLevel.lean",
+          "blob_sha": "27e1e73b5bf4a5a069d7b02a13bcc59f41ef948d",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_level_lowering_to_two.lean",
+          "blob_sha": "2122a495a2dae849dc3d6e53d5d7e54bd1aaadf8",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_level_lowering_to_two_of_conductorLevel.lean",
+          "blob_sha": "4de6d343e14cd4f7c12cd5a6d221010b9bca150a",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_modularRepOfConductorLevel.lean",
+          "blob_sha": "4bb9b0ba45106d3195d208cc4706fb3f2a44a26f",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_ModularForm_S2_Gamma0_2_eq_zero.lean",
+          "blob_sha": "883075bd8ea836b04dd889fb018b17d7d2b0c9b1",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_ModularForm_S2_Gamma0_one_eq_zero.lean",
+          "blob_sha": "8e37a6f918132864c87f8094571d64ec0650d584",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_of_switch.lean",
+          "blob_sha": "c7d279ccd5752146eb192a34b11c8bf8903af72b",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModular_three_and_noInertiaFixedTorsion_and_not_cube_dvd_of_isSemistableModel.lean",
+          "blob_sha": "11b61893921a0c8c9bdbb3700c51efa394efa209",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_modThreeOrFiveIrreducible.lean",
+          "blob_sha": "efa75f1580e605fd4911423fdb5420a2375492ef",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_inertia_moves_torsion_of_eq_three_of_not_cube_dvd.lean",
+          "blob_sha": "45452012c1e7c0f98639bedf39abf85eeb0c8b04",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_not_sq_dvd_of_not_cube_dvd.lean",
+          "blob_sha": "4b4a2776329c5050b9dce78bf9ae8dfdd6a98a90",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_modularity_of_semistableModel.lean",
+          "blob_sha": "10050373d3d09a3e30124be553113772d70d799f",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_threeFiveSwitchCurve.lean",
+          "blob_sha": "d2c79ef1b12d8647a65bead10b813d84ce7c90d0",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "Theorems/Thm_FreyCurve_isPeuRamifieeAt_odd_of_integralForm.lean",
+          "blob_sha": "4d299958be071bc62a9757a1bf57a8200558b8c5",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_frey_isModular.lean",
+          "blob_sha": "1f6a04d17046ed1770b6c667b490423ac08962f9",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_level_lowering_at_p_of_conductorLevel.lean",
+          "blob_sha": "80e5c6a6efe77c725110a0eb6e303d53107fa241",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_level_lowering_odd_prime_of_conductorLevel.lean",
+          "blob_sha": "082b4706760d898157647a449a02b75b7d09a54f",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_level_lowering_to_two.lean",
+          "blob_sha": "c4612f847f4ed77c205d994a41d81ab189b97cb5",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_level_lowering_to_two_of_conductorLevel.lean",
+          "blob_sha": "6c374ba72de5002dcdf0f8aa697e946bb3d29f59",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_modularRepOfConductorLevel.lean",
+          "blob_sha": "2902b2532b3d1e60b5bff50d8de4b928b425e987",
+          "role": "S4-S6 proof-path entry point; declaration-level audit pending"
         }
       ]
     },
