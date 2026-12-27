@@ -460,6 +460,42 @@ The descent variant for the JH-Neron model uses uniqueness of pullback maps unde
 
 This pass adds 33 source pins: 16 theorem-wrapper/solution pairs and one supporting definition. The solution modules expose the next recursive boundary: Picard representability and transform identities, norm-module invertibility/tensor/pullback lemmas, Igusa chart properness/finite type and characteristic-specific integrality, supersingular divisor finiteness, finite-flat norm-map rank and local DVR statements, the dual-number/Ribet-matrix reducedness chain, and the Frobenius/decomposition identities. Those dependencies are not treated as proved by merely pinning their consumers. S5 remains PARTIALLY_SOURCE_AUDITED.
 
+## 6.16 Recursive Picard transforms, norm-module identities and curve-change/Frobenius support
+
+This pass follows selected proof imports beneath the geometric abq-fibre and Frobenius/degeneracy modules. It is a source-body audit of the Picard and norm-module chain, not a claim that the entire S5 graph is closed.
+
+### 6.16.1 Representability and transform maps
+
+The represented relative Picard construction supplies the transform map by applying the rigidified-line-bundle transform to the representing object. The solution for `RelPicard.RepresentsRelSubPic.existsUnique_hom_of_transform` constructs the induced morphism and proves uniqueness from the classification property. The companion `comp_mul_eq_mul_comp_of_transform` proof identifies the map after composing with the represented group multiplication; it is not inferred from the theorem name alone.
+
+### 6.16.2 Invertibility of the norm module
+
+The norm-module line-bundle argument factors through finite-flat pushforward. The inspected proof modules establish local freeness of the pushforward from local triviality over the finite preimage, pass to an invertible determinant, and use the local trivialization criterion for invertible modules. The dual/tensor and evaluation-to-unit lemmas provide the inverse and evaluation data needed by the rigidified Picard construction.
+
+The finite-flat rank-one path is separate: the two-affine-cover section argument reduces the module to a finite projective module, uses the local rank-one condition, and identifies its base-change rank. These are actual supporting proof bodies for the norm-module wrappers, not additional assertions about arbitrary finite morphisms.
+
+### 6.16.3 Pullback, unit and tensor identities
+
+The pullback compatibility proof compares the determinant of the pushed-forward module with the pushforward after base change. Its solution uses the determinant-pullback isomorphism, invertibility of duals, local freeness of finite-flat pushforward and the affine base-change isomorphism under the stated local-triviality hypothesis.
+
+The unit and tensor identities are proved separately. The unit proof combines local freeness/determinant data with the evaluation isomorphism. The tensor proof reduces to local frames and the internal-Hom evaluation map, then passes through the sheafified tensor/exterior-power construction. Thus the unit and tensor formulas are not treated as definitional simplifications.
+
+### 6.16.4 Curve change and relative Picard group law
+
+The curve-change argument uses the explicit base-change pullback square and the fibrewise algebraic-equivalence-to-zero condition for an invertible norm module. The rank compatibility of pullback maps supplies the finite-flat comparison needed by this step. The relative Picard restriction proof constructs the base-change naturality square on rigidified line bundles; the relative group-law base-change theorem then identifies the group law by uniqueness of the represented structure.
+
+The pointwise multiplication and classified-rigidification modules express the norm of a point divisor through the corresponding rigidified line bundle and use the norm-module unit/tensor/dual identities. The valuation-place evaluation algebra is one of the support definitions consumed by the Frobenius-place route.
+
+### 6.16.5 Norm homomorphism and Frobenius boundary
+
+The inspected `baseChange_normHom_eq_restrict_mul_frob_restrict_points` solution combines norm-module pullback, invertibility and rigidification with the characteristic-`p` Igusa-integrality input and the closed-immersion/reducedness map criterion. It is the bridge from the level-model norm homomorphism to the restriction–Frobenius–restriction expression used by the degeneracy decomposition. The exact Frobenius pushforward comparison remains a distinct theorem edge; this pass does not claim its whole transitive dependency graph complete.
+
+This pass adds **37 file-level pins** at the immutable upstream revision: three supporting definitions and 17 theorem-wrapper/solution pairs. The new paths are recorded in the S5 machine-readable `source_paths` and the pinned-source index. Together with the earlier frame-kit/Cech pass, these pins make the Picard/norm-module route substantially more explicit, but they do not close every import beneath its solutions.
+
+### Remaining imports beneath this pass
+
+Still open are the deeper sheafification-adjunction, frame-dual/frame-norm and norm-product identities; pullback-local-section and affine-cover H0/base-change criteria; and the Mumford finite/flat K0 and kernel/cokernel base-change lemmas. The separate S5 branches still needing proof-body work include Igusa chart properness/finite type and chart gluing, characteristic-specific integrality, supersingular-divisor finiteness, finite-flat norm-map rank and local DVR criteria, dual-number/Ribet-matrix reducedness, and the deeper Frobenius/decomposition imports. The both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy case and Chebotarev/Eisenstein/Ribet comparison also remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
+
 ## 6.17 Sheaf/module frame kits, norm-module tensors and two-chart Cech support
 
 This pass pins the direct source interfaces used by the norm-module frame-kit construction and its two-chart Cech support. The 50 theorem-wrapper/solution pairs cover Picard/norm-module base change; pullback, tensor, dual and determinant rules for invertible modules; internal-Hom evaluation and frame existence; locally-free rank and basis; basic-open localisation; finite/projective sections on locally trivial covers; tilde-Gamma and base-change comparison; the Mumford two-chart projective kernel; and the presheaf monoidal/sheaf properties used by these constructions.

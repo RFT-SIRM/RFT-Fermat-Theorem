@@ -31,7 +31,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 | S2 | SOURCE_AUDITED | Do not extend to conductor or lifting claims. |
 | S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs and the p=2 valuation/critical-centre graph. The p=5 and p=7,11,13 proof bodies and their main descent/PID certificates are mapped; finish the literature/hypothesis comparison. See the S3 dependency map. |
 | S4 | PARTIALLY_SOURCE_AUDITED | Trace both restricted modularity-lifting proofs through deformation, Hecke/Galois and patching dependencies; compare primary hypotheses. |
-| S5 | PARTIALLY_SOURCE_AUDITED | Continue below the pinned sheaf/module frame-kit and Mumford Cech layer; close nested sheafification/frame/norm-product, affine-cover H0/base-change and finite/flat K0 imports, then remaining Igusa/Picard/Frobenius and abq reduction/Hecke support, Chebotarev/Eisenstein and Ribet comparison. See the S5 p-step dependency map. |
+| S5 | PARTIALLY_SOURCE_AUDITED | Continue below the newly pinned Picard/norm-module transform chain and the sheaf/module frame-kit/Cech layer. The current pass adds 37 file pins (three definitions and 17 theorem/proof pairs); remaining work includes frame/norm-product and affine-cover H0/base-change/K0, Igusa charts, supersingular divisors, finite-flat rank/DVR, dual-number/Ribet-matrix, deeper Frobenius, abq reduction/degeneracy and the Chebotarev/Eisenstein/Ribet comparison. See the S5 p-step dependency map. |
 | S6 | SOURCE_AUDITED | Keep the exact level-two weight-two type aligned with S5 output. |
 
 Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call inventory](../proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md), [S4–S6 audit](../proof_audit/STAGE_04_06_AUDIT.md), [source pins](../references/PINNED_SOURCES.md).
@@ -41,7 +41,7 @@ Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call
 1. Continue the S3 dependency audit beneath the four specialised Mazur inputs and the p=2 inertia/branch-swap proofs; then finish the hypothesis-by-hypothesis literature comparison for the inspected p=5 and p=7,11,13 routes.
 2. Compare the residual-irreducibility prime ranges and local hypotheses against primary literature.
 3. Finish the transitive imports of both S4 modularity-lifting proofs and compare the restricted statements with primary sources.
-4. Continue below the pinned geometric abq fibre: close Picard restriction/torus immersion/flat-surjectivity, supersingular-place and Igusa smoothness/integrality, finite-flat norm-module and Frobenius-pushforward helpers; then finish remaining recursive reduction/Hecke dependencies, Chebotarev/Eisenstein support and Ribet comparison.
+4. Continue below the recursive Picard/norm-module and sheaf/frame/Cech layers: close the sheafification/frame-dual/frame-norm and norm-product identities, pullback-local-section and affine-cover H0/base-change criteria, and Mumford finite/flat K0 imports. Then complete Igusa chart properness/finite type and characteristic-specific integrality, supersingular-divisor finiteness, finite-flat norm rank/DVR, dual-number/Ribet-matrix reducedness, deeper Frobenius/decomposition and the both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy case before Chebotarev/Eisenstein and Ribet comparison.
 5. Start full classical reconstruction after the dependency map is complete enough to state every assumption explicitly.
 
 ## Constraints

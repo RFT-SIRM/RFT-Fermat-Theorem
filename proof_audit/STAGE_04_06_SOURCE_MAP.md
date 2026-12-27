@@ -170,3 +170,8 @@ Section 6.15 maps the direct wrappers and proofs below the geometric abq constru
 ## S5 sheaf/module frame-kit and Cech source layer
 
 Section 6.17 records the direct theorem/proof interfaces and definitions beneath the norm-module frame kit and two-chart Mumford Cech argument. The 119 file-level pins are in data/source-pins.json. Deeper sheafification/frame-dual/norm-product, affine-cover base-change and finite/flat K0 imports remain open.
+
+
+## S5 recursive Picard/norm-module and Frobenius source layer
+
+Section 6.16 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) traces the direct source chain from represented Picard transforms through norm-module invertibility, pullback/unit/tensor identities, curve-change and relative group-law base change, and the norm-homomorphism expression involving Frobenius. Thirty-seven additional file pins—three definitions and 17 theorem/proof pairs—are recorded in `data/source-pins.json`. The next open boundary is the deeper frame/sheafification and affine-cover/K0 support, followed by Igusa charts, supersingular divisors, finite-flat rank/DVR, dual-number/Ribet-matrix and Frobenius/decomposition imports. S5 remains partial.

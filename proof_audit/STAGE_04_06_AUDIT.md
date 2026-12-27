@@ -213,3 +213,8 @@ Section 6.15 pins the direct theorem/proof interfaces beneath the geometric abq-
 ## S5 eighteenth-pass sheaf/module frame-kit and Cech source audit
 
 Section 6.17 pins fifty direct theorem/proof pairs and nineteen supporting definitions beneath the norm-module frame-kit layer. The interfaces cover invertible-module tensor/dual/determinant rules, frame existence and evaluation, locally-free rank and basis, finite/projective sections, basic-open localisation, tilde-Gamma/base-change comparisons, Mumford two-chart Cech projectivity, and presheaf monoidal/sheaf properties. The recursive frame/sheafification, affine-cover base-change and Mumford finite/flat K0 imports remain open. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 nineteenth-pass recursive Picard/norm-module audit
+
+Section 6.16 of the S5 dependency map now follows the proof bodies beneath the Picard-transform and norm-module interfaces: representability and multiplicativity of transform maps; finite-flat pushforward, determinant and invertible norm modules; pullback, unit and tensor identities; curve-change and relative Picard group-law base change; and the norm-homomorphism bridge to restriction/Frobenius/restriction. Thirty-seven new source pins were added: three supporting definitions and 17 theorem-wrapper/solution pairs. The audit distinguishes these direct closures from the still-open sheafification/frame/norm-product, affine-cover H0/base-change, Mumford K0, Igusa chart, supersingular-divisor, finite-flat rank/DVR, dual-number/Ribet-matrix and deeper Frobenius dependencies. The both-pushforwards-zero abq-fibre case and Chebotarev/Eisenstein/Ribet comparison remain open. S5 remains PARTIALLY_SOURCE_AUDITED.
