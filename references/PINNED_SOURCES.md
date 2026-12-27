@@ -3216,3 +3216,54 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_preimage_of_ih.lean | 9af60c7245fe4cedc65ff142813059b4ab6ca85c | S5 theorem wrapper transferring the support induction hypothesis to a closed subscheme preimage cover |
 | Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_iff.lean | f55e3aa0b25dacb3b77bcffd6437a4173fab3bcd | S5 theorem wrapper equating Cech finiteness before and after closed-immersion pushforward |
 | Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isIntegral_of_ih.lean | 2b5c1844dba1a7e82bed5610e5aa3d30507cbc7c | S5 theorem wrapper for Cech finiteness of the unit presheaf on a proper integral scheme under a strict-support induction hypothesis |
+
+
+## 66. File-level pins for S5 ideal-power Cech, Chow/Leray and spectral-sequence support (§6.89)
+
+All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Definitions/Def_AlgebraicGeometry_OModulePresheafIdealFiltration.lean | e88b39292068436af72b10558f36238492e97efc | S5 supporting ideal-sheaf annihilators, ideal sections, powers and O-module presheaf ideal-power quotients |
+| Definitions/Def_AlgebraicGeometry_OModulePresheafLerayDoubleComplex.lean | e2a43d5e76e897763c9b52f9c84817b01f51e656 | S5 Leray double-complex construction for ordered affine covers and relative cohomology presheaves |
+| Definitions/Def_AlgebraicGeometry_ProjSpaceCover.lean | fdd7889a9d62f43f21b0aa7854618828480bf728 | S5 standard ordered affine cover of projective space and its basic-open coordinates |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_hasDevissageStep.lean | 153992781b7ed5454aaa3756be96e3825292cd6d | S5 theorem wrapper for existence of an O-module presheaf devissage step |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_of_isIntegral_of_ih.lean | a877068833fbaf8f32a29b89a715969a2039c491 | S5 theorem wrapper for Cech finiteness of a closed-subscheme pushforward from the integral unit case and support induction |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_cechFinite_idealPowQuot.lean | 4f4257b72218bd45c5349d3a32c56d8a973fd53e | S5 theorem wrapper reducing Cech finiteness to all ideal-power quotient stages |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isCoherent_idealPowQuot.lean | e48aa2714fad1cbb55bca4f6cd00987d727e6674 | S5 theorem wrapper preserving coherence for ideal-power quotient presheaves over locally Noetherian schemes |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_idealPowQuot.lean | 16ffc74b194b21c0542f3ca4edb2e4a9c8461030 | S5 theorem wrapper preserving quasicoherence for ideal-power quotient presheaves |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_supportedIn_idealPowQuot.lean | 2b31890590bae4ffce027fad43f4fb12e4891e03 | S5 theorem wrapper preserving closed support under ideal-power quotient |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_mid.lean | bc27ed6744c24480b388456b979b2cc3edd983ed | S5 theorem wrapper proving Cech finiteness of the middle term of an affine short exact sequence from both outer terms |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_iff_of_cochain_equiv.lean | dc0272ca0278ef110c67310cb80d6b79faa24db3 | S5 theorem wrapper transporting Cech finiteness across degreewise cochain equivalences commuting with differentials |
+| Theorems/Thm_AlgebraicGeometry_ChowDatum_nonempty.lean | ec031348b3d369069f2f40cac332f59681bfd960 | S5 theorem wrapper for existence of a Chow datum on a proper integral scheme |
+| Theorems/Thm_AlgebraicGeometry_ChowDatumProj_nonempty_of.lean | 8bbe90f341906428ff5bd9f9de4dcf9a3d4b9bad | S5 theorem wrapper converting a Chow datum into a projective Chow datum |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isClosedImmersion_proj.lean | 10319b45de02589e185ce32326aee282beca9d38 | S5 theorem wrapper for Cech finiteness of the unit presheaf pulled back along a closed immersion into projective space |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_nonempty_HTot_equiv.lean | ab06b2360bc01569eb8de932dbda3e6913bdb603 | S5 theorem wrapper identifying total-complex cohomology with Cech cohomology for a Leray double complex |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_nonempty_E2I_equiv.lean | 8ebc93da1b78f19b56bb0bde1cc087a9814eccdb | S5 theorem wrapper identifying the E2 page with relative Cech cohomology in the Leray double complex |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_isCoherent_relHPresheaf_chow.lean | 5173bed842c70e274eb8d1d09def6656936ff9bf | S5 theorem wrapper for coherence of the relative Leray cohomology presheaf under a proper integral Chow setup |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_isQuasicoherent_relHPresheaf_chow.lean | a58a1647dd009e202b00f9b1d6587603abacca44 | S5 theorem wrapper for quasicoherence of the relative Leray cohomology presheaf |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_supportedIn_relHPresheaf_chow.lean | 62d5454196660d16fed7cb7128500b8a97b3a503 | S5 theorem wrapper for the closed-complement support bound on positive-degree relative Leray cohomology |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_exists_chowSES.lean | ca4afefbbaf8c7eaa6a53d7d2bd08e5a21510eb2 | S5 theorem wrapper constructing a coherent quasicoherent short exact sequence from the Chow/Leray relative cohomology presheaf |
+| Theorems/Thm_DoubleComplex_Convergence_finite_E2_q0.lean | c6bab3ae614847b33039f5bbf6b426349d4d3249 | S5 theorem wrapper for finite generation on the q=0 row of a bounded convergent double-complex spectral sequence |
+| Theorems/Thm_DoubleComplex_boundedSpectralSequence.lean | 398bfef9284ba98e087795f516691bcba792de86 | S5 theorem wrapper packaging boundedness data for a double-complex spectral sequence |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_left.lean | b21b8080552c1dd50c543b356236c5f308529429 | S5 theorem wrapper proving Cech finiteness of the left term of an affine short exact sequence from the middle and right terms |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_hasDevissageStep.lean | d64f018f66ff19a8ef11e89931dbac45fc2770f0 | S5 proof of the existence of a devissage step for a coherent O-module presheaf |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_of_isIntegral_of_ih.lean | 7bf59a4fbd0f35e01735cfe5545d94bb3582c0cb | S5 proof of Cech finiteness for integral closed-subscheme pushforward using basic-open free sections and affine short exact sequences |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_cechFinite_idealPowQuot.lean | b9ca07321029f60069458a78a60eb9a13df7d8f1 | S5 proof reducing Cech finiteness to the ideal-power filtration and affine short exact sequence arguments |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_isCoherent_idealPowQuot.lean | 5dd5fa129162a3c530cb9d32c47fbc24990faf13 | S5 proof of coherence for ideal-power quotient presheaves |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_idealPowQuot.lean | 2957d5a2afc51d476992c51c053b4dbaf807bfda | S5 proof of quasicoherence for ideal-power quotient presheaves |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_supportedIn_idealPowQuot.lean | ed2edd4659abff7f1450569f5cf22f42f6ab0c81 | S5 proof that ideal-power quotients retain the support bound |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_mid.lean | 90fab22ff553b636fff532b2665799b70b4b1c61 | S5 proof of the middle-term Cech finiteness criterion for an affine short exact sequence |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_iff_of_cochain_equiv.lean | a4049f902a74da58a0628971ee722a6e38ebbabd | S5 proof transporting Cech finiteness through a degreewise cochain equivalence |
+| P2M/Sol/S_AlgebraicGeometry_ChowDatum_nonempty.lean | d0b834de4434963d611df7384d7b077934d32b44 | S5 proof constructing a finite affine cover and Chow datum for a proper integral scheme |
+| P2M/Sol/S_AlgebraicGeometry_ChowDatumProj_nonempty_of.lean | 8bb2b3de1d27ef3d4fe2f8a005dd857038922a41 | S5 proof lifting a Chow datum to a projective Chow datum |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isClosedImmersion_proj.lean | 1d3c3116820232926ddd603d21012458041f6c1a | S5 proof of Cech finiteness for a projective closed-immersion pullback of the unit presheaf |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_nonempty_HTot_equiv.lean | 4f11bbbc37b3a17547bd7538e0471c4c9953881b | S5 proof of the total-cohomology equivalence for the Leray double complex |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_nonempty_E2I_equiv.lean | 8fe048a63b4c090f6ea976e88ebba4e417010f01 | S5 proof of the E2-to-relative-cohomology equivalence for the Leray double complex |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_isCoherent_relHPresheaf_chow.lean | 5337a4afac04cd3c98a72adc8fafbf2d26391c32 | S5 proof of coherence for the Chow/Leray relative cohomology presheaf |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_isQuasicoherent_relHPresheaf_chow.lean | 9dbbfbf196dea12e643119c186d46dc2ee9fdb1e | S5 proof of quasicoherence for the Chow/Leray relative cohomology presheaf |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_supportedIn_relHPresheaf_chow.lean | b11f6eeb75bbfeffcf1fae4d0c349a6bbbee5972 | S5 proof of the support bound for positive-degree Chow/Leray relative cohomology |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_exists_chowSES.lean | 460dd7cb93f54eb03ef1a1f2edf352b5d0920f71 | S5 proof constructing the Chow/Leray short exact sequence |
+| P2M/Sol/S_DoubleComplex_Convergence_finite_E2_q0.lean | 3485f752e1f298a7d06af3edc3710ce42d9161ea | S5 proof that finite convergence and finite higher rows imply finite q=0 E2 terms |
+| P2M/Sol/S_DoubleComplex_boundedSpectralSequence.lean | ae48b6a4c080fa66341b0fe9afcea87ae0317ced | S5 proof of the bounded double-complex spectral-sequence interface |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_left.lean | 42d4fe3dc3f9f30a368ba426e3b5c519ebbe025a | S5 proof of the left-term Cech finiteness criterion for an affine short exact sequence |

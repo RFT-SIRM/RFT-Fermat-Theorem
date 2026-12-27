@@ -293,6 +293,16 @@
           "role": "S5 supporting O-module presheaf morphisms, affine morphisms, short exact sequences and cochain maps"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_OModulePresheafIdealFiltration.lean",
+          "blob_sha": "e88b39292068436af72b10558f36238492e97efc",
+          "role": "S5 supporting ideal-sheaf annihilators, ideal sections, powers and O-module presheaf ideal-power quotients"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_OModulePresheafLerayDoubleComplex.lean",
+          "blob_sha": "e2a43d5e76e897763c9b52f9c84817b01f51e656",
+          "role": "S5 Leray double-complex construction for ordered affine covers and relative cohomology presheaves"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_OrderedAffineCoverCech.lean",
           "blob_sha": "501e7295345c1073611e607326fd5e4b555bcda6",
           "role": "S5 generic-image/Hartogs supporting definition: Ordered finite affine covers and their Cech intersections, faces and restriction data"
@@ -301,6 +311,11 @@
           "path": "Definitions/Def_AlgebraicGeometry_ProjSpace.lean",
           "blob_sha": "61587d9d7e498e5ca026f0531ca368b4d3c5cc6b",
           "role": "S5 proper-map dependency: Proj-space scheme and morphism interface (definition)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ProjSpaceCover.lean",
+          "blob_sha": "fdd7889a9d62f43f21b0aa7854618828480bf728",
+          "role": "S5 standard ordered affine cover of projective space and its basic-open coordinates"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_RegularLocalRingQuotientNonZeroDivisorAscent.lean",
@@ -2463,6 +2478,16 @@
           "role": "S5 proper pullback dependency: bijectivity of the second projection on global sections (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_ChowDatum_nonempty.lean",
+          "blob_sha": "d0b834de4434963d611df7384d7b077934d32b44",
+          "role": "S5 proof constructing a finite affine cover and Chow datum for a proper integral scheme"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_ChowDatumProj_nonempty_of.lean",
+          "blob_sha": "8bb2b3de1d27ef3d4fe2f8a005dd857038922a41",
+          "role": "S5 proof lifting a Chow datum to a projective Chow datum"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean",
           "blob_sha": "579a228e97f5ff626f9814eacd58427f6e18864f",
           "role": "S5 proof using Jacobson-space closed points"
@@ -2728,6 +2753,26 @@
           "role": "S5 proof of the dimension-one stalk membership criterion"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_iff_of_cochain_equiv.lean",
+          "blob_sha": "a4049f902a74da58a0628971ee722a6e38ebbabd",
+          "role": "S5 proof transporting Cech finiteness through a degreewise cochain equivalence"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_left.lean",
+          "blob_sha": "42d4fe3dc3f9f30a368ba426e3b5c519ebbe025a",
+          "role": "S5 proof of the left-term Cech finiteness criterion for an affine short exact sequence"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_mid.lean",
+          "blob_sha": "90fab22ff553b636fff532b2665799b70b4b1c61",
+          "role": "S5 proof of the middle-term Cech finiteness criterion for an affine short exact sequence"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_cechFinite_idealPowQuot.lean",
+          "blob_sha": "b9ca07321029f60069458a78a60eb9a13df7d8f1",
+          "role": "S5 proof reducing Cech finiteness to the ideal-power filtration and affine short exact sequence arguments"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_integral.lean",
           "blob_sha": "e72f12f00b85d25a8264f86206cc8da4abfbed1e",
           "role": "S5 proof of Cech finiteness by Noetherian induction on closed supports and ideal-power devissage"
@@ -2748,6 +2793,16 @@
           "role": "S5 proof of the closed-immersion pushforward Cech equivalence via the cochain equivalence"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_of_isIntegral_of_ih.lean",
+          "blob_sha": "7bf59a4fbd0f35e01735cfe5545d94bb3582c0cb",
+          "role": "S5 proof of Cech finiteness for integral closed-subscheme pushforward using basic-open free sections and affine short exact sequences"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isClosedImmersion_proj.lean",
+          "blob_sha": "1d3c3116820232926ddd603d21012458041f6c1a",
+          "role": "S5 proof of Cech finiteness for a projective closed-immersion pullback of the unit presheaf"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isIntegral_of_ih.lean",
           "blob_sha": "12ed4f2345c29117f118b7de26b88240b709e2bf",
           "role": "S5 proof of proper-integral unit Cech finiteness via projective-space Cech and Leray support"
@@ -2756,6 +2811,56 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean",
           "blob_sha": "3102ea0682f6ac53e798a35301d49867d508b1ac",
           "role": "S5 generic-image/Hartogs recursive dependency: Cech finiteness of the unit O-module presheaf for a proper morphism (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_hasDevissageStep.lean",
+          "blob_sha": "d64f018f66ff19a8ef11e89931dbac45fc2770f0",
+          "role": "S5 proof of the existence of a devissage step for a coherent O-module presheaf"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_isCoherent_idealPowQuot.lean",
+          "blob_sha": "5dd5fa129162a3c530cb9d32c47fbc24990faf13",
+          "role": "S5 proof of coherence for ideal-power quotient presheaves"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_idealPowQuot.lean",
+          "blob_sha": "2957d5a2afc51d476992c51c053b4dbaf807bfda",
+          "role": "S5 proof of quasicoherence for ideal-power quotient presheaves"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_exists_chowSES.lean",
+          "blob_sha": "460dd7cb93f54eb03ef1a1f2edf352b5d0920f71",
+          "role": "S5 proof constructing the Chow/Leray short exact sequence"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_isCoherent_relHPresheaf_chow.lean",
+          "blob_sha": "5337a4afac04cd3c98a72adc8fafbf2d26391c32",
+          "role": "S5 proof of coherence for the Chow/Leray relative cohomology presheaf"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_isQuasicoherent_relHPresheaf_chow.lean",
+          "blob_sha": "9dbbfbf196dea12e643119c186d46dc2ee9fdb1e",
+          "role": "S5 proof of quasicoherence for the Chow/Leray relative cohomology presheaf"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_nonempty_E2I_equiv.lean",
+          "blob_sha": "8fe048a63b4c090f6ea976e88ebba4e417010f01",
+          "role": "S5 proof of the E2-to-relative-cohomology equivalence for the Leray double complex"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_nonempty_HTot_equiv.lean",
+          "blob_sha": "4f11bbbc37b3a17547bd7538e0471c4c9953881b",
+          "role": "S5 proof of the total-cohomology equivalence for the Leray double complex"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_supportedIn_relHPresheaf_chow.lean",
+          "blob_sha": "b11f6eeb75bbfeffcf1fae4d0c349a6bbbee5972",
+          "role": "S5 proof of the support bound for positive-degree Chow/Leray relative cohomology"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_supportedIn_idealPowQuot.lean",
+          "blob_sha": "ed2edd4659abff7f1450569f5cf22f42f6ab0c81",
+          "role": "S5 proof that ideal-power quotients retain the support bound"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_ProjSpace_exists_algHom_away_apply_ratio_eq.lean",
@@ -3446,6 +3551,16 @@
           "path": "P2M/Sol/S_CyclicPowerRelations_presentation.lean",
           "blob_sha": "cef374e84449337e96ea4b632e2a11f25027724c",
           "role": "Cyclic power relation presentation proof"
+        },
+        {
+          "path": "P2M/Sol/S_DoubleComplex_boundedSpectralSequence.lean",
+          "blob_sha": "ae48b6a4c080fa66341b0fe9afcea87ae0317ced",
+          "role": "S5 proof of the bounded double-complex spectral-sequence interface"
+        },
+        {
+          "path": "P2M/Sol/S_DoubleComplex_Convergence_finite_E2_q0.lean",
+          "blob_sha": "3485f752e1f298a7d06af3edc3710ce42d9161ea",
+          "role": "S5 proof that finite convergence and finite higher rows imply finite q=0 E2 terms"
         },
         {
           "path": "P2M/Sol/S_exists_fundamentalCycles_of_spanningTree.lean",
@@ -8523,6 +8638,16 @@
           "role": "S5 proper pullback dependency: bijectivity of the second projection on global sections (wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_ChowDatum_nonempty.lean",
+          "blob_sha": "ec031348b3d369069f2f40cac332f59681bfd960",
+          "role": "S5 theorem wrapper for existence of a Chow datum on a proper integral scheme"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_ChowDatumProj_nonempty_of.lean",
+          "blob_sha": "8bbe90f341906428ff5bd9f9de4dcf9a3d4b9bad",
+          "role": "S5 theorem wrapper converting a Chow datum into a projective Chow datum"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean",
           "blob_sha": "715b03c4ce15babef46efc971b8d6a6b9793af1d",
           "role": "S5 closed-point density for locally finite-type schemes over algebraically closed fields"
@@ -8788,6 +8913,26 @@
           "role": "S5 membership in opens from stalk Krull dimension at most one"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_iff_of_cochain_equiv.lean",
+          "blob_sha": "dc0272ca0278ef110c67310cb80d6b79faa24db3",
+          "role": "S5 theorem wrapper transporting Cech finiteness across degreewise cochain equivalences commuting with differentials"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_left.lean",
+          "blob_sha": "b21b8080552c1dd50c543b356236c5f308529429",
+          "role": "S5 theorem wrapper proving Cech finiteness of the left term of an affine short exact sequence from the middle and right terms"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_mid.lean",
+          "blob_sha": "bc27ed6744c24480b388456b979b2cc3edd983ed",
+          "role": "S5 theorem wrapper proving Cech finiteness of the middle term of an affine short exact sequence from both outer terms"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_cechFinite_idealPowQuot.lean",
+          "blob_sha": "4f4257b72218bd45c5349d3a32c56d8a973fd53e",
+          "role": "S5 theorem wrapper reducing Cech finiteness to all ideal-power quotient stages"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_integral.lean",
           "blob_sha": "f8cb94104e4b22152e2aecce3fd0855f6f0acab7",
           "role": "S5 theorem wrapper for Noetherian induction from integral closed-subscheme Cech finiteness"
@@ -8808,6 +8953,16 @@
           "role": "S5 theorem wrapper equating Cech finiteness before and after closed-immersion pushforward"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_of_isIntegral_of_ih.lean",
+          "blob_sha": "a877068833fbaf8f32a29b89a715969a2039c491",
+          "role": "S5 theorem wrapper for Cech finiteness of a closed-subscheme pushforward from the integral unit case and support induction"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isClosedImmersion_proj.lean",
+          "blob_sha": "10319b45de02589e185ce32326aee282beca9d38",
+          "role": "S5 theorem wrapper for Cech finiteness of the unit presheaf pulled back along a closed immersion into projective space"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isIntegral_of_ih.lean",
           "blob_sha": "2b5c1844dba1a7e82bed5610e5aa3d30507cbc7c",
           "role": "S5 theorem wrapper for Cech finiteness of the unit presheaf on a proper integral scheme under a strict-support induction hypothesis"
@@ -8816,6 +8971,56 @@
           "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean",
           "blob_sha": "c428c9cb03ad16e1fc2273124940b1a4380483b4",
           "role": "S5 generic-image/Hartogs recursive dependency: Cech finiteness of the unit O-module presheaf for a proper morphism (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_hasDevissageStep.lean",
+          "blob_sha": "153992781b7ed5454aaa3756be96e3825292cd6d",
+          "role": "S5 theorem wrapper for existence of an O-module presheaf devissage step"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isCoherent_idealPowQuot.lean",
+          "blob_sha": "e48aa2714fad1cbb55bca4f6cd00987d727e6674",
+          "role": "S5 theorem wrapper preserving coherence for ideal-power quotient presheaves over locally Noetherian schemes"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_idealPowQuot.lean",
+          "blob_sha": "16ffc74b194b21c0542f3ca4edb2e4a9c8461030",
+          "role": "S5 theorem wrapper preserving quasicoherence for ideal-power quotient presheaves"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_exists_chowSES.lean",
+          "blob_sha": "ca4afefbbaf8c7eaa6a53d7d2bd08e5a21510eb2",
+          "role": "S5 theorem wrapper constructing a coherent quasicoherent short exact sequence from the Chow/Leray relative cohomology presheaf"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_isCoherent_relHPresheaf_chow.lean",
+          "blob_sha": "5173bed842c70e274eb8d1d09def6656936ff9bf",
+          "role": "S5 theorem wrapper for coherence of the relative Leray cohomology presheaf under a proper integral Chow setup"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_isQuasicoherent_relHPresheaf_chow.lean",
+          "blob_sha": "a58a1647dd009e202b00f9b1d6587603abacca44",
+          "role": "S5 theorem wrapper for quasicoherence of the relative Leray cohomology presheaf"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_nonempty_E2I_equiv.lean",
+          "blob_sha": "8ebc93da1b78f19b56bb0bde1cc087a9814eccdb",
+          "role": "S5 theorem wrapper identifying the E2 page with relative Cech cohomology in the Leray double complex"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_nonempty_HTot_equiv.lean",
+          "blob_sha": "ab06b2360bc01569eb8de932dbda3e6913bdb603",
+          "role": "S5 theorem wrapper identifying total-complex cohomology with Cech cohomology for a Leray double complex"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_supportedIn_relHPresheaf_chow.lean",
+          "blob_sha": "62d5454196660d16fed7cb7128500b8a97b3a503",
+          "role": "S5 theorem wrapper for the closed-complement support bound on positive-degree relative Leray cohomology"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_supportedIn_idealPowQuot.lean",
+          "blob_sha": "2b31890590bae4ffce027fad43f4fb12e4891e03",
+          "role": "S5 theorem wrapper preserving closed support under ideal-power quotient"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_ProjSpace_exists_algHom_away_apply_ratio_eq.lean",
@@ -9511,6 +9716,16 @@
           "path": "Theorems/Thm_CyclicPowerRelations_presentation.lean",
           "blob_sha": "a5a76cb3aa6d5b140ed44e58d746b77d190cf1fb",
           "role": "Cyclic power relations presentation wrapper"
+        },
+        {
+          "path": "Theorems/Thm_DoubleComplex_boundedSpectralSequence.lean",
+          "blob_sha": "398bfef9284ba98e087795f516691bcba792de86",
+          "role": "S5 theorem wrapper packaging boundedness data for a double-complex spectral sequence"
+        },
+        {
+          "path": "Theorems/Thm_DoubleComplex_Convergence_finite_E2_q0.lean",
+          "blob_sha": "c6bab3ae614847b33039f5bbf6b426349d4d3249",
+          "role": "S5 theorem wrapper for finite generation on the q=0 row of a bounded convergent double-complex spectral sequence"
         },
         {
           "path": "Theorems/Thm_exists_fundamentalCycles_of_spanningTree.lean",

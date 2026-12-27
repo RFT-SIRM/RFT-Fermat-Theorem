@@ -799,3 +799,20 @@ The helper contracts retain their relevant hypotheses: properness and Noetherian
 The direct custom imports of the root solution are covered by this section. The four helper solution headers reveal 23 further unpinned project imports: eight ideal-filtration/devissage/support-quotient imports, one cochain-equivalence import, and fourteen Leray/Chow/projective-cover/spectral-sequence imports. These form the next recursive audit slice; they are not included in the twelve §6.88 pins.
 
 A textual scan of the ten theorem/proof files and two supporting definitions found no `sorry`, `admit` or local `axiom` tokens. This is a source-text observation only: it is not a Lean compilation or a replay of the pinned external project. The local CI validates the registry, project tests and local statement bridge only. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 ideal-power quotient, Chow/Leray and double-complex Cech layer (§6.89)
+
+Section 6.89 adds 43 exact source pins at upstream commit `6e837e75355538c7f80bab5b956861e86c4eacc2`: twenty theorem-wrapper/solution pairs and three supporting definitions. This closes the 23 project-specific imports enumerated by the §6.88 helper solution headers.
+
+The pinned contracts and supporting files cover five connected parts of the proper Cech-finiteness argument:
+
+- the ideal-sheaf filtration layer, including annihilator conditions, ideal sections, ideal powers and quotient presheaves; coherence, quasicoherence and support are preserved on the quotient, and Cech finiteness follows when all ideal-power quotient stages are Cech finite;
+- the integral closed-subscheme pushforward route, including the Noetherian support induction and Cech finiteness transported through affine short exact sequences;
+- the affine short-exact-sequence criteria for left and middle terms, together with degreewise cochain-equivalence transport of Cech finiteness;
+- proper-integral Chow data and projective Chow data, the standard projective-space affine cover, and the unit-presheaf Cech-finiteness result for a projective closed immersion;
+- Leray double-complex total/E2 cohomology interfaces, coherence/quasicoherence/support of the relative cohomology presheaf, a Chow short exact sequence, and bounded spectral-sequence finite-generation input on the q=0 row.
+
+A source-header pass over these twenty solution files and three definitions exposes 21 further project-specific imports. The ProjSpace definition is already pinned; the remaining twenty are the DoubleComplex, LerayBicomplex and OrderedAffineCoverOf definitions plus theorem interfaces for affine short exact sequences, ideal-power termination, Cech differentials, finite-module kernels, Proj pullbacks, Leray exactness and Chow-relative cohomology. The exact list and upstream blob SHAs are recorded in the continuation handoff. These new imports are not included in §6.89 and their recursive descendants remain open.
+
+A source-text scan found no `sorry`, `admit` or local `axiom` tokens in the twenty solution files and three definitions. This is not Lean compilation or upstream kernel replay. The 43 blob SHAs were checked against the fixed upstream Git trees; S5 remains **PARTIALLY_SOURCE_AUDITED**.

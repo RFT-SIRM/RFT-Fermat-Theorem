@@ -114,3 +114,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Audited the theorem contracts and proof decomposition: Noetherian induction on closed supports, integral closed subschemes, closed-immersion pushforward, proper-integral unit-presheaf Cech finiteness and preimage support transfer.
 - Recorded the 23 further unpinned custom imports exposed by the helper solution headers as the next recursive source-audit frontier.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; no full upstream Lean 4.33.1 replay or new FLT proof claim is made.
+
+
+### S5 source-audit update — 28 December 2026
+
+- Added 20 theorem-wrapper/solution pairs and three supporting definitions (43 exact pins) for ideal-power quotient devissage, affine exact-sequence Cech finiteness, Chow/projective-Chow data, Leray cohomology and double-complex spectral-sequence support (§6.89).
+- Closed the 23 direct custom imports exposed by the §6.88 helper solution headers.
+- Recorded the next 21 direct imports from the §6.89 solution/definition headers; the ProjSpace definition was already pinned, leaving twenty additional source files to inspect.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or FLT proof claim is made.

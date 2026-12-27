@@ -1464,3 +1464,24 @@ The source theorem `OModulePresheaf.cechFinite_of_isProper` has the explicit con
 The root solution's direct project imports are covered by this section's four helper pairs and `OModulePresheafConstructions`. Recursing into their solution headers reveals 23 unpinned project imports: (i) eight ideal-filtration, devissage, ideal-power quotient, coherence/quasicoherence/support and affine-SES imports; (ii) one cochain-equivalence theorem; (iii) fourteen Leray double-complex, projective-cover, Chow data, spectral-sequence and Cech-SES imports. These are the next source-audit boundary; they are not part of §6.88 and may reveal further dependencies.
 
 All twelve files in §6.88 have exact blob pins checked against `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. Source-text scanning found no `sorry`, `admit` or local `axiom` tokens in the checked wrapper, solution and definition files; no external Lean build or kernel replay was performed. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 12. Ideal-power quotient, Chow/Leray and spectral-sequence support (§6.89)
+
+### 12.1 Ideal filtration and Cech devissage
+
+The ideal-filtration definition constructs the annihilator condition, the ideal sections on opens, restriction maps, ideal powers and the successive quotient presheaves. The theorem layer records preservation of coherence, quasicoherence and closed support under these quotients. The Cech-finiteness reduction requires Cech finiteness at every ideal-power quotient stage; the Noetherian/local hypotheses and support conditions remain explicit. The integral pushforward helper then combines the unit-presheaf case with an induction hypothesis for smaller supports and uses affine short exact sequences to transfer Cech finiteness.
+
+### 12.2 Affine exact sequences and cochain transport
+
+The left- and middle-term affine short-exact-sequence lemmas require separatedness and a Noetherian base, with Cech finiteness of the other two terms as hypotheses. The cochain-equivalence theorem requires degreewise linear equivalences commuting with the Cech differentials; it transports the Cech-finiteness predicate and does not manufacture finiteness without that chain-map compatibility.
+
+### 12.3 Chow and projective Leray construction
+
+The source slice pins existence of Chow data for a proper integral scheme and passage to projective Chow data, a standard ordered affine cover of projective space, and the unit-presheaf Cech-finiteness theorem for a closed immersion into projective space. The Leray layer supplies total-complex and E2-page cohomology equivalences, plus coherence, quasicoherence and support bounds for the relative cohomology presheaf under the stated proper/separated/Noetherian assumptions. A short exact sequence built from the Chow/Leray presheaf then feeds the affine exact-sequence Cech lemmas.
+
+### 12.4 Spectral-sequence finite-generation input and next frontier
+
+The double-complex layer pins boundedness and the finite-generation theorem for the q=0 E2 row under finite-generation assumptions on the abutment and positive-q E2 terms. These remain formal inputs with the hypotheses in their wrappers; the source map does not assert a global spectral-sequence convergence theorem beyond those contracts.
+
+This section adds 43 exact pins: 20 theorem-wrapper/solution pairs and three definitions. Their direct imports expose 21 further custom modules; `Def_AlgebraicGeometry_ProjSpace` is already pinned, while the other twenty modules remain open. Their exact paths and blob SHAs are listed in `docs/NEXT_SESSION.md`. These are direct import headers only, not a transitive-closure claim. No Lean replay was performed; S5 remains **PARTIALLY_SOURCE_AUDITED**.
