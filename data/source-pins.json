@@ -10911,6 +10911,146 @@
           "path": "P2M/Sol/S_ModularCurve_map_intCast_pow_char_eq_qExpand.lean",
           "blob_sha": "07ea84cb4aab036210e303990b918c543e4a7025",
           "role": "characteristic-p power identity for coefficient-mapped Laurent series (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_genusFF_sub_one_eq_of_isSplittingField_of_forall_dvd_ord.lean",
+          "blob_sha": "ea45794f6b5aeb9c36b4f0a0cabe19d146d87c94",
+          "role": "Kummer splitting-field genus scaling under place-order divisibility (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_genusFF_sub_one_eq_of_isSplittingField_of_forall_dvd_ord.lean",
+          "blob_sha": "572fd126be97fc34582a286a3ae94c1568d44f5e",
+          "role": "Kummer splitting-field genus scaling under place-order divisibility (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_isCurveOver_of_transcendental_of_isSeparable.lean",
+          "blob_sha": "f809e04f08a2d7644ad96b35645a86f2e607f608",
+          "role": "curve-over criterion from a transcendental generator and separable finite extension (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_isCurveOver_of_transcendental_of_isSeparable.lean",
+          "blob_sha": "96955401d68ff743f5630000649bd26aa2bec174",
+          "role": "curve-over criterion from a transcendental generator and separable finite extension (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_constantsAreBase_of_isAlgClosed.lean",
+          "blob_sha": "b1cd21181abd188f91d79572a7f63bd89b5e0fa5",
+          "role": "constant-field equality over an algebraically closed base (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_constantsAreBase_of_isAlgClosed.lean",
+          "blob_sha": "1776ad9e096ebc07dc680d2c3c90cefa1dac84f1",
+          "role": "constant-field equality over an algebraically closed base (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_stichtenothGenusExists_of_isCurveOver.lean",
+          "blob_sha": "f2a590e5120cd24f10a27ab5462acbf461528c5b",
+          "role": "Stichtenoth genus existence for a function field curve (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_stichtenothGenusExists_of_isCurveOver.lean",
+          "blob_sha": "d7ecd755dd0618654bc10d898ca3618402a57254",
+          "role": "Stichtenoth genus existence for a function field curve (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_weilDualityAdelic_of_functionFieldRiemannRoch_of_stichtenothGenusExists.lean",
+          "blob_sha": "26dbedb7f3f4add7f96685d29aca1f286499bc57",
+          "role": "adelic Weil duality from function-field Riemann–Roch and genus existence (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_weilDualityAdelic_of_functionFieldRiemannRoch_of_stichtenothGenusExists.lean",
+          "blob_sha": "c2e55c29816ba37e207bd6ab560d8a38d25eff9e",
+          "role": "adelic Weil duality from function-field Riemann–Roch and genus existence (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_genus_eq_genusFF.lean",
+          "blob_sha": "55ec54f922cbfd9394492f3051d3084242a4985d",
+          "role": "equality of geometric genus and function-field genus (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_genus_eq_genusFF.lean",
+          "blob_sha": "8934e762d271ad22040ee4577de7e86a6530fea1",
+          "role": "equality of geometric genus and function-field genus (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_degree_canonicalDivisor_eq_of_riemannRoch.lean",
+          "blob_sha": "b832a70de8b86a1521000d41754c61f7034a0d3b",
+          "role": "degree of canonical divisor from Riemann–Roch (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_degree_canonicalDivisor_eq_of_riemannRoch.lean",
+          "blob_sha": "0620fe9ae19dcc52270a3b4c763d4e6628ecddf2",
+          "role": "degree of canonical divisor from Riemann–Roch (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_localUnitDerivativeRegular_of_isCurveOver.lean",
+          "blob_sha": "afaff4d63f82e4a2e28dfd2c0ec8bae6a027c8a7",
+          "role": "regularity of local differential coefficient at a unit (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_localUnitDerivativeRegular_of_isCurveOver.lean",
+          "blob_sha": "ef68604aa3087c2641bbd4a6ca4678575bd05629",
+          "role": "regularity of local differential coefficient at a unit (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_map_ne_zero_of_tame.lean",
+          "blob_sha": "1699bc1ecb1e978c574ee677cec8700e16615edb",
+          "role": "nonvanishing of Kähler differential pullback under tame ramification (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_map_ne_zero_of_tame.lean",
+          "blob_sha": "0d441c6acf31fbaceade729c0bf00afa62d9d8d6",
+          "role": "nonvanishing of Kähler differential pullback under tame ramification (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_two_mul_genus_sub_two_eq_of_degree_canonical.lean",
+          "blob_sha": "5e1459838cc358bb98cfb9f54d9b5f12a4d94d73",
+          "role": "Riemann–Hurwitz identity from canonical divisor degrees (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_two_mul_genus_sub_two_eq_of_degree_canonical.lean",
+          "blob_sha": "6147155736b79a468e952ed0809879c86e1701d1",
+          "role": "Riemann–Hurwitz identity from canonical divisor degrees (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ramificationIndex_eq_one_of_forall_dvd_ord.lean",
+          "blob_sha": "55697d490efbad10b7f64a3a59683cce5bdb8e02",
+          "role": "ramification index one from divisibility of all place orders (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_one_of_forall_dvd_ord.lean",
+          "blob_sha": "5c3c68d5f939da0e0d574ac706066ef0e8026f06",
+          "role": "ramification index one from divisibility of all place orders (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg.lean",
+          "blob_sha": "66a7670dfc2f1c00163cce61cff6f28d092c1659",
+          "role": "fundamental sum of ramification index times inertia degree (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg.lean",
+          "blob_sha": "6dba7f51567779237f98f5ec17efa33ae3c36a95",
+          "role": "fundamental sum of ramification index times inertia degree (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_pushforwardNormFormula.lean",
+          "blob_sha": "c3b67b956d8da7a7e766da012337a24806ed3353",
+          "role": "divisor pushforward norm formula (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_pushforwardNormFormula.lean",
+          "blob_sha": "a0548ffe835f38a42d225ad3153d094e22958287",
+          "role": "divisor pushforward norm formula (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver.lean",
+          "blob_sha": "40600960b7226816fa5390734dbf74c28403bb52",
+          "role": "place order of a field norm as the inertia-weighted fibre sum (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver.lean",
+          "blob_sha": "48654acb5e7b2f49f8406721a3c7c392a8a9f3b8",
+          "role": "place order of a field norm as the inertia-weighted fibre sum (proof)"
         }
       ]
     },

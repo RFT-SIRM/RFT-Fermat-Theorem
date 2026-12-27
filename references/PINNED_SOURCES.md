@@ -2290,3 +2290,31 @@ Both entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_ModularCurve_frobenius_identity_geom_unconditional.lean | 086aa0576a76ab6a97da58f8aa00cc765c9a8f01 | geometric Frobenius identity for the modular j-parameter (proof) |
 | Theorems/Thm_ModularCurve_map_intCast_pow_char_eq_qExpand.lean | dfd7d0e72c6f96c5ffd955f058b9ee8bf8eed71c | characteristic-p power identity for coefficient-mapped Laurent series (theorem wrapper) |
 | P2M/Sol/S_ModularCurve_map_intCast_pow_char_eq_qExpand.lean | 07ea84cb4aab036210e303990b918c543e4a7025 | characteristic-p power identity for coefficient-mapped Laurent series (proof) |
+| Theorems/Thm_AlgebraicCurve_genusFF_sub_one_eq_of_isSplittingField_of_forall_dvd_ord.lean | ea45794f6b5aeb9c36b4f0a0cabe19d146d87c94 | Kummer splitting-field genus scaling under place-order divisibility (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_genusFF_sub_one_eq_of_isSplittingField_of_forall_dvd_ord.lean | 572fd126be97fc34582a286a3ae94c1568d44f5e | Kummer splitting-field genus scaling under place-order divisibility (proof) |
+| Theorems/Thm_AlgebraicCurve_isCurveOver_of_transcendental_of_isSeparable.lean | f809e04f08a2d7644ad96b35645a86f2e607f608 | curve-over criterion from a transcendental generator and separable finite extension (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_isCurveOver_of_transcendental_of_isSeparable.lean | 96955401d68ff743f5630000649bd26aa2bec174 | curve-over criterion from a transcendental generator and separable finite extension (proof) |
+| Theorems/Thm_AlgebraicCurve_constantsAreBase_of_isAlgClosed.lean | b1cd21181abd188f91d79572a7f63bd89b5e0fa5 | constant-field equality over an algebraically closed base (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_constantsAreBase_of_isAlgClosed.lean | 1776ad9e096ebc07dc680d2c3c90cefa1dac84f1 | constant-field equality over an algebraically closed base (proof) |
+| Theorems/Thm_AlgebraicCurve_stichtenothGenusExists_of_isCurveOver.lean | f2a590e5120cd24f10a27ab5462acbf461528c5b | Stichtenoth genus existence for a function field curve (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_stichtenothGenusExists_of_isCurveOver.lean | d7ecd755dd0618654bc10d898ca3618402a57254 | Stichtenoth genus existence for a function field curve (proof) |
+| Theorems/Thm_AlgebraicCurve_weilDualityAdelic_of_functionFieldRiemannRoch_of_stichtenothGenusExists.lean | 26dbedb7f3f4add7f96685d29aca1f286499bc57 | adelic Weil duality from function-field Riemann–Roch and genus existence (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_weilDualityAdelic_of_functionFieldRiemannRoch_of_stichtenothGenusExists.lean | c2e55c29816ba37e207bd6ab560d8a38d25eff9e | adelic Weil duality from function-field Riemann–Roch and genus existence (proof) |
+| Theorems/Thm_AlgebraicCurve_genus_eq_genusFF.lean | 55ec54f922cbfd9394492f3051d3084242a4985d | equality of geometric genus and function-field genus (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_genus_eq_genusFF.lean | 8934e762d271ad22040ee4577de7e86a6530fea1 | equality of geometric genus and function-field genus (proof) |
+| Theorems/Thm_AlgebraicCurve_degree_canonicalDivisor_eq_of_riemannRoch.lean | b832a70de8b86a1521000d41754c61f7034a0d3b | degree of canonical divisor from Riemann–Roch (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_degree_canonicalDivisor_eq_of_riemannRoch.lean | 0620fe9ae19dcc52270a3b4c763d4e6628ecddf2 | degree of canonical divisor from Riemann–Roch (proof) |
+| Theorems/Thm_AlgebraicCurve_localUnitDerivativeRegular_of_isCurveOver.lean | afaff4d63f82e4a2e28dfd2c0ec8bae6a027c8a7 | regularity of local differential coefficient at a unit (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_localUnitDerivativeRegular_of_isCurveOver.lean | ef68604aa3087c2641bbd4a6ca4678575bd05629 | regularity of local differential coefficient at a unit (proof) |
+| Theorems/Thm_AlgebraicCurve_map_ne_zero_of_tame.lean | 1699bc1ecb1e978c574ee677cec8700e16615edb | nonvanishing of Kähler differential pullback under tame ramification (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_map_ne_zero_of_tame.lean | 0d441c6acf31fbaceade729c0bf00afa62d9d8d6 | nonvanishing of Kähler differential pullback under tame ramification (proof) |
+| Theorems/Thm_AlgebraicCurve_two_mul_genus_sub_two_eq_of_degree_canonical.lean | 5e1459838cc358bb98cfb9f54d9b5f12a4d94d73 | Riemann–Hurwitz identity from canonical divisor degrees (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_two_mul_genus_sub_two_eq_of_degree_canonical.lean | 6147155736b79a468e952ed0809879c86e1701d1 | Riemann–Hurwitz identity from canonical divisor degrees (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_ramificationIndex_eq_one_of_forall_dvd_ord.lean | 55697d490efbad10b7f64a3a59683cce5bdb8e02 | ramification index one from divisibility of all place orders (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_ramificationIndex_eq_one_of_forall_dvd_ord.lean | 5c3c68d5f939da0e0d574ac706066ef0e8026f06 | ramification index one from divisibility of all place orders (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg.lean | 66a7670dfc2f1c00163cce61cff6f28d092c1659 | fundamental sum of ramification index times inertia degree (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg.lean | 6dba7f51567779237f98f5ec17efa33ae3c36a95 | fundamental sum of ramification index times inertia degree (proof) |
+| Theorems/Thm_AlgebraicCurve_Divisor_pushforwardNormFormula.lean | c3b67b956d8da7a7e766da012337a24806ed3353 | divisor pushforward norm formula (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Divisor_pushforwardNormFormula.lean | a0548ffe835f38a42d225ad3153d094e22958287 | divisor pushforward norm formula (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver.lean | 40600960b7226816fa5390734dbf74c28403bb52 | place order of a field norm as the inertia-weighted fibre sum (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_ord_norm_eq_sum_fiberOver.lean | 48654acb5e7b2f49f8406721a3c7c392a8a9f3b8 | place order of a field norm as the inertia-weighted fibre sum (proof) |
