@@ -827,6 +827,26 @@ This pass adds **three theorem-wrapper/solution pairs (six exact source pins)**.
 S5 remains **PARTIALLY_SOURCE_AUDITED**. No local replay of the full external Lean proof is claimed.
 
 
+## 6.31 Curve-over criterion and rational-function-field Place/valuation subtree
+
+The generic-fibre parent requires the equivalence between the curve-over condition and the existence of a transcendental element (t) such that the extension over (K(t)) is finite-dimensional. Section 6.30 already pins the separating-transcendental existence theorem. This pass now pins the criterion and its converse construction, together with the finite-residue-field and Kähler-rank inputs actually used by the proof.
+
+The converse `isCurveOver_of_transcendental` builds the curve-over package from four ingredients: the previously pinned principal-divisor theorem for a separating extension, finiteness of residue-field extensions under finite dimensionality, the curve-over structure of the rational function field, and rank-one Kähler differentials for a transcendental extension. The rational-function-field curve package in turn depends on an explicit description of its places and divisors.
+
+The 31 theorem-wrapper/solution pairs in this pass close the direct custom theorem graph for that selected package:
+
+1. **Curve-over criterion and field structure:** `isCurveOver_iff_exists_transcendental_finiteDimensional`, `isCurveOver_of_transcendental`, `Place_finite_residueField_of_finiteDimensional`, `instIsCurveOverRatFunc`, and `kaehlerRankOne_of_transcendental`.
+2. **Finite and infinite places of (K(t)):** classification of a place as a height-one polynomial place or the place at infinity; uniqueness and degree one of the exceptional place; its distinction from every finite place; and the supporting classification/degree criteria.
+3. **Divisor degree and principal divisors:** finite support of nonzero orders, order formulas at finite places and at infinity, degree calculation for polynomial algebra maps, and degree zero for principal divisors.
+4. **Valuation-ring bridge:** adic valuation subrings, rank-one discreteness and triviality on constants; equivalence of valuations from equal valuation subrings; maximal-ideal and valuation-subring membership criteria; and logarithmic formulas translating valuations into integer orders.
+
+The two previously missing definitions are now pinned: `Def_AlgebraicCurve_RatFuncPlaceInfty` constructs the exceptional infinity place from the rational-function valuation, and `Def_AlgebraicCurve_RatFuncPlaceClassification` supplies the finite/infinite place classification over algebraically closed constants. The other direct definition imports (`DivisorClassGroup`, `DivisorPushPull`, `IsCurveOver`, `RatFuncPlaces`, `PlaceEvaluation` and `CanonicalDivisor`) were already pinned.
+
+This pass adds **31 theorem-wrapper/solution pairs (62 exact source pins) plus two supporting definitions (64 pins total)**. Every custom theorem import in the selected solution bodies resolves either within these 31 pairs or to the previously pinned §6.30 separating-transcendence/principal-divisor inputs. Thus the selected curve-over and rational-function-field Place subtree is source-pinned through its direct custom theorem dependencies.
+
+The parent generic-fibre theorem is not yet closed: `essFiniteType_modularFunctionFieldBar` and the jBar/jNBar adjunction remain open, including their modular-function-field equality, Laurent-base-change, Puiseux ramification, order-at-infinity and rational-function-field imports. The JZero Hecke/period-lattice and constant-field divisor/place branch, remaining Frobenius-separability, both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy, general Riemann–Roch/adelic and Place/valuation foundations, Chebotarev/Eisenstein/Ribet comparison, and full upstream Lean replay also remain open. S5 stays **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

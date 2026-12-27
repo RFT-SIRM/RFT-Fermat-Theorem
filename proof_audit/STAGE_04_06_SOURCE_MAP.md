@@ -240,3 +240,8 @@ Section 6.29 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) r
 ## S5 Igusa coefficient and separating-transcendence inputs
 
 Section 6.30 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records three selected field-theoretic inputs: the coefficient identity `coeffEmb_jq`, transfer of finite-dimensionality between simple transcendental adjunctions, and existence of a separating transcendental generator for an essentially finite-type curve-over extension. Three theorem-wrapper/solution pairs (six file pins) were added. All direct definition imports were already pinned, and these solution bodies have no custom theorem imports.
+
+
+## S5 curve-over criterion and rational-function-field Place subtree
+
+Section 6.31 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the curve-over/transcendental finite-dimensionality criterion and its selected rational-function-field support: finite residue fields, Kähler rank one, finite/infinite places of (K(t)), divisor degree and principal divisors, and the adic-valuation/order/logarithm bridge. Thirty-one theorem-wrapper/solution pairs (62 file pins) and the two missing definitions `RatFuncPlaceInfty` and `RatFuncPlaceClassification` (64 pins total) were added. All custom theorem imports in the selected solution bodies resolve within the slice or to previously pinned §6.30 inputs. The parent essential-finite-type and jBar/jNBar/Laurent/Puiseux inputs remain open.
