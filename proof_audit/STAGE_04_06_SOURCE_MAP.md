@@ -210,3 +210,8 @@ Section 6.23 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) r
 ## S5 supersingular-place divisors, genus/cardinality and finite-flat norm-rank/DVR layer
 
 Section 6.24 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the inspected proof chain for finite supersingular j-values, perfect-field principal divisors and separability, finite/nonempty place fibres, the supersingular count/genus identity, finite-flat chart/rank transfer and smooth one-dimensional DVR stalks. The current pass adds 63 theorem-wrapper/solution pairs (126 file pins), reusing one pre-existing pair. The deeper Riemann–Roch/adelic and general Mathlib transitive foundations are still open; no upstream Lean replay is claimed.
+
+
+## S5 dual-number/Ribet-matrix tangent criterion and reduced pullback
+
+Section 6.25 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the direct proof bodies for the relative-group-law dual-number tangent criterion under the Ribet-matrix kernel condition, split-torus reducedness of the paired pullback, Poincare pullback trivialization and the rigidification isomorphism. Four theorem-wrapper/solution pairs (eight file pins) were added. The immediate custom imports and definition pins were checked; the deeper Frobenius/decomposition and Picard norm/trace imports remain open.

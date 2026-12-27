@@ -7526,6 +7526,46 @@
           "path": "Theorems/Thm_WeierstrassCurve_variableChange_smul_eq_self_iff_of_tateNormalForm.lean",
           "blob_sha": "d379dd17a62b3bff80a46b5fe39796ed04f08d1e",
           "role": "Tate normal-form stabilizer criterion (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_dualNumber_eq_comp_of_ker_ribetMatrix.lean",
+          "blob_sha": "8300cfbd75540d304f7913795f894d0b99d8b3a8",
+          "role": "S5 dual-number/Ribet-matrix reducedness: theorem wrapper for the dual-number tangent criterion under the Ribet-matrix kernel condition"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_dualNumber_eq_comp_of_ker_ribetMatrix.lean",
+          "blob_sha": "ecf8bb6fab276fc9b3a68b9d2b79cd4f88c02b7c",
+          "role": "S5 dual-number/Ribet-matrix reducedness: proof module; constructs the relative-group-law pullback and uses inverse cancellation and base-change naturality"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_isReduced_pullback_lift_of_forall_iff_exists_torus.lean",
+          "blob_sha": "42d8d04afeebde32cb5eec297d8b5009c56e9d3b",
+          "role": "S5 dual-number/Ribet-matrix reducedness: theorem wrapper for reducedness of the pullback kernel with split-torus kernel"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_isReduced_pullback_lift_of_forall_iff_exists_torus.lean",
+          "blob_sha": "531500b12bdba356ad13026e0e01e691a2ae6aad",
+          "role": "S5 dual-number/Ribet-matrix reducedness: proof module; closed-point and open-immersion argument for the pullback kernel"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_poincare_pullbackAlong_schemeHomOverComp_pullbackHom_iso_rigidify.lean",
+          "blob_sha": "c87c53b73fbec2d5294b544af1c45bc54ad085a8",
+          "role": "S5 dual-number/Ribet-matrix reducedness: theorem wrapper for the Poincare pullback and rigidification isomorphism"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_poincare_pullbackAlong_schemeHomOverComp_pullbackHom_iso_rigidify.lean",
+          "blob_sha": "316c486eeb663ce8c7ded305b5e54d1e78faa6bb",
+          "role": "S5 dual-number/Ribet-matrix reducedness: proof module; reduces the Poincare pullback to the unit and invokes the rigidification isomorphism"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_nonempty_rigidify_iso_of_nonempty_pullback_iso_unit.lean",
+          "blob_sha": "e8d5ad47db5b7e27fb0fd96845abc7e4e7953a9b",
+          "role": "S5 dual-number/Ribet-matrix reducedness: theorem wrapper for the rigidified-module isomorphism from a trivial pullback"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_rigidify_iso_of_nonempty_pullback_iso_unit.lean",
+          "blob_sha": "751adb504843aee0707012aab5d6d25e02e921ae",
+          "role": "S5 dual-number/Ribet-matrix reducedness: proof module; derives the rigidified isomorphism from duality and pullback monoidality"
         }
       ]
     },

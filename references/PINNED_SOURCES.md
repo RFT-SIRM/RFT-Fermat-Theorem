@@ -1476,3 +1476,17 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_ModularCurve_nuThree_prime.lean | 7f884bf9ffc930076c3929ad944080e39ba00764 | S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_nuThree_prime (proof module) |
 | Theorems/Thm_ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five.lean | 8e7ae9999061d570638605c00adfc813441c06c0 | S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five (theorem wrapper) |
 | P2M/Sol/S_ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five.lean | fe8f22f8e7e3f895bbb83243cec446102054cffc | S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five (proof module) |
+
+
+## 27. File-level pins for the S5 dual-number/Ribet-matrix reduced-pullback audit
+
+| Path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_dualNumber_eq_comp_of_ker_ribetMatrix.lean | 8300cfbd75540d304f7913795f894d0b99d8b3a8 | S5 dual-number/Ribet-matrix reducedness: dual-number tangent criterion under the Ribet-matrix kernel condition (theorem wrapper) |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_dualNumber_eq_comp_of_ker_ribetMatrix.lean | ecf8bb6fab276fc9b3a68b9d2b79cd4f88c02b7c | S5 dual-number/Ribet-matrix reducedness: relative-group-law pullback, inverse cancellation and base-change naturality (proof module) |
+| Theorems/Thm_AlgebraicGeometry_isReduced_pullback_lift_of_forall_iff_exists_torus.lean | 42d8d04afeebde32cb5eec297d8b5009c56e9d3b | S5 dual-number/Ribet-matrix reducedness: split-torus criterion for reducedness of the paired pullback kernel (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_isReduced_pullback_lift_of_forall_iff_exists_torus.lean | 531500b12bdba356ad13026e0e01e691a2ae6aad | S5 dual-number/Ribet-matrix reducedness: closed-point and open-immersion proof for the pullback kernel (proof module) |
+| Theorems/Thm_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_poincare_pullbackAlong_schemeHomOverComp_pullbackHom_iso_rigidify.lean | c87c53b73fbec2d5294b544af1c45bc54ad085a8 | S5 dual-number/Ribet-matrix reducedness: Poincare pullback and rigidification isomorphism (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_poincare_pullbackAlong_schemeHomOverComp_pullbackHom_iso_rigidify.lean | 316c486eeb663ce8c7ded305b5e54d1e78faa6bb | S5 dual-number/Ribet-matrix reducedness: Poincare pullback to the unit and rigidification (proof module) |
+| Theorems/Thm_AlgebraicGeometry_Scheme_Modules_nonempty_rigidify_iso_of_nonempty_pullback_iso_unit.lean | e8d5ad47db5b7e27fb0fd96845abc7e4e7953a9b | S5 dual-number/Ribet-matrix reducedness: rigidified-module isomorphism from a trivial pullback (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_rigidify_iso_of_nonempty_pullback_iso_unit.lean | 751adb504843aee0707012aab5d6d25e02e921ae | S5 dual-number/Ribet-matrix reducedness: rigidified isomorphism via duality and pullback monoidality (proof module) |

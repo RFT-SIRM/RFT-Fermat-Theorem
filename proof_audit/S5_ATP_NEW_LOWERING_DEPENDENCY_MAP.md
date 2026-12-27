@@ -735,6 +735,19 @@ This pass adds **63 new theorem-wrapper/solution pairs (126 file pins)** across 
 
 The source-audited supersingular/genus and rank/DVR slice is not the whole level-lowering proof. Remaining major gates include the dual-number/Ribet-matrix reducedness chain; the deeper Frobenius/decomposition identities; the both-pushforwards-zero abq-fibre, reduction-surjectivity and degeneracy-map case; Chebotarev/Eisenstein prime selection and the hypothesis-by-hypothesis Ribet/Neron comparison; and a complete upstream Lean replay. S5 stays **PARTIALLY_SOURCE_AUDITED**.
 
+## 6.25 Dual-number tangent criterion, Ribet-matrix kernel and reduced pullback
+
+This pass follows the direct proof layer beneath the reducedness theorem for the abq pullback kernel. The preceding section 6.24 already pins the identity expressing the norm-hom fibre restrictions through the two abq components and the map named `ribetMatrix`. The present slice records the next proof steps rather than repeating that identity.
+
+The relative-group-law theorem `dualNumber_eq_comp_of_ker_ribetMatrix` constructs the two products in the pullback group law, uses naturality under the dual-number reduction map, and cancels inverses to show that a dual-number point in the relevant fibre is determined by its reduction. This is the tangent-kernel criterion consumed by the reducedness argument.
+
+The split-torus criterion `isReduced_pullback_lift_of_forall_iff_exists_torus` proves reducedness of the pullback under its stated hypotheses: surjectivity of the paired map, a closed immersion of the split torus into the source, and the equivalence between the paired kernel and that torus. Its solution uses the Jacobson closed-point argument and constructs mutually inverse morphisms between the pullback and the corresponding torus-fibre model.
+
+The Picard support is also explicit. The Poincare pullback theorem reduces the pullback of the Poincare line bundle along the represented identity section to the unit line bundle. The rigidification helper then transfers this unit-pullback isomorphism to the required rigidified-module isomorphism. Both proof modules were inspected; their custom imports are definitions already pinned in the frame/norm audit, with no further custom theorem imports below the rigidification helper.
+
+This pass adds **four theorem-wrapper/solution pairs (eight exact source pins)**. The direct custom proof edges of the reduced-pullback slice are now represented in the registry. This is not a complete audit of the larger Frobenius theorem: the separate `schemeHomOverComp_frob_eq_of_dualNumber` proof still has open Picard norm/trace, chart-separation and dimension inputs, while the Frobenius pushforward module has further open residue-point, Frobenius-at-place, rational-place and specialization dependencies. Those remain explicit next gates. S5 stays **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite
