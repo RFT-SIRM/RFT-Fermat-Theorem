@@ -84,3 +84,8 @@ Stage 5 produces a nonzero element of this zero space. The contradiction rules o
 - [ ] Check the final S₂(Γ₀(2)) = 0 declaration.
 
 This checklist is not marked complete by the existence of the external source file names.
+
+
+## Source-audit coverage
+
+The exact source-level audit is in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md). S1 and S2 are source-audited; S3 is partial. S4–S6 remain proof-path maps pending declaration-level inspection. No external full-build or independent-kernel replay is claimed locally.
