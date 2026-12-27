@@ -11436,6 +11436,26 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_forall_ord_eq.lean",
           "blob_sha": "79dfa1f36fb2df1d1e35804d4cada1cc4023ff9f",
           "role": "element realizing prescribed orders at a finite set of places (proof)"
+        },
+        {
+          "path": "Theorems/Thm_PowerSeries_exists_norm_coeff_le_mul_pow_of_isAlgebraic_complex.lean",
+          "blob_sha": "b4e979236c7a50c13728891ab489e792193fc352",
+          "role": "exponential coefficient bound for algebraic complex power series (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_PowerSeries_exists_norm_coeff_le_mul_pow_of_isAlgebraic_complex.lean",
+          "blob_sha": "399bc4e290168c88ed6e08aca5574195424ae13a",
+          "role": "exponential coefficient bound for algebraic complex power series (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_algHom_laurentSeries_of_deg_eq_one.lean",
+          "blob_sha": "28b047d076161f539e04730f553d2b9254648696",
+          "role": "degree-one place induces a Laurent-series algebra homomorphism with prescribed uniformizer (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_algHom_laurentSeries_of_deg_eq_one.lean",
+          "blob_sha": "6fc79f8414d1d4b8aad9a9f2a12a33ac417ddf44",
+          "role": "degree-one place induces a Laurent-series algebra homomorphism with prescribed uniformizer (proof)"
         }
       ]
     },

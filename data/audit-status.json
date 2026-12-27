@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.68 pins five theorem-wrapper/solution pairs (ten exact pins) for local-parameter meromorphic-order charts, their composition uniqueness, a finite chart cover of the complex place space, connectedness of the place space, and realization of prescribed orders on a finite set. This closes the direct import boundary of the 483-line charted-space meromorphic-order theorem. The 1,143-line local-parameter construction still has four direct theorem imports to audit: power-series coefficient bounds, a degree-one Hahn/Laurent-series place homomorphism, finite-dimensionality of an adjoined transcendental extension, and transcendence from nonzero place order. Continue with those, then the remaining Abel–Jacobi path-period and constant-reduction branches. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.69 pins the algebraic-power-series coefficient bound and the degree-one place-to-Laurent-series homomorphism (four exact pins). These close the four direct imports of the local-parameter construction when combined with the already pinned finite-dimensionality and nonzero-order transcendence lemmas. The complex charted-order branch is now direct-import closed through its local-parameter construction. Next close the remaining Abel–Jacobi path-period imports (regular differential and path integral) and the constant-reduction/genus-bound imports; then return to the abq fibre/degeneracy branch. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2329,7 +2329,11 @@
         "Theorems/Thm_AlgebraicCurve_Place_connectedSpace_of_chartedSpace_of_meromorphicOrderAt_eq_ord_complex.lean",
         "P2M/Sol/S_AlgebraicCurve_Place_connectedSpace_of_chartedSpace_of_meromorphicOrderAt_eq_ord_complex.lean",
         "Theorems/Thm_AlgebraicCurve_Place_exists_forall_ord_eq.lean",
-        "P2M/Sol/S_AlgebraicCurve_Place_exists_forall_ord_eq.lean"
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_forall_ord_eq.lean",
+        "Theorems/Thm_PowerSeries_exists_norm_coeff_le_mul_pow_of_isAlgebraic_complex.lean",
+        "P2M/Sol/S_PowerSeries_exists_norm_coeff_le_mul_pow_of_isAlgebraic_complex.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_exists_algHom_laurentSeries_of_deg_eq_one.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_algHom_laurentSeries_of_deg_eq_one.lean"
       ],
       "remaining_obligations": [
         "Close deeper Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.",

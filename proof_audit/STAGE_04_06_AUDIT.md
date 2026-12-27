@@ -545,3 +545,8 @@ The place-divisor n-divisibility proof now has its immediate constant-field, com
 ### S5 complex local-parameter and place-space chart support — §6.68
 
 The charted-space meromorphic-order theorem's immediate helper graph is now pinned through five supporting theorem pairs. These provide a local parameter with the correct meromorphic order, uniqueness of the local chart up to evaluation, a finite chart cover, connectedness of the place space, and finite-set order interpolation. The local-parameter construction itself remains open at its power-series, Hahn/Laurent place, finite-dimensionality and transcendence inputs. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### S5 local-parameter power-series and Laurent-series foundations — §6.69
+
+The local-parameter construction now has its power-series growth estimate and degree-one Laurent-series realization pinned. Its other direct imports were already represented. This closes the selected complex charted-order dependency branch at the direct custom-import level; the analytic path-period and constant-reduction branches remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
