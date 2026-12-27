@@ -628,6 +628,11 @@
           "role": "Place specialization data"
         },
         {
+          "path": "Definitions/Def_ModularCurve_PrimCosetReps.lean",
+          "blob_sha": "7b1d35d85cf02ab954947986d9182ff9ee0aa10d",
+          "role": "S5 special-fibre modular-polynomial support definition: Def_ModularCurve_PrimCosetReps"
+        },
+        {
           "path": "Definitions/Def_ModularCurve_ProlongationTuple.lean",
           "blob_sha": "77d503944d54f77e53ff9dfcfa698773907d4b8e",
           "role": "Prolongation tuple for the special-fibre model"
@@ -641,6 +646,11 @@
           "path": "Definitions/Def_ModularCurve_ReductionOfPointsAgreesModL.lean",
           "blob_sha": "9c60952439c892c1d501de911a7fe23d813e2604",
           "role": "Compatibility of point reduction with the mod-l reduction map"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_RouteBCoordRing.lean",
+          "blob_sha": "0c9bb5e60de44f8b0cd21dbad982275da40588cc",
+          "role": "S5 special-fibre modular-polynomial support definition: Def_ModularCurve_RouteBCoordRing"
         },
         {
           "path": "Definitions/Def_ModularCurve_SupersingularNodePlaces.lean",
@@ -816,6 +826,11 @@
           "path": "P2M/Sol/S_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean",
           "blob_sha": "53d2d9a205e298d929f0568ee49d47c63a9a2877",
           "role": "Tensor evaluation separation proof"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_TensorProduct_isDomain_and_isIntegrallyClosed_of_isReduced_fibre.lean",
+          "blob_sha": "c41726c006fcee34e3919678682a82c09497b671",
+          "role": "S5 special-fibre separability dependency: Algebra_TensorProduct_isDomain_and_isIntegrallyClosed_of_isReduced_fibre (proof module)"
         },
         {
           "path": "P2M/Sol/S_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower.lean",
@@ -2088,6 +2103,16 @@
           "role": "Finite etale DVR and residue-unit construction"
         },
         {
+          "path": "P2M/Sol/S_IsDiscreteValuationRing_isIntegrallyClosedIn_adjoin_singleton_of_squarefree.lean",
+          "blob_sha": "62af426bcc9fc66cd49378905a7971470e69b379",
+          "role": "S5 special-fibre separability dependency: IsDiscreteValuationRing_isIntegrallyClosedIn_adjoin_singleton_of_squarefree (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_IsDiscreteValuationRing_isReduced_adjoin_singleton_quotient_of_squarefree.lean",
+          "blob_sha": "231d91d064c33fbabb8f6d42cfef09e2dd0cb2e5",
+          "role": "S5 special-fibre separability dependency: IsDiscreteValuationRing_isReduced_adjoin_singleton_quotient_of_squarefree (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_IsDiscreteValuationRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one.lean",
           "blob_sha": "b5e9e1660abafcec7679040d8318b4c93a9d7e3e",
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_IsDiscreteValuationRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one (proof module)"
@@ -2113,6 +2138,11 @@
           "role": "S5 proof: derive a DVR structure from the associated-prime colon relation and integral closedness"
         },
         {
+          "path": "P2M/Sol/S_IsIntegrallyClosed_isReduced_quotient_span_singleton_of_squarefree_minpoly.lean",
+          "blob_sha": "9ae005bbb1fce4fd926729ceae55b8cd259106e7",
+          "role": "S5 special-fibre separability dependency: IsIntegrallyClosed_isReduced_quotient_span_singleton_of_squarefree_minpoly (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_IsIntegrallyClosed_isRegularLocalRing_localization_atPrime_of_ringKrullDim_eq_one.lean",
           "blob_sha": "d8491f0902189024f1fc0d0ee57858f448b1ccd7",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_IsIntegrallyClosed_isRegularLocalRing_localization_atPrime_of_ringKrullDim_eq_one (proof module)"
@@ -2128,9 +2158,19 @@
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_IsIntegrallyClosed_of_isIntegrallyClosedIn_of_faithfulSMul (proof module)"
         },
         {
+          "path": "P2M/Sol/S_IsIntegrallyClosed_of_isIntegrallyClosedIn_of_isLocalization.lean",
+          "blob_sha": "2e83b8b94552ad8e9f714707efcb4293181658c8",
+          "role": "S5 special-fibre separability dependency: IsIntegrallyClosed_of_isIntegrallyClosedIn_of_isLocalization (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_IsIntegrallyClosed_ringKrullDim_localization_tensor_eq_one_of_irreducible.lean",
           "blob_sha": "e6d77e8e3d1f97a324f17307bbea6eface226561",
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_IsIntegrallyClosed_ringKrullDim_localization_tensor_eq_one_of_irreducible (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_IsIntegrallyClosedIn_of_isReduced_quotient_span_singleton.lean",
+          "blob_sha": "261d31104db7e9f03459cdbf2f0c363bfc6b230b",
+          "role": "S5 special-fibre separability dependency: IsIntegrallyClosedIn_of_isReduced_quotient_span_singleton (proof module)"
         },
         {
           "path": "P2M/Sol/S_IsLocalRing_isAdicComplete_of_module_finite.lean",
@@ -2146,6 +2186,11 @@
           "path": "P2M/Sol/S_IsLocalRing_tensorProduct_of_moduleFinite_of_isAlgClosed_residueField.lean",
           "blob_sha": "65312fd89e78b7dc95d7acb85fe643cba06464e0",
           "role": "S5 proof: localness of the finite tensor product using the residue-field hypothesis"
+        },
+        {
+          "path": "P2M/Sol/S_IsReduced_quotient_span_singleton_of_injective_of_forall_exists_mul_mem.lean",
+          "blob_sha": "940b963f081c17c00beb9def01907fb1ce3ee684",
+          "role": "S5 special-fibre separability dependency: IsReduced_quotient_span_singleton_of_injective_of_forall_exists_mul_mem (proof module)"
         },
         {
           "path": "P2M/Sol/S_IsRegularLocalRing_depth_self_eq_ringKrullDim.lean",
@@ -2191,6 +2236,11 @@
           "path": "P2M/Sol/S_ModularCurve_arithmeticGalois_smul_cuspZeroBar.lean",
           "blob_sha": "1d9308789d1252b74cbb060c443bc4fcab220e15",
           "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_card_primCosetReps_eq_dedekindPsi.lean",
+          "blob_sha": "9a38cb01409138fe6e0bc7332f8ba7167a95369c",
+          "role": "S5 special-fibre separability dependency: ModularCurve_card_primCosetReps_eq_dedekindPsi (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_componentGroup_subsingleton.lean",
@@ -2283,14 +2333,34 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_eq_cosetTwoVarPoly_of_forall_isRoot.lean",
+          "blob_sha": "5de3409371b81faa8dd411ae596e12d84ad37b7b",
+          "role": "S5 special-fibre separability dependency: ModularCurve_eq_cosetTwoVarPoly_of_forall_isRoot (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_eq_zero_of_reductionModL_eq_zero_of_nsmul_eq_zero.lean",
           "blob_sha": "cc71c80a738e0df83e89b6e9812de22b7a681524",
           "role": "Reduction-injectivity criterion for torsion points (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_evalAtJGen_injective.lean",
+          "blob_sha": "3f8180f0b8527c6c207664511435338eac4c29cf",
+          "role": "S5 special-fibre separability dependency: ModularCurve_evalAtJGen_injective (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_exists_jZeroNeronAtPDataOrdV22_pNew.lean",
           "blob_sha": "2c76831e6c653eef8409ebc6b6a487d7f34cc910",
           "role": "S5 Neron and degeneracy map data construction"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_monic_evalAtJ_jqN_eq_zero.lean",
+          "blob_sha": "a08f58a8163519078acdf3c77cb18c00c796009e",
+          "role": "S5 special-fibre separability dependency: ModularCurve_exists_monic_evalAtJ_jqN_eq_zero (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_phiIrreducible_evalSymm.lean",
+          "blob_sha": "31aa74489aed891d2e26e3340d47d3e873c1450b",
+          "role": "S5 special-fibre separability dependency: ModularCurve_exists_phiIrreducible_evalSymm (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_finite_componentGroup_of_pos.lean",
@@ -2303,9 +2373,24 @@
           "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_finrank_adjoin_jqN_eq_dedekindPsi.lean",
+          "blob_sha": "f1229da2f2ad0b74dd2cd637cbc71bae7bad6094",
+          "role": "S5 special-fibre separability dependency: ModularCurve_finrank_adjoin_jqN_eq_dedekindPsi (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_finrank_periodLattice_eq_two_mul_genusFF.lean",
           "blob_sha": "bf551a31b1388b1ce490af0297054f9212df69e6",
           "role": "Period-lattice rank and modular-function-field genus identity (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_functionFieldGeneration_iff_full_eq.lean",
+          "blob_sha": "f951196a02858585c746106d05aba264d21557df",
+          "role": "S5 special-fibre separability dependency: ModularCurve_functionFieldGeneration_iff_full_eq (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_functionFieldGeneration.lean",
+          "blob_sha": "e50f4a4816b21cfdc718d1198b982dcb140ac196",
+          "role": "S5 special-fibre separability dependency: ModularCurve_functionFieldGeneration (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_genusFF_modularFunctionFieldFullC_eq_genusFF_modularFunctionFieldBar.lean",
@@ -2383,6 +2468,11 @@
           "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_ModularCurve_IgusaScheme_exists_fibreModel_cuspChart_of_chartAlg (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_mul_mem_adjoin_jFull_jqN.lean",
+          "blob_sha": "d436d8adf51fccd7ac4a2da119ac8d666f9fb516",
+          "role": "S5 special-fibre separability dependency: ModularCurve_IgusaScheme_exists_mul_mem_adjoin_jFull_jqN (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf.lean",
           "blob_sha": "eee63c45e2f9bb1b59550ed52d138a992668baf7",
           "role": "S5 solution module: ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf"
@@ -2426,6 +2516,16 @@
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isProper_igusaTo.lean",
           "blob_sha": "806faa58fff112137e5113a5b2b24e5aff7fa9e1",
           "role": "S5 solution module: ModularCurve_IgusaScheme_isProper_igusaTo"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isReduced_chartAlgFin_tensor.lean",
+          "blob_sha": "8bfa9a690fbebbf29e023b22d18af5d5804bfc85",
+          "role": "S5 special-fibre separability dependency: ModularCurve_IgusaScheme_isReduced_chartAlgFin_tensor (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isReduced_chartAlgInf_tensor.lean",
+          "blob_sha": "0fb5041c6f113664d84a548d1c4caf3ea601eb70",
+          "role": "S5 special-fibre separability dependency: ModularCurve_IgusaScheme_isReduced_chartAlgInf_tensor (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgFin_tensor.lean",
@@ -2501,6 +2601,11 @@
           "path": "P2M/Sol/S_ModularCurve_JHNeronObjectAtP_exists_iso_torus_kerPair_abqFibre.lean",
           "blob_sha": "1dae4d38e3b2ea58a375f6c0e32c2959b57d5aaa",
           "role": "JHNeron analogue of the abq fibre/kernel-pair identification (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_jqModC_eq_qExpansion_E4_cube_div_discriminant.lean",
+          "blob_sha": "9c7a6750b2c182ae05500276de8e925ae51ec206",
+          "role": "S5 special-fibre separability dependency: ModularCurve_jqModC_eq_qExpansion_E4_cube_div_discriminant (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_abq_eq_zero_iff_mem_toricPts_of_forall_reductionModL_eq.lean",
@@ -2708,6 +2813,11 @@
           "role": "Positive-level toric point description (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_laurent_qParam_coeff_unique.lean",
+          "blob_sha": "af5fd062a317956460140edf14d993edd1abb2d4",
+          "role": "S5 special-fibre separability dependency: ModularCurve_laurent_qParam_coeff_unique (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_mazurQuotientSpecialization_heckeModuleBar.lean",
           "blob_sha": "21cb9bb83b3f4261fdd510074a819b1a72e9069e",
           "role": "S3 source-level dependency audit"
@@ -2721,6 +2831,31 @@
           "path": "P2M/Sol/S_ModularCurve_modularFunctionFieldFullC_eq_modularFunctionFieldC_residueField.lean",
           "blob_sha": "773d5b771f19c55892807fa360aaf0a1d26dce78",
           "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: S_ModularCurve_modularFunctionFieldFullC_eq_modularFunctionFieldC_residueField (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ModularPolynomialData_eval_E4_cube_div_discriminant_coset_eq_zero.lean",
+          "blob_sha": "dba7077623ed5fb5b541b600680839f827db01f0",
+          "role": "S5 special-fibre separability dependency: ModularCurve_ModularPolynomialData_eval_E4_cube_div_discriminant_coset_eq_zero (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ModularPolynomialData_exists_isPrimitiveRoot_forall_isRoot_cosetConj_complex.lean",
+          "blob_sha": "6db81cc0aec8b35a90b086539805148a3d0a35a6",
+          "role": "S5 special-fibre separability dependency: ModularCurve_ModularPolynomialData_exists_isPrimitiveRoot_forall_isRoot_cosetConj_complex (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ModularPolynomialData_forall_isRoot_cosetConj_jqModC_of_complex.lean",
+          "blob_sha": "1888769799335f9cfdd9a400151f064f5ef44c46",
+          "role": "S5 special-fibre separability dependency: ModularCurve_ModularPolynomialData_forall_isRoot_cosetConj_jqModC_of_complex (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ModularPolynomialData_separable_map_ratFunc_of_natCast_ne_zero.lean",
+          "blob_sha": "f32755b7a1b71a378e9200ff689babfc3b1f303a",
+          "role": "S5 special-fibre separability dependency: ModularCurve_ModularPolynomialData_separable_map_ratFunc_of_natCast_ne_zero (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ModularPolynomialData_separable_map_ratFunc_of_not_dvd.lean",
+          "blob_sha": "388d15ee0d9e3000df6e069647ad628481d70d84",
+          "role": "S5 special-fibre separability dependency: ModularCurve_ModularPolynomialData_separable_map_ratFunc_of_not_dvd (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
@@ -2753,6 +2888,16 @@
           "role": "Torsion cardinality from period-lattice rank (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_nonempty_modularPolynomialData.lean",
+          "blob_sha": "0ce061ba0149f12c401f8bbcf9a9ef9719ae9628",
+          "role": "S5 special-fibre separability dependency: ModularCurve_nonempty_modularPolynomialData (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_qExpansion_cosetTranslate_eq_cosetSubst.lean",
+          "blob_sha": "5a8bff7e3d8fe085242da1c804bd8fb54f5567ce",
+          "role": "S5 special-fibre separability dependency: ModularCurve_qExpansion_cosetTranslate_eq_cosetSubst (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_reductionInputsModL_of_not_dvd.lean",
           "blob_sha": "85820a749e9e921bb97ccc13d433cf7da22648ac",
           "role": "Reduction inputs and good-place coefficient control (proof module)"
@@ -2761,6 +2906,11 @@
           "path": "P2M/Sol/S_ModularCurve_reductionModL_surjective.lean",
           "blob_sha": "cea1cb106b0b97ba1797546a79695d1f9609641c",
           "role": "Surjectivity of the full mod-l reduction map (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_separable_cosetTwoVarPoly.lean",
+          "blob_sha": "7c0b1782a95d4bfc2baf8d61478ead420fb5575e",
+          "role": "S5 special-fibre separability dependency: ModularCurve_separable_cosetTwoVarPoly (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_ssPlaces_finite.lean",
@@ -2781,6 +2931,11 @@
           "path": "P2M/Sol/S_ModularCurve_transcendental_jq.lean",
           "blob_sha": "89912dca08f6d4fa45fc1d598314e6ca4f5b4e75",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_transcendental_jq (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_transcendental_jqModC.lean",
+          "blob_sha": "4d5b9e5684e152526461fcbdacfc844c441de89d",
+          "role": "S5 special-fibre separability dependency: ModularCurve_transcendental_jqModC (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularForm_S2_Gamma0_2_eq_zero.lean",
@@ -2873,6 +3028,11 @@
           "role": "Kummer carrier antipode (proof module)"
         },
         {
+          "path": "P2M/Sol/S_Polynomial_squarefree_of_squarefree_map.lean",
+          "blob_sha": "dd51747b126f07037f3643d263774035d226aaff",
+          "role": "S5 special-fibre separability dependency: Polynomial_squarefree_of_squarefree_map (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_PresheafOfModules_isMonoidal_inverseImage_W_toPresheaf.lean",
           "blob_sha": "d4a2044614cd1f4cfaf8afe5c59bdc698b00bc50",
           "role": "S5 solution module: PresheafOfModules_isMonoidal_inverseImage_W_toPresheaf"
@@ -2896,6 +3056,11 @@
           "path": "P2M/Sol/S_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat.lean",
           "blob_sha": "87832c348c8bc20a72d964fd1e274121e4158d45",
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_Subalgebra_isReduced_tensor_of_separable.lean",
+          "blob_sha": "847f99e68fb47da860c5f29ca886d9471e80ff09",
+          "role": "S5 special-fibre separability dependency: Subalgebra_isReduced_tensor_of_separable (proof module)"
         },
         {
           "path": "P2M/Sol/S_Subalgebra_ringKrullDim_localization_tensor_eq_one_of_irreducible.lean",
@@ -3256,6 +3421,11 @@
           "path": "Theorems/Thm_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean",
           "blob_sha": "470c99b3dab5bb7e7090b2b87b99fcadf0d0c9d9",
           "role": "Tensor-product vanishing wrapper"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_TensorProduct_isDomain_and_isIntegrallyClosed_of_isReduced_fibre.lean",
+          "blob_sha": "ea3e6468befd63a8a98d718e7c783c9cad740ae6",
+          "role": "S5 special-fibre separability dependency: Algebra_TensorProduct_isDomain_and_isIntegrallyClosed_of_isReduced_fibre (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower.lean",
@@ -4483,6 +4653,16 @@
           "role": "Finite etale complete DVR residue units wrapper"
         },
         {
+          "path": "Theorems/Thm_IsDiscreteValuationRing_isIntegrallyClosedIn_adjoin_singleton_of_squarefree.lean",
+          "blob_sha": "995c10d21d133ce3648c0aa1e8b8a6ee66ad18d2",
+          "role": "S5 special-fibre separability dependency: IsDiscreteValuationRing_isIntegrallyClosedIn_adjoin_singleton_of_squarefree (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_IsDiscreteValuationRing_isReduced_adjoin_singleton_quotient_of_squarefree.lean",
+          "blob_sha": "b13f301606418d2815120cca83b61bd42abb9881",
+          "role": "S5 special-fibre separability dependency: IsDiscreteValuationRing_isReduced_adjoin_singleton_quotient_of_squarefree (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_IsDiscreteValuationRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one.lean",
           "blob_sha": "181ab0063810324ceca7b8ca4b114b16287ecc30",
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_IsDiscreteValuationRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one (theorem wrapper)"
@@ -4508,6 +4688,11 @@
           "role": "S5 theorem wrapper: local DVR criterion from the maximal ideal being an associated prime"
         },
         {
+          "path": "Theorems/Thm_IsIntegrallyClosed_isReduced_quotient_span_singleton_of_squarefree_minpoly.lean",
+          "blob_sha": "e4b55f98a29b2bd297df5b5394140018f8375313",
+          "role": "S5 special-fibre separability dependency: IsIntegrallyClosed_isReduced_quotient_span_singleton_of_squarefree_minpoly (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_IsIntegrallyClosed_isRegularLocalRing_localization_atPrime_of_ringKrullDim_eq_one.lean",
           "blob_sha": "b901b53f5d8e35ee2b96227a45b1a17a814403ee",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_IsIntegrallyClosed_isRegularLocalRing_localization_atPrime_of_ringKrullDim_eq_one (theorem wrapper)"
@@ -4523,9 +4708,19 @@
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_IsIntegrallyClosed_of_isIntegrallyClosedIn_of_faithfulSMul (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_IsIntegrallyClosed_of_isIntegrallyClosedIn_of_isLocalization.lean",
+          "blob_sha": "64d07dd7b30e738b61f233cc1c0edc0198b0c525",
+          "role": "S5 special-fibre separability dependency: IsIntegrallyClosed_of_isIntegrallyClosedIn_of_isLocalization (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_IsIntegrallyClosed_ringKrullDim_localization_tensor_eq_one_of_irreducible.lean",
           "blob_sha": "fc5087c360c5d35e462e1f3049c14898d0adc561",
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_IsIntegrallyClosed_ringKrullDim_localization_tensor_eq_one_of_irreducible (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_IsIntegrallyClosedIn_of_isReduced_quotient_span_singleton.lean",
+          "blob_sha": "85e7677c7807cb036f8404443b27ae90158f933b",
+          "role": "S5 special-fibre separability dependency: IsIntegrallyClosedIn_of_isReduced_quotient_span_singleton (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_IsLocalRing_isAdicComplete_of_module_finite.lean",
@@ -4541,6 +4736,11 @@
           "path": "Theorems/Thm_IsLocalRing_tensorProduct_of_moduleFinite_of_isAlgClosed_residueField.lean",
           "blob_sha": "96c0c8aef5fe9d09bb004ef95414726a90f83c2a",
           "role": "S5 theorem wrapper: tensor products of finite local algebras over an algebraically closed residue field remain local"
+        },
+        {
+          "path": "Theorems/Thm_IsReduced_quotient_span_singleton_of_injective_of_forall_exists_mul_mem.lean",
+          "blob_sha": "c1930eb0f0cd0d4e1f674a570b366db63a790c3c",
+          "role": "S5 special-fibre separability dependency: IsReduced_quotient_span_singleton_of_injective_of_forall_exists_mul_mem (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_IsRegularLocalRing_depth_self_eq_ringKrullDim.lean",
@@ -4586,6 +4786,11 @@
           "path": "Theorems/Thm_ModularCurve_arithmeticGalois_smul_cuspZeroBar.lean",
           "blob_sha": "beff0b3c975d37bca14ee79597ccff8f9bd6e234",
           "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_card_primCosetReps_eq_dedekindPsi.lean",
+          "blob_sha": "891e158864f382d96f2ff9ea2c92891f45397a17",
+          "role": "S5 special-fibre separability dependency: ModularCurve_card_primCosetReps_eq_dedekindPsi (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_componentGroup_subsingleton.lean",
@@ -4678,14 +4883,34 @@
           "role": "S3 source-level dependency audit"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_eq_cosetTwoVarPoly_of_forall_isRoot.lean",
+          "blob_sha": "7bcffb5be629c63d93e5588086c1ff562a98dc8d",
+          "role": "S5 special-fibre separability dependency: ModularCurve_eq_cosetTwoVarPoly_of_forall_isRoot (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_eq_zero_of_reductionModL_eq_zero_of_nsmul_eq_zero.lean",
           "blob_sha": "7b061d7bed9406acf1b446637a64e51a77f517c8",
           "role": "Reduction-injectivity criterion for torsion points (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_evalAtJGen_injective.lean",
+          "blob_sha": "5c414964954400133ac7ffa3c7ce627a8ffaa1de",
+          "role": "S5 special-fibre separability dependency: ModularCurve_evalAtJGen_injective (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_exists_jZeroNeronAtPDataOrdV22_pNew.lean",
           "blob_sha": "187986023d21d70229b8dffec8e1c075b111d6e2",
           "role": "S5 construction of J0(Np) Neron data"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_monic_evalAtJ_jqN_eq_zero.lean",
+          "blob_sha": "1fc0f750d29f068e56563ee88c29f558bf28ea77",
+          "role": "S5 special-fibre separability dependency: ModularCurve_exists_monic_evalAtJ_jqN_eq_zero (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_phiIrreducible_evalSymm.lean",
+          "blob_sha": "26107a1d51924b1b79defce67fe2b96621b43e47",
+          "role": "S5 special-fibre separability dependency: ModularCurve_exists_phiIrreducible_evalSymm (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_finite_componentGroup_of_pos.lean",
@@ -4698,9 +4923,24 @@
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_finiteDimensional_adjoin_jFull_modularFunctionFieldFull (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_finrank_adjoin_jqN_eq_dedekindPsi.lean",
+          "blob_sha": "4ed19dccbf5bf91524a73ee7f594bac804de0ea8",
+          "role": "S5 special-fibre separability dependency: ModularCurve_finrank_adjoin_jqN_eq_dedekindPsi (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_finrank_periodLattice_eq_two_mul_genusFF.lean",
           "blob_sha": "bc55d7863e5fe2c30ce818227d9399919796daf9",
           "role": "Period-lattice rank and modular-function-field genus identity (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_functionFieldGeneration_iff_full_eq.lean",
+          "blob_sha": "2d99d9db0658aec0414e9d5e1b33771cefc99c74",
+          "role": "S5 special-fibre separability dependency: ModularCurve_functionFieldGeneration_iff_full_eq (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_functionFieldGeneration.lean",
+          "blob_sha": "9553ab93b338fe725eb10918a65ca3629eac148e",
+          "role": "S5 special-fibre separability dependency: ModularCurve_functionFieldGeneration (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_genusFF_modularFunctionFieldFullC_eq_genusFF_modularFunctionFieldBar.lean",
@@ -4778,6 +5018,11 @@
           "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_IgusaScheme_exists_fibreModel_cuspChart_of_chartAlg (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_mul_mem_adjoin_jFull_jqN.lean",
+          "blob_sha": "c76426f6efef3683451e28968ee712bdee1be0d8",
+          "role": "S5 special-fibre separability dependency: ModularCurve_IgusaScheme_exists_mul_mem_adjoin_jFull_jqN (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf.lean",
           "blob_sha": "b2954b781738d4f8cd17c2090641e583efa58475",
           "role": "S5 theorem wrapper: ModularCurve_IgusaScheme_finiteType_chartAlgFin_and_chartAlgInf"
@@ -4821,6 +5066,16 @@
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_isProper_igusaTo.lean",
           "blob_sha": "769788392a600e235a6c8818046fb54622671ea8",
           "role": "S5 theorem wrapper: ModularCurve_IgusaScheme_isProper_igusaTo"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_isReduced_chartAlgFin_tensor.lean",
+          "blob_sha": "df0fba652aa8c8139f56e99ae3cf90553fad5367",
+          "role": "S5 special-fibre separability dependency: ModularCurve_IgusaScheme_isReduced_chartAlgFin_tensor (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_isReduced_chartAlgInf_tensor.lean",
+          "blob_sha": "8b6832a26ecf9e854d21474d6208ec28d8f264f9",
+          "role": "S5 special-fibre separability dependency: ModularCurve_IgusaScheme_isReduced_chartAlgInf_tensor (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_isRegularLocalRing_localization_chartAlgFin_tensor.lean",
@@ -4896,6 +5151,11 @@
           "path": "Theorems/Thm_ModularCurve_JHNeronObjectAtP_exists_iso_torus_kerPair_abqFibre.lean",
           "blob_sha": "a95f89d83f684c08e63d93d639e00fbc0d9c8f76",
           "role": "JHNeron analogue of the abq fibre/kernel-pair identification (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_jqModC_eq_qExpansion_E4_cube_div_discriminant.lean",
+          "blob_sha": "7407d7ad82589416fe3d65de506e7bdc8890d8ad",
+          "role": "S5 special-fibre separability dependency: ModularCurve_jqModC_eq_qExpansion_E4_cube_div_discriminant (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_abq_eq_zero_iff_mem_toricPts_of_forall_reductionModL_eq.lean",
@@ -5088,6 +5348,11 @@
           "role": "Positive-level toric point description (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_laurent_qParam_coeff_unique.lean",
+          "blob_sha": "1b0bde3dd05eb634376173031eacacf51834e5fd",
+          "role": "S5 special-fibre separability dependency: ModularCurve_laurent_qParam_coeff_unique (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_mazurQuotientSpecialization_heckeModuleBar.lean",
           "blob_sha": "8c44403252eb7f7d6a6b0319600238cebf4be1d8",
           "role": "S3 source-level dependency audit"
@@ -5101,6 +5366,31 @@
           "path": "Theorems/Thm_ModularCurve_modularFunctionFieldFullC_eq_modularFunctionFieldC_residueField.lean",
           "blob_sha": "0f22f8d6fcde1b7e88f347f71eb587b94d29202b",
           "role": "S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_modularFunctionFieldFullC_eq_modularFunctionFieldC_residueField (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ModularPolynomialData_eval_E4_cube_div_discriminant_coset_eq_zero.lean",
+          "blob_sha": "7f325b5ffbc5f91bcfc33d3129b8ae76c2c2c0b8",
+          "role": "S5 special-fibre separability dependency: ModularCurve_ModularPolynomialData_eval_E4_cube_div_discriminant_coset_eq_zero (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ModularPolynomialData_exists_isPrimitiveRoot_forall_isRoot_cosetConj_complex.lean",
+          "blob_sha": "c546cb1df71c7d89e1c14c7408798025c03f72e7",
+          "role": "S5 special-fibre separability dependency: ModularCurve_ModularPolynomialData_exists_isPrimitiveRoot_forall_isRoot_cosetConj_complex (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ModularPolynomialData_forall_isRoot_cosetConj_jqModC_of_complex.lean",
+          "blob_sha": "49ef536ad22fef9377315bcc08f3bfd4088ebe32",
+          "role": "S5 special-fibre separability dependency: ModularCurve_ModularPolynomialData_forall_isRoot_cosetConj_jqModC_of_complex (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ModularPolynomialData_separable_map_ratFunc_of_natCast_ne_zero.lean",
+          "blob_sha": "dcdfcf84557a005fe8ac33ada8b25950ec875f60",
+          "role": "S5 special-fibre separability dependency: ModularCurve_ModularPolynomialData_separable_map_ratFunc_of_natCast_ne_zero (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ModularPolynomialData_separable_map_ratFunc_of_not_dvd.lean",
+          "blob_sha": "99493a153c852c165707aaf065e4053dda33c40b",
+          "role": "S5 special-fibre separability dependency: ModularCurve_ModularPolynomialData_separable_map_ratFunc_of_not_dvd (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
@@ -5133,6 +5423,16 @@
           "role": "Torsion cardinality from period-lattice rank (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_nonempty_modularPolynomialData.lean",
+          "blob_sha": "5fbf4588d28be4ee1b84fa950af0b3f8ee0b602d",
+          "role": "S5 special-fibre separability dependency: ModularCurve_nonempty_modularPolynomialData (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_qExpansion_cosetTranslate_eq_cosetSubst.lean",
+          "blob_sha": "671721f61ab79752ad3c42d1dcbe1b552c0a3b62",
+          "role": "S5 special-fibre separability dependency: ModularCurve_qExpansion_cosetTranslate_eq_cosetSubst (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_reductionInputsModL_of_not_dvd.lean",
           "blob_sha": "ea6d00611b82bf0d41c320b5719f06b2d5f84efb",
           "role": "Reduction inputs and good-place coefficient control (theorem wrapper)"
@@ -5141,6 +5441,11 @@
           "path": "Theorems/Thm_ModularCurve_reductionModL_surjective.lean",
           "blob_sha": "18a8d62b0a0d954d1a0948c628743853cd5e5780",
           "role": "Surjectivity of the full mod-l reduction map (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_separable_cosetTwoVarPoly.lean",
+          "blob_sha": "e279eaaeaccdca975ca6f837fe6648742aede043",
+          "role": "S5 special-fibre separability dependency: ModularCurve_separable_cosetTwoVarPoly (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_ssPlaces_finite.lean",
@@ -5161,6 +5466,11 @@
           "path": "Theorems/Thm_ModularCurve_transcendental_jq.lean",
           "blob_sha": "f8b39608356e112a73bcb31b2127e7f6854ff4c9",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_transcendental_jq (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_transcendental_jqModC.lean",
+          "blob_sha": "d42bca6076af2e4d77a7f4be7444bc3594ea8ed2",
+          "role": "S5 special-fibre separability dependency: ModularCurve_transcendental_jqModC (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean",
@@ -5253,6 +5563,11 @@
           "role": "Kummer carrier antipode (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_Polynomial_squarefree_of_squarefree_map.lean",
+          "blob_sha": "ad761c0be3503db5321ef4d9caf3dcf6da146063",
+          "role": "S5 special-fibre separability dependency: Polynomial_squarefree_of_squarefree_map (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_PresheafOfModules_isMonoidal_inverseImage_W_toPresheaf.lean",
           "blob_sha": "06c7a33b00c3f4dec7da8f50b44861bc03955723",
           "role": "S5 theorem wrapper: PresheafOfModules_isMonoidal_inverseImage_W_toPresheaf"
@@ -5276,6 +5591,11 @@
           "path": "Theorems/Thm_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat.lean",
           "blob_sha": "5de03a4ed84b3f91901e61a9951ed119f80f9311",
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Subalgebra_isReduced_tensor_of_separable.lean",
+          "blob_sha": "b6d37436e5af2897d6f0da3c117eca0a8fbd692e",
+          "role": "S5 special-fibre separability dependency: Subalgebra_isReduced_tensor_of_separable (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Subalgebra_ringKrullDim_localization_tensor_eq_one_of_irreducible.lean",
