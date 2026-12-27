@@ -1442,3 +1442,25 @@ This is the exact codimension-one algebra used to extend the diagonal-difference
 ### 10.5 Remaining boundary beneath these criteria
 
 The local proof mechanisms are now recorded down to their direct commutative-algebra steps. Remaining imports include the general standard smooth presentation theorem, the Henselian polynomial lifting theorem itself, associated-prime existence in Noetherian modules, the determinant trick library theorem, integral-closedness under localization, and the sheaf/affine-cover gluing machinery. The broader component-group, Néron chart, finite-flat Hopf, abq-fibre/degeneracy and Chebotarev/Eisenstein obligations remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 11. Cech finite-proper induction support (§6.88)
+
+### 11.1 Root theorem and proof decomposition
+
+The source theorem `OModulePresheaf.cechFinite_of_isProper` has the explicit contract: `[CommRing R]`, `[IsNoetherianRing R]`, a proper map `π : V ⟶ Spec R`, a coherent and quasicoherent `OModulePresheaf π`, and an ordered affine cover `K`; the conclusion is `F.CechFinite K`. The proof is not a one-line properness shortcut. It invokes Noetherian induction over closed supports and reduces each nonempty step to an integral closed subscheme. Closed-immersion pushforward identifies Cech finiteness with that on the preimage cover, while the integral case is discharged for the unit presheaf using a strict-support induction hypothesis.
+
+### 11.2 Four helper interfaces
+
+- `cechFinite_of_forall_integral`: converts an induction hypothesis on smaller closed supports plus the integral closed-subscheme case into Cech finiteness for all coherent, quasicoherent modules supported on any closed subset.
+- `cechFinite_pushforward_iff`: for a closed immersion, identifies Cech finiteness of the pushforward with Cech finiteness on the preimage ordered affine cover; its solution uses the explicit cochain equivalence.
+- `cechFinite_unit_of_isIntegral_of_ih`: for a proper integral scheme over a Noetherian base, proves Cech finiteness of the unit presheaf from a strict-support induction hypothesis. Its solution delegates to the Leray/projective-Cech construction.
+- `cechFinite_preimage_of_ih`: transports the induction hypothesis to the vanishing-ideal closed subscheme and its preimage cover; strict containment of the support is part of the contract.
+
+### 11.3 Supporting definitions and remaining custom imports
+
+`OModulePresheafConstructions` defines products, powers, zero, restrictions, kernels, images, cokernels, short exact sequence data, pushforward and pushforward-unit constructions. `OModulePresheafHom` defines the morphism, affine-morphism, exact-sequence and cochain-map layer. The latter imports `OrderedAffineCoverCech`, already pinned in §6.87; this two-definition path therefore closes without adding another copy of the cover definition.
+
+The root solution's direct project imports are covered by this section's four helper pairs and `OModulePresheafConstructions`. Recursing into their solution headers reveals 23 unpinned project imports: (i) eight ideal-filtration, devissage, ideal-power quotient, coherence/quasicoherence/support and affine-SES imports; (ii) one cochain-equivalence theorem; (iii) fourteen Leray double-complex, projective-cover, Chow data, spectral-sequence and Cech-SES imports. These are the next source-audit boundary; they are not part of §6.88 and may reveal further dependencies.
+
+All twelve files in §6.88 have exact blob pins checked against `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. Source-text scanning found no `sorry`, `admit` or local `axiom` tokens in the checked wrapper, solution and definition files; no external Lean build or kernel replay was performed. S5 remains **PARTIALLY_SOURCE_AUDITED**.

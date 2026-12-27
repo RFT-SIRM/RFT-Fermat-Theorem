@@ -3196,3 +3196,23 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean | c428c9cb03ad16e1fc2273124940b1a4380483b4 | S5 generic-image/Hartogs recursive dependency: Cech finiteness of the unit O-module presheaf for a proper morphism (theorem wrapper) |
 | P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean | 3102ea0682f6ac53e798a35301d49867d508b1ac | S5 generic-image/Hartogs recursive dependency: Cech finiteness of the unit O-module presheaf for a proper morphism (proof) |
 | Definitions/Def_AlgebraicGeometry_OrderedAffineCoverCech.lean | 501e7295345c1073611e607326fd5e4b555bcda6 | S5 generic-image/Hartogs supporting definition: Ordered finite affine covers and their Cech intersections, faces and restriction data |
+
+
+## 65. File-level pins for S5 Cech finite-proper induction and O-module presheaf constructions (§6.88)
+
+All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Definitions/Def_AlgebraicGeometry_OModulePresheafConstructions.lean | b456867006924dba4912988b4633291f9b4b3313 | S5 supporting definitions for O-module presheaf products, kernels, images, cokernels, exact sequences, restrictions and pushforwards |
+| Definitions/Def_AlgebraicGeometry_OModulePresheafHom.lean | 9f4ce01c888df06b10271eb2c40b664177e5eaac | S5 supporting O-module presheaf morphisms, affine morphisms, short exact sequences and cochain maps |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_integral.lean | e72f12f00b85d25a8264f86206cc8da4abfbed1e | S5 proof of Cech finiteness by Noetherian induction on closed supports and ideal-power devissage |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_isProper.lean | ddf5313cd6d1541f33210da5f1c884cea0bf3439 | S5 proof reducing proper Cech finiteness to integral closed subschemes, closed-immersion pushforward and the unit presheaf |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_preimage_of_ih.lean | e2ba29fe288acd93121ed55e77ce45431ce77d21 | S5 proof transferring a support induction hypothesis to the preimage affine cover under a closed immersion |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_iff.lean | bb44074fe831f7b2101d15a4222b36c3fd1f33f2 | S5 proof of the closed-immersion pushforward Cech equivalence via the cochain equivalence |
+| P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isIntegral_of_ih.lean | 12ed4f2345c29117f118b7de26b88240b709e2bf | S5 proof of proper-integral unit Cech finiteness via projective-space Cech and Leray support |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_integral.lean | f8cb94104e4b22152e2aecce3fd0855f6f0acab7 | S5 theorem wrapper for Noetherian induction from integral closed-subscheme Cech finiteness |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_isProper.lean | 18324b6b69b143f0f71df2fc06e233c99e6dc125 | S5 theorem wrapper for Cech finiteness of coherent quasicoherent O-module presheaves over a proper morphism |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_preimage_of_ih.lean | 9af60c7245fe4cedc65ff142813059b4ab6ca85c | S5 theorem wrapper transferring the support induction hypothesis to a closed subscheme preimage cover |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_iff.lean | f55e3aa0b25dacb3b77bcffd6437a4173fab3bcd | S5 theorem wrapper equating Cech finiteness before and after closed-immersion pushforward |
+| Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isIntegral_of_ih.lean | 2b5c1844dba1a7e82bed5610e5aa3d30507cbc7c | S5 theorem wrapper for Cech finiteness of the unit presheaf on a proper integral scheme under a strict-support induction hypothesis |

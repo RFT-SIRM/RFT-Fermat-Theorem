@@ -779,3 +779,23 @@ Section 6.87 adds six theorem-wrapper/solution pairs (12 pins) and the OrderedAf
 The OrderedAffineCoverCech definition packages a finite ordered affine cover, its finite intersections, face maps and restriction data; it imports the already pinned TwoAffineOpenCover definition. The proper Cech theorem assumes a Noetherian base and a proper map to its affine spectrum. The finite-global-sections theorem uses properness over a Noetherian ring; the flat pushout theorem assumes compactness/quasi-separatedness of the scheme and flatness of the base algebra.
 
 All thirteen paths were checked against the fixed upstream tree and each theorem wrapper has a unique solution file. The six solution bodies and the Cech definition contain no sorry/admit or project-local axiom declarations. Their only next custom theorem import is CechFinite_of_isProper; its solution exposes four theorem/proof pairs for integral, pushforward, unit-induction and preimage-induction finiteness, plus the OModulePresheafConstructions definition. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 Cech finite-proper induction and O-module presheaf constructions (§6.88)
+
+Section 6.88 adds twelve exact source pins at the immutable upstream revision `6e837e75355538c7f80bab5b956861e86c4eacc2`: the `cechFinite_of_isProper` theorem-wrapper/solution pair, four helper theorem-wrapper/solution pairs, and the `OModulePresheafConstructions` and `OModulePresheafHom` definitions. All twelve blob SHA values were checked against the upstream Git tree at that exact commit.
+
+The root theorem assumes a Noetherian commutative base ring, a proper morphism to its affine spectrum, and a coherent, quasicoherent O-module presheaf. Its conclusion is Cech finiteness for the selected ordered affine cover. The solution makes the proof structure explicit:
+
+- Noetherian induction on closed supports, with the induction step reduced to nonempty integral closed subschemes;
+- transfer between a closed subscheme and the ambient scheme by the closed-immersion pushforward/Cech equivalence;
+- reduction to the unit O-module presheaf on a proper integral scheme under a strict-support induction hypothesis;
+- transfer of the induction hypothesis to the preimage affine cover of the vanishing-ideal subscheme.
+
+The helper contracts retain their relevant hypotheses: properness and Noetherianity for the closed-support induction; a closed immersion for pushforward equivalence; integrality and properness for the unit-presheaf case; and strict support below the top closed subset for the preimage step. The Leray/projective-Cech solution is a separate input path, not an assumption-free replacement for properness or coherence.
+
+`OModulePresheafConstructions` supplies products, finite powers, the zero object, restrictions, kernels, images, cokernels, exact-sequence structures, and pushforward constructions. `OModulePresheafHom` supplies the morphism/affine-morphism and short-exact-sequence interfaces plus induced cochain maps; it imports the already pinned `OrderedAffineCoverCech` definition from §6.87.
+
+The direct custom imports of the root solution are covered by this section. The four helper solution headers reveal 23 further unpinned project imports: eight ideal-filtration/devissage/support-quotient imports, one cochain-equivalence import, and fourteen Leray/Chow/projective-cover/spectral-sequence imports. These form the next recursive audit slice; they are not included in the twelve §6.88 pins.
+
+A textual scan of the ten theorem/proof files and two supporting definitions found no `sorry`, `admit` or local `axiom` tokens. This is a source-text observation only: it is not a Lean compilation or a replay of the pinned external project. The local CI validates the registry, project tests and local statement bridge only. S5 remains **PARTIALLY_SOURCE_AUDITED**.

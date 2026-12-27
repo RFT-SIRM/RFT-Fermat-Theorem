@@ -106,3 +106,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Closed the direct custom-import graph for affine/finite-stage pullback, closed-immersion, flat-localization and proper-map factorization interfaces, reusing the §6.84 SubalgebraStages cone.
 - Recorded the remaining deeper finite-presentation/direct-limit and later Hartogs/fppf/arithmetic comparison gates. S5 remains PARTIALLY_SOURCE_AUDITED.
 
+
+
+### S5 source-audit update — 28 December 2026
+
+- Added twelve exact upstream pins for the proper Cech-finiteness theorem, its four helper theorem/proof pairs, and the OModule-presheaf construction and morphism definitions (§6.88).
+- Audited the theorem contracts and proof decomposition: Noetherian induction on closed supports, integral closed subschemes, closed-immersion pushforward, proper-integral unit-presheaf Cech finiteness and preimage support transfer.
+- Recorded the 23 further unpinned custom imports exposed by the helper solution headers as the next recursive source-audit frontier.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; no full upstream Lean 4.33.1 replay or new FLT proof claim is made.

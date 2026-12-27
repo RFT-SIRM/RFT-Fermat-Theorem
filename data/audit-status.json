@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.87 adds six theorem-wrapper/solution pairs and the OrderedAffineCoverCech definition (13 exact pins). Their proof bodies expose one next theorem-wrapper/solution pair: AlgebraicGeometry_OModulePresheaf_cechFinite_of_isProper. That Cech finite-proper theorem and its solution import four additional Cech induction/helper theorem pairs plus the OModulePresheafConstructions definition; inspect and pin those after §6.88. The already pinned TwoAffineOpenCover definition is reused. Then continue remaining Hartogs/sheaf-extension, scheme-theoretic image, fppf kernel-pair descent and independent Chebotarev/Eisenstein/Ribet comparison; full upstream Lean 4.33.1 replay remains separate. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.88 adds the proper Cech-finiteness theorem, its four helper theorem/solution pairs and the OModulePresheafConstructions plus OModulePresheafHom definitions (12 exact pins). The root theorem's direct custom imports are accounted for, and OModulePresheafHom reuses the already pinned OrderedAffineCoverCech definition. The four helper proof bodies expose 23 further unpinned project imports: eight for ideal-filtration/devissage and Cech support quotients, one cochain-equivalence theorem, and fourteen Leray/Chow/projective-cover/spectral-sequence imports. Audit those next, then continue broader Hartogs/sheaf-extension, fppf kernel-pair descent, Hecke/norm and Frobenius/abq branches, primary Chebotarev/Eisenstein/Ribet comparison and full external Lean 4.33.1 replay. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2667,7 +2667,19 @@
         "P2M/Sol/S_AlgebraicGeometry_isPushout_appTop_pullback_fst_appTop_pullback_snd_of_flat.lean",
         "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean",
         "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean",
-        "Definitions/Def_AlgebraicGeometry_OrderedAffineCoverCech.lean"
+        "Definitions/Def_AlgebraicGeometry_OrderedAffineCoverCech.lean",
+        "Definitions/Def_AlgebraicGeometry_OModulePresheafConstructions.lean",
+        "Definitions/Def_AlgebraicGeometry_OModulePresheafHom.lean",
+        "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_integral.lean",
+        "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_isProper.lean",
+        "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_preimage_of_ih.lean",
+        "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_iff.lean",
+        "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isIntegral_of_ih.lean",
+        "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_integral.lean",
+        "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_isProper.lean",
+        "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_preimage_of_ih.lean",
+        "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_iff.lean",
+        "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isIntegral_of_ih.lean"
       ],
       "remaining_obligations": [
         "Run the full upstream Lean 4.33.1 replay for the character-lattice/Gram-map/component-group/Kirchhoff-count chain; the source-level Mathlib PID/free-module/dual-basis/determinant/quotient-cardinality layer is now mapped and pinned but has not been independently compiled here.",

@@ -283,6 +283,16 @@
           "role": "Neron-model special-fibre restriction"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_OModulePresheafConstructions.lean",
+          "blob_sha": "b456867006924dba4912988b4633291f9b4b3313",
+          "role": "S5 supporting definitions for O-module presheaf products, kernels, images, cokernels, exact sequences, restrictions and pushforwards"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_OModulePresheafHom.lean",
+          "blob_sha": "9f4ce01c888df06b10271eb2c40b664177e5eaac",
+          "role": "S5 supporting O-module presheaf morphisms, affine morphisms, short exact sequences and cochain maps"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_OrderedAffineCoverCech.lean",
           "blob_sha": "501e7295345c1073611e607326fd5e4b555bcda6",
           "role": "S5 generic-image/Hartogs supporting definition: Ordered finite affine covers and their Cech intersections, faces and restriction data"
@@ -2716,6 +2726,31 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_mem_of_ringKrullDim_stalk_le_one_of_isDiscreteValuationRing.lean",
           "blob_sha": "94c69a2c0435a85b5bd12d045d1a583ba94cf36f",
           "role": "S5 proof of the dimension-one stalk membership criterion"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_integral.lean",
+          "blob_sha": "e72f12f00b85d25a8264f86206cc8da4abfbed1e",
+          "role": "S5 proof of Cech finiteness by Noetherian induction on closed supports and ideal-power devissage"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_isProper.lean",
+          "blob_sha": "ddf5313cd6d1541f33210da5f1c884cea0bf3439",
+          "role": "S5 proof reducing proper Cech finiteness to integral closed subschemes, closed-immersion pushforward and the unit presheaf"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_preimage_of_ih.lean",
+          "blob_sha": "e2ba29fe288acd93121ed55e77ce45431ce77d21",
+          "role": "S5 proof transferring a support induction hypothesis to the preimage affine cover under a closed immersion"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_iff.lean",
+          "blob_sha": "bb44074fe831f7b2101d15a4222b36c3fd1f33f2",
+          "role": "S5 proof of the closed-immersion pushforward Cech equivalence via the cochain equivalence"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isIntegral_of_ih.lean",
+          "blob_sha": "12ed4f2345c29117f118b7de26b88240b709e2bf",
+          "role": "S5 proof of proper-integral unit Cech finiteness via projective-space Cech and Leray support"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean",
@@ -8751,6 +8786,31 @@
           "path": "Theorems/Thm_AlgebraicGeometry_mem_of_ringKrullDim_stalk_le_one_of_isDiscreteValuationRing.lean",
           "blob_sha": "fe92109c0adeb40949f6cdd351ee55879d816ffd",
           "role": "S5 membership in opens from stalk Krull dimension at most one"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_forall_integral.lean",
+          "blob_sha": "f8cb94104e4b22152e2aecce3fd0855f6f0acab7",
+          "role": "S5 theorem wrapper for Noetherian induction from integral closed-subscheme Cech finiteness"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_of_isProper.lean",
+          "blob_sha": "18324b6b69b143f0f71df2fc06e233c99e6dc125",
+          "role": "S5 theorem wrapper for Cech finiteness of coherent quasicoherent O-module presheaves over a proper morphism"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_preimage_of_ih.lean",
+          "blob_sha": "9af60c7245fe4cedc65ff142813059b4ab6ca85c",
+          "role": "S5 theorem wrapper transferring the support induction hypothesis to a closed subscheme preimage cover"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_iff.lean",
+          "blob_sha": "f55e3aa0b25dacb3b77bcffd6437a4173fab3bcd",
+          "role": "S5 theorem wrapper equating Cech finiteness before and after closed-immersion pushforward"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isIntegral_of_ih.lean",
+          "blob_sha": "2b5c1844dba1a7e82bed5610e5aa3d30507cbc7c",
+          "role": "S5 theorem wrapper for Cech finiteness of the unit presheaf on a proper integral scheme under a strict-support induction hypothesis"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean",

@@ -478,3 +478,10 @@ Section 6.86 adds ten theorem-wrapper/solution pairs (20 exact pins). The layer 
 ## S5 Cech and proper global-sections support (§6.87)
 
 Section 6.87 adds six theorem-wrapper/solution pairs (12 pins) and OrderedAffineCoverCech (one pin). The slice covers integrally closed sections, DVR/fraction-field flatness, local open immersions, proper global-sections finiteness, flat global-sections pushout and Cech finiteness of the unit module. The next direct dependency is CechFinite_of_isProper and its four integral/pushforward/preimage helper pairs plus OModulePresheafConstructions.
+
+
+## S5 Cech finite-proper induction and O-module presheaf support (§6.88)
+
+Section 6.88 adds the proper Cech-finiteness theorem-wrapper/solution pair, four helper theorem-wrapper/solution pairs and two OModule-presheaf definitions (12 exact pins). The root contract assumes a Noetherian base, proper morphism, coherent and quasicoherent presheaf, and an ordered affine cover. Its solution uses Noetherian induction on closed supports, the closed-immersion pushforward equivalence, the proper-integral unit-presheaf result and preimage support transfer. The two definitions provide the constructions and morphism/cochain interfaces required by those proofs; OModulePresheafHom reuses the §6.87 OrderedAffineCoverCech definition.
+
+The four helper solution headers expose 23 next project-specific imports (8 ideal-filtration/devissage, 1 cochain equivalence, 14 Leray/Chow/projective-cover/spectral-sequence). These are unpinned and remain the next recursion boundary. All twelve exact upstream blob SHAs match the immutable external source commit. S5 remains PARTIALLY_SOURCE_AUDITED; no external Lean replay is implied.
