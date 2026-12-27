@@ -145,3 +145,8 @@ Section 8 of the S5 dependency map traces the local extension argument through t
 ## S5 sixth-pass Henselian/Hartogs dependency audit
 
 Section 9 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) traces the algebraic foundations below the Henselian local-extension argument: closed-point density over an algebraically closed residue field; Henselian lifting through standard-etale presentations; factorization through a scheme-theoretic image; local graph-image extension from a generic-point stalk isomorphism to a DVR stalk; and affine Hartogs extension using normality and height-one primes. The rational-map obstruction is recorded as the contrapositive of this Hartogs extension mechanism. Deeper transitive imports remain open; S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 seventh-pass direct-import audit
+
+Section 9.7 of the S5 dependency map closes three previously missing direct import edges: the generic-point-in-dense-range theorem used by the closure-to-range argument; the smooth-at Henselian algebra-lifting theorem used by the smooth section lift; and the associated-prime criterion that supplies the local DVR structure in the normal/Hartogs chain. Each edge is recorded as a theorem-wrapper/solution pair with exact blob pins. This does not close the underlying Mathlib standard-etale, Noetherian, normality or localization developments. S5 remains PARTIALLY_SOURCE_AUDITED.

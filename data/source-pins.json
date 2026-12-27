@@ -1766,6 +1766,36 @@
           "path": "Theorems/Thm_WeierstrassCurve_threeFiveSwitchCurve.lean",
           "blob_sha": "f8c33240bfdc94e742a44b1fb55fbd5ffc66711a",
           "role": "S4 auxiliary-curve switch theorem"
+        },
+        {
+          "path": "Theorems/Thm_IrreducibleSpace_genericPoint_mem_range_of_denseRange.lean",
+          "blob_sha": "000c3738418898d21303791e714cf7e109a126a9",
+          "role": "S5 theorem wrapper: generic point belongs to a dense continuous image"
+        },
+        {
+          "path": "P2M/Sol/S_IrreducibleSpace_genericPoint_mem_range_of_denseRange.lean",
+          "blob_sha": "c1bdc27ea8cf3c84be43e3a32c52785beb75f1c7",
+          "role": "S5 proof: finite irreducible components force the target generic point into a dense image"
+        },
+        {
+          "path": "Theorems/Thm_HenselianLocalRing_exists_algHom_lift_of_isSmoothAt.lean",
+          "blob_sha": "6c608e861b5f85d183441189dac523eceef7ce99",
+          "role": "S5 theorem wrapper: lift a residue-field algebra map through a Henselian local ring under smoothness at its kernel"
+        },
+        {
+          "path": "P2M/Sol/S_HenselianLocalRing_exists_algHom_lift_of_isSmoothAt.lean",
+          "blob_sha": "520adc087db24407343992c3d1ba3f49eb8f6ff1",
+          "role": "S5 proof: reduce smoothness at the prime kernel to a standard-etale localization and invoke the pinned etale Hensel lift"
+        },
+        {
+          "path": "Theorems/Thm_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes.lean",
+          "blob_sha": "c419488707a6fbff44a7a9605c832d601bc64bd3",
+          "role": "S5 theorem wrapper: local DVR criterion from the maximal ideal being an associated prime"
+        },
+        {
+          "path": "P2M/Sol/S_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes.lean",
+          "blob_sha": "40e32661590d0a06217a26f5cb4d7085b9343a4a",
+          "role": "S5 proof: derive a DVR structure from the associated-prime colon relation and integral closedness"
         }
       ]
     },

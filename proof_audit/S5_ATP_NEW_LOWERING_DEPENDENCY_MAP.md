@@ -294,10 +294,21 @@ This is the dimension-theoretic input used in Section 8 to prove that the diagon
 
 ### 9.6 Remaining transitive boundary
 
-The mechanisms above are now mapped through their immediate theorem wrappers and proof files. The remaining unclosed imports include:
-- the deeper Hensel lemma for etale algebras and its reduction from smooth presentations;
-- the full associated-prime/normal-localization proof tree below the height-one criterion;
-- the detailed scheme-theoretic image and fromSpecStalk spreading-out infrastructure;
-- the full local-to-global patching of affine-target morphisms and the underlying noetherian/normal-scheme facts.
+The mechanisms above are now mapped through their immediate theorem wrappers and proof files. The direct proof nodes for dense generic-point range, Henselian lifting from smoothness at the kernel, and the associated-prime local DVR criterion are now explicitly pinned as well. The remaining unclosed imports include:
+- the deeper Mathlib standard-etale presentation and etale-local root-lifting foundations;
+- the underlying normality, associated-prime and DVR-localization facts below the now-pinned local DVR criterion;
+- the deeper Mathlib and `P2M.Util` infrastructure beneath scheme-theoretic image and fromSpecStalk spreading-out;
+- the full local-to-global patching of affine-target morphisms and the underlying Noetherian/normal-scheme facts.
 
 The component-group, Néron chart, finite-flat Hopf, abq-fibre/degeneracy and Chebotarev/Eisenstein branches remain as previously listed. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### 9.7 Direct imported proof nodes closed in this pass
+
+Three direct import edges below Section 9 are now included in the source registry:
+
+- The specialization-to-range proof imports `IrreducibleSpace.genericPoint_mem_range_of_denseRange`. Its proof uses Noetherian finiteness of irreducible components, quasi-sobriety and irreducibility of the target to force the target generic point into the range of a dense continuous map.
+- The Henselian smooth-at lifting proof reduces a finite-presentation algebra map with prime kernel and smoothness at that kernel to a standard-etale localization of a multivariable polynomial algebra. It constructs a tensor-product etale algebra, invokes the already-pinned Henselian etale lift, and restricts the result back to the localized algebra.
+- The normal-local DVR criterion assumes a Noetherian integrally closed local domain and that the maximal ideal is associated to the principal quotient by a nonzero element. Its proof turns the associated-prime condition into a radical-colon relation, replaces it by an exact colon relation, and proves the maximal ideal principal; the DVR characterization then applies.
+
+For each edge, both the theorem wrapper and its `P2M/Sol` proof module are pinned by exact upstream blob SHA in `data/source-pins.json` and listed in the S5 machine-readable source paths. These are immediate import-level closures only; the deeper Mathlib algebraic and Noetherian infrastructure remains part of the open boundary.

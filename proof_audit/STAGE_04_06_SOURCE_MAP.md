@@ -102,3 +102,8 @@ Section 8 of the S5 dependency map records the Henselian local extension mechani
 ## S5 Henselian and Hartogs foundations
 
 Section 9 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the concrete Henselian root-lifting route, graph scheme-theoretic image and birational stalk argument, and the affine Hartogs criterion for morphisms to affine targets. The codimension-one normality criterion also explains the rational-map obstruction used to extend the diagonal difference. The transitive Hensel, associated-prime and scheme-image proof trees remain open.
+
+
+## S5 direct-import closure beneath graph, Hensel and Hartogs arguments
+
+The S5 source registry now also pins the generic-point dense-range theorem, the smooth-at Henselian algebra lift, and the associated-prime local DVR criterion, each with its theorem wrapper and proof module. These complete the immediate custom theorem-import edges identified in the Section 9 source review; the deeper Mathlib standard-etale, normality and localization foundations remain open.

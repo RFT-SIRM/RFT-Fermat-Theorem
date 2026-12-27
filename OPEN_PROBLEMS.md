@@ -22,9 +22,9 @@ The current source-level map and its limits are recorded in [S3 dependency map](
 
 1. Close the transitive graph beneath graph Kirchhoff counts and the component-group construction.
 2. Close the overlap closed-immersion, relative-group-law correction and chart-gluing subproofs beneath the Neron construction.
-3. Close the Henselian étale lifting tree, including standard-étale presentations and its reduction from smooth algebras.
-4. Close the scheme-theoretic-image, generic-stalk birationality, DVR-stalk isomorphism and fromSpecStalk spreading-out proof tree.
-5. Close the associated-prime/DVR-localization height-one criterion and the affine Hartogs patching proof.
+3. Close the deeper standard-étale presentation and etale-local Hensel dependencies beneath the now-pinned smooth-at/Henselian lifting chain.
+4. Close the deeper Mathlib, P2M.Util and germ-spreading infrastructure beneath the now-pinned scheme-theoretic-image, dense generic-point range, birational DVR-stalk and fromSpecStalk proof modules.
+5. Close deeper normality, associated-prime/localization and affine-patching dependencies beneath the now-pinned local DVR criterion and Hartogs extension chain.
 6. Close the regular-local/Cohen-Macaulay dimension and fppf descent/kernel-pair dependencies under diagonal-difference extension.
 7. Close the idempotent-lifting, quotient-Hopf, Hopf-character uniqueness and finite-flat-to-ExtN proof subgraphs.
 8. Complete the abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.
