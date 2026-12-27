@@ -818,6 +818,11 @@
           "role": "Tensor evaluation separation proof"
         },
         {
+          "path": "P2M/Sol/S_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower.lean",
+          "blob_sha": "37af729fb577ee375604a29b4a8649ee9fd35ad5",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean",
           "blob_sha": "579a228e97f5ff626f9814eacd58427f6e18864f",
           "role": "S5 proof using Jacobson-space closed points"
@@ -2023,6 +2028,11 @@
           "role": "Dual-evaluation criterion proof"
         },
         {
+          "path": "P2M/Sol/S_Ideal_height_eq_height_under_of_isIntegrallyClosed_of_isIntegral.lean",
+          "blob_sha": "116906c573388d2a5c8074ab6418f9922aed3bd7",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_Ideal_height_eq_height_under_of_isIntegrallyClosed_of_isIntegral (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_Ideal_height_eq_one_of_isDiscreteValuationRing_localization_atPrime.lean",
           "blob_sha": "05b5bdfc1adf99ab4887756974b3c750f703e7b0",
           "role": "S5 proof by the one-dimensional local principal ideal ring theorem"
@@ -2078,6 +2088,11 @@
           "role": "Finite etale DVR and residue-unit construction"
         },
         {
+          "path": "P2M/Sol/S_IsDiscreteValuationRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one.lean",
+          "blob_sha": "b5e9e1660abafcec7679040d8318b4c93a9d7e3e",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_IsDiscreteValuationRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_IsIntegrallyClosed_exists_algebraMap_eq_of_forall_height_eq_one.lean",
           "blob_sha": "8a2687dd8a2e526bc9de622273a8e3c8e030ab21",
           "role": "S5 proof from associated primes of the denominator ideal"
@@ -2103,6 +2118,21 @@
           "role": "S5 Igusa chart/properness/smoothness dependency: S_IsIntegrallyClosed_isRegularLocalRing_localization_atPrime_of_ringKrullDim_eq_one (proof module)"
         },
         {
+          "path": "P2M/Sol/S_IsIntegrallyClosed_mem_span_singleton_of_mul_mem_of_isIntegral.lean",
+          "blob_sha": "13829517d83d71dfdae303a2510009a9799c82e0",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_IsIntegrallyClosed_mem_span_singleton_of_mul_mem_of_isIntegral (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_IsIntegrallyClosed_of_isIntegrallyClosedIn_of_faithfulSMul.lean",
+          "blob_sha": "c27722d0ed6916d05a04b26b4a3007e3a8a5e2f5",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_IsIntegrallyClosed_of_isIntegrallyClosedIn_of_faithfulSMul (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_IsIntegrallyClosed_ringKrullDim_localization_tensor_eq_one_of_irreducible.lean",
+          "blob_sha": "e6d77e8e3d1f97a324f17307bbea6eface226561",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_IsIntegrallyClosed_ringKrullDim_localization_tensor_eq_one_of_irreducible (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_IsLocalRing_isAdicComplete_of_module_finite.lean",
           "blob_sha": "7269f33b40e715ba6339cb3a4b91396d89a7711c",
           "role": "Finite-module adic completeness proof"
@@ -2126,6 +2156,11 @@
           "path": "P2M/Sol/S_IsRegularLocalRing_localization_atPrime_tensor_of_isAlgClosed.lean",
           "blob_sha": "c2bc8479d77fc8fe151432ef02f031920a8eb3d4",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_IsRegularLocalRing_localization_atPrime_tensor_of_isAlgClosed (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_IsRegularLocalRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one.lean",
+          "blob_sha": "3c7cf0065663b93d093bc54bfed7fbcbf429d89f",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_IsRegularLocalRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one (proof module)"
         },
         {
           "path": "P2M/Sol/S_IsRegularLocalRing_spanFinrank_ker_add_ringKrullDim_eq.lean",
@@ -2346,6 +2381,16 @@
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charZero.lean",
           "blob_sha": "b6a5198a09401c7bb5d55d866b54eacecc785ac1",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charZero (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isIntegrallyClosed_chartAlgFin.lean",
+          "blob_sha": "55dd75dcbd8814bf2bccf3b23d3d037ea797c3b0",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_ModularCurve_IgusaScheme_isIntegrallyClosed_chartAlgFin (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isIntegrallyClosed_chartAlgInf.lean",
+          "blob_sha": "eccf1b4cef3cbce1fb728f232f5a92fddc8d4a2b",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_ModularCurve_IgusaScheme_isIntegrallyClosed_chartAlgInf (proof module)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_IgusaScheme_isProper_igusaTo.lean",
@@ -2798,6 +2843,16 @@
           "role": "Centralizer uniqueness proof"
         },
         {
+          "path": "P2M/Sol/S_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat.lean",
+          "blob_sha": "87832c348c8bc20a72d964fd1e274121e4158d45",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_Subalgebra_ringKrullDim_localization_tensor_eq_one_of_irreducible.lean",
+          "blob_sha": "365a3bbfe17e7bbb511d62435d6b212a395124e2",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_Subalgebra_ringKrullDim_localization_tensor_eq_one_of_irreducible (proof module)"
+        },
+        {
           "path": "P2M/Sol/S_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean",
           "blob_sha": "ddbf26fccbe3616cd3d0adeb665850984d47a921",
           "role": "S3 source-level dependency audit"
@@ -3146,6 +3201,11 @@
           "path": "Theorems/Thm_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean",
           "blob_sha": "470c99b3dab5bb7e7090b2b87b99fcadf0d0c9d9",
           "role": "Tensor-product vanishing wrapper"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower.lean",
+          "blob_sha": "79a3f7de1acfb337cf28bf7c8c390d68b2379100",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_Algebra_TensorProduct_nonempty_algEquiv_tensor_quotient_of_isScalarTower (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_dense_setOf_exists_section_of_isAlgClosed.lean",
@@ -4308,6 +4368,11 @@
           "role": "Dual-evaluation membership criterion wrapper"
         },
         {
+          "path": "Theorems/Thm_Ideal_height_eq_height_under_of_isIntegrallyClosed_of_isIntegral.lean",
+          "blob_sha": "b3e89f6df93f32f7b1dc716c9944305b266e08db",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_Ideal_height_eq_height_under_of_isIntegrallyClosed_of_isIntegral (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_Ideal_height_eq_one_of_isDiscreteValuationRing_localization_atPrime.lean",
           "blob_sha": "a03713c943179af95c57d05f947a803c8f185e2a",
           "role": "S5 height-one dimension of primes with DVR localization"
@@ -4363,6 +4428,11 @@
           "role": "Finite etale complete DVR residue units wrapper"
         },
         {
+          "path": "Theorems/Thm_IsDiscreteValuationRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one.lean",
+          "blob_sha": "181ab0063810324ceca7b8ca4b114b16287ecc30",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_IsDiscreteValuationRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_IsIntegrallyClosed_exists_algebraMap_eq_of_forall_height_eq_one.lean",
           "blob_sha": "8b6d9cd0773b952038c7a7213fcf03f57311ad70",
           "role": "S5 integrally closed domain fraction-field element criterion at height-one primes"
@@ -4388,6 +4458,21 @@
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_IsIntegrallyClosed_isRegularLocalRing_localization_atPrime_of_ringKrullDim_eq_one (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_IsIntegrallyClosed_mem_span_singleton_of_mul_mem_of_isIntegral.lean",
+          "blob_sha": "23869cc1df7e03f517ddc7d2ca59582be078865b",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_IsIntegrallyClosed_mem_span_singleton_of_mul_mem_of_isIntegral (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_IsIntegrallyClosed_of_isIntegrallyClosedIn_of_faithfulSMul.lean",
+          "blob_sha": "7f7e9f0a1ccdb50e4d96ffcde77e597d7881cd2b",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_IsIntegrallyClosed_of_isIntegrallyClosedIn_of_faithfulSMul (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_IsIntegrallyClosed_ringKrullDim_localization_tensor_eq_one_of_irreducible.lean",
+          "blob_sha": "fc5087c360c5d35e462e1f3049c14898d0adc561",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_IsIntegrallyClosed_ringKrullDim_localization_tensor_eq_one_of_irreducible (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_IsLocalRing_isAdicComplete_of_module_finite.lean",
           "blob_sha": "2beb0097143462e86350e0678a9ceedb21416ceb",
           "role": "Adic completeness over a finite module wrapper"
@@ -4411,6 +4496,11 @@
           "path": "Theorems/Thm_IsRegularLocalRing_localization_atPrime_tensor_of_isAlgClosed.lean",
           "blob_sha": "f0bcda250b12916cc10679bec95718e0a15761b6",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_IsRegularLocalRing_localization_atPrime_tensor_of_isAlgClosed (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_IsRegularLocalRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one.lean",
+          "blob_sha": "eea31c8a70a69f434584bfae0b62aea5be2447c8",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_IsRegularLocalRing_of_isIntegrallyClosed_of_ringKrullDim_eq_one (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_IsRegularLocalRing_spanFinrank_ker_add_ringKrullDim_eq.lean",
@@ -4631,6 +4721,16 @@
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charZero.lean",
           "blob_sha": "445f49460f809632e7168d07dfa0b34e196a8b10",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ModularCurve_IgusaScheme_isIntegral_pullback_igusaTo_of_charZero (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_isIntegrallyClosed_chartAlgFin.lean",
+          "blob_sha": "3ec184a6516dad73a77adabb747f6e7c7a7871fe",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_ModularCurve_IgusaScheme_isIntegrallyClosed_chartAlgFin (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_isIntegrallyClosed_chartAlgInf.lean",
+          "blob_sha": "4ef7e19f28c5a7c90d10d48f1908f0c76e084db1",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_ModularCurve_IgusaScheme_isIntegrallyClosed_chartAlgInf (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_isProper_igusaTo.lean",
@@ -5066,6 +5166,16 @@
           "path": "Theorems/Thm_Representation_existsUnique_mem_centralizer_apply_eq_of_forall_commute.lean",
           "blob_sha": "dda4064d070fc5a1d0fc93b4c131b0f0f003dae4",
           "role": "Unique centralizer value wrapper"
+        },
+        {
+          "path": "Theorems/Thm_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat.lean",
+          "blob_sha": "5de03a4ed84b3f91901e61a9951ed119f80f9311",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Subalgebra_ringKrullDim_localization_tensor_eq_one_of_irreducible.lean",
+          "blob_sha": "6af08ef72ee362497cc9db119d9909539ea962d5",
+          "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_Subalgebra_ringKrullDim_localization_tensor_eq_one_of_irreducible (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean",
