@@ -763,6 +763,27 @@ The new pins close the selected two-hop custom-import layer from the Frobenius n
 The separate both-pushforwards-zero abq-fibre, reduction-surjectivity and degeneracy-map case is still open, as are the remaining Riemann–Roch/adelic and Place/valuation foundations, Chebotarev/Eisenstein prime selection, the line-by-line Ribet Theorem 6.1/Neron-model hypothesis comparison, and full upstream Lean replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 
+## 6.27 Poincare pullback: invertible ideal-sheaf and module-comparison subtree
+
+Section 6.26 records the Poincare pullback/base-change support used in the symmetric norm-to-Frobenius proof. Its recursive helper `Scheme.Hom.nonempty_pullback_ker_pow_invModule_iso_of_isIso` depends on ideal-sheaf comap under pullback, preservation of invertibility under powers, an inverse-module pullback isomorphism, and invertibility of the pullback-module comparison.
+
+This pass adds the remaining **nine theorem-wrapper/solution pairs (18 exact source pins)** for that branch:
+
+- `IdealSheafData.comap_mul`: the ideal-sheaf product commutes with pullback, proved locally using affine pushouts and the tensor-product kernel comparison.
+- `IdealSheafData.IsInvertible.pow`: powers of an invertible ideal sheaf remain invertible by induction.
+- `IdealSheafData.IsInvertible.nonempty_pullback_invModule_iso`: constructs the inverse-module comparison from invertible pullback modules, duality and tensor-unit rigidity.
+- `IdealSheafData.IsInvertible.isIso_pullbackModuleComparison`: promotes the locally surjective comparison to an isomorphism once both modules are invertible.
+- `IdealSheafData.pullbackModuleComparison_locallySurjective`: proves local surjectivity using the affine ideal-kernel calculation.
+- `Modules.IsInvertible.isIso_of_locallySurjective`: local trivializations reduce the module morphism to an isomorphism.
+- `IdealSheafData.IsInvertible.isInvertible_module`: a locally principal invertible ideal gives a locally free rank-one associated module.
+- `MonoidalCategory.nonempty_iso_of_tensor_iso_tensorUnit`: the braided monoidal cancellation lemma used for the dual comparison.
+- `IdealSheafData.range_moduleIota_app_and_injective`: identifies ideal sections with the kernel of the quotient map and proves injectivity of the module inclusion.
+
+The imported support pairs `Modules.IsInvertible.dual`, `Modules.IsInvertible.pullback_dual`, `PresheafOfModules.isMonoidal_inverseImage_W_toPresheaf` and `PresheafOfModules.isSheaf_ihomObj` were already pinned. Their proof imports were inspected; their custom theorem imports are also in the pinned registry. The directly used definitions for the new proof modules were already present, so this pass adds no definition pins.
+
+Accordingly, the direct custom theorem-import subtree beneath the Poincare ideal-sheaf pullback is now source-pinned through its terminal helper modules. This closes only this branch; it does not close the remaining Igusa geometry, JZero Hecke/period-lattice, function-field Laurent/Kähler or Frobenius-separability branches recorded in section 6.26. The both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy case, Riemann–Roch/adelic and Place/valuation foundations, Chebotarev/Eisenstein/Ribet comparison, and full upstream Lean replay remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
 ## 7. Construction of the global Neron extension by component charts
 
 ### 7.1 The chart index is finite

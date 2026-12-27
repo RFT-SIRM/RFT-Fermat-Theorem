@@ -1540,3 +1540,27 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Definitions/Def_AlgebraicCurve_RatFuncPlaces.lean | e11aba22c4abb3f66a4eac887ba8b870a5663cda | S5 Frobenius norm-pushforward: rational-function-field place dictionary and valuation structure |
 | Definitions/Def_AlgebraicCurve_RelCartier.lean | 464989b5a3a316a0b24022c820a26cbf16134fe7 | S5 Frobenius norm-pushforward: relative Cartier-divisor and section-kernel infrastructure |
 | Definitions/Def_AlgebraicGeometry_IdealSheafModuleMaps.lean | 8fc72773f72a4b313a23fc0a97a5923323421d99 | S5 Frobenius norm-pushforward: ideal-sheaf module pullback and comparison maps |
+
+
+## 29. File-level pins for the S5 Poincare ideal-sheaf pullback subtree
+
+| Path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_comap_mul.lean | 7e6cecca8bc2e176b49c12586baf8984406dc5ef | S5 Poincare ideal-sheaf subtree: ideal-sheaf multiplication commutes with pullback (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_comap_mul.lean | 1aa30306b7784d3401596d8e7f0a517dad4d6122 | S5 Poincare ideal-sheaf subtree: affine pushout and tensor-product kernel proof for comap multiplication (proof module) |
+| Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_pow.lean | 0d332b00e4efe060e587fde695d9fc953c8f4e56 | S5 Poincare ideal-sheaf subtree: powers of an invertible ideal sheaf remain invertible (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_pow.lean | f413b3744696e32303e814b679cf434e80dfa6c7 | S5 Poincare ideal-sheaf subtree: induction on powers using multiplication of invertible ideals (proof module) |
+| Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_pullback_invModule_iso.lean | 0034de221c8a71c08e50b4e727773255226e22ff | S5 Poincare ideal-sheaf subtree: pullback inverse-module isomorphism for invertible ideal sheaves (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_pullback_invModule_iso.lean | 680ec6283044c96c37f12f51430f7dce3a39afc1 | S5 Poincare ideal-sheaf subtree: uses duality and tensor-unit rigidity after the pullback comparison isomorphism (proof module) |
+| Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isIso_pullbackModuleComparison.lean | 7e8f13b1ff8a4e39e8900ad5d4a2e34fe183e920 | S5 Poincare ideal-sheaf subtree: pullback module comparison is an isomorphism for invertible ideal sheaves (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isIso_pullbackModuleComparison.lean | 5f0a0c549332324ee759986fe65a05085c079120 | S5 Poincare ideal-sheaf subtree: locally surjective comparison plus invertibility implies isomorphism (proof module) |
+| Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_pullbackModuleComparison_locallySurjective.lean | 058a61d63f6e3d0f8b7a3fb04d8180070ffd32ee | S5 Poincare ideal-sheaf subtree: pullback module comparison is locally surjective (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_pullbackModuleComparison_locallySurjective.lean | b3c7ed7dc0b0ca2fdc00300e62180dfda1169b1a | S5 Poincare ideal-sheaf subtree: affine ideal-kernel and tensor-product argument using the range of module inclusion (proof module) |
+| Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_of_locallySurjective.lean | b06e055120e2603267def14e64604305f51f9431 | S5 Poincare ideal-sheaf subtree: locally surjective map between invertible modules is an isomorphism (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_of_locallySurjective.lean | a098f760335d912299864c6d6b63208e941b51c2 | S5 Poincare ideal-sheaf subtree: local trivialization and sheafwise isomorphism criterion (proof module) |
+| Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_module.lean | 3b03f8bbc67cb7d737d0d226e0d24e98b514905e | S5 Poincare ideal-sheaf subtree: invertible ideal sheaf defines an invertible module (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_module.lean | 8787a974e72dc877f930fa173350e97bfc6cbae2 | S5 Poincare ideal-sheaf subtree: local principal generators yield a locally free rank-one module (proof module) |
+| Theorems/Thm_CategoryTheory_MonoidalCategory_nonempty_iso_of_tensor_iso_tensorUnit.lean | 1fa5770a7872b1db68e688be89b37c5537a98272 | S5 Poincare ideal-sheaf subtree: cancel an equivalence from nonempty tensor-unit isomorphisms (theorem wrapper) |
+| P2M/Sol/S_CategoryTheory_MonoidalCategory_nonempty_iso_of_tensor_iso_tensorUnit.lean | d9c1f1e8ca360fc840031d0f42b89ac88fc578e5 | S5 Poincare ideal-sheaf subtree: braided monoidal coherence argument (proof module) |
+| Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_range_moduleIota_app_and_injective.lean | 791b957dbe2205edde16434e229453ba9b9b28ca | S5 Poincare ideal-sheaf subtree: range of ideal-sheaf module inclusion and its injectivity (theorem wrapper) |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_range_moduleIota_app_and_injective.lean | 33d44380bc33463a92e0f45d346f0964a60a1088 | S5 Poincare ideal-sheaf subtree: identifies ideal sections with the kernel of the quotient-scheme map (proof module) |

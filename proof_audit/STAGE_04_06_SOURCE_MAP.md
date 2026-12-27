@@ -220,3 +220,8 @@ Section 6.25 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) r
 ## S5 Frobenius norm-pushforward and residue-Frobenius dependency slice
 
 Section 6.26 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the proof chain identifying the symmetric Neron-fibre norm map with Frobenius pushforward. The pass adds 20 theorem-wrapper/solution pairs (40 file pins) and four supporting definitions (44 pins total), covering the target proof's nine direct theorem dependencies and the eleven unique immediate theorem imports below them. Recursive helper trees remain open and are enumerated in section 6.26; this does not constitute full transitive closure or an upstream Lean replay.
+
+
+## S5 Poincare ideal-sheaf pullback subtree
+
+Section 6.27 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) records the recursive proof support under the Poincare inverse-module pullback: ideal comap/multiplication, invertible powers, inverse-module and pullback-module comparison, local surjectivity, invertible module criteria, monoidal tensor-unit cancellation, and the ideal-module range helper. Nine theorem-wrapper/solution pairs (18 file pins) were added. The existing duality and PresheafOfModules theorem dependencies and all direct definitions were already pinned, closing this branch's selected custom theorem imports.
