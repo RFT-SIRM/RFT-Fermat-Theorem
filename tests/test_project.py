@@ -97,5 +97,33 @@ class ProjectIntegrityTests(unittest.TestCase):
         self.assertIn("Continue S3", claim["next_step"])
 
 
+    def test_six_stage_audit_status_is_acceptance_gated(self) -> None:
+        audit = json.loads((ROOT / "data/audit-status.json").read_text(encoding="utf-8"))
+        statuses = {stage["id"]: stage["status"] for stage in audit["stages"]}
+        self.assertEqual(statuses, {
+            "S1": "SOURCE_AUDITED",
+            "S2": "SOURCE_AUDITED",
+            "S3": "PARTIALLY_SOURCE_AUDITED",
+            "S4": "SOURCE_MAP_ONLY",
+            "S5": "SOURCE_MAP_ONLY",
+            "S6": "SOURCE_MAP_ONLY",
+        })
+        s3 = next(stage for stage in audit["stages"] if stage["id"] == "S3")
+        self.assertTrue(s3["remaining_obligations"])
+        self.assertTrue(all(
+            "not" in boundary.lower() or "only" in boundary.lower()
+            for boundary in audit["global_boundaries"]
+        ))
+
+    def test_audit_status_references_real_stage_documents(self) -> None:
+        audit = json.loads((ROOT / "data/audit-status.json").read_text(encoding="utf-8"))
+        for stage in audit["stages"]:
+            self.assertTrue((ROOT / stage["document"]).is_file())
+            if "inventory" in stage:
+                self.assertTrue((ROOT / stage["inventory"]).is_file())
+            if "declaration_snapshot" in stage:
+                self.assertTrue((ROOT / stage["declaration_snapshot"]).is_file())
+
+
 if __name__ == "__main__":
     unittest.main()
