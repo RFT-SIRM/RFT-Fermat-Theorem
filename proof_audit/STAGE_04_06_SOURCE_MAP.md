@@ -285,3 +285,7 @@ Section 6.39 of the S5 dependency map adds three theorem-wrapper/solution pairs 
 ## S5 Abel–Jacobi converse
 
 Section 6.40 pins the converse `isPrincipal_of_abelJacobi_mem_periodLattice` theorem and nine immediate proof dependencies: ten theorem-wrapper/solution pairs (20 file pins). The construction passes through a degree-zero slash-invariant residue form, a meromorphic function with multiplier character, a cusp-form exponential period correction, modular-form quotient representation, Laurent-base-change realization and vanishing order outside the complex-place dictionary. Twelve lower direct custom theorem/definition imports remain open for the next dependency pass; the complete converse proof graph and broader S5 are not yet closed.
+
+## S5 Abel–Jacobi converse direct dependencies
+
+Section 6.41 adds 12 theorem-wrapper/solution pairs (24 file pins) for the direct curve-over, residue, logarithmic-derivative, parabolic-period, multiplier, place, cusp and q-order imports below §6.40. Their proof bodies expose 13 additional theorem imports and two definitions in canonical-divisor/Riemann–Roch/differential, realization-growth, parabolic-dimension and Petersson-multiplier branches. These remain the next open dependencies; S5 remains partially source-audited.

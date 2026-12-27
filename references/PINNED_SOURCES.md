@@ -1910,3 +1910,32 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_ModularCurve_exists_modularForm_realize_eventuallyEq_div.lean | 78c8a1b533d81aa9982703f8395e29887650ca3d | S5 Abel–Jacobi converse: combines q-expansion quotient membership and the realization quotient identity |
 | Theorems/Thm_ModularCurve_exists_slot_of_isCusp.lean | abe5595c1ec3ab46d007f5c4c09a57c864d07b74 | S5 Abel–Jacobi converse: theorem wrapper producing a finite set of q-expansion slots for a cusp form |
 | P2M/Sol/S_ModularCurve_exists_slot_of_isCusp.lean | a0c1e26b975f4f5d0469a19dc1f19fb2c715ab38 | S5 Abel–Jacobi converse: bounds cusp-form order data by the q-parameter minimal polynomial and ramification slots |
+
+## 43. File-level pins for the S5 Abel–Jacobi converse direct-dependency layer
+
+| Path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_ModularCurve_isCurveOver_laurentBaseChange_modularFunctionFieldFull.lean | 5c83491220bdbd82b6aaeca3732bf07477d034a0 | S5 Abel–Jacobi converse direct dependency: Laurent-base-change curve-over criterion (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_isCurveOver_laurentBaseChange_modularFunctionFieldFull.lean | d3120f1951a2d380ce8706c24c9663d12c736c6b | S5 Abel–Jacobi converse direct dependency: Laurent-base-change curve-over criterion (proof) |
+| Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_slashInvariant_residue_ne_zero_of_pt_ne.lean | f16faed80dd6c62b6e4481f9b788c5528db4eaa3 | S5 Abel–Jacobi converse direct dependency: nonzero slash-invariant residue separation (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_slashInvariant_residue_ne_zero_of_pt_ne.lean | fc24c094aae3b43917047fd79dd949e1dc8150ca | S5 Abel–Jacobi converse direct dependency: nonzero slash-invariant residue separation (proof) |
+| Theorems/Thm_ModularCurve_ComplexPlaceDictionary_sum_residue_eq_zero_of_slashInvariant.lean | 4dd6731242a9692acfd43143bbec56555359d640 | S5 Abel–Jacobi converse direct dependency: slash-invariant residue-sum identity (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_sum_residue_eq_zero_of_slashInvariant.lean | 3850a0cdca9bebfff8d82c806bb54289e2bcd67f | S5 Abel–Jacobi converse direct dependency: slash-invariant residue-sum identity (proof) |
+| Theorems/Thm_ModularCurve_exists_meromorphic_logDeriv_eq_of_int_residue.lean | 7c257707ac224d8227bcf738d37797fdb952e4c8 | S5 Abel–Jacobi converse direct dependency: integer-residue logarithmic-derivative integration (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_exists_meromorphic_logDeriv_eq_of_int_residue.lean | 7174570dbe36aeeb2beb615dc59cf7d980791209 | S5 Abel–Jacobi converse direct dependency: integer-residue logarithmic-derivative integration (proof) |
+| Theorems/Thm_ModularCurve_exists_isParabolicHom_apply_eq_period.lean | bb4e6043730c7d22349307596b0cb532113b52ef | S5 Abel–Jacobi converse direct dependency: parabolic-period homomorphism (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_exists_isParabolicHom_apply_eq_period.lean | 0f48b2b13d5514bc079e70e90f95bf3b9d7ca69c | S5 Abel–Jacobi converse direct dependency: parabolic-period homomorphism (proof) |
+| Theorems/Thm_ModularCurve_eq_zero_of_forall_re_period_eq_zero.lean | ba07d4751a5dacb66b57f1f92d6f4d07b3afd7ba | S5 Abel–Jacobi converse direct dependency: real-period rigidity (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_eq_zero_of_forall_re_period_eq_zero.lean | 7bfaedbae50b7adb02b357424056f5bb96e91112 | S5 Abel–Jacobi converse direct dependency: real-period rigidity (proof) |
+| Theorems/Thm_ModularCurve_finrank_parabolicHoms_le_two_mul_finrank_cuspForm.lean | e9966496de29c4c63dc3a093931b8b52845d93b3 | S5 Abel–Jacobi converse direct dependency: parabolic-hom/cusp-form dimension comparison (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_finrank_parabolicHoms_le_two_mul_finrank_cuspForm.lean | 5af7d506728673567e440479decd4fa5e3afbd3d | S5 Abel–Jacobi converse direct dependency: parabolic-hom/cusp-form dimension comparison (proof) |
+| Theorems/Thm_ModularCurve_ComplexPlaceDictionary_multiplier_eq_one_of_norm_eq_one_of_abelJacobi_mem_periodLattice.lean | 0e511b0408913650869fb461ee87c30d64430973 | S5 Abel–Jacobi converse direct dependency: multiplier triviality under norm/Petersson condition (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_multiplier_eq_one_of_norm_eq_one_of_abelJacobi_mem_periodLattice.lean | f979968c73fa952b0d08a37f7318a12e6d71ac75 | S5 Abel–Jacobi converse direct dependency: multiplier triviality under norm/Petersson condition (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_le_finrank.lean | 4dd5bd555341f5bec77e586f4981fe5165bc210e | S5 Abel–Jacobi converse direct dependency: place ramification/inertia sum bound (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_le_finrank.lean | 62297af656a94306f837b7d4766c8d3032c8f7a2 | S5 Abel–Jacobi converse direct dependency: place ramification/inertia sum bound (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_inertiaDeg_pos.lean | ee0a3cf8b22502cc69170cd77ac63f4e6d4f1da6 | S5 Abel–Jacobi converse direct dependency: inertia-degree positivity (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_inertiaDeg_pos.lean | f7808a0aae9cce0471033f1d53448d403dfa3a28 | S5 Abel–Jacobi converse direct dependency: inertia-degree positivity (proof) |
+| Theorems/Thm_ModularCurve_isCusp_iff_ord_neg.lean | 6d3da792120981a1e98dbc558e05892fdc8de0f2 | S5 Abel–Jacobi converse direct dependency: cusp valuation criterion (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_isCusp_iff_ord_neg.lean | da1ae8e3bdbb98e38eb3265f52f5655bc0e24e21 | S5 Abel–Jacobi converse direct dependency: cusp valuation criterion (proof) |
+| Theorems/Thm_ModularCurve_order_qExpand.lean | fb7a14df48ae9ee2365c86eabac75c1b8adb14a6 | S5 Abel–Jacobi converse direct dependency: q-expansion valuation order (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_order_qExpand.lean | dfdb8550d116a7acd2d5c79bf127f4e762869bde | S5 Abel–Jacobi converse direct dependency: q-expansion valuation order (proof) |

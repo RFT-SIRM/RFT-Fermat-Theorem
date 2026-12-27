@@ -1061,6 +1061,38 @@ The `finrank_parabolicHoms` and multiplier-normalization branches have further c
 
 Section 6.40 therefore records the immediate converse proof layer only. The complete converse subtree, Hecke divisor action, prime-level norm/finiteness, constant-field, Frobenius, abq-fibre/degeneracy, Chebotarev/Eisenstein/Ribet comparison and full upstream Lean replay remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
+## 6.41 Immediate custom dependencies of the Abel–Jacobi converse
+
+Section 6.40 exposed twelve direct custom theorem imports across its ten selected solution files. This section pins those twelve theorem-wrapper/solution pairs (24 source pins):
+- the curve-over criterion for the Laurent-base-changed full modular-function field;
+- the nonzero slash-invariant residue separating distinct complex-place dictionary points and the residue-sum-zero identity;
+- the meromorphic function whose logarithmic derivative realizes prescribed integer residues;
+- the parabolic-period homomorphism and the rigidity theorem that zero real periods force the cusp form to vanish;
+- the dimension comparison between parabolic homomorphisms and weight-two cusp forms;
+- multiplier triviality under the norm-one and Abel–Jacobi/Petersson period condition;
+- the sum of ramification-index times inertia-degree bound and positivity of inertia degree;
+- cusp-place characterization and q-expansion valuation order.
+
+The selected solution bodies reuse the pinned Section 6.36–6.39 point-identification, q-expansion, residue, period-primitive and analytic inputs. Their direct custom imports below this layer are exactly thirteen theorem modules and two definitions:
+- `AlgebraicCurve.hasCanonicalDivisor_of_isCurveOver`
+- `AlgebraicCurve.dCoordGenerates_of_isCurveOver`
+- `AlgebraicCurve.essFiniteType_of_transcendental_of_finiteDimensional`
+- `AlgebraicCurve.functionFieldRiemannRoch_of_isAlgClosed_of_transcendental`
+- `AlgebraicCurve.exists_ordDifferential_eq_neg_one_of_ne`
+- `KaehlerDifferential.exists_unique_smul_D_of_transcendental`
+- `ModularCurve.ComplexPlaceDictionary.exists_realize_mul_deriv_realize_eq_div_add`
+- `ModularCurve.exists_isBigO_slash_realize_mul_deriv_realize_of_forall_ordDifferential_nonneg`
+- `ModularCurve.finrank_parabolicHoms_le_two_mul_genusFormula`
+- `CuspForm.genusFormula_le_finrank_gamma0_weight_two`
+- `ModularCurve.exists_eq_const_of_norm_multiplier_eq_one`
+- `ModularCurve.ComplexPlaceDictionary.exists_norm_multiplier_eq_one_and_abelJacobi_add_petersson_mem_periodLattice`
+- `ModularCurve.petersson_mem_periodLattice_iff_re_period_int`
+
+Supporting definitions:
+- `ModularCurve.CanonicalDivisorUniformizer`
+- `AutomorphicForm.Gamma0FundamentalSet`
+
+These are not included in the 24 pins of this section. Their theorem wrappers and solution bodies must be inspected and pinned in the next pass before the Abel–Jacobi converse dependency graph can be called complete. S5 remains **PARTIALLY_SOURCE_AUDITED**.
 
 ## 7. Construction of the global Neron extension by component charts
 

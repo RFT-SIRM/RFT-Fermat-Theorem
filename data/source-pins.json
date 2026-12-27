@@ -1063,6 +1063,11 @@
           "role": "S5 rational-function-field curve-over dependency: linear-independence lift from residue fields to the finite-dimensional extension (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_inertiaDeg_pos.lean",
+          "blob_sha": "f7808a0aae9cce0471033f1d53448d403dfa3a28",
+          "role": "S5 Abel–Jacobi converse direct dependency: inertia-degree positivity (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_Place_isEquiv_adicValuation_of_valuationSubring_eq.lean",
           "blob_sha": "e2460a28e812353c142672a446d5a210d225471b",
           "role": "S5 rational-function-field curve-over dependency: derives equality of valuation structures from the shared valuation ring (proof module)"
@@ -1116,6 +1121,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_fiberOver.lean",
           "blob_sha": "7303132644652d7cedaa043392f92e548e0f1c96",
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_fiberOver (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_le_finrank.lean",
+          "blob_sha": "62297af656a94306f837b7d4766c8d3032c8f7a2",
+          "role": "S5 Abel–Jacobi converse direct dependency: place ramification/inertia sum bound (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_RationalFunctionField_deg_eq_one_of_forall_ne_ofHeightOneSpectrum.lean",
@@ -2978,14 +2988,29 @@
           "role": "S5 Abel–Jacobi converse: constructs the residue form by finite-support interpolation, Riemann–Roch and the residue-sum condition"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_exists_slashInvariant_residue_ne_zero_of_pt_ne.lean",
+          "blob_sha": "fc24c094aae3b43917047fd79dd949e1dc8150ca",
+          "role": "S5 Abel–Jacobi converse direct dependency: nonzero slash-invariant residue separation (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_isPrincipal_of_abelJacobi_mem_periodLattice.lean",
           "blob_sha": "4ae5d4d75f301761289afa3d3a5a45d2fe6430a4",
           "role": "S5 Abel–Jacobi converse: constructs a meromorphic function and removes its multiplier using a cusp-form exponential correction"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_multiplier_eq_one_of_norm_eq_one_of_abelJacobi_mem_periodLattice.lean",
+          "blob_sha": "f979968c73fa952b0d08a37f7318a12e6d71ac75",
+          "role": "S5 Abel–Jacobi converse direct dependency: multiplier triviality under norm/Petersson condition (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_pt_eq_pt_iff.lean",
           "blob_sha": "a8e04cec918e9d3ff9fee59b4343e4d3e92419d1",
           "role": "S5 Abel–Jacobi point support: separates non-equivalent upper-half-plane points using modular-form quotients"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_sum_residue_eq_zero_of_slashInvariant.lean",
+          "blob_sha": "3850a0cdca9bebfff8d82c806bb54289e2bcd67f",
+          "role": "S5 Abel–Jacobi converse direct dependency: slash-invariant residue-sum identity (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_ComplexPlaceDictionary_two_mul_ramification_eq_card_stabilizer.lean",
@@ -3168,6 +3193,11 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_eq_cosetTwoVarPoly_of_forall_isRoot (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_eq_zero_of_forall_re_period_eq_zero.lean",
+          "blob_sha": "7bfaedbae50b7adb02b357424056f5bb96e91112",
+          "role": "S5 Abel–Jacobi converse direct dependency: real-period rigidity (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_eq_zero_of_reductionModL_eq_zero_of_nsmul_eq_zero.lean",
           "blob_sha": "cc71c80a738e0df83e89b6e9812de22b7a681524",
           "role": "Reduction-injectivity criterion for torsion points (proof module)"
@@ -3208,9 +3238,19 @@
           "role": "S5 JZero period-map foundation: constructs the primitive using periodicity and the equivariance cocycle (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_exists_isParabolicHom_apply_eq_period.lean",
+          "blob_sha": "0f48b2b13d5514bc079e70e90f95bf3b9d7ca69c",
+          "role": "S5 Abel–Jacobi converse direct dependency: parabolic-period homomorphism (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_exists_jZeroNeronAtPDataOrdV22_pNew.lean",
           "blob_sha": "2c76831e6c653eef8409ebc6b6a487d7f34cc910",
           "role": "S5 Neron and degeneracy map data construction"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_meromorphic_logDeriv_eq_of_int_residue.lean",
+          "blob_sha": "7174570dbe36aeeb2beb615dc59cf7d980791209",
+          "role": "S5 Abel–Jacobi converse direct dependency: integer-residue logarithmic-derivative integration (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_exists_meromorphic_smul_eq_mul_of_slashInvariant_residue.lean",
@@ -3331,6 +3371,11 @@
           "path": "P2M/Sol/S_ModularCurve_finrank_adjoin_jqN_prime_of_not_mem.lean",
           "blob_sha": "7b187e765223d713559f8bbcb5b16f274bfe87b1",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_finrank_adjoin_jqN_prime_of_not_mem (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_finrank_parabolicHoms_le_two_mul_finrank_cuspForm.lean",
+          "blob_sha": "5af7d506728673567e440479decd4fa5e3afbd3d",
+          "role": "S5 Abel–Jacobi converse direct dependency: parabolic-hom/cusp-form dimension comparison (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_finrank_periodLattice_eq_two_mul_genusFF.lean",
@@ -3668,9 +3713,19 @@
           "role": "S5 proof of residue extension and fixed place"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_isCurveOver_laurentBaseChange_modularFunctionFieldFull.lean",
+          "blob_sha": "d3120f1951a2d380ce8706c24c9663d12c736c6b",
+          "role": "S5 Abel–Jacobi converse direct dependency: Laurent-base-change curve-over criterion (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_isCurveOver_modularFunctionFieldBar.lean",
           "blob_sha": "7022a588bec023206a613f2653d24be5fd212609",
           "role": "S5 Frobenius norm-pushforward dependency: Laurent-base-change and Kahler-differential argument (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_isCusp_iff_ord_neg.lean",
+          "blob_sha": "da1ae8e3bdbb98e38eb3265f52f5655bc0e24e21",
+          "role": "S5 Abel–Jacobi converse direct dependency: cusp valuation criterion (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_isIntegral_adjoin_coeffEmb_jq_of_forall_isBoundedUnder_realize.lean",
@@ -4161,6 +4216,11 @@
           "path": "P2M/Sol/S_ModularCurve_ord_eq_zero_of_jq_not_mem_of_realize_tendsto.lean",
           "blob_sha": "ed658df2ad6a9daf0bdf5178f17f3c35d4f0edec",
           "role": "S5 Abel–Jacobi converse: reduces the off-dictionary order to modular-form orders and the cusp-slot decomposition"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_order_qExpand.lean",
+          "blob_sha": "dfdb8550d116a7acd2d5c79bf127f4e762869bde",
+          "role": "S5 Abel–Jacobi converse direct dependency: q-expansion valuation order (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_period_apply_eq_sub_of_hasEquivariantPrimitive.lean",
@@ -5268,6 +5328,11 @@
           "role": "S5 rational-function-field curve-over dependency: finite-dimensional field extensions induce finite residue-field extensions at restricted places (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_inertiaDeg_pos.lean",
+          "blob_sha": "ee0a3cf8b22502cc69170cd77ac63f4e6d4f1da6",
+          "role": "S5 Abel–Jacobi converse direct dependency: inertia-degree positivity (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_Place_isEquiv_adicValuation_of_valuationSubring_eq.lean",
           "blob_sha": "f5e6af774b19fa3e7fb35de8a52917e6f203899a",
           "role": "S5 rational-function-field curve-over dependency: equivalence of a place valuation and an adic valuation with the same valuation subring (theorem wrapper)"
@@ -5321,6 +5386,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_fiberOver.lean",
           "blob_sha": "d55284d54b2c82e2555200ea01316ecb80378f54",
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_fiberOver (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg_le_finrank.lean",
+          "blob_sha": "4dd5bd555341f5bec77e586f4981fe5165bc210e",
+          "role": "S5 Abel–Jacobi converse direct dependency: place ramification/inertia sum bound (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_RationalFunctionField_deg_eq_one_of_forall_ne_ofHeightOneSpectrum.lean",
@@ -7138,14 +7208,29 @@
           "role": "S5 Abel–Jacobi converse: theorem wrapper constructing a weight-two slash-invariant form with prescribed residues from a degree-zero divisor"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_exists_slashInvariant_residue_ne_zero_of_pt_ne.lean",
+          "blob_sha": "f16faed80dd6c62b6e4481f9b788c5528db4eaa3",
+          "role": "S5 Abel–Jacobi converse direct dependency: nonzero slash-invariant residue separation (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_isPrincipal_of_abelJacobi_mem_periodLattice.lean",
           "blob_sha": "e68aeefe1d93e0db0c4b3c0c9ea3aaf26909af8e",
           "role": "S5 Abel–Jacobi converse: theorem wrapper proving that a degree-zero divisor with period-lattice Abel–Jacobi value is principal"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_multiplier_eq_one_of_norm_eq_one_of_abelJacobi_mem_periodLattice.lean",
+          "blob_sha": "0e511b0408913650869fb461ee87c30d64430973",
+          "role": "S5 Abel–Jacobi converse direct dependency: multiplier triviality under norm/Petersson condition (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_pt_eq_pt_iff.lean",
           "blob_sha": "202f1430b5e6c6d8be86b7fedfaa4bf532ffd7a7",
           "role": "S5 Abel–Jacobi point support: theorem wrapper identifying equality of dictionary places with Gamma0-orbit equivalence"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_sum_residue_eq_zero_of_slashInvariant.lean",
+          "blob_sha": "4dd6731242a9692acfd43143bbec56555359d640",
+          "role": "S5 Abel–Jacobi converse direct dependency: slash-invariant residue-sum identity (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_ComplexPlaceDictionary_two_mul_ramification_eq_card_stabilizer.lean",
@@ -7328,6 +7413,11 @@
           "role": "S5 special-fibre separability dependency: ModularCurve_eq_cosetTwoVarPoly_of_forall_isRoot (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_eq_zero_of_forall_re_period_eq_zero.lean",
+          "blob_sha": "ba07d4751a5dacb66b57f1f92d6f4d07b3afd7ba",
+          "role": "S5 Abel–Jacobi converse direct dependency: real-period rigidity (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_eq_zero_of_reductionModL_eq_zero_of_nsmul_eq_zero.lean",
           "blob_sha": "7b061d7bed9406acf1b446637a64e51a77f517c8",
           "role": "Reduction-injectivity criterion for torsion points (theorem wrapper)"
@@ -7368,9 +7458,19 @@
           "role": "S5 JZero period-map foundation: equivariant primitive for a weight-two cusp form with cusp limits (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_exists_isParabolicHom_apply_eq_period.lean",
+          "blob_sha": "bb4e6043730c7d22349307596b0cb532113b52ef",
+          "role": "S5 Abel–Jacobi converse direct dependency: parabolic-period homomorphism (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_exists_jZeroNeronAtPDataOrdV22_pNew.lean",
           "blob_sha": "187986023d21d70229b8dffec8e1c075b111d6e2",
           "role": "S5 construction of J0(Np) Neron data"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_meromorphic_logDeriv_eq_of_int_residue.lean",
+          "blob_sha": "7c257707ac224d8227bcf738d37797fdb952e4c8",
+          "role": "S5 Abel–Jacobi converse direct dependency: integer-residue logarithmic-derivative integration (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_exists_meromorphic_smul_eq_mul_of_slashInvariant_residue.lean",
@@ -7491,6 +7591,11 @@
           "path": "Theorems/Thm_ModularCurve_finrank_adjoin_jqN_prime_of_not_mem.lean",
           "blob_sha": "eff63a48a1bf8de2704afa963f014c8776eed31c",
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_finrank_adjoin_jqN_prime_of_not_mem (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_finrank_parabolicHoms_le_two_mul_finrank_cuspForm.lean",
+          "blob_sha": "e9966496de29c4c63dc3a093931b8b52845d93b3",
+          "role": "S5 Abel–Jacobi converse direct dependency: parabolic-hom/cusp-form dimension comparison (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_finrank_periodLattice_eq_two_mul_genusFF.lean",
@@ -7828,9 +7933,19 @@
           "role": "S5 fixed-field residue extension and fixed place"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_isCurveOver_laurentBaseChange_modularFunctionFieldFull.lean",
+          "blob_sha": "5c83491220bdbd82b6aaeca3732bf07477d034a0",
+          "role": "S5 Abel–Jacobi converse direct dependency: Laurent-base-change curve-over criterion (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_isCurveOver_modularFunctionFieldBar.lean",
           "blob_sha": "c30c5dc4878b97b41cb01d285588d9980d5b146d",
           "role": "S5 Frobenius norm-pushforward dependency: curve-over property of the algebraically closed modular function field (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_isCusp_iff_ord_neg.lean",
+          "blob_sha": "6d3da792120981a1e98dbc558e05892fdc8de0f2",
+          "role": "S5 Abel–Jacobi converse direct dependency: cusp valuation criterion (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_isIntegral_adjoin_coeffEmb_jq_of_forall_isBoundedUnder_realize.lean",
@@ -8306,6 +8421,11 @@
           "path": "Theorems/Thm_ModularCurve_ord_eq_zero_of_jq_not_mem_of_realize_tendsto.lean",
           "blob_sha": "2c06532ca2c2baab737f422e1bcc15b9b4afd5ae",
           "role": "S5 Abel–Jacobi converse: theorem wrapper proving zero valuation order outside the q-parameter place"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_order_qExpand.lean",
+          "blob_sha": "fb7a14df48ae9ee2365c86eabac75c1b8adb14a6",
+          "role": "S5 Abel–Jacobi converse direct dependency: q-expansion valuation order (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_period_apply_eq_sub_of_hasEquivariantPrimitive.lean",
