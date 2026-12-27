@@ -10,7 +10,164 @@
       "commit_date": "2026-09-24",
       "lean_toolchain": "leanprover/lean4:v4.33.1",
       "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
-      "local_replay": "NOT_RUN"
+      "local_replay": "NOT_RUN",
+      "files": [
+        {
+          "path": "PROOF-PATH.md",
+          "blob_sha": "5a5d69b8f946ddc7587e300632cf924d6bf3373c",
+          "role": "inspected source"
+        },
+        {
+          "path": "FinalCheck.lean",
+          "blob_sha": "3ffbd60b8f9736f5569e4dd4774701a114d18266",
+          "role": "inspected source"
+        },
+        {
+          "path": "Theorems/Thm_fermat_last_theorem.lean",
+          "blob_sha": "607108da0ddca3236e7704b6b152ae895a51df32",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_fermat_last_theorem.lean",
+          "blob_sha": "76bccdf9203deebfb2fa6e3608eb2966f42abaa7",
+          "role": "inspected source"
+        },
+        {
+          "path": "Theorems/Thm_FLT_fermatLastTheorem.lean",
+          "blob_sha": "7812cd61951c94e51093a5eb14f650cb8929d004",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FLT_fermatLastTheorem.lean",
+          "blob_sha": "9bf962373a85e232a90a003ba60ed8a9a1bdf7b5",
+          "role": "inspected source"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_fermatLastTheoremFor_of_five_le.lean",
+          "blob_sha": "359a03a8a93f5d09f2815233fcfb64569bbcff9d",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_fermatLastTheoremFor_of_five_le.lean",
+          "blob_sha": "74e13c0e326dbce3fe9f6678486d0d9fae696d47",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_of_counterexample.lean",
+          "blob_sha": "2edb80666d3cfc3015c61690df854f0697b34a1c",
+          "role": "inspected source"
+        },
+        {
+          "path": "Definitions/Def_FLTPrelim_FreyPackage.lean",
+          "blob_sha": "db1cdbbec434a118a917b33580fc8c81c4fff221",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_no_frey_package.lean",
+          "blob_sha": "285ecf230276505ab9ddbb0ba025665b68196891",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_freyCurve_discriminant.lean",
+          "blob_sha": "77a6cd0f13230d1880ac12a8d3e8995cf84ac34e",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_freyCurveInt_discr_ne_zero.lean",
+          "blob_sha": "f48c2cf7391fca1b892cfe911b9f56c42340857d",
+          "role": "inspected source"
+        },
+        {
+          "path": "Definitions/Def_FLTPrelim_Modularity.lean",
+          "blob_sha": "9f2ad60d351dbc01aba577f418e2642524c7b997",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_isSemistableModel.lean",
+          "blob_sha": "347a799673d383dac97d59e77c8071eac9e72723",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_isModular.lean",
+          "blob_sha": "8a17cf24346037e3901d7bc0ec75f0694e8fe944",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_Mazur_Frey.lean",
+          "blob_sha": "ffb1dcff0da7a417a7966d1a341d0340096b91ac",
+          "role": "inspected source"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_Mazur_Frey.lean",
+          "blob_sha": "6616e476a9bf5209d709c3c35e87b209b1d25f2a",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_Mazur_Frey_of_a_mod_eight.lean",
+          "blob_sha": "9fecc0a1cf12ad969110dc83f2af3c5b5b3041dd",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_reducible_hasCofixedLine.lean",
+          "blob_sha": "18a39aa93bf3be48e2ddbebcc1bebd440cd40447",
+          "role": "inspected source"
+        },
+        {
+          "path": "Definitions/Def_FLTPrelim_GaloisRep.lean",
+          "blob_sha": "998083d1f0de2d0271a04e7e099cb0e3092d0b3e",
+          "role": "inspected source"
+        },
+        {
+          "path": "Definitions/Def_FLTPrelim_CofixedLine.lean",
+          "blob_sha": "fb7f0fd0c9d06132e09cbda96cb78f9b01142cba",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_of_a_mod_eight.lean",
+          "blob_sha": "ae957068bc982922786cc449eead6514b2de00e2",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_large.lean",
+          "blob_sha": "16f282e721fd66e1593db1149266834bfd99af1a",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_small.lean",
+          "blob_sha": "c06d14fe8fa7effc233e0343fbbd6810b672fd68",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_frey_no_cofixed_eleven.lean",
+          "blob_sha": "7c2499ced2925be2a6f7f16374a890a067a04d98",
+          "role": "inspected source"
+        },
+        {
+          "path": "Theorems/Thm_fermatLastTheoremFive.lean",
+          "blob_sha": "de130a0d45d8e4c6731d749a62fcea19eedba67c",
+          "role": "inspected source"
+        },
+        {
+          "path": "Theorems/Thm_fermatLastTheoremSeven.lean",
+          "blob_sha": "38f8259c56a11dc15facf24e64073fb3bddde37b",
+          "role": "inspected source"
+        },
+        {
+          "path": "Theorems/Thm_fermatLastTheoremEleven.lean",
+          "blob_sha": "fad28f566fb50aafe87f82b2b2b9ef75df0f64b8",
+          "role": "inspected source"
+        },
+        {
+          "path": "Theorems/Thm_fermatLastTheoremThirteen.lean",
+          "blob_sha": "a668c5630f777324b413ed072ff2b34dbfdd6678",
+          "role": "inspected source"
+        },
+        {
+          "path": "P2M/Sol/S_flt_regular.lean",
+          "blob_sha": "f47730f496b45af69f5bfec5e065a1ee1816316b",
+          "role": "inspected source"
+        }
+      ]
     },
     {
       "id": "mit-flt-verification",
@@ -64,6 +221,30 @@
       "commit_date": "2026-12-21",
       "local_use": "READ_ONLY_REFERENCE",
       "role": "source identified by the external FLT formalization for regular-prime cases p=7, 11, 13"
+    },
+    {
+      "id": "mathlib-external-flt",
+      "kind": "external_mathlib_dependency",
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+      "role": "Mathlib revision imported by the pinned external FLT formalization; separate from local Lean 4.37.1",
+      "files": [
+        {
+          "path": "Mathlib/NumberTheory/FLT/Basic.lean",
+          "blob_sha": "c21f4b48f7231a5782d0ea07442d963b0c6cc7f5",
+          "role": "FLT target definitions and integer equivalence"
+        },
+        {
+          "path": "Mathlib/NumberTheory/FLT/Four.lean",
+          "blob_sha": "ec953d51e0cb79c6575ed0eeaeb76675e680ce14",
+          "role": "exponent-four theorem and odd-prime reduction"
+        },
+        {
+          "path": "Mathlib/NumberTheory/FLT/Three.lean",
+          "blob_sha": "272b0dff8b0449a629b19886770d2e87af1f4c56",
+          "role": "exponent-three theorem"
+        }
+      ]
     }
   ]
 }
