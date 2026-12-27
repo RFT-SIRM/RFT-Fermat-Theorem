@@ -12511,6 +12511,186 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_bijective_app_of_bijective_appTop_morphismRestrict.lean",
           "blob_sha": "42904272b1f33eeba1668894fbe615a2ad2db5ea",
           "role": "S5 proper-flat dependency: recover affine-scheme map bijectivity from restricted global sections (proof)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isGreatest_opens_difference_extension_of_dense.lean",
+          "blob_sha": "04afc2416c181bf702f7f4a1421ca93ff6a9add0",
+          "role": "S5 overlap dependency: greatest open diagonal-difference extension on a dense locus (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_isGreatest_opens_difference_extension_of_dense.lean",
+          "blob_sha": "5549e3e658d61a3b130e8529ed010ce510716a6e",
+          "role": "S5 overlap dependency: greatest open diagonal-difference extension on a dense locus (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraCurve_CurveModel_nonempty_of_perfectField.lean",
+          "blob_sha": "19be07db891505f59b9d7343c0e00ee57dddaf0c",
+          "role": "S5 curve-model dependency: nonemptiness of a curve model over a perfect field (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraCurve_CurveModel_nonempty_of_perfectField.lean",
+          "blob_sha": "8f3bac994189efdc6ce7fbc67ced664b7dbe9337",
+          "role": "S5 curve-model dependency: nonemptiness of a curve model over a perfect field (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_CurveModel_isProper_smooth_places_affineCover_glued.lean",
+          "blob_sha": "b8299d7e463706c99f54f0ed7ad8db765da7f941",
+          "role": "S5 curve-model dependency: proper smooth curve model from place affine cover gluing (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_CurveModel_isProper_smooth_places_affineCover_glued.lean",
+          "blob_sha": "911e7ad078b9bc85ce912cbef1235de725fc5603",
+          "role": "S5 curve-model dependency: proper smooth curve model from place affine cover gluing (proof)"
+        },
+        {
+          "path": "Theorems/Thm_RingHom_finiteDimensional_adjoin_range_of_finite_of_forall_mem_range.lean",
+          "blob_sha": "24e1edc7278cf38e1f237969a7c63d72f1aacd89",
+          "role": "S5 curve-model dependency: finite-dimensionality of the adjoin range of a finite family (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_RingHom_finiteDimensional_adjoin_range_of_finite_of_forall_mem_range.lean",
+          "blob_sha": "d9c41fa6e63fdc296a20ce1c1cec8862645aaa6c",
+          "role": "S5 curve-model dependency: finite-dimensionality of the adjoin range of a finite family (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Ideal_exists_mem_and_mem_and_radical_span_singleton_isPrime.lean",
+          "blob_sha": "11f92b5784a33eca92fc8577f0c6993e1f53fb3a",
+          "role": "S5 associated-prime dependency: prime membership in the radical of a principal ideal (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Ideal_exists_mem_and_mem_and_radical_span_singleton_isPrime.lean",
+          "blob_sha": "0c680c8a857b79f02e6c10bc8340c164262f8d94",
+          "role": "S5 associated-prime dependency: prime membership in the radical of a principal ideal (proof)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_eq_of_mem_irreducibleComponents_of_apply_closedPoint_mem.lean",
+          "blob_sha": "5e3279b4d5d82d788836ec14121675473bd0c117",
+          "role": "S5 component group-law dependency: equality of relative group laws on irreducible components at closed points (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_eq_of_mem_irreducibleComponents_of_apply_closedPoint_mem.lean",
+          "blob_sha": "fbe5892738a964867fcbc5caad1123c80f7a9ac2",
+          "role": "S5 component group-law dependency: equality of relative group laws on irreducible components at closed points (proof)"
+        },
+        {
+          "path": "Theorems/Thm_IntermediateField_mem_adjoin_sum_mul_of_isSeparable_of_algebraicIndependent.lean",
+          "blob_sha": "c658cc17a147fadda00d57b6b2d536dc6afd117a",
+          "role": "S5 algebraic-independence dependency: membership in a separable simple adjoin from a sum-product relation (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_IntermediateField_mem_adjoin_sum_mul_of_isSeparable_of_algebraicIndependent.lean",
+          "blob_sha": "013e0ed82d1ecb0f3f0562eeeee4e78cf7570841",
+          "role": "S5 algebraic-independence dependency: membership in a separable simple adjoin from a sum-product relation (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Ideal_exists_ne_zero_and_forall_isMaximal_radical_map_isPrime.lean",
+          "blob_sha": "fccb0cd7cbb9f94bbcafa385abc324a82d8728aa",
+          "role": "S5 associated-prime dependency: nonzero ideal with all maximal local radicals prime (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Ideal_exists_ne_zero_and_forall_isMaximal_radical_map_isPrime.lean",
+          "blob_sha": "61b0dc7bf22503fa39b2b21806ac43d6e938748d",
+          "role": "S5 associated-prime dependency: nonzero ideal with all maximal local radicals prime (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_isReduced_subscheme_vanishingIdeal_and_le_ker.lean",
+          "blob_sha": "3c331c662b89ffc13cb1626b637fb27d7ca6299c",
+          "role": "S5 component group-law dependency: reduced subscheme vanishing ideal lies in the kernel (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_isReduced_subscheme_vanishingIdeal_and_le_ker.lean",
+          "blob_sha": "bc77835b772075ffd6734bf3f8c2ba7e82bd8ad0",
+          "role": "S5 component group-law dependency: reduced subscheme vanishing ideal lies in the kernel (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_IsStandardSmooth_exists_isStandardSmoothOfRelativeDimension_of_field.lean",
+          "blob_sha": "852f84e64b128734937464d5d1459420339831c3",
+          "role": "S5 standard-smooth dependency: standard smooth presentation over a field (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_IsStandardSmooth_exists_isStandardSmoothOfRelativeDimension_of_field.lean",
+          "blob_sha": "2045fc8905f132aba5f57ba5bc6a646c5c0e8fc4",
+          "role": "S5 standard-smooth dependency: standard smooth presentation over a field (proof)"
+        },
+        {
+          "path": "Theorems/Thm_isRegularLocalRing_localization_atPrime_mvPolynomial.lean",
+          "blob_sha": "191c2ccd5220179c38a11705a7d906d38ce9aac5",
+          "role": "S5 standard-smooth dependency: regularity of prime localization in a multivariable polynomial ring (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_isRegularLocalRing_localization_atPrime_mvPolynomial.lean",
+          "blob_sha": "174dc2c70baecfafa5cbad7b4986457ebbf870aa",
+          "role": "S5 standard-smooth dependency: regularity of prime localization in a multivariable polynomial ring (proof)"
+        },
+        {
+          "path": "Theorems/Thm_isRegularLocalRing_localization_atPrime_of_etale_of_comap.lean",
+          "blob_sha": "4c64e9e6af1f2943ab6acd25d806523401276d45",
+          "role": "S5 standard-smooth dependency: regularity of an etale localization above a prime (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_isRegularLocalRing_localization_atPrime_of_etale_of_comap.lean",
+          "blob_sha": "cbd33883a775af95415fb49832932c475c873cbc",
+          "role": "S5 standard-smooth dependency: regularity of an etale localization above a prime (proof)"
+        },
+        {
+          "path": "Theorems/Thm_MvPolynomial_exists_ne_zero_and_forall_irreducible_map_of_irreducible_map_algebraicClosure.lean",
+          "blob_sha": "80a17ca672b2b23c279a87afd4ad1c279c4ce7dd",
+          "role": "S5 associated-prime dependency: nonzero polynomial preserving irreducibility under algebraic-closure specialization (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_MvPolynomial_exists_ne_zero_and_forall_irreducible_map_of_irreducible_map_algebraicClosure.lean",
+          "blob_sha": "81361a0e4a4463b1933b789e7501cca2d55eb621",
+          "role": "S5 associated-prime dependency: nonzero polynomial preserving irreducibility under algebraic-closure specialization (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Ideal_height_add_ringKrullDim_quotient_eq_ringKrullDim_of_finiteType.lean",
+          "blob_sha": "0f7ab834fc113a5b8e31c492de6f880b351134d8",
+          "role": "S5 associated-prime dependency: ideal height plus quotient dimension for finite-type algebras (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Ideal_height_add_ringKrullDim_quotient_eq_ringKrullDim_of_finiteType.lean",
+          "blob_sha": "ccb0d8fcfb64cf483d47528d2e5f5dafc3c49355",
+          "role": "S5 associated-prime dependency: ideal height plus quotient dimension for finite-type algebras (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Ideal_natCast_le_ringKrullDim_quotient_of_mem_minimalPrimes_map_of_algebraicIndependent.lean",
+          "blob_sha": "5c85990a643d1ccab88739f3d832602af5ef9598",
+          "role": "S5 associated-prime dependency: lower bound on quotient dimension from algebraic independence (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Ideal_natCast_le_ringKrullDim_quotient_of_mem_minimalPrimes_map_of_algebraicIndependent.lean",
+          "blob_sha": "bd57735a546901621b9fbf76a8c9cc39a22218f4",
+          "role": "S5 associated-prime dependency: lower bound on quotient dimension from algebraic independence (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_exists_monic_irreducible_map_algebraicClosure_hypersurfaceModel_of_forall_isSeparable.lean",
+          "blob_sha": "2a6eb95cc9a4d3e7928aa5edfaf84061ec728cb0",
+          "role": "S5 associated-prime dependency: monic irreducible polynomial in algebraic closure for separable finite-type extension (wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_exists_monic_irreducible_map_algebraicClosure_hypersurfaceModel_of_forall_isSeparable.lean",
+          "blob_sha": "74d2a9fd4d43665ae025436b22634bd4caedbce1",
+          "role": "S5 associated-prime dependency: monic irreducible polynomial in algebraic closure for separable finite-type extension (proof)"
+        },
+        {
+          "path": "Definitions/Def_Mathlib_RingTheory_SmoothAlgebraOverFieldRegularStalks.lean",
+          "blob_sha": "8079c3e37d022b1ee41bbf1ee21e3a8651ae29d7",
+          "role": "S5 standard-smooth dependency: regular stalks of smooth algebras over a field (definition)"
+        },
+        {
+          "path": "Definitions/Def_Mathlib_RingTheory_SmoothFieldFiberRegularStalksStandardSmoothReduction.lean",
+          "blob_sha": "61c31a698b00f78cc6e0bb142e9e297c1d77a6bf",
+          "role": "S5 standard-smooth dependency: regular local stalks of smooth field fibres and standard-smooth reduction (definition)"
+        },
+        {
+          "path": "Definitions/Def_Mathlib_RingTheory_KmfloorsFiberPolynomialRegularAscent.lean",
+          "blob_sha": "35f61b668bd6f230cf6699c61e9274ae4bca51d0",
+          "role": "S5 standard-smooth dependency: regularity ascent through the K_m-floors polynomial fibre (definition)"
+        },
+        {
+          "path": "Definitions/Def_Mathlib_RingTheory_RegularLocalRingFlatLocalAscent.lean",
+          "blob_sha": "4da8d296eebb7932df4a08ce5744541cb38912ca",
+          "role": "S5 standard-smooth dependency: regular-local ascent under flat local maps (definition)"
         }
       ]
     },

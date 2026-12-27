@@ -459,3 +459,7 @@ Section 6.81 pins eighteen theorem-wrapper/solution pairs for the local relative
 
 Section 6.82 records fourteen theorem-wrapper/solution pairs (28 exact pins) for the nested relative-group-law extension, valuation-ring rational-map, irreducible-component, associated-prime, smooth proper curve, standard-smooth regular-local and proper-flat fibre-bijectivity branches. All wrapper/solution SHAs match the immutable source revision. The direct custom imports of the solution headers were extracted; the next recursive frontier is retained in the audit status rather than being represented as closed.
 
+## S5 curve-model, associated-prime and standard-smooth regular-local layer
+
+Section 6.83 adds eighteen theorem-wrapper/solution pairs and four supporting definitions (40 exact source files). It connects curve-model nonemptiness and proper/smooth affine-cover gluing, relative group-law component equality, associated-prime radical membership, its separable polynomial support, standard-smooth presentations, polynomial/etale local regularity and the smooth-field regular-stalk definitions. The direct custom import headers for these additions were traversed; the next recursion is the regular-local quotient/regular-sequence ascent, finite-type/hypersurface-model and proper-flat subalgebra-stage support. This is source-level dependency accounting, not a complete Lean replay.
+

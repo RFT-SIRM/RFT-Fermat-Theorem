@@ -87,3 +87,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Extracted the direct custom imports of all fourteen solution headers and recorded the remaining recursive frontier.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; the external Lean 4.33.1 replay remains separate.
 
+### S5 source-audit update — 27 December 2026
+
+- Added eighteen theorem-wrapper/solution pairs and four supporting definitions (40 exact pins) for curve-model, associated-prime, standard-smooth and regular-local support.
+- Traversed direct imports of the new solution files and recorded the next recursive frontier.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; the external Lean 4.33.1 replay remains a separate gate.
+
