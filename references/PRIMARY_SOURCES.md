@@ -37,8 +37,15 @@ These sources establish the classical proof architecture and provide reference p
 When using a specific statement, theorem or formula, cite the exact page or declaration. A bibliography entry does not by itself establish that the corresponding theorem applies with the hypotheses needed in a particular step.
 
 
-## Regular-prime auxiliary result
+## Regular-prime formalization
 
-8. A. J. Best, C. Birkbeck, R. Brasca, E. Rodriguez Boidi, R. Van de Velde and A. Yang, “A complete formalization of Fermat's Last Theorem for regular primes in Lean,” arXiv:2410.01466.  
-   https://arxiv.org/abs/2410.01466  
-   This is relevant to the regular-prime cases cited by the pinned external FLT formalization. The local project does not import this source.
+8. Alex J. Best, Christopher Birkbeck, Riccardo Brasca, Eric Rodriguez Boidi, Ruben Van de Velde and Andrew Yang, “A complete formalization of Fermat's Last Theorem for regular primes in Lean,” *Annals of Formalized Mathematics* 1 (2025), 103–132.  
+   DOI: https://doi.org/10.46298/afm.14586  
+   Preprint: https://arxiv.org/abs/2410.01466  
+   The paper describes a complete regular-prime FLT formalization, including Kummer's lemma proved using Hilbert's Theorems 90–94. It is a direct proof-architecture comparison for the pinned regular-prime source; the exact local source revision remains the immutable repository pin above.
+
+## Classical quintic comparison
+
+9. Paulo Ribenboim, *13 Lectures on Fermat's Last Theorem*, Springer-Verlag, 1979.  
+   DOI: https://doi.org/10.1007/978-1-4684-9342-9  
+   The exposition of the quintic equation describes Dirichlet's approach through the quadratic field Q(√5) and infinite descent; the regular-prime material gives the class-group criterion and Kummer's theorem. It is an expository comparison source, not a substitute for the pinned Lean proof.

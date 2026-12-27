@@ -20,7 +20,7 @@ An external MIT verification record reports successful checks of three equivalen
 |---|---|---|
 | S1 — target and exponent reduction | SOURCE_AUDITED | Exact target, exponent 3/4 branches and prime-exponent hand-off inspected. |
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
-| S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Cofixed-line route and special/small-prime branches inspected; full p≥17 graph remains open. |
+| S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
 | S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Odd-prime and p-step interfaces, valuation calculation and induction to levels 1 or 2 inspected; AtPNewLowering graph and Ribet comparison remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- The latest confirmed green baseline before the source-audit commits is [Actions run 52072233845](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52072233845) on commit 833c237dd0a0c43cb1f8e80956cb2acf0b702d53. New commits must be evaluated on their own exact HEAD.
+- The latest confirmed green main baseline before this S3 documentation pass is commit `98f457ec9150212de1df358885c0611efe780b38`, verified by [Actions run 52094594278](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52094594278). This pass must be evaluated on its own exact HEAD.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates

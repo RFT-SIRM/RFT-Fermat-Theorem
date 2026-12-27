@@ -111,10 +111,10 @@
       "remaining_obligations": [
         "Continue the transitive custom dependency audit beneath the four specialised Mazur inputs: finite-generation/torsion, cuspidal-class disjointness, door-v2 specialization and the Vélu valuation theorems.",
         "Complete the imported valuation and critical-centre dependencies beneath the Frey-specific inertia and branch-swap proofs at 2.",
-        "Cross-check the full regular-prime proof, the three cyclotomic PID arguments for 7, 11 and 13, and the exponent-5 descent against their classical sources.",
-        "Compare the restricted formal residual-irreducibility statement and its prime-range hypotheses with the relevant primary literature."
+        "The p=5 Z[φ] descent and p=7,11,13 regular-prime/PID proof bodies have been inspected, including the main descent and Minkowski certificates. Complete a hypothesis-by-hypothesis comparison against Ribenboim's quintic exposition and the published regular-prime formalization; do not treat source inspection as a completed classical reconstruction.",
+        "Compare the restricted formal residual-irreducibility statement and all prime-range/local hypotheses with the relevant primary literature."
       ],
-      "next_action": "Continue below the newly mapped subproofs and close each custom dependency before considering S3 promotion; keep S3 partial until the transitive and literature checks are complete.",
+      "next_action": "Continue below the four specialised Mazur/Eisenstein inputs and the p=2 valuation/critical-centre proofs. The p=5 descent and p=7,11,13 regular-prime/PID proof bodies have been source-audited; complete their hypothesis-by-hypothesis literature comparison after the large-prime and p=2 dependency graphs are closed.",
       "dependency_map": "proof_audit/S3_MAZUR_EISENSTEIN_DEPENDENCY_MAP.md"
     },
     {

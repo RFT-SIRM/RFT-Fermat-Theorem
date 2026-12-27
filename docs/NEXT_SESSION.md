@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Latest verified green main commit: 532c2869662323a025e96f47c04dc6285c263910; Actions run 52087065423 succeeded on Python 3.11, Python 3.13 and the local Lean statement-bridge job.
+- Verified green pre-pass main commit: 98f457ec9150212de1df358885c0611efe780b38; Actions run [52094594278](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52094594278) succeeded before this S3 documentation pass. Check the exact new HEAD's own run after each commit.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -29,7 +29,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 |---|---|---|
 | S1 | SOURCE_AUDITED | Reopen only if pinned source changes. |
 | S2 | SOURCE_AUDITED | Do not extend to conductor or lifting claims. |
-| S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs, close the imported valuation/critical-centre chain at 2, and cross-check regular-prime/PID and exponent-5 proofs. See the S3 dependency map. |
+| S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs and the p=2 valuation/critical-centre graph. The p=5 and p=7,11,13 proof bodies and their main descent/PID certificates are mapped; finish the literature/hypothesis comparison. See the S3 dependency map. |
 | S4 | PARTIALLY_SOURCE_AUDITED | Trace both restricted modularity-lifting proofs through deformation, Hecke/Galois and patching dependencies; compare primary hypotheses. |
 | S5 | PARTIALLY_SOURCE_AUDITED | Continue below the pinned geometric abq, Igusa, Picard and norm-module wrappers; close recursive transform/norm-module/chart/DVR/dual-number/Frobenius imports, then remaining abq reduction/Hecke support, Chebotarev/Eisenstein and Ribet comparison. See the S5 p-step dependency map. |
 | S6 | SOURCE_AUDITED | Keep the exact level-two weight-two type aligned with S5 output. |
@@ -38,7 +38,7 @@ Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call
 
 ## Next acceptance work
 
-1. Continue the S3 dependency audit beneath the four specialised Mazur inputs and the local inertia/branch-swap proofs; complete the remaining regular-prime/PID and exponent-5 source checks.
+1. Continue the S3 dependency audit beneath the four specialised Mazur inputs and the p=2 inertia/branch-swap proofs; then finish the hypothesis-by-hypothesis literature comparison for the inspected p=5 and p=7,11,13 routes.
 2. Compare the residual-irreducibility prime ranges and local hypotheses against primary literature.
 3. Finish the transitive imports of both S4 modularity-lifting proofs and compare the restricted statements with primary sources.
 4. Continue below the pinned geometric abq fibre: close Picard restriction/torus immersion/flat-surjectivity, supersingular-place and Igusa smoothness/integrality, finite-flat norm-module and Frobenius-pushforward helpers; then finish remaining recursive reduction/Hecke dependencies, Chebotarev/Eisenstein support and Ribet comparison.

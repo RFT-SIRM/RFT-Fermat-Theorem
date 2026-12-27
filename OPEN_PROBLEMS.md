@@ -6,7 +6,7 @@ The theorem is established in the literature. The open items below concern this 
 
 1. Continue below the four inputs to the specialised Mazur/Eisenstein theorem: finite-generation/torsion, cuspidal-class disjointness, door-v2 specialization, and the Vélu valuation lemmas.
 2. Close the imported valuation/critical-centre chain beneath the Frey inertia and decomposition-branch-swap proofs at 2.
-3. Cross-check the regular-prime proof and cyclotomic PID arguments for 7, 11 and 13, and the separate exponent-5 descent.
+3. Complete the hypothesis-by-hypothesis literature comparison for the now-inspected exponent-5 Z[φ] descent and the p=7,11,13 regular-prime/Kummer/PID routes. The direct proof-body pass, Minkowski bounds and exceptional-prime certificates are recorded in the S3 map.
 4. Compare the exact residual-irreducibility statement and all prime-range/local hypotheses with primary literature.
 
 The current source-level map and its limits are recorded in [S3 dependency map](proof_audit/S3_MAZUR_EISENSTEIN_DEPENDENCY_MAP.md). S3 remains partially source-audited.

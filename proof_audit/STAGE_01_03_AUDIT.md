@@ -158,3 +158,18 @@ This establishes the role of the theorem in the large-prime branch; it does not 
 ## S3 second-pass dependency map
 
 The dedicated [S3 dependency map](S3_MAZUR_EISENSTEIN_DEPENDENCY_MAP.md) records the inspected custom modules beneath the specialised Mazur/Eisenstein theorem, the inertia/branch-swap argument at 2, and the exceptional-prime dispatch. It distinguishes inspected theorem interfaces from the still-open transitive proof graphs; S3 remains partially source-audited.
+
+
+## S3 third-pass audit — exponent 5 and regular-prime exceptions
+
+The source-body pass now covers the exceptional-prime theorem wrappers and their solution modules at the pinned external revision:
+
+- p=5: Thm_fermatLastTheoremFive / S_fermatLastTheoremFive. The proof implements a pair-coordinate model of Z[φ], its conjugation and norm, unit classification through powers of φ/Fibonacci coordinates, fifth-power extraction, a finite ZMod 25 case, and two separate infinite descents. The descent data Desc1 and Desc2 are each mapped to a new datum with smaller positive integer parameter d; induction on d.toNat rules out both.
+- p=7,11,13: their solution modules each call flt_regular; each first proves that the corresponding cyclotomic integer ring is a PID, then converts class number one to the required coprimality with the class-group cardinality.
+- The p=7,11,13 PID proofs use Minkowski bounds 4, 58 and less than 307 respectively. The p=11 proof supplies an explicit residue-map/generator certificate above 23; the p=13 proof supplies explicit principal-prime certificates above 3, 13, 53, 79, 131 and 157, with finite interval dispatches for the remaining candidates.
+- The common regular-prime proof defines regularity by p-coprimality with the cyclotomic class-group cardinality and contains both Case I (p does not divide xyz) and Case II (p divides xyz), with Kummer's lemma as the critical unit-power input. The direct code architecture agrees with Best et al.'s published 2025 regular-prime formalization, which explicitly describes Kummer's lemma and its Hilbert 90–94 proof route.
+- The p=5 coefficient-extraction identities agree structurally with the Dirichlet-style quintic descent in Ribenboim's exposition over Q(√5). The exact literature records are now included in references/PRIMARY_SOURCES.md.
+
+The targeted proof bodies and all 16 wrapper/solution/PID source files listed in the S3 dependency map are already pinned in data/source-pins.json; no upstream source files were copied into this repository. This pass does not complete an independent line-by-line reconstruction or rebuild the external project.
+
+S3 remains **PARTIALLY_SOURCE_AUDITED**. The large-prime p≥17 graph below the four specialised Mazur inputs, the transitive valuation/critical-centre graph at 2, and the complete hypothesis-by-hypothesis comparison with the primary literature remain open.

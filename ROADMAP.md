@@ -23,7 +23,7 @@ Work proceeds through acceptance-gated stages. Do not promote a stage because a 
 |---|---|---|---|
 | S1 | Target and exponent reduction | SOURCE_AUDITED | Reopen only if source pins change. |
 | S2 | Frey package and semistable integral model | SOURCE_AUDITED | Keep conductor/modularity claims in their later stages. |
-| S3 | Residual irreducibility | PARTIALLY_SOURCE_AUDITED | Finish p≥17 imports, local inertia/component-group branch, and p=7/11/13 Kummer/cyclotomic dependencies. |
+| S3 | Residual irreducibility | PARTIALLY_SOURCE_AUDITED | Finish p≥17 Mazur/Eisenstein imports and the p=2 valuation/critical-centre chain; complete the literature/hypothesis comparison for p=5 and p=7/11/13. |
 | S4 | Semistable modularity | PARTIALLY_SOURCE_AUDITED | Trace restricted lifting proofs through patching/deformation imports; compare with primary-paper hypotheses. |
 | S5 | Level lowering | PARTIALLY_SOURCE_AUDITED | Finish AtPNewLowering and bad-prime newform dependencies; compare with Ribet's hypotheses. |
 | S6 | Level-two cusp-form contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation and weight-six norm argument inspected. |
