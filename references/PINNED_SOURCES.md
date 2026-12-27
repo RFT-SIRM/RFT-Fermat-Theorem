@@ -131,7 +131,7 @@ All entries below are source blobs at anthropics/fermats-last-theorem @ 6e837e75
 | Theorems/Thm_WeierstrassCurve_threeFiveSwitchCurve.lean | f8c33240bfdc94e742a44b1fb55fbd5ffc66711a |
 | Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_of_switch.lean | ae4625e1e906011dfd7875c92039c2e337a4ab0c |
 | Theorems/Thm_WeierstrassCurve_fifteenIsogenyClassification.lean | 34a6c0d3db44168d720f92d3f51ebdb79259de51 |
-| Theorems/Thm_WeierstrassCurve_threeFiveAuxiliaryCurveExists.lean | 5886a56f9215c88564b5d3e4ce21fe09a05a625 |
+| Theorems/Thm_WeierstrassCurve_threeFiveAuxiliaryCurveExists.lean | 5886a56f9215c88564b5d3e4ce21fe09a05a625d |
 | Theorems/Thm_WeierstrassCurve_apOfModel_congr_of_torsionGaloisCongruent.lean | 0b251a5f195b842021a981b48e6dec28ada80ee8 |
 | Theorems/Thm_FreyPackage_modularRepOfConductorLevel.lean | 2902b2532b3d1e60b5bff50d8de4b928b425e987 |
 | Theorems/Thm_FreyPackage_level_lowering_to_two_of_conductorLevel.lean | 6c374ba72de5002dcdf0f8aa697e946bb3d29f59 |
@@ -630,7 +630,7 @@ These 82 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | Definitions/Def_ModularCurve_X0ModL.lean | 8043082b37154c9c8d50a690d9810b784fd0ad1a | Modular curve X_0 modulo l and coefficient maps |
 | Definitions/Def_ModularCurve_GenusNumerics.lean | 291075cb73c278a0035d8efd977d7c4a2fe6900a | Genus numerical data for modular-function fields |
 | Definitions/Def_AlgebraicCurve_PlacesOverDVR.lean | b0251edf014a772d3ef937acc4f3b14278aedc65 | Places over discrete valuation rings and divisor push/pull |
-| Definitions/Def_ModularCurve_CanonicalDivisor.lean | 592313fa7e42917c4f386a2e9d87d6161977f170 | Canonical-divisor data for modular curves |
+| Definitions/Def_ModularCurve_CanonicalDivisor.lean | 43252bdfc6e3af5b31d66127b0c2040ef71a33d5 | Canonical-divisor data for modular curves |
 | Definitions/Def_AlgebraicCurve_AdelicIndex.lean | c216cd77911a02f27069e29a4fb2ab7a02e5d651 | Adelic index data used in divisor/genus calculations |
 | Definitions/Def_JacJ1Iface.lean | 062bda411013b840d15bf937a0765776ded8439a | Jacobian J_1 interface for the Neron and reduction constructions |
 | Definitions/Def_ModularCurve_ReductionOfPointsAgreesModL.lean | 9c60952439c892c1d501de911a7fe23d813e2604 | Compatibility of point reduction with the mod-l reduction map |
@@ -1158,7 +1158,7 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_ModularCurve_PhiGen_phiProd_conj_coeff_zero_lead.lean | c87cdfbc2ef137a9ee6cdebeb3bcc2633ac0c36c | S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_PhiGen_phiProd_conj_coeff_zero_lead (proof module) |
 | Theorems/Thm_ModularCurve_PhiGen_phiProd_conj_coeff_eq_zero_of_le.lean | bcf141d4715684861d1a348bc388b229322265a6 | S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_PhiGen_phiProd_conj_coeff_eq_zero_of_le (theorem wrapper) |
 | P2M/Sol/S_ModularCurve_PhiGen_phiProd_conj_coeff_eq_zero_of_le.lean | a3367accc6e2c4b92034b90b861ed06acede1484 | S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_PhiGen_phiProd_conj_coeff_eq_zero_of_le (proof module) |
-| Theorems/Thm_ModularCurve_PhiGen_splits_of_coeff_evalAtJ_eq.lean | a22d3e2ae6c255728224e6d30620e1e5fd9c300e | S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_PhiGen_splits_of_coeff_evalAtJ_eq (theorem wrapper) |
+| Theorems/Thm_ModularCurve_PhiGen_splits_of_coeff_evalAtJ_eq.lean | a22d3e2ae6c255728224e6e30620e1e5fd9c300e | S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_PhiGen_splits_of_coeff_evalAtJ_eq (theorem wrapper) |
 | P2M/Sol/S_ModularCurve_PhiGen_splits_of_coeff_evalAtJ_eq.lean | c974f0f569ea7d9723f77a23b3d5c853a3d911b7 | S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_PhiGen_splits_of_coeff_evalAtJ_eq (proof module) |
 | Theorems/Thm_ModularCurve_ModularPolynomialData_transposeToAdjoin_monic_of_qExpansion.lean | 2af7c5b14af6e67fb70950d58316b3677a3264e4 | S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_ModularPolynomialData_transposeToAdjoin_monic_of_qExpansion (theorem wrapper) |
 | P2M/Sol/S_ModularCurve_ModularPolynomialData_transposeToAdjoin_monic_of_qExpansion.lean | 8dd43d92b42d77f4e17b9c2f06bae1f971b70adf | S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_ModularPolynomialData_transposeToAdjoin_monic_of_qExpansion (proof module) |
@@ -1952,7 +1952,7 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_AlgebraicCurve_essFiniteType_of_transcendental_of_finiteDimensional.lean | ba4f112461b9ea9ba8d2303eb4a6bdf19b897cc0 | S5 Abel–Jacobi converse recursive dependency: Essential finite type from transcendence and finite dimensionality (proof) |
 | Theorems/Thm_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed_of_transcendental.lean | ab6ea45bd16899ba44899843fee7736989204dee | S5 Abel–Jacobi converse recursive dependency: Function-field Riemann–Roch over an algebraically closed constant field (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed_of_transcendental.lean | 550cb3a597ba124278ec36b7c850afb020d9da4a | S5 Abel–Jacobi converse recursive dependency: Function-field Riemann–Roch over an algebraically closed constant field (proof) |
-| Theorems/Thm_AlgebraicCurve_exists_ordDifferential_eq_neg_one_of_ne.lean | e767af3a5b429c4c2a37d6efa5b662339cfee3897d | S5 Abel–Jacobi converse recursive dependency: Existence of a differential with prescribed negative order away from a point (theorem wrapper) |
+| Theorems/Thm_AlgebraicCurve_exists_ordDifferential_eq_neg_one_of_ne.lean | e767af3a5b4292ca37d6efa5b662339cfee3897d | S5 Abel–Jacobi converse recursive dependency: Existence of a differential with prescribed negative order away from a point (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_exists_ordDifferential_eq_neg_one_of_ne.lean | affe948a10d6844c2b86c01c1f9b91491ee49ed2 | S5 Abel–Jacobi converse recursive dependency: Existence of a differential with prescribed negative order away from a point (proof) |
 | Theorems/Thm_KaehlerDifferential_exists_unique_smul_D_of_transcendental.lean | 832c90da07fc4cb7975777517491eb4640fb7609 | S5 Abel–Jacobi converse recursive dependency: Unique generator of Kähler differentials under transcendence (theorem wrapper) |
 | P2M/Sol/S_KaehlerDifferential_exists_unique_smul_D_of_transcendental.lean | 964b3d172f319794fdd552abdd35ff59c68a6011 | S5 Abel–Jacobi converse recursive dependency: Unique generator of Kähler differentials under transcendence (proof) |

@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- The last verified green `main` baseline entering Section 6.42 is commit `c8a50ac30e27c0630bf5202e5d9b0a42fc265f58`, verified by [Actions run 52119825637](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52119825637). The Section 6.42 additions are checked on their exact HEAD.
+- The last verified green `main` baseline entering the source-pin integrity repair is commit `c8a50ac30e27c0630bf5202e5d9b0a42fc265f58`, verified by [Actions run 52119825637](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52119825637). Commit `62011a362ccf176c1ddccbad6351f1359cd685c5` passed the Lean bridge but its registry checks detected three incorrect upstream blob SHAs and one truncated SHA in the historical reference index; this maintenance commit corrects those source identifiers before further proof-audit work.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates
