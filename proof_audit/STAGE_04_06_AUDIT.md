@@ -150,3 +150,8 @@ Section 9 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) trac
 ## S5 seventh-pass direct-import audit
 
 Section 9.7 of the S5 dependency map closes three previously missing direct import edges: the generic-point-in-dense-range theorem used by the closure-to-range argument; the smooth-at Henselian algebra-lifting theorem used by the smooth section lift; and the associated-prime criterion that supplies the local DVR structure in the normal/Hartogs chain. Each edge is recorded as a theorem-wrapper/solution pair with exact blob pins. This does not close the underlying Mathlib standard-etale, Noetherian, normality or localization developments. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 eighth-pass proof-detail audit
+
+Section 10 of the S5 dependency map now records the proof-level mechanisms behind the Henselian smooth-at lift and normal-domain height-one criterion: standard-etale localization and simple-root lifting; the radical-colon to exact-colon argument; the two-case local DVR proof, including the determinant trick; and the denominator-associated-prime contradiction establishing the fraction-field extension criterion. The source audit remains partial below the named standard-smooth, Henselian, associated-prime, determinant-trick and localization foundations.

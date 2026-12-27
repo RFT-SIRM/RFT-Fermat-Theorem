@@ -107,3 +107,8 @@ Section 9 of the [S5 dependency map](S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) reco
 ## S5 direct-import closure beneath graph, Hensel and Hartogs arguments
 
 The S5 source registry now also pins the generic-point dense-range theorem, the smooth-at Henselian algebra lift, and the associated-prime local DVR criterion, each with its theorem wrapper and proof module. These complete the immediate custom theorem-import edges identified in the Section 9 source review; the deeper Mathlib standard-etale, normality and localization foundations remain open.
+
+
+## S5 Henselian lifting and height-one normality
+
+Section 10 of the S5 dependency map now records the direct algebra behind smooth residue-map lifting and the normal-domain height-one criterion, including standard-etale/Hensel reduction, associated-prime localization, the exact-colon DVR split and the determinant trick. The remaining general presentation, Hensel polynomial and commutative-algebra foundations are still open.

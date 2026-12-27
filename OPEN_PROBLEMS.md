@@ -20,16 +20,17 @@ The current source-level map and its limits are recorded in [S3 dependency map](
 
 ## S5 — level lowering
 
-1. Close the transitive graph beneath graph Kirchhoff counts and the component-group construction.
-2. Close the overlap closed-immersion, relative-group-law correction and chart-gluing subproofs beneath the Neron construction.
-3. Close the deeper standard-étale presentation and etale-local Hensel dependencies beneath the now-pinned smooth-at/Henselian lifting chain.
-4. Close the deeper Mathlib, P2M.Util and germ-spreading infrastructure beneath the now-pinned scheme-theoretic-image, dense generic-point range, birational DVR-stalk and fromSpecStalk proof modules.
-5. Close deeper normality, associated-prime/localization and affine-patching dependencies beneath the now-pinned local DVR criterion and Hartogs extension chain.
-6. Close the regular-local/Cohen-Macaulay dimension and fppf descent/kernel-pair dependencies under diagonal-difference extension.
-7. Close the idempotent-lifting, quotient-Hopf, Hopf-character uniqueness and finite-flat-to-ExtN proof subgraphs.
-8. Complete the abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.
-9. Finish the prime-selection/Chebotarev and Eisenstein-component support chain; compare every local hypothesis line-by-line with Ribet Theorem 6.1 and the Neron-model lemmas.
-10. Trace all S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism.
+1. Close graph Kirchhoff counts and the full component-group construction.
+2. Close overlap closed-immersion, relative-group-law correction and Neron chart-gluing subproofs.
+3. Close the general standard-smooth presentation and the Henselian polynomial lifting theorem beneath the standard-etale smooth residue-map lift.
+4. Close associated-prime existence, normality under localization, radical-colon to exact-colon, determinant trick and DVR localization foundations.
+5. Close the affine Hartogs fraction-field criterion and the scheme-theoretic sheaf/affine-cover gluing infrastructure.
+6. Close generic-graph scheme-theoretic image, birational DVR-stalk and fromSpecStalk spreading-out transitive imports.
+7. Close regular-local/Cohen-Macaulay dimension and fppf kernel-pair descent below diagonal-difference extension.
+8. Close idempotent-lifting, quotient-Hopf, Hopf-character uniqueness and finite-flat-to-ExtN proof subgraphs.
+9. Complete the abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.
+10. Finish the prime-selection/Chebotarev and Eisenstein-component support chain; compare local hypotheses line-by-line with Ribet Theorem 6.1 and the Neron-model lemmas.
+11. Trace S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism.
 
 The detailed source route and remaining boundary are recorded in [S5 p-step dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). S5 remains partially source-audited.
 

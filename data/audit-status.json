@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Continue below the now-pinned generic-point, Henselian smooth-at lifting and associated-prime DVR proof nodes; then close their deeper Mathlib/normality foundations and the remaining component-group, Neron chart, finite-flat, abq-fibre and Chebotarev/Eisenstein branches.",
+      "next_action": "Continue beneath standard-smooth presentation, Hensel polynomial, associated-prime existence, determinant trick and normal-localization imports; then close component-group/Neron, Hopf, abq-fibre and Chebotarev/Eisenstein branches.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -404,15 +404,16 @@
         "P2M/Sol/S_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes.lean"
       ],
       "remaining_obligations": [
-        "Close the transitive graph beneath graph Kirchhoff counts and the component-group construction.",
-        "Close overlap closed-immersion, relative-group-law correction and chart-gluing subproofs beneath the Neron construction.",
-        "Close deeper standard-etale presentation and etale-local Hensel dependencies beneath the now-pinned smooth-at Henselian lifting chain.",
-        "Close deeper Mathlib, P2M.Util and germ-spreading infrastructure beneath the now-pinned scheme-theoretic-image, dense generic-point range, birational stalk and fromSpecStalk proof modules.",
-        "Close deeper normality, associated-prime/localization and affine-patching dependencies beneath the now-pinned local DVR criterion and Hartogs extension chain.",
-        "Close regular-local/Cohen-Macaulay dimension and fppf descent/kernel-pair dependencies under diagonal-difference extension.",
+        "Close graph Kirchhoff counts and the full component-group construction.",
+        "Close overlap closed-immersion, relative-group-law correction and Neron chart-gluing subproofs.",
+        "Close general standard-smooth presentation and Henselian polynomial lifting theorem below standard-etale smooth residue-map lifting.",
+        "Close associated-prime existence, normality under localization, radical-colon to exact-colon, determinant trick and DVR-localization foundations.",
+        "Close affine Hartogs fraction-field criterion and scheme-theoretic sheaf/affine-cover gluing infrastructure.",
+        "Close generic-graph scheme-theoretic image, birational DVR-stalk and fromSpecStalk spreading-out transitive imports.",
+        "Close regular-local/Cohen-Macaulay dimension and fppf kernel-pair descent below diagonal-difference extension.",
         "Close idempotent-lifting, quotient-Hopf, Hopf-character uniqueness and finite-flat-to-ExtN proof subgraphs.",
-        "Complete the abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.",
-        "Finish prime-selection/Chebotarev and Eisenstein-component support and compare local hypotheses with Ribet Theorem 6.1 and Neron-model lemmas.",
+        "Complete abq-fibre, reduction-surjectivity and degeneracy-map proof graph in the both-pushforwards-zero case.",
+        "Finish prime-selection/Chebotarev and Eisenstein-component support; compare local hypotheses against Ribet Theorem 6.1 and Neron-model lemmas.",
         "Trace S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism."
       ],
       "dependency_map": "proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md"
