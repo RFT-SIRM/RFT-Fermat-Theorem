@@ -1796,6 +1796,116 @@
           "path": "P2M/Sol/S_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes.lean",
           "blob_sha": "40e32661590d0a06217a26f5cb4d7085b9343a4a",
           "role": "S5 proof: derive a DVR structure from the associated-prime colon relation and integral closedness"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_ComponentGroupOrder.lean",
+          "blob_sha": "1a7d183e59af8b6b0b00d89efd72c1a9de679f0c",
+          "role": "Component-group order via the Gram map"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_ComponentGroupKirchhoff.lean",
+          "blob_sha": "0c3dff53458b1991277a41f64dfdf4b253525279",
+          "role": "Difference basis and Kirchhoff count"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_ComponentGroup.lean",
+          "blob_sha": "4a933a9c2b6c54766462a15749db3293d0473ffa",
+          "role": "Character lattice, weighted pairing, Gram map and quotient"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelativeGroupLaw.lean",
+          "blob_sha": "acadc284590404a1a7e2af0425d66136928072de",
+          "role": "Relative group-law operations"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_NeronModelEndomorphismExtension.lean",
+          "blob_sha": "f404e70f0075bb85fe16c1c379663dfd8175cfbf",
+          "role": "Neron endomorphism extension"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_MazurRapoportAppendixGenericFibreOpenImmersionDVR.lean",
+          "blob_sha": "3c1f10329cbf026dfbd1a53b841ac1b758be8107",
+          "role": "Generic-fibre open immersion over a DVR"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_natCard_componentGroup_eq_kirchhoffCount.lean",
+          "blob_sha": "eff48cd74be9ff1c44cf8d9614779be89e05210d",
+          "role": "Kirchhoff count theorem wrapper"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_natCard_componentGroup_eq_natAbs_det_diffChar.lean",
+          "blob_sha": "a59f14c4cf42f6f5b9bbac4c4e1c677f104147de",
+          "role": "Difference-basis Gram determinant wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_natCard_componentGroup_eq_natAbs_det_diffChar.lean",
+          "blob_sha": "304db3b35b9f435cfbcf13d120f31e9ae2d4448c",
+          "role": "Difference-basis Gram determinant proof"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_gramMatrixOf_diffChar_marked_apply.lean",
+          "blob_sha": "c03bbd61bc77af36a67fc2ebd025c7877616399c",
+          "role": "Marked Gram matrix wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_gramMatrixOf_diffChar_marked_apply.lean",
+          "blob_sha": "6cc6c402386f120cf5d3911c53a03bbe99042c2c",
+          "role": "Marked Gram matrix proof"
+        },
+        {
+          "path": "Theorems/Thm_Matrix_det_diagonal_add_const_int.lean",
+          "blob_sha": "2cfa7b61b7b905023a6a58cb6eb07a4f228a14aa",
+          "role": "Diagonal-plus-constant determinant wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_Matrix_det_diagonal_add_const_int.lean",
+          "blob_sha": "b3f203a1f4aa644107d02aa0a798e6820a8a149b",
+          "role": "Diagonal-plus-constant determinant proof"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_componentGroup_subsingleton.lean",
+          "blob_sha": "b3423cd89f76583a812082baba0206857ed49106",
+          "role": "Component-group edge-case wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_existsUnique_exists_comp_eq_of_isLocalHom_of_forall_ne.lean",
+          "blob_sha": "e6ea5838d254a84934521d2324133472e316818a",
+          "role": "Unique local chart-lift wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_existsUnique_exists_comp_eq_of_isLocalHom_of_forall_ne.lean",
+          "blob_sha": "402ef76e8a9e8730c8be0663033e731edd4918d3",
+          "role": "Unique local chart-lift proof"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_neronGlue.lean",
+          "blob_sha": "2fa721bbfb8413f8b57b11b041e5a8b4d2553435",
+          "role": "Neron glue theorem wrapper"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_gramMap_injective.lean",
+          "blob_sha": "d3320ac7c0c4c0cec64a62ed05cd3186da33f883",
+          "role": "Gram-map injectivity wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_gramMap_injective.lean",
+          "blob_sha": "fdb01a9aa18bb5bc466e5e7b058183296b217803",
+          "role": "Gram-map injectivity proof"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_natCard_componentGroup_eq_natAbs_det.lean",
+          "blob_sha": "6b83abed44181532a7281dd67128d6a8ae1fad67",
+          "role": "Gram determinant cardinality wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_natCard_componentGroup_eq_natAbs_det.lean",
+          "blob_sha": "e5ee8135eb87dc4ec950f49be3b260024af40a02",
+          "role": "Gram determinant quotient-cardinality proof"
+        },
+        {
+          "path": "P2M/Util.lean",
+          "blob_sha": "0a73367f78bc165bb5d35e42ca14f5055252e7f6",
+          "role": "Lean proof infrastructure and p2m_exact_reverting tactic"
         }
       ]
     },
@@ -1888,6 +1998,81 @@
           "path": "Mathlib/NumberTheory/ModularForms/NormTrace.lean",
           "blob_sha": "004dfc2499da3c0c17db2b51f14e8a04756aaba5",
           "role": "Norm transfer and zero-detection for modular forms"
+        },
+        {
+          "path": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+          "blob_sha": "b58768eebeccddadb59f37eceb1a0517427c3fb6",
+          "role": "PID/free-module infrastructure"
+        },
+        {
+          "path": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+          "blob_sha": "580046e9239464ff8a973831bd195cc4e93fc4ba",
+          "role": "Dual-module and dual-basis lemmas"
+        },
+        {
+          "path": "Mathlib/LinearAlgebra/Matrix/ToLin.lean",
+          "blob_sha": "154f6b98d74ac26e67c7251b6bd296cdde4be008",
+          "role": "Matrix-to-linear-map correspondence"
+        },
+        {
+          "path": "Mathlib/LinearAlgebra/Matrix/Basis.lean",
+          "blob_sha": "b1078913d0f0b9275d1989aa8f6379bf6e57f024",
+          "role": "Matrix representations in bases"
+        },
+        {
+          "path": "Mathlib/LinearAlgebra/Determinant.lean",
+          "blob_sha": "8c3b6d97e0749b1afda61a859df04a046509a6e3",
+          "role": "Determinant and basis-change infrastructure"
+        },
+        {
+          "path": "Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean",
+          "blob_sha": "a5d4ac263d6c99d090a60cfa91b61a256219a7c7",
+          "role": "Free-module quotient structure"
+        },
+        {
+          "path": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+          "blob_sha": "8ce80686fc9861400ad0325508d71ab59f8fa579",
+          "role": "Dual-module definitions"
+        },
+        {
+          "path": "Mathlib/Data/ZMod/QuotientRing.lean",
+          "blob_sha": "8ae25270c721aa914b928011868e72080a66d219",
+          "role": "Quotient-ring algebra"
+        },
+        {
+          "path": "Mathlib/Algebra/Exact.lean",
+          "blob_sha": "9568c492665ea848b134d73a38ddbb6ae4f11ac2",
+          "role": "Exactness infrastructure"
+        },
+        {
+          "path": "Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean",
+          "blob_sha": "b7faa997208659115d93cbefa5faca923d861a09",
+          "role": "Finite group sums and products"
+        },
+        {
+          "path": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+          "blob_sha": "9f47c32c8ab7db3de8e5a201746f3b26357590f5",
+          "role": "Matrix determinant operations"
+        },
+        {
+          "path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+          "blob_sha": "cdd6f7f559520a37ac4bb25734ca70c2a8bddf8c",
+          "role": "Finite ring sums and products"
+        },
+        {
+          "path": "Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean",
+          "blob_sha": "d553504c27f68758b93fe42d0fe03276a842bea7",
+          "role": "Finite free-module quotient cardinality"
+        },
+        {
+          "path": "Mathlib/AlgebraicGeometry/Gluing.lean",
+          "blob_sha": "2be5518b2eb191f98708e4ff3c33575f6492eda0",
+          "role": "Scheme gluing along open subschemes"
+        },
+        {
+          "path": "Mathlib/AlgebraicGeometry/Pullbacks.lean",
+          "blob_sha": "2f852a88ce9af7d54bffdb6cf71e8444a976df0d",
+          "role": "Pullbacks for glued open charts"
         }
       ]
     }

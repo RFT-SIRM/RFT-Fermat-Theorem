@@ -112,3 +112,8 @@ The S5 source registry now also pins the generic-point dense-range theorem, the 
 ## S5 Henselian lifting and height-one normality
 
 Section 10 of the S5 dependency map now records the direct algebra behind smooth residue-map lifting and the normal-domain height-one criterion, including standard-etale/Hensel reduction, associated-prime localization, the exact-colon DVR split and the determinant trick. The remaining general presentation, Hensel polynomial and commutative-algebra foundations are still open.
+
+
+## S5 component-group/Kirchhoff and Neron-glue import chain
+
+Sections 7.8–7.10 of the S5 dependency map trace the component-group quotient from the degree-zero character lattice and positive weighted Gram map through the finite quotient determinant, difference-basis matrix and Kirchhoff count. The immediate custom imports beneath this chain and the Neron-glue chart-index proof are pinned in data/source-pins.json. Fifteen directly imported Mathlib modules are pinned under the separate mathlib-external-flt entry at the Mathlib revision confirmed by the upstream lake-manifest. Full transitive Mathlib and Neron overlap/Hopf branches remain open.

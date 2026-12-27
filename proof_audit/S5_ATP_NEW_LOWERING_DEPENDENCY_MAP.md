@@ -208,13 +208,38 @@ This separation is important: exists_neronGlue constructs the global group model
 
 ### 7.7 Remaining transitive boundary
 
-This pass maps the immediate chart-gluing, component-map, group-law and Neron-property subproofs, including their named wrappers and solution modules. It does not close every imported transitive dependency beneath:
-- graph Kirchhoff counts and the detailed construction of the component group;
-- the relative-group-law correction and overlap closed-immersion lemmas;
-- smooth-neighbourhood extension, diagonal-difference extension and quasi-compact gluing for the Neron criterion;
+The previous pass mapped the chart-gluing, component-map, group-law and Neron-property mechanisms but did not pin every direct source import in the component-group/Kirchhoff arithmetic and the outer Neron-glue wrapper chain. This pass now pins the immediate custom definitions, theorem wrappers, solution modules and the shared Lean utility used by those wrappers. The remaining work is transitive rather than a missing direct custom import:
+- deeper Mathlib PID/free-module, dual-basis, quotient-cardinality and determinant dependencies beneath the component-group order formula;
+- deeper Mathlib scheme-gluing and pullback infrastructure and the relative-group-law correction/overlap closed-immersion arguments;
+- smooth-neighbourhood extension, diagonal-difference extension and quasi-compact gluing under the Neron criterion;
 - the full construction of the original Jacobian chart model and its Hecke/monodromy data.
 
-The earlier open Neron-extension/Hopf/abq-fibre and Chebotarev/Eisenstein obligations also remain. S5 therefore remains **PARTIALLY_SOURCE_AUDITED**.
+The finite-flat Hopf, abq-fibre and Chebotarev/Eisenstein obligations also remain. S5 therefore remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+### 7.8 Component group, Gram map and the Kirchhoff determinant
+
+The component group is defined algebraically from the character lattice. For a finite vertex type iota, the character lattice is the kernel of the degree-sum map from integer-valued functions on iota to the integers. The weighted pairing is the finite sum of e(x)D(x)D'(x), and the Gram map sends a character to the corresponding linear functional on the lattice. The component group is the quotient of the dual lattice by the range of this Gram map.
+
+The injectivity proof uses the positivity hypothesis 0 < e(x) for every vertex. If the Gram map sends D to zero, evaluation at D gives sum_x e(x)D(x)^2 = 0. Each summand is nonnegative, so every coordinate vanishes. This is the exact input used by the component-group-order definition to transport a basis of the character lattice to a basis of the Gram-map range.
+
+The cardinality/determinant theorem then applies the finite free-module quotient formula after a basis change. A second theorem switches to the difference basis indexed by an equivalence Option(kappa) ≃ iota. With one vertex x0 omitted, the marked Gram matrix has diagonal entries e(y)+e(x0) and off-diagonal entries e(x0). The diagonal-plus-constant determinant identity expands this determinant into the sum of products over all vertices except one. By definition this is the Kirchhoff count K_e = sum_x product_{y != x} e(y). Thus the source proof establishes that the component-group cardinality equals K_e, not merely an inequality or an abstract finiteness assertion.
+
+The finite-component-group proof treats both cardinality cases separately. If the vertex type is empty, the component group is subsingleton. If it is nonempty, positivity of all weights makes the Kirchhoff count positive; equality of cardinalities then proves finiteness. The immediate custom source chain is now pinned from the character-lattice/component-group definitions through Gram-map injectivity, basis/quotient determinant, difference-basis matrix evaluation and the Kirchhoff-count theorem.
+
+### 7.9 Direct Neron-glue and unique chart-index imports
+
+The outer theorem wrapper for JZeroNeronObjectAtP.exists_neronGlue is now pinned alongside its solution module. The solution's immediate non-library definition imports are the Neron-extension data, the relative group-law structure, the endomorphism-extension infrastructure and the generic-fibre open-immersion/DVR interface; these definitions are now individually pinned.
+
+The component-map construction needs a unique chart index for a point over the original valuation ring. Its proof is not inferred from the chart cover alone. The local-ring lifting theorem takes the image of the closed point of Spec(A'), chooses an open chart containing that point, and uses the specialization relation to show the image of the whole local spectrum remains in that open. The open-immersion lifting property gives a factorization through the chart. Uniqueness follows from the explicit hypothesis that two distinct charts cannot both contain the image of the closed point. This is the missing theorem-wrapper/solution pair imported by the spec_glued_charts proof; both are now pinned.
+
+### 7.10 Exact pin scope and remaining boundary
+
+This pass adds 22 exact source pins in the external FLT repository: the six component-group/relative-group-law/Neron definitions, the determinant/Kirchhoff and Gram-map theorem/proof modules, the Neron-glue wrapper, the unique chart-index wrapper/solution, and P2M/Util.lean. The utility file is pinned because it implements the Lean elaborator/tactic macros used by the wrappers, including p2m_exact_reverting; the tool implementation is source context and is not treated as an additional mathematical axiom.
+
+The upstream lake-manifest.json at the pinned FLT commit points to Mathlib commit db584cd6d46c92f209a44c0f1c829460d327499d. The 15 explicit Mathlib imports used by this component-group and chart-gluing subgraph are now pinned under the separate mathlib-external-flt source entry. Mathlib files are not mixed into the FLT repository's S5.source_paths; their repository and commit are recorded separately.
+
+The immediate custom import edges for this Section 7 subgraph are now recorded. This does not recursively audit Mathlib's own imports, the broad import Mathlib umbrella, all definitions below the Neron carrier, or every downstream algebraic-geometric and commutative-algebra dependency. The upstream formalization has not been rebuilt here. S5 remains PARTIALLY_SOURCE_AUDITED.
 
 
 ## 8. Henselian local extension and diagonal-difference descent

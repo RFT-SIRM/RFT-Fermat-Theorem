@@ -20,8 +20,8 @@ The current source-level map and its limits are recorded in [S3 dependency map](
 
 ## S5 — level lowering
 
-1. Close graph Kirchhoff counts and the full component-group construction.
-2. Close overlap closed-immersion, relative-group-law correction and Neron chart-gluing subproofs.
+1. Close deeper Mathlib PID/free-module, dual-basis, quotient-cardinality, determinant and Noetherian dependencies beneath the now-pinned character-lattice, Gram-map, component-group and Kirchhoff-count chain.
+2. Close the remaining transitive overlap closed-immersion, relative-group-law correction and Neron chart-gluing proof trees beneath the now-pinned structural definitions, glue theorem and unique chart-index import.
 3. Close the general standard-smooth presentation and the Henselian polynomial lifting theorem beneath the standard-etale smooth residue-map lift.
 4. Close associated-prime existence, normality under localization, radical-colon to exact-colon, determinant trick and DVR localization foundations.
 5. Close the affine Hartogs fraction-field criterion and the scheme-theoretic sheaf/affine-cover gluing infrastructure.

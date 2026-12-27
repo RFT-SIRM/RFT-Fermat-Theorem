@@ -166,3 +166,55 @@ Mathlib revision: db584cd6d46c92f209a44c0f1c829460d327499d.
 | Mathlib/NumberTheory/ModularForms/DimensionFormulas/LevelOne.lean | 4beb412013a4e238463dff38723d589f07d81bb4 |
 | Mathlib/NumberTheory/ModularForms/LevelOne/DimensionFormula.lean | d64e0c83bf96cb7f2b9d49267b5bd4ba8115312b |
 
+
+
+## 8. File-level pins for the S5 component-group and Neron-glue audit
+
+These 22 external FLT file blobs are pinned at anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. They close the direct custom import edges beneath the component-group/Kirchhoff determinant chain and the Neron chart/glue construction. The shared P2M/Util.lean file is included because the theorem wrappers invoke its elaborator/tactic infrastructure.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| Definitions/Def_ModularCurve_ComponentGroupOrder.lean | 1a7d183e59af8b6b0b00d89efd72c1a9de679f0c | Component-group order via the Gram map |
+| Definitions/Def_ModularCurve_ComponentGroupKirchhoff.lean | 0c3dff53458b1991277a41f64dfdf4b253525279 | Difference basis and Kirchhoff count |
+| Definitions/Def_ModularCurve_ComponentGroup.lean | 4a933a9c2b6c54766462a15749db3293d0473ffa | Character lattice, weighted pairing, Gram map and quotient |
+| Definitions/Def_AlgebraicGeometry_RelativeGroupLaw.lean | acadc284590404a1a7e2af0425d66136928072de | Relative group-law operations |
+| Definitions/Def_AlgebraicGeometry_NeronModelEndomorphismExtension.lean | f404e70f0075bb85fe16c1c379663dfd8175cfbf | Neron endomorphism extension |
+| Definitions/Def_AlgebraicGeometry_MazurRapoportAppendixGenericFibreOpenImmersionDVR.lean | 3c1f10329cbf026dfbd1a53b841ac1b758be8107 | Generic-fibre open immersion over a DVR |
+| Theorems/Thm_ModularCurve_natCard_componentGroup_eq_kirchhoffCount.lean | eff48cd74be9ff1c44cf8d9614779be89e05210d | Kirchhoff count theorem wrapper |
+| Theorems/Thm_ModularCurve_natCard_componentGroup_eq_natAbs_det_diffChar.lean | a59f14c4cf42f6f5b9bbac4c4e1c677f104147de | Difference-basis Gram determinant wrapper |
+| P2M/Sol/S_ModularCurve_natCard_componentGroup_eq_natAbs_det_diffChar.lean | 304db3b35b9f435cfbcf13d120f31e9ae2d4448c | Difference-basis Gram determinant proof |
+| Theorems/Thm_ModularCurve_gramMatrixOf_diffChar_marked_apply.lean | c03bbd61bc77af36a67fc2ebd025c7877616399c | Marked Gram matrix wrapper |
+| P2M/Sol/S_ModularCurve_gramMatrixOf_diffChar_marked_apply.lean | 6cc6c402386f120cf5d3911c53a03bbe99042c2c | Marked Gram matrix proof |
+| Theorems/Thm_Matrix_det_diagonal_add_const_int.lean | 2cfa7b61b7b905023a6a58cb6eb07a4f228a14aa | Diagonal-plus-constant determinant wrapper |
+| P2M/Sol/S_Matrix_det_diagonal_add_const_int.lean | b3f203a1f4aa644107d02aa0a798e6820a8a149b | Diagonal-plus-constant determinant proof |
+| Theorems/Thm_ModularCurve_componentGroup_subsingleton.lean | b3423cd89f76583a812082baba0206857ed49106 | Component-group edge-case wrapper |
+| Theorems/Thm_AlgebraicGeometry_existsUnique_exists_comp_eq_of_isLocalHom_of_forall_ne.lean | e6ea5838d254a84934521d2324133472e316818a | Unique local chart-lift wrapper |
+| P2M/Sol/S_AlgebraicGeometry_existsUnique_exists_comp_eq_of_isLocalHom_of_forall_ne.lean | 402ef76e8a9e8730c8be0663033e731edd4918d3 | Unique local chart-lift proof |
+| Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_neronGlue.lean | 2fa721bbfb8413f8b57b11b041e5a8b4d2553435 | Neron glue theorem wrapper |
+| Theorems/Thm_ModularCurve_gramMap_injective.lean | d3320ac7c0c4c0cec64a62ed05cd3186da33f883 | Gram-map injectivity wrapper |
+| P2M/Sol/S_ModularCurve_gramMap_injective.lean | fdb01a9aa18bb5bc466e5e7b058183296b217803 | Gram-map injectivity proof |
+| Theorems/Thm_ModularCurve_natCard_componentGroup_eq_natAbs_det.lean | 6b83abed44181532a7281dd67128d6a8ae1fad67 | Gram determinant cardinality wrapper |
+| P2M/Sol/S_ModularCurve_natCard_componentGroup_eq_natAbs_det.lean | e5ee8135eb87dc4ec950f49be3b260024af40a02 | Gram determinant quotient-cardinality proof |
+| P2M/Util.lean | 0a73367f78bc165bb5d35e42ca14f5055252e7f6 | Lean proof infrastructure and p2m_exact_reverting tactic |
+
+## 9. Direct Mathlib file pins for the S5 component-group and chart-gluing imports
+
+The external FLT lake-manifest.json blob at 2b5a9ec02a1d760170e6034ebcd43e72fa9a42c3 pins Mathlib to db584cd6d46c92f209a44c0f1c829460d327499d. The 15 direct Mathlib imports below were fetched at that exact commit and are recorded under the separate mathlib-external-flt entry in data/source-pins.json. These are direct source pins, not a recursive audit of every Mathlib import.
+
+| Mathlib source file | Blob SHA | S5 use |
+|---|---|---|
+| Mathlib/LinearAlgebra/FreeModule/PID.lean | b58768eebeccddadb59f37eceb1a0517427c3fb6 | PID/free-module infrastructure |
+| Mathlib/LinearAlgebra/Dual/Lemmas.lean | 580046e9239464ff8a973831bd195cc4e93fc4ba | Dual-module and dual-basis lemmas |
+| Mathlib/LinearAlgebra/Matrix/ToLin.lean | 154f6b98d74ac26e67c7251b6bd296cdde4be008 | Matrix-to-linear-map correspondence |
+| Mathlib/LinearAlgebra/Matrix/Basis.lean | b1078913d0f0b9275d1989aa8f6379bf6e57f024 | Matrix representations in bases |
+| Mathlib/LinearAlgebra/Determinant.lean | 8c3b6d97e0749b1afda61a859df04a046509a6e3 | Determinant and basis-change infrastructure |
+| Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean | a5d4ac263d6c99d090a60cfa91b61a256219a7c7 | Free-module quotient structure |
+| Mathlib/LinearAlgebra/Dual/Defs.lean | 8ce80686fc9861400ad0325508d71ab59f8fa579 | Dual-module definitions |
+| Mathlib/Data/ZMod/QuotientRing.lean | 8ae25270c721aa914b928011868e72080a66d219 | Quotient-ring algebra |
+| Mathlib/Algebra/Exact.lean | 9568c492665ea848b134d73a38ddbb6ae4f11ac2 | Exactness infrastructure |
+| Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean | b7faa997208659115d93cbefa5faca923d861a09 | Finite group sums and products |
+| Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean | 9f47c32c8ab7db3de8e5a201746f3b26357590f5 | Matrix determinant operations |
+| Mathlib/Algebra/BigOperators/Ring/Finset.lean | cdd6f7f559520a37ac4bb25734ca70c2a8bddf8c | Finite ring sums and products |
+| Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean | d553504c27f68758b93fe42d0fe03276a842bea7 | Finite free-module quotient cardinality |
+| Mathlib/AlgebraicGeometry/Gluing.lean | 2be5518b2eb191f98708e4ff3c33575f6492eda0 | Scheme gluing along open subschemes |
+| Mathlib/AlgebraicGeometry/Pullbacks.lean | 2f852a88ce9af7d54bffdb6cf71e8444a976df0d | Pullbacks for glued open charts |

@@ -155,3 +155,8 @@ Section 9.7 of the S5 dependency map closes three previously missing direct impo
 ## S5 eighth-pass proof-detail audit
 
 Section 10 of the S5 dependency map now records the proof-level mechanisms behind the Henselian smooth-at lift and normal-domain height-one criterion: standard-etale localization and simple-root lifting; the radical-colon to exact-colon argument; the two-case local DVR proof, including the determinant trick; and the denominator-associated-prime contradiction establishing the fraction-field extension criterion. The source audit remains partial below the named standard-smooth, Henselian, associated-prime, determinant-trick and localization foundations.
+
+
+## S5 ninth-pass component-group and Neron-glue import audit
+
+Sections 7.8–7.10 of the S5 dependency map now trace the character-lattice quotient, positive weighted Gram-map injectivity, the finite quotient cardinality/determinant formula, the difference-basis marked Gram matrix, the diagonal-plus-constant determinant identity and the Kirchhoff count. It also pins the outer Neron-glue theorem wrapper, its directly imported structural definitions, the unique chart-index lifting theorem/proof pair and the shared Lean utility. Fifteen explicit Mathlib imports are pinned separately at the revision recorded by the upstream lake-manifest. These are direct-import closures; transitive Mathlib, overlap, Hopf, abq-fibre and literature-comparison obligations remain. S5 remains PARTIALLY_SOURCE_AUDITED.
