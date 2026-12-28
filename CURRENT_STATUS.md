@@ -61,3 +61,8 @@ The selected `schemeHomOverComp_frob_eq_of_dualNumber` source boundary now has e
 ## Current S5 state after §6.129 — 28 December 2026
 
 The §6.128 Frobenius/dual-number target's Picard norm-module support graph is now closed at the custom theorem/definition source level. §6.129 pins **16 theorem/solution pairs (32 files)**: the eleven previously open direct theorem imports, four additional theorem pairs exposed by their solutions, and the final projective square-zero base-change pair. These add **32** external FLT pins: **3,242** total FLT pins, **2,960** unique S5 source paths and **115** Mathlib file pins. The direct custom theorem/definition imports of the selected support pairs resolve to the registry. This does not discharge the outer theorem's explicit hypotheses, prove all broader S5 obligations, or constitute the external Lean 4.33.1 replay. S5 remains `PARTIALLY_SOURCE_AUDITED`.
+
+
+## Current S5 state after §6.130 — 28 December 2026
+
+The Frobenius norm-homomorphism/pushforward theorem proof body is now reviewed at the exact upstream source SHA. Its 36 direct custom imports resolve to existing pins; no new pins were required. Current registry counts remain **3,242** external FLT pins, **2,960** unique S5 paths and **115** Mathlib pins. The theorem's explicit Poincaré, finite-flat rank-`p`, norm-compatibility and Jacobian-specialization assumptions remain assumptions. The joint-zero abq-fibre branch and external Lean 4.33.1 replay remain open. S5 stays `PARTIALLY_SOURCE_AUDITED`.

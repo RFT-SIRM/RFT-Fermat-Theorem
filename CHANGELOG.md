@@ -432,3 +432,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added 32 exact source pins for sixteen theorem/solution pairs: the eleven open theorem imports from §6.128, four further theorem pairs exposed by their solutions, and the final projective square-zero base-change pair.
 - Verified the selected wrapper/solution files at the immutable FLT source snapshot; all direct custom theorem/definition imports resolve to the registry, and source scans contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 - This closes the selected Picard norm-module support custom-import graph only. Outer theorem hypotheses, broader S5 branches and external Lean 4.33.1 replay remain separate.
+
+
+### S5 Frobenius norm-pushforward source-body audit — 28 December 2026 (§6.130)
+
+- Reviewed the exact pinned wrapper and 375-line solution of `frobeniusNormHom_eq_frobeniusPushforwardModL_symm`.
+- Verified both blob SHAs against the registry and all 36 direct custom imports of the solution against the existing pins. No new pins were required; the selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+- Audited the reduction/Frobenius setup, relative-Picard group-law compatibility, divisor-class closure induction, proper extension of point divisors, Frobenius-place reduction identity and Abel–Jacobi/Poincaré comparison.
+- Recorded the explicit Poincaré, finite-flat rank-`p`, norm-compatibility and Jacobian-specialization hypotheses as assumptions. The joint-zero abq-fibre branch and external Lean 4.33.1 replay remain open.
