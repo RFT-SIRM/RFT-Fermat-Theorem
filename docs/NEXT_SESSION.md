@@ -385,3 +385,10 @@ Pinned the three direct theorem/solution dependencies of the J-zero abelian-sche
 Pinned seven theorem/solution pairs (14 exact blobs) at upstream FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. These close the direct theorem imports of the relative Jacobian construction: relative Picard representability from finite-map data; Zariski sheaf property; open representability charts; properness/geometric connectedness; smoothness; finite-etale chart-section existence and representability descent; etale reducedness; and the Abel-Jacobi relative group law.
 
 The next import layer contains representability/sheaf criteria, affine-limit local finite presentation/surjectivity, Riemann-Roch chart-section theorems, finite-etale descent, Cartier-divisor universality and invertibility, plus Poincare/Abel-Jacobi compatibility. The exact missing module names are in `data/audit-status.json`. After this Picard subgraph, continue the eight open Igusa chart/generic-fibre/fibre-model theorem declarations. No transitive closure or external Lean 4.33.1 replay is claimed.
+
+
+## §6.136 — Relative Picard direct support source closure
+
+Pinned 37 theorem/solution pairs (74 exact blobs) at the immutable FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. This closes the 37 previously unpinned direct theorem imports of the seven §6.135 support proofs. All wrapper/solution SHAs were re-fetched and matched; no `sorry`, `admit`, `axiom` or `unsafe` token was found in the selected solution files.
+
+The next import-depth scan identifies 103 unpinned custom imports (15 definitions and 88 theorem modules). Prioritize the affine-limit/definition and Cartier-divisor foundations, then two-affine-open/Cech and Riemann-Roch, followed by Picard/Abel-Jacobi/Poincare. For each theorem import, pin both its wrapper and solution, then rescan its imports. Do not claim transitive closure until that layer is also audited. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.

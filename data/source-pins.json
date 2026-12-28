@@ -1313,6 +1313,11 @@
           "role": "S5 proof: detect an etale algebra element by its values on algebra maps"
         },
         {
+          "path": "P2M/Sol/S_Algebra_Etale_exists_finite_etale_faithfullyFlat_tensorProduct_algEquiv_pi.lean",
+          "blob_sha": "e64e9f94fcd0734b5f631ccc6dd24a75e9c50eac",
+          "role": "§6.136 Algebra_Etale_exists_finite_etale_faithfullyFlat_tensorProduct_algEquiv_pi solution"
+        },
+        {
           "path": "P2M/Sol/S_Algebra_Etale_existsUnique_algHom_forall_comp_eq_of_equivariant.lean",
           "blob_sha": "26f9026ad26464f976272f40dc674401c2c02da8",
           "role": "S5 proof: identify equivariant maps by their geometric points"
@@ -1633,9 +1638,19 @@
           "role": "Riemann–Roch dimension difference bounded by divisor degree difference (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_essFiniteType_functionField.lean",
+          "blob_sha": "36917f85ad3ed514769f710e7bc06b25ad1dcd21",
+          "role": "§6.136 AlgebraicCurve_essFiniteType_functionField solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_essFiniteType_of_transcendental_of_finiteDimensional.lean",
           "blob_sha": "ba4f112461b9ea9ba8d2303eb4a6bdf19b897cc0",
           "role": "S5 Abel–Jacobi converse recursive dependency: Essential finite type from transcendence and finite dimensionality (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_canonicalDivisor_genus_riemannRoch.lean",
+          "blob_sha": "feab50bae086d9c3d2dee8cc6edde8d9427d67ee",
+          "role": "§6.136 AlgebraicCurve_exists_canonicalDivisor_genus_riemannRoch solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_exists_cellDissection.lean",
@@ -2718,6 +2733,11 @@
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve residueTraceCompletionCommute (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_RROpens_exists_injective_ell_sub_sum_single_eq_one_of_le_card.lean",
+          "blob_sha": "644190fac1c8ea6c9dc966c78f00451b82640794",
+          "role": "§6.136 AlgebraicCurve_RROpens_exists_injective_ell_sub_sum_single_eq_one_of_le_card solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_SemilinearAut_exists_baseAut_eq_of_constantFieldExtension.lean",
           "blob_sha": "99f0042cfaed5b01f5adfe55cfceba30ab412502",
           "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Lifts a base-field automorphism to a semilinear automorphism of the function-field extension. (proof)"
@@ -2781,6 +2801,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_weilDualityAdelic_of_functionFieldRiemannRoch_of_stichtenothGenusExists.lean",
           "blob_sha": "c2e55c29816ba37e207bd6ab560d8a38d25eff9e",
           "role": "adelic Weil duality from function-field Riemann–Roch and genus existence (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_AffineLimit_homIsLFP_of_locallyOfFinitePresentation.lean",
+          "blob_sha": "9e85953e2e569a27c92bd1085f6d5ffa24c167be",
+          "role": "§6.136 AlgebraicGeometry_AffineLimit_homIsLFP_of_locallyOfFinitePresentation solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_AffineLimit_presheafULift_isOpenImmersion_and_isLocallySurjective_of_locallyOfFiniteType.lean",
+          "blob_sha": "9f0fb9d325da86c765afc5192c42a46ff158e0cf",
+          "role": "§6.136 AlgebraicGeometry_AffineLimit_presheafULift_isOpenImmersion_and_isLocallySurjective_of_locallyOfFiniteType solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_bijective_app_of_bijective_appTop_morphismRestrict.lean",
@@ -2973,6 +3003,11 @@
           "role": "§6.134 relative Jacobian construction from finite-map data proof"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_representableBy_of_representableBy_restrict_finiteEtale.lean",
+          "blob_sha": "e91e11e84fe793b22dd04b0bbdf9c5aa543e5cab",
+          "role": "§6.136 AlgebraicGeometry_exists_representableBy_of_representableBy_restrict_finiteEtale solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean",
           "blob_sha": "a83294b35bbef33ae7308ceec4e9e39860043971",
           "role": "S5 proof of valuative criterion"
@@ -3066,6 +3101,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_GeometricallyConnected_descendsAlong_surjective.lean",
           "blob_sha": "b7fc9ba9ee8d8ce919b885986047a99a769dc7ee",
           "role": "S5 geometric connectedness descends along a surjective morphism (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GeometricallyConnected_of_comp_of_surjective.lean",
+          "blob_sha": "cf87512e4c68f53d6b0f4f4787ab95df405402a0",
+          "role": "§6.136 AlgebraicGeometry_GeometricallyConnected_of_comp_of_surjective solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_geometricallyIntegral_of_isAlgClosed.lean",
@@ -3563,14 +3603,69 @@
           "role": "S5 proof of the preimage formula for projective-space coordinate basic opens"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_exists_I_eq_prodKerGraph.lean",
+          "blob_sha": "579540d204361007a41deaf01eaef3a5ba16d4b1",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_exists_I_eq_prodKerGraph solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_exists_isUniversal.lean",
+          "blob_sha": "12515655bb56793db872dbb60df21a3907f24d5d",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_exists_isUniversal solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_isAlgEquivZero_twistModule_fibre.lean",
+          "blob_sha": "cab400723fe0d5edd499dd6f7858e0651038d0a2",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_isAlgEquivZero_twistModule_fibre solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_isInvertible_I.lean",
+          "blob_sha": "3911152f4c48b3c674e47375b79ff6d247b3af58",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_isInvertible_I solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_isInvertible_twistModule_and_nonempty_pullback_iso.lean",
+          "blob_sha": "be2972e7b4fef62d3d1ffce4f3bdceceb78266df",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_isInvertible_twistModule_and_nonempty_pullback_iso solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_IsUniversal_geometricallyConnected.lean",
+          "blob_sha": "0c55c263887ec796838ad0e4ee40440cd12eaee0",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_IsUniversal_geometricallyConnected solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_IsUniversal_isProper.lean",
+          "blob_sha": "c9466396bf22e42b974b79ae9497d48a19dee375",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_IsUniversal_isProper solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_baseChange_points_mul_poincare_compat.lean",
+          "blob_sha": "42f0e11d969ebed530c26bfd7a597342356786ad",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_baseChange_points_mul_poincare_compat solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_baseChangeSnd_comp_restrictHom_eq_of_baseChangeSnd_comp.lean",
           "blob_sha": "6db75d72dbbf5434bb8f150095eb8eebf813487e",
           "role": "S5 proof: descend the Picard morphism identity through base-change projections"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_eulerChar_fibre_sectionTwist_tensor_idealModule_eq_one.lean",
+          "blob_sha": "bf824e7d2695f18d5d5b35a470b9bbda63e1b693",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_eulerChar_fibre_sectionTwist_tensor_idealModule_eq_one solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_abelJacobi_of_representsRelSubPic.lean",
+          "blob_sha": "7e946f9fb40169494247216af1e213be8371e840",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_exists_abelJacobi_of_representsRelSubPic solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_algEquiv_sections_stage_baseChange_of_isAffineOpen.lean",
           "blob_sha": "c9b71460db3d85124abc8d14759deab6de26eefd",
           "role": "§6.129: affine-open algebra-equivalence and stage transport proof"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_chart_subsingleton_H1_fibre.lean",
+          "blob_sha": "a3c4c7742a8b30a0025ca2370b28bc80ed3a6395",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_exists_chart_subsingleton_H1_fibre solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_finite_etale_hasChartSections_of_finiteMapData.lean",
@@ -3598,6 +3693,16 @@
           "role": "§6.128: Norm-module frame identity from trace and transition data"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_openChart_relSubPicPresheaf_algEquivZeroCut_of_relEffCartierDiv.lean",
+          "blob_sha": "3d206c78fd2df3d832ada912877d8efd663e7829",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_exists_openChart_relSubPicPresheaf_algEquivZeroCut_of_relEffCartierDiv solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_pic0_equiv_points_abelJacobi_of_curveModel.lean",
+          "blob_sha": "b2f72c32a5e4fb4b29d8e873f33ba39d062af394",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_exists_pic0_equiv_points_abelJacobi_of_curveModel solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_relativeGroupLaw_abelJacobi_of_representsRelSubPic.lean",
           "blob_sha": "314e414be43337c8188f2afeb2b41a96c1e3e16f",
           "role": "§6.135 relative Picard group law and Abel-Jacobi construction proof"
@@ -3606,6 +3711,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_algEquivZeroCut_of_finiteMapData_of_isReduced.lean",
           "blob_sha": "fd32efb3926529bb6aaf8c5f0298402e2915e47c",
           "role": "§6.135 relative Picard representability and zero-cut construction proof"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_baseChange.lean",
+          "blob_sha": "a2e9a215dd9c99d4c65d886007d3bf5c16caf1f7",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_exists_representsRelSubPic_baseChange solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_of_finite_etale_descent_of_finiteMapData.lean",
@@ -3623,6 +3733,21 @@
           "role": "S5 recursive Picard/norm-module dependency: S_AlgebraicGeometry_RelPicard_FibrewiseAlgEquivZero_ofInvertible_normModule_curveChange (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_HasChartSections_forall_geometricFibre_riemannRoch_imp_eq.lean",
+          "blob_sha": "85b409caa94ec82471fcf47d940f907eab7a46f1",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_HasChartSections_forall_geometricFibre_riemannRoch_imp_eq solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_isLFPInj_relSubPicPresheaf_algEquivZeroCut.lean",
+          "blob_sha": "d4073059f2dcb9223c8af5b82256d969f084baa6",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_isLFPInj_relSubPicPresheaf_algEquivZeroCut solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_isLFPSurj_relSubPicPresheaf_algEquivZeroCut.lean",
+          "blob_sha": "ca64b8acdd75e113aa71948eb4895ed24a64a93e",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_isLFPSurj_relSubPicPresheaf_algEquivZeroCut solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_isPullback_baseChangeSnd_curveChange.lean",
           "blob_sha": "c31bbe6a3723983bd397137825ce2db9a5b6635a",
           "role": "S5 recursive Picard/norm-module dependency: S_AlgebraicGeometry_RelPicard_isPullback_baseChangeSnd_curveChange (proof module)"
@@ -3631,6 +3756,21 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_isPullback_baseChangeSnd.lean",
           "blob_sha": "cd0ea0350b36458fd5bf40869c2b2f30c27b90ce",
           "role": "§6.129: relative Picard base-change pullback proof"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_isSeparated_of_representsRelSubPic_algEquivZeroCut_of_finiteMapData.lean",
+          "blob_sha": "0dc4f75d743b7c4c7b715c73417e75517f5be5c6",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_isSeparated_of_representsRelSubPic_algEquivZeroCut_of_finiteMapData solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_isSheaf_relSubPicPresheaf_algEquivZeroCut_zariski_of_bijective_sections.lean",
+          "blob_sha": "1f97084695a7fd2cdcd3b76b02d26c4feb33fca9",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_isSheaf_relSubPicPresheaf_algEquivZeroCut_zariski_of_bijective_sections solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_isSheafFor_relSubPicPresheaf_algEquivZeroCut_finiteEtale_of_finiteMapData.lean",
+          "blob_sha": "90c5e7fd8572ab9e63728d478ecd0b69a1869967",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_isSheafFor_relSubPicPresheaf_algEquivZeroCut_finiteEtale_of_finiteMapData solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_relativeGroupLaw_baseChange_eq.lean",
@@ -3678,9 +3818,19 @@
           "role": "§6.128: Picard norm-module dual-number kernel proof"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_RigidifiedLineBundle_exists_of_squareZero_of_twoAffineOpenCover.lean",
+          "blob_sha": "f3a0ac97a3fb5c517f47ed916c36e880491b1191",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_RigidifiedLineBundle_exists_of_squareZero_of_twoAffineOpenCover solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_Scheme_Modules_IsInvertible_nonempty_iso_unit_of_dualNumber_of_reduction.lean",
           "blob_sha": "8baf5b60867f2c02f24971c845b2c47531691d23",
           "role": "§6.129: lift of a trivialization across the square-zero extension proof"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_surjective_of_poincare_pullbackAlong_iso_twistModule.lean",
+          "blob_sha": "2acd5ee4b392e386c17ccdd839e733759acbd27e",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_surjective_of_poincare_pullbackAlong_iso_twistModule solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_bijective_pi_map_of_fppf_sheaf.lean",
@@ -4523,6 +4673,11 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_Smooth_isDomain_and_isIntegrallyClosed_stalk (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_smooth_isProper_geometricallyConnected_of_finiteEtale_baseChange.lean",
+          "blob_sha": "738bbe212d54a8708d25415f72a956954afea3f0",
+          "role": "§6.136 AlgebraicGeometry_smooth_isProper_geometricallyConnected_of_finiteEtale_baseChange solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Smooth_isReduced_of_isReduced_of_isLocallyNoetherian.lean",
           "blob_sha": "579891f9bf1bbc88c5849388d9be992c3cb5f989",
           "role": "S5 proof of reducedness for smooth schemes"
@@ -4568,9 +4723,39 @@
           "role": "§6.128: Krull-dimension bound from standard smoothness and Kähler differentials"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_bijective_algebraMap_sections_baseChange_of_finiteMapData.lean",
+          "blob_sha": "0bcbd58436eb29af22bebb3319a84a22dca18fba",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_bijective_algebraMap_sections_baseChange_of_finiteMapData solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_exists_curveModel_iso_pullback_of_isAlgClosed.lean",
+          "blob_sha": "fb36feb4b6d4f7dc6a24d89c83b76772aab5f38c",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_exists_curveModel_iso_pullback_of_isAlgClosed solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_exists_finite_etale_isClosedImmersion_le_finrank_of_finiteMapData.lean",
+          "blob_sha": "5d693fe0453af015c10611dbc576b73393f34035",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_exists_finite_etale_isClosedImmersion_le_finrank_of_finiteMapData solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_exists_genus_forall_geometricFibre_riemannRoch_imp_eq_of_finiteMapData.lean",
+          "blob_sha": "f13d5f1f099270b1d2bee21d8eb42e2f0486c581",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_exists_genus_forall_geometricFibre_riemannRoch_imp_eq_of_finiteMapData solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi.lean",
+          "blob_sha": "5ce056defe580c33ac99e05d4c31c9dad8f6a907",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_FiniteMapData_exists_baseChange.lean",
           "blob_sha": "b0e91012f6551a3cdc3d3cf32668a71e58b7a729",
           "role": "§6.135 smooth proper finite-map curve data base-change proof"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_FiniteMapData_exists_isAffineOpen_le_preimage_of_finset.lean",
+          "blob_sha": "acdf81bfb823a11eb432fa1d79f399895effac1c",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_FiniteMapData_exists_isAffineOpen_le_preimage_of_finset solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_SplitTorus_moduleFinite_and_finrank_sections_preimage_opensRange_schemeKer_eq_pow.lean",
@@ -9048,6 +9233,11 @@
           "role": "S5 theorem wrapper: equality of etale algebra elements from all algebraic point evaluations"
         },
         {
+          "path": "Theorems/Thm_Algebra_Etale_exists_finite_etale_faithfullyFlat_tensorProduct_algEquiv_pi.lean",
+          "blob_sha": "eb7aaa864ced0576396605954bc69005beb92d4b",
+          "role": "§6.136 Algebra_Etale_exists_finite_etale_faithfullyFlat_tensorProduct_algEquiv_pi wrapper"
+        },
+        {
           "path": "Theorems/Thm_Algebra_Etale_existsUnique_algHom_forall_comp_eq_of_equivariant.lean",
           "blob_sha": "518937753c0fa7de1647cb99e3670db504e1925a",
           "role": "S5 theorem wrapper: uniqueness of equivariant algebra maps for finite etale algebras"
@@ -9368,9 +9558,19 @@
           "role": "Riemann–Roch dimension difference bounded by divisor degree difference (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_essFiniteType_functionField.lean",
+          "blob_sha": "f5c788601296e96869694e59dce970807cb3b711",
+          "role": "§6.136 AlgebraicCurve_essFiniteType_functionField wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_essFiniteType_of_transcendental_of_finiteDimensional.lean",
           "blob_sha": "d04352e154ad4173514225c813044550445db5b6",
           "role": "S5 Abel–Jacobi converse recursive dependency: Essential finite type from transcendence and finite dimensionality (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_canonicalDivisor_genus_riemannRoch.lean",
+          "blob_sha": "eb51fbb7c69e04c4cd73443507124dcdce149b2f",
+          "role": "§6.136 AlgebraicCurve_exists_canonicalDivisor_genus_riemannRoch wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_exists_cellDissection.lean",
@@ -10453,6 +10653,11 @@
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve residueTraceCompletionCommute (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_RROpens_exists_injective_ell_sub_sum_single_eq_one_of_le_card.lean",
+          "blob_sha": "3f8ff036cd39c1564f291e7b58d5a48912f69a32",
+          "role": "§6.136 AlgebraicCurve_RROpens_exists_injective_ell_sub_sum_single_eq_one_of_le_card wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_SemilinearAut_exists_baseAut_eq_of_constantFieldExtension.lean",
           "blob_sha": "19214bf9bd31aef5de4378b1ef5aa9553ff42578",
           "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Lifts a base-field automorphism to a semilinear automorphism of the function-field extension. (theorem wrapper)"
@@ -10516,6 +10721,16 @@
           "path": "Theorems/Thm_AlgebraicCurve_weilDualityAdelic_of_functionFieldRiemannRoch_of_stichtenothGenusExists.lean",
           "blob_sha": "26dbedb7f3f4add7f96685d29aca1f286499bc57",
           "role": "adelic Weil duality from function-field Riemann–Roch and genus existence (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_AffineLimit_homIsLFP_of_locallyOfFinitePresentation.lean",
+          "blob_sha": "16ed38cdfe1ebb5baa80fc1611652055f422716d",
+          "role": "§6.136 AlgebraicGeometry_AffineLimit_homIsLFP_of_locallyOfFinitePresentation wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_AffineLimit_presheafULift_isOpenImmersion_and_isLocallySurjective_of_locallyOfFiniteType.lean",
+          "blob_sha": "579590c3b073255c813e81f4ca2bd64c60aa84a9",
+          "role": "§6.136 AlgebraicGeometry_AffineLimit_presheafULift_isOpenImmersion_and_isLocallySurjective_of_locallyOfFiniteType wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_bijective_app_of_bijective_appTop_morphismRestrict.lean",
@@ -10708,6 +10923,11 @@
           "role": "§6.134 relative Jacobian existence for a smooth relative-dimension-one curve wrapper"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_representableBy_of_representableBy_restrict_finiteEtale.lean",
+          "blob_sha": "4aee57b89296f445e55a7ac1f32835fffa299531",
+          "role": "§6.136 AlgebraicGeometry_exists_representableBy_of_representableBy_restrict_finiteEtale wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean",
           "blob_sha": "e33099d0b7aa38f4227a9000733d8d652d906f5d",
           "role": "S5 valuative lifting through universally closed finite morphisms"
@@ -10801,6 +11021,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_GeometricallyConnected_descendsAlong_surjective.lean",
           "blob_sha": "e044a6b33e275f4d6654e851ef2fd05594a3b7aa",
           "role": "S5 geometric connectedness descends along a surjective morphism (wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GeometricallyConnected_of_comp_of_surjective.lean",
+          "blob_sha": "33f345c9044280f10c92e8fdb60af8f1bafb3cc5",
+          "role": "§6.136 AlgebraicGeometry_GeometricallyConnected_of_comp_of_surjective wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_geometricallyIntegral_of_isAlgClosed.lean",
@@ -11298,14 +11523,69 @@
           "role": "S5 formula for preimages of projective-space coordinate basic opens under base change"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelEffCartierDiv_exists_I_eq_prodKerGraph.lean",
+          "blob_sha": "a917bc6ea2bac90deac127c74001075ece17890d",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_exists_I_eq_prodKerGraph wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelEffCartierDiv_exists_isUniversal.lean",
+          "blob_sha": "a8a01d88e16f20f01a2ccf93fa5199655382a06a",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_exists_isUniversal wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelEffCartierDiv_isAlgEquivZero_twistModule_fibre.lean",
+          "blob_sha": "3e8589da1cb35a0160b731136d4c84405ad5a879",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_isAlgEquivZero_twistModule_fibre wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelEffCartierDiv_isInvertible_I.lean",
+          "blob_sha": "876748774a240e0a04c99098f5d29846555e3c5d",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_isInvertible_I wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelEffCartierDiv_isInvertible_twistModule_and_nonempty_pullback_iso.lean",
+          "blob_sha": "2e903b2d30f3e9728cc04e2cb792a09ab1957692",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_isInvertible_twistModule_and_nonempty_pullback_iso wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelEffCartierDiv_IsUniversal_geometricallyConnected.lean",
+          "blob_sha": "2d169d44daa398e3896e9cf0d6cc2fa6830a338d",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_IsUniversal_geometricallyConnected wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelEffCartierDiv_IsUniversal_isProper.lean",
+          "blob_sha": "25b022a9033e512fb2242cdd3e10ef4613bc966f",
+          "role": "§6.136 AlgebraicGeometry_RelEffCartierDiv_IsUniversal_isProper wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_baseChange_points_mul_poincare_compat.lean",
+          "blob_sha": "99134eca6eb0991f16c633486b93aa54f62db4af",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_baseChange_points_mul_poincare_compat wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_baseChangeSnd_comp_restrictHom_eq_of_baseChangeSnd_comp.lean",
           "blob_sha": "5bd9f3a7c1a67f459c1c75d6b3e2d7f4b41dd7f6",
           "role": "S5 wrapper: compatibility of the second base-change projection with restriction of Picard homomorphisms"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_eulerChar_fibre_sectionTwist_tensor_idealModule_eq_one.lean",
+          "blob_sha": "e07434230a8cccc8c55cd27518acc9a4d7d6a581",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_eulerChar_fibre_sectionTwist_tensor_idealModule_eq_one wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_abelJacobi_of_representsRelSubPic.lean",
+          "blob_sha": "bc64c34157ca56cd5c1708a9f02727f66eaeddad",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_exists_abelJacobi_of_representsRelSubPic wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_algEquiv_sections_stage_baseChange_of_isAffineOpen.lean",
           "blob_sha": "010f94948e68a0c54098d73c9e76c23f5a9a72ee",
           "role": "§6.129: affine-open stage algebra equivalence after base change wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_chart_subsingleton_H1_fibre.lean",
+          "blob_sha": "e4a4514372398d81ea19fb3c14dd66107243d2f3",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_exists_chart_subsingleton_H1_fibre wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_finite_etale_hasChartSections_of_finiteMapData.lean",
@@ -11333,6 +11613,16 @@
           "role": "§6.128: Norm-module frame/trace comparison wrapper"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_openChart_relSubPicPresheaf_algEquivZeroCut_of_relEffCartierDiv.lean",
+          "blob_sha": "4354febfaea3129e21120096819f1eb8cf574a43",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_exists_openChart_relSubPicPresheaf_algEquivZeroCut_of_relEffCartierDiv wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_pic0_equiv_points_abelJacobi_of_curveModel.lean",
+          "blob_sha": "0776262cd8eb3bd8ac5b91539d8d4b74015e7f52",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_exists_pic0_equiv_points_abelJacobi_of_curveModel wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_relativeGroupLaw_abelJacobi_of_representsRelSubPic.lean",
           "blob_sha": "46242f687c7bab97ada98dcc496a32ecdfc65768",
           "role": "§6.135 relative group law on the relative Picard via Abel-Jacobi wrapper"
@@ -11341,6 +11631,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_algEquivZeroCut_of_finiteMapData_of_isReduced.lean",
           "blob_sha": "6a35be29cef4a0dc9046eb327bd9c1eb32141501",
           "role": "§6.135 relative Picard representability from finite-map data wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_baseChange.lean",
+          "blob_sha": "a84fb2a748793aa7b81bb9d4f3321454aed16aa8",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_exists_representsRelSubPic_baseChange wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_of_finite_etale_descent_of_finiteMapData.lean",
@@ -11358,6 +11653,21 @@
           "role": "S5 recursive Picard/norm-module dependency: Thm_AlgebraicGeometry_RelPicard_FibrewiseAlgEquivZero_ofInvertible_normModule_curveChange (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_HasChartSections_forall_geometricFibre_riemannRoch_imp_eq.lean",
+          "blob_sha": "c1f7fcbf6e48098a834dbb29766584a771110a87",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_HasChartSections_forall_geometricFibre_riemannRoch_imp_eq wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_isLFPInj_relSubPicPresheaf_algEquivZeroCut.lean",
+          "blob_sha": "1258c13519b8afc2bb1c49557246aa02bf0e5a7b",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_isLFPInj_relSubPicPresheaf_algEquivZeroCut wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_isLFPSurj_relSubPicPresheaf_algEquivZeroCut.lean",
+          "blob_sha": "c465e5d0cb5af84d13463262471e97a03b6a0a62",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_isLFPSurj_relSubPicPresheaf_algEquivZeroCut wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_isPullback_baseChangeSnd_curveChange.lean",
           "blob_sha": "2a62a3f3c18fb4f543cdf6a45c9cdc639bd9a964",
           "role": "S5 recursive Picard/norm-module dependency: Thm_AlgebraicGeometry_RelPicard_isPullback_baseChangeSnd_curveChange (theorem wrapper)"
@@ -11366,6 +11676,21 @@
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_isPullback_baseChangeSnd.lean",
           "blob_sha": "15c2a867d3267b183876af7110c0c86350939228",
           "role": "§6.129: relative Picard base-change square along the second projection wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_isSeparated_of_representsRelSubPic_algEquivZeroCut_of_finiteMapData.lean",
+          "blob_sha": "8238e203a9db24429b91e43ab9fdb3f7d321cb15",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_isSeparated_of_representsRelSubPic_algEquivZeroCut_of_finiteMapData wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_isSheaf_relSubPicPresheaf_algEquivZeroCut_zariski_of_bijective_sections.lean",
+          "blob_sha": "b58eb94a04a54b3a8c45904714cb2d80bd08a55a",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_isSheaf_relSubPicPresheaf_algEquivZeroCut_zariski_of_bijective_sections wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_isSheafFor_relSubPicPresheaf_algEquivZeroCut_finiteEtale_of_finiteMapData.lean",
+          "blob_sha": "521eff66ba6a9278e2a9774f17969dc9650c3397",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_isSheafFor_relSubPicPresheaf_algEquivZeroCut_finiteEtale_of_finiteMapData wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_relativeGroupLaw_baseChange_eq.lean",
@@ -11413,9 +11738,19 @@
           "role": "§6.128: Picard dual-number norm-module kernel criterion wrapper"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_RigidifiedLineBundle_exists_of_squareZero_of_twoAffineOpenCover.lean",
+          "blob_sha": "2b893cf0bf3f35d8608a7d251de7b86a69e5294f",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_RigidifiedLineBundle_exists_of_squareZero_of_twoAffineOpenCover wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_Scheme_Modules_IsInvertible_nonempty_iso_unit_of_dualNumber_of_reduction.lean",
           "blob_sha": "e556adcf864462fa8e2c37824e29ed4fa1ffab27",
           "role": "§6.129: invertible-module trivialization from a dual-number reduction wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_surjective_of_poincare_pullbackAlong_iso_twistModule.lean",
+          "blob_sha": "b6dcbcb6c05b5f80f8704602fb880f8571fb0887",
+          "role": "§6.136 AlgebraicGeometry_RelPicard_surjective_of_poincare_pullbackAlong_iso_twistModule wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_bijective_pi_map_of_fppf_sheaf.lean",
@@ -12258,6 +12593,11 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_Smooth_isDomain_and_isIntegrallyClosed_stalk (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_smooth_isProper_geometricallyConnected_of_finiteEtale_baseChange.lean",
+          "blob_sha": "71c235246362058bb6fb628a96b90038b34d850e",
+          "role": "§6.136 AlgebraicGeometry_smooth_isProper_geometricallyConnected_of_finiteEtale_baseChange wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Smooth_isReduced_of_isReduced_of_isLocallyNoetherian.lean",
           "blob_sha": "421d5f7018a832c74059f40c74fff9b8b07b4420",
           "role": "S5 smoothness preserves reducedness over locally Noetherian bases"
@@ -12303,9 +12643,39 @@
           "role": "§6.128: Smooth relative-dimension to topological Krull-dimension wrapper"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_bijective_algebraMap_sections_baseChange_of_finiteMapData.lean",
+          "blob_sha": "f6f9e4bf6cf7b58346895693f8e95d8f02420856",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_bijective_algebraMap_sections_baseChange_of_finiteMapData wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_exists_curveModel_iso_pullback_of_isAlgClosed.lean",
+          "blob_sha": "8384efd183d843fbeb0d7705c1ec54021eeb11e8",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_exists_curveModel_iso_pullback_of_isAlgClosed wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_exists_finite_etale_isClosedImmersion_le_finrank_of_finiteMapData.lean",
+          "blob_sha": "84023f97a91c04a4eb086be10ba50a660fe17ee2",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_exists_finite_etale_isClosedImmersion_le_finrank_of_finiteMapData wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_exists_genus_forall_geometricFibre_riemannRoch_imp_eq_of_finiteMapData.lean",
+          "blob_sha": "47218747e1712b83c46d1c2a525f0fb16fc36a8b",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_exists_genus_forall_geometricFibre_riemannRoch_imp_eq_of_finiteMapData wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi.lean",
+          "blob_sha": "e74adf2bbfaec2f1b917040dc17a907b6a9ab832",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_FiniteMapData_exists_baseChange.lean",
           "blob_sha": "8cc5ba02e7905b7aa863f69e2414ec3695265804",
           "role": "§6.135 smooth proper finite-map curve data base-change wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_FiniteMapData_exists_isAffineOpen_le_preimage_of_finset.lean",
+          "blob_sha": "5a77dce37e5683e8efde40fd80714572542f0c65",
+          "role": "§6.136 AlgebraicGeometry_SmoothProperCurve_FiniteMapData_exists_isAffineOpen_le_preimage_of_finset wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_SplitTorus_moduleFinite_and_finrank_sections_preimage_opensRange_schemeKer_eq_pow.lean",

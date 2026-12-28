@@ -1277,3 +1277,10 @@ The first proof imports seven further relative-Picard representability, finite-e
 Section 6.135 pins seven theorem/solution pairs (14 exact source blobs) that are direct theorem imports of the relative Jacobian construction: Zariski sheaf property and open charts for the relative Picard presheaf, properness/geometric connectedness and smoothness of the represented Picard, finite-etale chart sections, finite-etale descent of representability, etale reducedness, and the Abel-Jacobi relative group law. Their wrapper and solution blobs match the immutable upstream snapshot. Source scans found no `sorry`, `admit`, `axiom` or `unsafe` token.
 
 The next layer exposes sheaf/representability criteria, affine-limit local finite presentation, Riemann-Roch chart-section estimates, finite-etale descent lemmas, Cartier-divisor universality/invertibility, and Poincare/Abel-Jacobi compatibility. The precise unpinned module list is maintained in the machine status; the model branch remains source-audited only through the current layer. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 relative Picard direct-support source closure (§6.136)
+
+Section 6.136 pins 37 theorem/solution pairs (74 exact blobs) directly imported by the seven §6.135 relative-Picard/finite-etale support proofs. The layer spans relative Picard sheaf and chart criteria, affine-limit finite presentation, Cech and base-change sections, effective Cartier-divisor ideals and twist modules, finite-etale descent, Riemann-Roch, separatedness and Abel-Jacobi/Poincare compatibility. Every wrapper and solution SHA was re-fetched from the immutable upstream snapshot and matched. The selected 37 solution files contain no `sorry`, `admit`, `axiom` or `unsafe` token.
+
+The union of custom imports, after excluding the full §6.136 package and current registry, contains 103 paths: 15 definitions and 88 theorem modules. This closes only the immediate source-import layer; transitive closure and external Lean 4.33.1 replay remain outstanding. S5 remains **PARTIALLY_SOURCE_AUDITED**.

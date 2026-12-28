@@ -478,3 +478,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - The layer covers relative Picard representability, Zariski sheaf property, open charts, properness/geometric connectedness, smoothness, finite-etale chart sections and descent, etale reducedness and the Abel-Jacobi relative group law.
 - Exact wrapper/solution blobs match the immutable upstream source; selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 - Deeper representability, Riemann-Roch, Cartier-divisor and Poincare compatibility imports remain open; external Lean 4.33.1 replay remains NOT_RUN.
+
+
+### S5 relative Picard direct-support source closure — 28 December 2026 (§6.136)
+
+- Added 74 exact source pins for 37 theorem/solution pairs directly imported by the seven §6.135 relative-Picard and finite-etale support proofs.
+- Re-fetched and verified every wrapper/solution blob SHA against the immutable upstream snapshot; no selected proof body contains `sorry`, `admit`, `axiom` or `unsafe` tokens.
+- The combined proof-body import scan leaves 103 direct custom imports open (15 definitions and 88 theorem modules). Transitive closure and external Lean 4.33.1 replay remain incomplete.

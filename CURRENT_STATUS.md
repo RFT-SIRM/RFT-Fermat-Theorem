@@ -91,3 +91,8 @@ The joint-zero abq-fibre/toric-kernel argument and both lower-level torsion rout
 ## Current S5 state after §6.135 — 28 December 2026
 
 §6.135 adds **seven theorem/solution pairs (14 files)** directly beneath the relative Jacobian/abelian-scheme model construction: relative Picard representability, Zariski sheaf property, open charts, properness/geometric connectedness, smoothness, finite-etale chart sections/descent, etale reducedness and Abel-Jacobi group law. Registry counts are now **3,336** external FLT source pins, **3,054** unique S5 source paths and **115** Mathlib file pins. These direct model imports now resolve to pins. Their next representability/Riemann–Roch/Cartier-divisor/Abel-Jacobi dependencies remain open and are listed in `data/audit-status.json`. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.
+
+
+## Current S5 state after §6.136 — 28 December 2026
+
+§6.136 adds **37 theorem/solution pairs (74 files)**, closing the direct theorem imports of the seven §6.135 relative Picard/finite-etale support proofs. Every upstream blob SHA was re-fetched and matched; the 37 selected solution files contain no `sorry`, `admit`, `axiom` or `unsafe` token. Registry counts are now **3,410** external FLT source pins, **3,128** unique S5 source paths and **115** Mathlib pins. A union scan of the full §6.136 proof package leaves **103** lower custom imports (**15 definitions and 88 theorem modules**). S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.

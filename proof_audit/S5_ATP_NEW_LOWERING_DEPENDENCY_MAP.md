@@ -1922,3 +1922,10 @@ The first proof exposes seven missing theorem dependencies around relative-Picar
 Section 6.135 adds seven theorem/solution pairs (14 source blobs) at the fixed FLT snapshot. They close the direct theorem imports of the relative Jacobian existence proof: relative Picard Zariski sheaf and open-chart representability, properness/geometric connectedness, smoothness, finite-etale chart sections, representability descent, etale reducedness, and the Abel-Jacobi relative group law. The selected source blobs match the upstream tree and contain no `sorry`, `admit`, `axiom` or `unsafe` token.
 
 The proof bodies expose the next unpinned imports: sheaf/representability and affine-limit criteria, Riemann-Roch/finite-etale chart sections, Cartier-divisor graph and universality/invertibility lemmas, Poincare pullback compatibility and point/ Picard equivalences. Exact module names are in `data/audit-status.json`. This closes one source layer, not the full relative Jacobian or abelian-scheme model. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 64. Relative Picard direct-support sources pinned (§6.136)
+
+Section 6.136 adds 37 theorem/solution pairs (74 blobs) at the fixed FLT snapshot. They close the direct custom theorem imports of the seven §6.135 support proofs for relative Picard representability, affine-limit finite presentation, Cech/section base-change, Cartier-divisor support and twist modules, finite-etale descent, Riemann-Roch charts, and Abel-Jacobi/Poincare compatibility. Every wrapper/solution SHA matches its upstream blob; source scans found no `sorry`, `admit`, `axiom` or `unsafe` token in the 37 solution files.
+
+A union scan against the full package and current registry leaves 103 lower custom imports: 15 definitions and 88 theorem modules. The current source boundary is not a transitive proof closure. S5 remains **PARTIALLY_SOURCE_AUDITED**.
