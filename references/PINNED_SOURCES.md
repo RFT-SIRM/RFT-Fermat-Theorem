@@ -3590,3 +3590,21 @@ All eight theorem/solution source blobs below are from anthropics/fermats-last-t
 | P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_image_of_homomorphism_of_flat.lean | 422478e6024b664c9bf290d641815dfe646f953d | construction of the relative group law on the scheme-theoretic image, preserving commutativity |
 | Theorems/Thm_AlgebraicGeometry_exists_nonempty_flat_preimage_iota_comp_of_isReduced_of_locallyOfFiniteType.lean | 802b3608df26b3d13a724df8bd2930ac3d0591eb | nonempty open subset of the base over which the preimage morphism is flat |
 | P2M/Sol/S_AlgebraicGeometry_exists_nonempty_flat_preimage_iota_comp_of_isReduced_of_locallyOfFiniteType.lean | 22bb47447cdf1aea199724e7cf5070bdd2ed4f7a | proof of a nonempty flat open preimage by generic flatness |
+
+
+## 84. Cohen–Macaulay depth, local dimension and prime-height dependencies (§6.109)
+
+All ten theorem/solution source blobs below are from anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_IsLocalRing_ringKrullDim_quotient_span_singleton_add_one_of_forall_minimalPrimes_notMem.lean | e4c3177284564fe8e1db4d9338aa3bdfa5b078cd | local Noetherian dimension drop by a parameter outside every minimal prime: dim(R/(x)) + 1 = dim(R) |
+| P2M/Sol/S_IsLocalRing_ringKrullDim_quotient_span_singleton_add_one_of_forall_minimalPrimes_notMem.lean | eba741894fe571eeefc14c863d4133455fa43f80 | proof of the local dimension drop for a parameter outside all minimal primes |
+| Theorems/Thm_Module_depth_le_ringKrullDim_quotient_of_mem_associatedPrimes.lean | 0352b6b9b66844f6734f45e1911dcabd24b79b7c | bounds module depth by the Krull dimension of a quotient at an associated prime |
+| P2M/Sol/S_Module_depth_le_ringKrullDim_quotient_of_mem_associatedPrimes.lean | cbfb5972ac35352fcb2f5f5321e289cc3028882a | proof of the depth bound at an associated prime |
+| Theorems/Thm_Module_depth_quotSMulTop_succ_eq.lean | 34e65ddb881d39116f7215783692315b824f966a | depth drops by one after quotienting a finite module by a regular element in the maximal ideal |
+| P2M/Sol/S_Module_depth_quotSMulTop_succ_eq.lean | d1ac4cfe0d9e733acf2bd4cfd9d620144ff0b48b | proof of the one-step depth drop for a regular quotient |
+| Theorems/Thm_Module_depth_quotient_eq_depth.lean | c90929be6788eb9e1c6e3d7ce1789b733dadeb2f | depth is unchanged when the module is viewed over a local quotient ring |
+| P2M/Sol/S_Module_depth_quotient_eq_depth.lean | 0b960085e6d5da705066670550016f65d91424cf | proof identifying depth over a quotient ring with depth over the original local ring |
+| Theorems/Thm_Ideal_height_map_quotientMk_span_singleton_add_one.lean | cc271a938644bee012b8af23fef2d0f7e06e1f4c | prime-ideal height drops by one after quotienting by an element outside every smaller minimal prime |
+| P2M/Sol/S_Ideal_height_map_quotientMk_span_singleton_add_one.lean | 793a838e2184c35a643c1321787f186ae180c892 | proof of the prime-ideal height drop, using the local dimension-drop theorem |

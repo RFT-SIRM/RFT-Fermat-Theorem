@@ -582,3 +582,8 @@ Ten theorem/solution pairs and one supporting definition (21 exact source pins) 
 ## S5 relative-group-law closed range/image/closed immersion support (§6.108)
 
 Four theorem/solution pairs (8 exact pins) now cover closed range of a relative-group-law homomorphism, a closed-immersion criterion for mono maps with reduced source, the induced relative group law on the scheme-theoretic image of a flat quasi-compact map, and the nonempty flat open-preimage helper. Their selected direct custom theorem imports resolve to this set or prior pins. The generic-flatness helper's only custom import is the already-pinned `Module.Flat.exists_ne_zero_flat_localization_tensorProduct`. No unpinned direct theorem/definition imports or unsafe declaration tokens were found. The broader correction/cocycle and open-overlap chart-gluing proof remains open.
+
+
+## S5 Cohen–Macaulay and regular-local depth/height source closure (§6.109)
+
+Five theorem/solution pairs (10 exact pins) now close the direct custom import chain beneath the Cohen–Macaulay quotient-height theorem and diagonal-difference extension. The pairs cover local dimension drop by a parameter, depth bounds at associated primes, depth decrement for regular elements, quotient-module depth invariance, and prime-ideal height decrement. The Cohen–Macaulay solution's imports are covered by these four helpers plus the already-pinned Cohen–Macaulay definition; the Ideal helper imports the newly pinned local dimension theorem; Module depth solutions import only the already-pinned Patching_SystemTypes definition. All source files were checked at the exact external snapshot, and no `sorry`, `admit` or local `axiom` token was found. Fppf kernel-pair descent remains open.

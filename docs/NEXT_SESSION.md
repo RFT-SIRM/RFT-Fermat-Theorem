@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.108: `eff00b4aa77dbd1cfba47304bd70b785b422ed1f`, Actions run [52244448984](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52244448984) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
+- Last verified green baseline before §6.109: `6424dc71dfed6797c33a11c221544b3f01226829`, Actions run [52245514683](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52245514683) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -41,7 +41,7 @@ Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call
 1. Continue the S3 dependency audit beneath the four specialised Mazur inputs and the p=2 inertia/branch-swap proofs; then finish the hypothesis-by-hypothesis literature comparison for the inspected p=5 and p=7,11,13 routes.
 2. Compare the residual-irreducibility prime ranges and local hypotheses against primary literature.
 3. Finish the transitive imports of both S4 modularity-lifting proofs and compare the restricted statements with primary sources.
-4. §§6.72–6.77 close selected cell-dissection/paired-cell source imports, and §6.78 records the raw reciprocity sign/hypothesis audit. Continue remaining S5 Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the character-lattice/Gram-map/component-group/Kirchhoff-count chain. §§6.104–6.105 close selected polynomial Henselian/regular-local and Neron chart-overlap/inertia direct-import slices; §§6.106–6.107 close selected Hartogs/rational-map and generic-image/birational-stalk/fromSpecStalk direct-import graphs. §6.108 closes the selected group-law closed-range, induced-image and closed-immersion imports. The full relative-group-law correction/cocycle identities, open-overlap chart comparisons and Neron glue proof, deeper Mathlib scheme gluing/pullback, general standard-smooth presentation and fppf remain open. Continue wider DVR/regular-local, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, and literature/external Lean replay gates.
+4. §§6.72–6.77 close selected cell-dissection/paired-cell source imports, and §6.78 records the raw reciprocity sign/hypothesis audit. Continue the remaining S5 Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the character-lattice/Gram-map/component-group/Kirchhoff-count chain. §§6.104–6.108 close selected Henselian/regular-local, Neron chart-overlap/inertia, Hartogs/generic-image and relative-group-law image/closed-immersion source slices. §6.109 closes the selected Cohen–Macaulay depth/height direct-import chain beneath diagonal-difference extension. The fppf kernel-pair descent, saturated quotient/action and sheaf-comparison proofs remain open, as do full group-law cocycle/open-overlap gluing, deeper Mathlib transitive foundations, fppf, reduction/Frobenius/abq, and the literature/external Lean replay gates.
 5. Continue S5 with deeper constant-field reduction and place/valuation foundations beneath §§6.95–6.99, then Frobenius/decomposition and the abq-fibre/reduction-surjectivity/degeneracy branches. Keep Hartogs/sheaf gluing, fppf descent, deeper Mathlib foundations, Chebotarev/Eisenstein/Ribet comparison and full upstream Lean 4.33.1 replay as separate gates.
 
 ## Constraints
@@ -191,3 +191,16 @@ Ten theorem/solution pairs and one supporting definition (21 exact source pins) 
 ## S5 relative-group-law closed range/image/closed immersion support (§6.108)
 
 Four theorem/solution pairs (8 exact pins) now cover closed range of a relative-group-law homomorphism, a closed-immersion criterion for mono maps with reduced source, the induced relative group law on the scheme-theoretic image of a flat quasi-compact map, and the nonempty flat open-preimage helper. Their selected direct custom theorem imports resolve to this set or prior pins. The generic-flatness helper's only custom import is the already-pinned `Module.Flat.exists_ne_zero_flat_localization_tensorProduct`. No unpinned direct theorem/definition imports or unsafe declaration tokens were found. The broader correction/cocycle and open-overlap chart-gluing proof remains open.
+
+
+## 35. Cohen–Macaulay depth, local dimension and prime-height chain (§6.109)
+
+The diagonal-difference extension proof imports the Cohen–Macaulay quotient-height theorem, regular-local depth equality, a regular-local dimension/height formula and stalk dimension controls. The selected Cohen–Macaulay theorem's proof previously had four unpinned direct custom imports; the Ideal-height helper opened one further local dimension-drop theorem. Section 6.109 pins those five missing theorem/solution pairs.
+
+The resulting chain now contains exact sources for the depth-at-associated-prime bound, regular-element depth decrement, quotient-module depth invariance, prime-height decrement and local Krull-dimension decrement. The three Module proof bodies depend on the already-pinned Patching_SystemTypes definition; the Cohen–Macaulay proof consumes the already-pinned Patching_CohenMacaulayOfDim definition; the Ideal proof consumes the local dimension-drop pair added here. The selected direct import frontier is closed. The fppf kernel-pair quotient/action/descent graph beneath diagonal-difference extension remains the next open branch.
+
+
+
+## S5 Cohen–Macaulay and regular-local depth/height source closure (§6.109)
+
+Five theorem/solution pairs (10 exact pins) now close the direct custom import chain beneath the Cohen–Macaulay quotient-height theorem and diagonal-difference extension. The pairs cover local dimension drop by a parameter, depth bounds at associated primes, depth decrement for regular elements, quotient-module depth invariance, and prime-ideal height decrement. The Cohen–Macaulay solution's imports are covered by these four helpers plus the already-pinned Cohen–Macaulay definition; the Ideal helper imports the newly pinned local dimension theorem; Module depth solutions import only the already-pinned Patching_SystemTypes definition. All source files were checked at the exact external snapshot, and no `sorry`, `admit` or local `axiom` token was found. Fppf kernel-pair descent remains open.

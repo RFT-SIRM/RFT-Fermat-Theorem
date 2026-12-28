@@ -264,3 +264,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added four theorem-wrapper/solution pairs (8 exact pins) for closed range of relative-group-law homomorphisms, closed immersion under monicity/reducedness, the induced relative group law on a scheme-theoretic image, and a nonempty flat open preimage.
 - Verified all solution headers' direct theorem/definition imports resolve to the new pairs or existing pins; generic-flatness support uses the already-pinned `Module.Flat.exists_ne_zero_flat_localization_tensorProduct` theorem.
 - Kept the broader correction/cocycle, open-overlap chart comparison and Neron glue proof trees open; S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+### S5 source-audit update — 28 December 2026 (§6.109)
+
+- Added five theorem-wrapper/solution pairs (10 exact pins) for the Cohen–Macaulay quotient-height theorem and diagonal-difference regular-local dimension/depth chain.
+- Covered local dimension drop by a parameter outside all minimal primes, depth bounded by quotient dimension at an associated prime, depth decrement for a regular element, depth invariance over a local quotient, and prime-height decrement.
+- Confirmed the Cohen–Macaulay proof's direct custom imports resolve to these five pairs and the already-pinned Patching_SystemTypes / Patching_CohenMacaulayOfDim definitions. The selected direct import chain now closes.
+- Kept fppf kernel-pair descent, saturated quotient/action, sheaf comparison, broader Mathlib foundations and external Lean replay open.

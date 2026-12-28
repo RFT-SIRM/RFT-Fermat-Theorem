@@ -4698,6 +4698,11 @@
           "role": "S5 proof by the one-dimensional local principal ideal ring theorem"
         },
         {
+          "path": "P2M/Sol/S_Ideal_height_map_quotientMk_span_singleton_add_one.lean",
+          "blob_sha": "793a838e2184c35a643c1321787f186ae180c892",
+          "role": "S5 Cohen–Macaulay depth/height and diagonal-difference dependency (§6.109): proof of the prime-ideal height drop, using the local dimension-drop theorem"
+        },
+        {
           "path": "P2M/Sol/S_Ideal_natCast_le_ringKrullDim_quotient_of_mem_minimalPrimes_map_of_algebraicIndependent.lean",
           "blob_sha": "bd57735a546901621b9fbf76a8c9cc39a22218f4",
           "role": "S5 associated-prime dependency: lower bound on quotient dimension from algebraic independence (proof)"
@@ -4851,6 +4856,11 @@
           "path": "P2M/Sol/S_IsLocalRing_isRegularLocalRing_of_formallySmooth_of_formallyUnramified_polynomial_of_henselianLocalRing.lean",
           "blob_sha": "9c827ddeb763b0583ff59b4072a593f8a1ae6426",
           "role": "S5 Henselian polynomial/regular-local dependency (§6.104): regular-local criterion for a polynomial algebra over a Henselian DVR under formal smoothness, formal unramifiedness and essential finite type (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_IsLocalRing_ringKrullDim_quotient_span_singleton_add_one_of_forall_minimalPrimes_notMem.lean",
+          "blob_sha": "eba741894fe571eeefc14c863d4133455fa43f80",
+          "role": "S5 Cohen–Macaulay depth/height and diagonal-difference dependency (§6.109): proof of the local dimension drop for a parameter outside all minimal primes"
         },
         {
           "path": "P2M/Sol/S_IsLocalRing_tensorProduct_of_moduleFinite_of_isAlgClosed_residueField.lean",
@@ -7011,6 +7021,21 @@
           "path": "P2M/Sol/S_ModularForm_S2_Gamma0_one_eq_zero.lean",
           "blob_sha": "8e37a6f918132864c87f8094571d64ec0650d584",
           "role": "S6 level-one auxiliary vanishing proof"
+        },
+        {
+          "path": "P2M/Sol/S_Module_depth_le_ringKrullDim_quotient_of_mem_associatedPrimes.lean",
+          "blob_sha": "cbfb5972ac35352fcb2f5f5321e289cc3028882a",
+          "role": "S5 Cohen–Macaulay depth/height and diagonal-difference dependency (§6.109): proof of the depth bound at an associated prime"
+        },
+        {
+          "path": "P2M/Sol/S_Module_depth_quotient_eq_depth.lean",
+          "blob_sha": "0b960085e6d5da705066670550016f65d91424cf",
+          "role": "S5 Cohen–Macaulay depth/height and diagonal-difference dependency (§6.109): proof identifying depth over a quotient ring with depth over the original local ring"
+        },
+        {
+          "path": "P2M/Sol/S_Module_depth_quotSMulTop_succ_eq.lean",
+          "blob_sha": "d1ac4cfe0d9e733acf2bd4cfd9d620144ff0b48b",
+          "role": "S5 Cohen–Macaulay depth/height and diagonal-difference dependency (§6.109): proof of the one-step depth drop for a regular quotient"
         },
         {
           "path": "P2M/Sol/S_Module_exists_mumfordTruncation_of_flat_complex.lean",
@@ -11268,6 +11293,11 @@
           "role": "S5 height-one dimension of primes with DVR localization"
         },
         {
+          "path": "Theorems/Thm_Ideal_height_map_quotientMk_span_singleton_add_one.lean",
+          "blob_sha": "cc271a938644bee012b8af23fef2d0f7e06e1f4c",
+          "role": "S5 Cohen–Macaulay depth/height and diagonal-difference dependency (§6.109): prime-ideal height drops by one after quotienting by an element outside every smaller minimal prime"
+        },
+        {
           "path": "Theorems/Thm_Ideal_natCast_le_ringKrullDim_quotient_of_mem_minimalPrimes_map_of_algebraicIndependent.lean",
           "blob_sha": "5c85990a643d1ccab88739f3d832602af5ef9598",
           "role": "S5 associated-prime dependency: lower bound on quotient dimension from algebraic independence (wrapper)"
@@ -11421,6 +11451,11 @@
           "path": "Theorems/Thm_IsLocalRing_isRegularLocalRing_of_formallySmooth_of_formallyUnramified_polynomial_of_henselianLocalRing.lean",
           "blob_sha": "4d6182e88278ef0e78bfcbca4ddc446646e85a00",
           "role": "S5 Henselian polynomial/regular-local dependency (§6.104): regular-local criterion for a polynomial algebra over a Henselian DVR under formal smoothness, formal unramifiedness and essential finite type (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_IsLocalRing_ringKrullDim_quotient_span_singleton_add_one_of_forall_minimalPrimes_notMem.lean",
+          "blob_sha": "e4c3177284564fe8e1db4d9338aa3bdfa5b078cd",
+          "role": "S5 Cohen–Macaulay depth/height and diagonal-difference dependency (§6.109): local Noetherian dimension drop by a parameter outside every minimal prime: dim(R/(x)) + 1 = dim(R)"
         },
         {
           "path": "Theorems/Thm_IsLocalRing_tensorProduct_of_moduleFinite_of_isAlgClosed_residueField.lean",
@@ -13566,6 +13601,21 @@
           "path": "Theorems/Thm_ModularForm_S2_Gamma0_one_eq_zero.lean",
           "blob_sha": "10aa8a952ecf3510db2a779c5dc4891ad43e719b",
           "role": "S6 level-one weight-two vanishing"
+        },
+        {
+          "path": "Theorems/Thm_Module_depth_le_ringKrullDim_quotient_of_mem_associatedPrimes.lean",
+          "blob_sha": "0352b6b9b66844f6734f45e1911dcabd24b79b7c",
+          "role": "S5 Cohen–Macaulay depth/height and diagonal-difference dependency (§6.109): bounds module depth by the Krull dimension of a quotient at an associated prime"
+        },
+        {
+          "path": "Theorems/Thm_Module_depth_quotient_eq_depth.lean",
+          "blob_sha": "c90929be6788eb9e1c6e3d7ce1789b733dadeb2f",
+          "role": "S5 Cohen–Macaulay depth/height and diagonal-difference dependency (§6.109): depth is unchanged when the module is viewed over a local quotient ring"
+        },
+        {
+          "path": "Theorems/Thm_Module_depth_quotSMulTop_succ_eq.lean",
+          "blob_sha": "34e65ddb881d39116f7215783692315b824f966a",
+          "role": "S5 Cohen–Macaulay depth/height and diagonal-difference dependency (§6.109): depth drops by one after quotienting a finite module by a regular element in the maximal ideal"
         },
         {
           "path": "Theorems/Thm_Module_exists_mumfordTruncation_of_flat_complex.lean",
