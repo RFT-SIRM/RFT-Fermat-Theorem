@@ -542,3 +542,8 @@ Section 6.99 adds two theorem/solution pairs (4 exact pins) beneath the §6.98 L
 ## S5 period-lattice quotient and torsion-cardinality dependencies (§6.100)
 
 Fifteen theorem/solution pairs (30 exact pins) plus `PoleDivisorPackage` (one definition pin) now cover the selected direct-import slice from the JZero torsion-cardinality theorem through the Hecke-equivariant JZero/Pic0/period-lattice quotient maps, the real-spanning integral period-lattice basis, the generic quotient-torsion cardinality result, finite constant-field divisor torsion descent and eight direct Place/Riemann–Roch/constant-field helpers. Their observed direct custom imports resolve to the new set or existing registry entries. The source scan found no `sorry`, `admit` or local `axiom` declarations in the selected proof files. This remains a source-level audit; finite scheme-kernel/flatness and special-fibre geometry, Frobenius/abq descendants and the external Lean replay remain open.
+
+
+## S5 Henselian finite-part idempotent decomposition (§6.101)
+
+The Henselian-local finite/open-closed decomposition used by the finite-part Hopf algebra required one further theorem/solution pair: an idempotent whose quotient is finite for a finite-type quasi-finite algebra. The pair (254 source lines) is now pinned. Its unique idempotent-lift theorem dependency and that theorem's étale-lifting input were already pinned. Related Hopf algebra and scheme-kernel interfaces were source-inspected and their direct custom imports were already registered. This closes the selected direct custom-import edge; deeper Henselian/smooth lifting and special-fibre finite-flat geometry remain open.

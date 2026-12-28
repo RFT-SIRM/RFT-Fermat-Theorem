@@ -4163,6 +4163,11 @@
           "role": "S5 proof of idempotent decomposition"
         },
         {
+          "path": "P2M/Sol/S_HenselianLocalRing_exists_isIdempotentElem_moduleFinite_quotient_of_quasiFinite.lean",
+          "blob_sha": "8f2f98839970fae39c9f927ad64c5aca5a2c8b78",
+          "role": "S5 Henselian finite-kernel dependency (§6.101): uses the pinned unique idempotent lift modulo a finite quotient to split off the finite component (proof)."
+        },
+        {
           "path": "P2M/Sol/S_HenselianLocalRing_existsUnique_isIdempotentElem_mk_eq_of_moduleFinite.lean",
           "blob_sha": "86c9483919c3728c5a481fa013dea1c8b77e2ddf",
           "role": "S5 proof of idempotent lifting"
@@ -10596,6 +10601,11 @@
           "path": "Theorems/Thm_HenselianLocalRing_exists_completeOrthogonalIdempotents_forall_isLocalRing_quotient_of_moduleFinite.lean",
           "blob_sha": "e82fd9bf018ad902e8db3be942beb08ade81e973",
           "role": "S5 Henselian decomposition into complete orthogonal idempotents"
+        },
+        {
+          "path": "Theorems/Thm_HenselianLocalRing_exists_isIdempotentElem_moduleFinite_quotient_of_quasiFinite.lean",
+          "blob_sha": "44833aea0a900b4bd8cc3bff9547494e94b1bfa6",
+          "role": "S5 Henselian finite-kernel dependency (§6.101): constructs an idempotent whose quotient is finite over a Henselian local base for a finite-type quasi-finite algebra (theorem wrapper)."
         },
         {
           "path": "Theorems/Thm_HenselianLocalRing_existsUnique_isIdempotentElem_mk_eq_of_moduleFinite.lean",

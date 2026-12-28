@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.100 is `90fde0fee7ff16d0f2aee86fb94b206a9ed2e4bf`; Actions run [52236056470](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52236056470) succeeded on that exact SHA. The workflow validates registry/repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
+- Last verified pre-§6.100 green baseline: `90fde0fee7ff16d0f2aee86fb94b206a9ed2e4bf`, Actions run [52236056470](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52236056470). The §6.100 run on `51e8a9fb36822fbe6877554a8e5607824e314a39` failed because one solution SHA had 39 characters; the SHA was corrected in `c9369a735b18bc26d62f571a3a5d8cceee67b676`. The §6.100 SHA correction commit `c9369a735b18bc26d62f571a3a5d8cceee67b676` passed registry validation in Actions run [52237292907](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52237292907). The local CI does not replay the external Lean 4.33.1 project.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -31,7 +31,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 | S2 | SOURCE_AUDITED | Do not extend to conductor or lifting claims. |
 | S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs and the p=2 valuation/critical-centre graph. The p=5 and p=7,11,13 proof bodies and their main descent/PID certificates are mapped; finish the literature/hypothesis comparison. See the S3 dependency map. |
 | S4 | PARTIALLY_SOURCE_AUDITED | Trace both restricted modularity-lifting proofs through deformation, Hecke/Galois and patching dependencies; compare primary hypotheses. |
-| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.100 cover Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field genus/Riemann–Roch and the period-lattice quotient/torsion-cardinality route. §§6.98–6.100 add 24 theorem/solution pairs (48 pins) plus one definition pin; their selected direct imports are source-pinned. Finite scheme-kernel counts, special-fibre finiteness/flatness, reduction/supersingular-place descendants, Frobenius/decomposition, geometric abq-fibre/degeneracy, Hartogs/fppf, wider Mathlib, literature comparison and external Lean replay remain open. |
+| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.101 cover Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field genus/Riemann–Roch, period-lattice torsion cardinality and Henselian finite-part idempotent decomposition. §§6.98–6.101 add 25 theorem/solution pairs (50 pins) plus one definition pin; their selected direct imports are source-pinned. Deeper Henselian lifting, finite scheme-kernel section counts, special-fibre flatness, reduction/supersingular-place descendants, Frobenius/decomposition, geometric abq-fibre/degeneracy, Hartogs/fppf, wider Mathlib, literature comparison and external Lean replay remain open. |
 | S6 | SOURCE_AUDITED | Keep the exact level-two weight-two type aligned with S5 output. |
 
 Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call inventory](../proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md), [S4–S6 audit](../proof_audit/STAGE_04_06_AUDIT.md), [source pins](../references/PINNED_SOURCES.md).
@@ -143,3 +143,10 @@ Section 6.99 adds two theorem/solution pairs (4 exact pins) exposed by the §6.9
 - `Place.ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension` proves the required nonvanishing and valuation-order bound. Its other direct custom theorem imports are the already pinned place-order membership lemmas.
 
 Together with §§6.97–6.98, the selected constant-field genus/Riemann–Roch solution headers have no observed unpinned direct custom theorem imports. The source scan over the nine selected pairs covers 3,794 lines and found no `sorry`, `admit` or local `axiom` declarations. This remains a source-level audit: no external Lean 4.33.1 replay is claimed. The next S5 work is deeper constant-field reduction/place/valuation foundations, then Frobenius/decomposition and abq-fibre/reduction-surjectivity/degeneracy. Hartogs/sheaf gluing, fppf descent, Mathlib transitive closure, literature comparison and external replay remain separate gates.
+
+
+## S5 Henselian finite-part idempotent decomposition (§6.101)
+
+Section 6.101 adds one theorem/solution pair (two exact pins) for the Henselian decomposition of a finite-type quasi-finite algebra into a finite open-and-closed part and a complementary part avoiding the closed point. Its 241-line proof uses the already pinned unique idempotent-lift theorem modulo a finite quotient; the latter's étale-lifting dependency is also already pinned. Related finite-part Hopf-algebra, global-sections and relative-group-law kernel interfaces were checked and did not require duplicate pins.
+
+The new pair's 254 source lines contain no `sorry`, `admit` or local `axiom` declarations. This is direct-import source auditing, not a Lean compile or external replay. Next, continue the deeper standard-smooth/Henselian lifting and the finite scheme-kernel section-count/special-fibre flatness proofs, then reduction, supersingular-place and Frobenius/decomposition descendants. The geometric abq fibre/degeneracy, Hartogs/fppf, wider Mathlib, literature comparison and external Lean 4.33.1 replay remain separate open gates. S5 remains PARTIALLY_SOURCE_AUDITED.

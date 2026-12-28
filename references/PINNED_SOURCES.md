@@ -3473,3 +3473,15 @@ All thirty theorem/solution entries and the definition below are source blobs at
 | Theorems/Thm_AlgebraicCurve_SemilinearAut_exists_baseAut_eq_of_constantFieldExtension.lean | 19214bf9bd31aef5de4378b1ef5aa9553ff42578 | S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Lifts a base-field automorphism to a semilinear automorphism of the function-field extension. (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_SemilinearAut_exists_baseAut_eq_of_constantFieldExtension.lean | 99f0042cfaed5b01f5adfe55cfceba30ab412502 | S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Lifts a base-field automorphism to a semilinear automorphism of the function-field extension. (proof) |
 | Definitions/Def_AlgebraicCurve_PoleDivisorPackage.lean | d9bfb4cc7f834f8d4529b63ef4e3d3012fe9a120 | S5 definition dependency (§6.100): packages a transcendence tower, pole divisor and linearly independent L-space family. |
+
+
+## 76. Henselian finite-part idempotent decomposition (§6.101)
+
+Both theorem/solution source blobs are from `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_HenselianLocalRing_exists_isIdempotentElem_moduleFinite_quotient_of_quasiFinite.lean | 44833aea0a900b4bd8cc3bff9547494e94b1bfa6 | Henselian idempotent decomposition: finite quotient component for a finite-type quasi-finite algebra (theorem wrapper). |
+| P2M/Sol/S_HenselianLocalRing_exists_isIdempotentElem_moduleFinite_quotient_of_quasiFinite.lean | 8f2f98839970fae39c9f927ad64c5aca5a2c8b78 | Uses the unique idempotent lift from a finite quotient to construct the finite summand (proof). |
+
+The solution's only direct custom theorem import is `HenselianLocalRing.existsUnique_isIdempotentElem_mk_eq_of_moduleFinite`, whose theorem/solution pair was already pinned. That solution's direct étale-lifting theorem input was also already pinned. The new 241-line solution contains no `sorry`, `admit` or local `axiom` declaration. This closes the selected direct-import edge only; deeper Henselian polynomial lifting and standard-smooth presentation remain open.

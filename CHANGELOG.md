@@ -201,3 +201,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Covered the Hecke-equivariant JZero/Pic0/period-quotient maps, real-spanning integral period-lattice basis, generic quotient torsion count, constant-field divisor torsion descent and eight immediate Place/Riemann–Roch/constant-field helpers.
 - Their observed direct custom theorem/definition imports resolve to the new pins or prior registry entries; the selected proof sources contain no `sorry`, `admit` or local `axiom` declarations.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; finite scheme-kernel/flatness, special-fibre, reduction, Frobenius/abq, literature and external Lean replay gates remain open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.101)
+
+- Added one theorem-wrapper/solution pair (2 exact pins) for Henselian-local idempotent decomposition of a finite-type quasi-finite algebra.
+- The solution uses the previously pinned unique idempotent-lift theorem; its étale-lifting input is also already pinned.
+- Rechecked the finite-part Hopf-algebra, global-sections, relative-group-law scheme-kernel and closed-point uniqueness interfaces; their direct theorem/definition imports were already pinned and were not duplicated.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; deeper Henselian lifting, finite scheme-kernel/special-fibre geometry, reduction/Frobenius/abq, literature and external Lean replay remain open.

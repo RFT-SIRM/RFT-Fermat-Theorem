@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.100 adds fifteen theorem/solution pairs (30 exact pins) plus the PoleDivisorPackage definition (one pin). It covers the selected period-lattice quotient-torsion route: the JZero-to-Pic0 and Pic0-to-dual-period-quotient maps, Hecke-equivariant Pic0 quotient equivalence, real-spanning period-lattice basis, general quotient torsion-cardinality lemma, constant-field divisor torsion descent and eight immediate Place/Riemann–Roch/constant-field helpers. Their inspected direct custom theorem/definition imports resolve to this new set or earlier pins. This is source-level direct-import closure only. Continue finite scheme-kernel section counts, special-fibre finiteness/flatness, prime-to-p reduction descendants, supersingular/genus cardinality and Frobenius/decomposition, then geometric abq-fibre/degeneracy. Hartogs/sheaf, fppf, remaining Mathlib transitive foundations, literature comparison and external Lean 4.33.1 replay remain separate open gates. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.101 adds the Henselian-local idempotent decomposition pair (two exact pins). It closes the last observed unpinned direct theorem import beneath the finite/open-closed decomposition used by the finite-part Hopf-algebra construction. The proof uses the already pinned unique idempotent lift from a finite quotient; the subsequent Hopf-algebra global-sections, finite-part representability and scheme-kernel/torsion-subset interfaces were source-inspected and their direct custom imports are pinned. Continue deeper standard-smooth/Henselian lifting, special-fibre finite-flat kernel section counts, reduction and supersingular-place descendants, Frobenius/decomposition, geometric abq-fibre/degeneracy, then the remaining Hartogs/fppf/Mathlib and literature/replay gates. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_AlgebraicCurve_AdelicIndex.lean",
         "Definitions/Def_AlgebraicCurve_BaseChangeGalois.lean",
@@ -940,6 +940,7 @@
         "P2M/Sol/S_HenselianLocalRing_exists_algHom_lift_of_etale.lean",
         "P2M/Sol/S_HenselianLocalRing_exists_algHom_lift_of_isSmoothAt.lean",
         "P2M/Sol/S_HenselianLocalRing_exists_completeOrthogonalIdempotents_forall_isLocalRing_quotient_of_moduleFinite.lean",
+        "P2M/Sol/S_HenselianLocalRing_exists_isIdempotentElem_moduleFinite_quotient_of_quasiFinite.lean",
         "P2M/Sol/S_HenselianLocalRing_of_isAdicComplete_maximalIdeal.lean",
         "P2M/Sol/S_Homeomorph_exists_sheet_decomposition.lean",
         "P2M/Sol/S_HopfAlgebra_FVectStructure_exists_restrict_hopfOrder.lean",
@@ -2188,6 +2189,7 @@
         "Theorems/Thm_HenselianLocalRing_exists_algHom_lift_of_etale.lean",
         "Theorems/Thm_HenselianLocalRing_exists_algHom_lift_of_isSmoothAt.lean",
         "Theorems/Thm_HenselianLocalRing_exists_completeOrthogonalIdempotents_forall_isLocalRing_quotient_of_moduleFinite.lean",
+        "Theorems/Thm_HenselianLocalRing_exists_isIdempotentElem_moduleFinite_quotient_of_quasiFinite.lean",
         "Theorems/Thm_HenselianLocalRing_of_isAdicComplete_maximalIdeal.lean",
         "Theorems/Thm_Homeomorph_exists_sheet_decomposition.lean",
         "Theorems/Thm_HopfAlgebra_FVectStructure_exists_restrict_hopfOrder.lean",
@@ -2870,7 +2872,7 @@
         "The direct q-expansion/Hecke/PhiGen and squarefree function-field-generation layer is source-pinned in section 6.22: analytic discriminant/Eisenstein q-expansions, Hecke transforms and coefficient uniqueness, cyclotomic descent and integer coefficients, prime-level splitting and q-twist irreducibility, jqN minimal-polynomial/relative-rank proofs, modular-polynomial uniqueness, and squarefree field generation. Its selected direct custom theorem imports are represented by 63 theorem-wrapper/solution pairs plus two definitions, reusing two previously pinned pairs. Standard Mathlib transitive foundations have not been replayed locally.",
         "Finish prime-selection/Chebotarev and Eisenstein-component support; compare local hypotheses against Ribet Theorem 6.1 and Neron-model lemmas.",
         "Trace S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism.",
-        "The selected §§6.97–6.100 constant-field genus/Riemann–Roch and period-lattice quotient-torsion slices have their observed direct custom theorem/definition imports pinned. The §6.100 slice adds the period-lattice injection/basis/cardinality chain and its constant-field divisor/Place helpers. Deeper constant-field reduction and place/valuation foundations remain open, as do finite scheme-kernel counts and special-fibre finiteness/flatness, prime-to-p reduction descendants, supersingular/genus cardinality and Frobenius/decomposition, geometric abq-fibre/degeneracy, Hartogs/sheaf gluing, fppf descent, remaining Mathlib transitive closure, Chebotarev/Eisenstein/Ribet comparison and full external Lean 4.33.1 replay."
+        "The selected §§6.97–6.101 constant-field genus/Riemann–Roch, period-lattice quotient-torsion and Henselian finite-part Hopf-algebra slices have their observed direct custom theorem/definition imports pinned. §6.101 closes the Henselian-local idempotent decomposition import below the finite-part Hopf algebra. Deeper constant-field reduction/place/valuation, finite scheme-kernel section counts and special-fibre finiteness/flatness remain open, as do prime-to-p reduction descendants, supersingular/genus cardinality, Frobenius/decomposition, geometric abq-fibre/degeneracy, Hartogs/sheaf gluing, fppf descent, remaining Mathlib transitive closure, Chebotarev/Eisenstein/Ribet comparison and full external Lean 4.33.1 replay."
       ],
       "dependency_map": "proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md"
     },
