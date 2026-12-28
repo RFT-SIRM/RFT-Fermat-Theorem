@@ -56,3 +56,8 @@ The external source reports resource requirements well beyond an ordinary hosted
 ## Current S5 state after §6.128 — 28 December 2026
 
 The selected `schemeHomOverComp_frob_eq_of_dualNumber` source boundary now has exact pins for its four missing direct theorem/solution dependencies, the Picard norm-module dual-number criterion's seven theorem/solution helpers and four supporting definitions. This adds **26** exact external FLT pins: **3,210** total FLT pins, **2,928** unique S5 source paths and **115** Mathlib file pins. The outer target's selected direct custom imports now resolve to the registry. The Picard/norm-module helper layer still has eleven lower theorem imports to audit; they are recorded explicitly in `data/audit-status.json` and `docs/NEXT_SESSION.md`. This is not full transitive closure and not the external Lean 4.33.1 replay. S5 remains `PARTIALLY_SOURCE_AUDITED`.
+
+
+## Current S5 state after §6.129 — 28 December 2026
+
+The §6.128 Frobenius/dual-number target's Picard norm-module support graph is now closed at the custom theorem/definition source level. §6.129 pins **16 theorem/solution pairs (32 files)**: the eleven previously open direct theorem imports, four additional theorem pairs exposed by their solutions, and the final projective square-zero base-change pair. These add **32** external FLT pins: **3,242** total FLT pins, **2,960** unique S5 source paths and **115** Mathlib file pins. The direct custom theorem/definition imports of the selected support pairs resolve to the registry. This does not discharge the outer theorem's explicit hypotheses, prove all broader S5 obligations, or constitute the external Lean 4.33.1 replay. S5 remains `PARTIALLY_SOURCE_AUDITED`.

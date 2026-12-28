@@ -425,3 +425,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Reviewed the relevant proof statements and key proof bodies: closed-point injectivity through the placeOfPoint bijection, affine special-fibre cover by pullback of the two Igusa charts, smooth relative-dimension to Krull-dimension bound, trace-zero argument and Picard norm-module assembly.
 - Verified selected source blobs against the immutable FLT snapshot; no selected file contains `sorry`, `admit`, `axiom` or `unsafe` tokens.
 - The next lower Picard support layer still has eleven unpinned theorem imports. Those remain explicit open obligations; §6.128 is not a transitive proof closure or an external Lean replay.
+
+
+### S5 Picard norm-module support import closure — 28 December 2026 (§6.129)
+
+- Added 32 exact source pins for sixteen theorem/solution pairs: the eleven open theorem imports from §6.128, four further theorem pairs exposed by their solutions, and the final projective square-zero base-change pair.
+- Verified the selected wrapper/solution files at the immutable FLT source snapshot; all direct custom theorem/definition imports resolve to the registry, and source scans contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+- This closes the selected Picard norm-module support custom-import graph only. Outer theorem hypotheses, broader S5 branches and external Lean 4.33.1 replay remain separate.

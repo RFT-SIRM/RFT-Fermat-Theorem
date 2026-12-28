@@ -4085,3 +4085,43 @@ Twenty-six exact source blobs are pinned at `anthropics/fermats-last-theorem @ 6
 | `Definitions/Def_AlgebraicGeometry_TwoAffineOpenCoverH1BaseChange.lean` | `66eb2c29d6fbb8fb76559c5ed8d73d8ce45a8323` | Two-chart H1 base-change transition infrastructure definition |
 | `Definitions/Def_AlgebraicGeometry_PicDualNumberDeformationClassSpec.lean` | `65d1a8b72d43ca92217220b761202148cecb5042` | Picard dual-number deformation-class specification |
 | `Definitions/Def_AlgebraicGeometry_RelPicardStageHom.lean` | `c4e61b157055ae7ab3d2883544036dcf1b3afd9a` | Relative Picard stage morphism infrastructure |
+
+
+## 101. Picard norm-module dual-number theorem support closure (§6.129)
+
+Thirty-two exact source blobs (sixteen theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. This closes the eleven previously open direct theorem imports of the seven §6.128 support proof bodies, the four additional theorem dependencies exposed by those solutions, and the final projective module square-zero base-change pair. The direct custom theorem/definition imports of all sixteen pairs resolve to entries already present in the registry. Selected source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_Module_exists_forall_notMem_and_linearIndependent_and_smul_mem_span_of_finrank_baseChange_eq.lean` | `c6a9700f7e6d376b2360ecea1299ee6ac90eb0b3` | finite-module basis selection outside a finite set of maximal ideals wrapper |
+| `P2M/Sol/S_Module_exists_forall_notMem_and_linearIndependent_and_smul_mem_span_of_finrank_baseChange_eq.lean` | `b4ddc69bde9df6f12eefde591301fd93fcc83b1d` | CRT-based local basis lift and linear independence proof |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_baseChange_sections_linearEquiv_pushforward_tensorUnit_of_affineOpen_le.lean` | `4ce13acbf6fca0001fb04a9c385a7d8200825e5a` | base-change equivalence for sections of a pushforward tensor-unit module wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_baseChange_sections_linearEquiv_pushforward_tensorUnit_of_affineOpen_le.lean` | `7e39a92e1a7fec6abf9a520136a012eacd609043` | base-change equivalence of pushforward sections proof |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_forall_exists_basis_map_eq_of_forall_isAffineOpen.lean` | `55fd079a55f845653b17496a8dbda3c201ac9341` | basis existence and restriction compatibility on affine-open covers wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_forall_exists_basis_map_eq_of_forall_isAffineOpen.lean` | `261d605a314c8471f5320fd6867aa8e08fdf75a1` | affine-cover basis construction proof |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_stage_baseChangeIsos_structureSheaf.lean` | `6be0be3af6815e747807d51a41f2656ebb3b86a6` | two-chart structure-sheaf stage base-change isomorphisms wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_stage_baseChangeIsos_structureSheaf.lean` | `5b39aebb135b0ffef513d2b73c155cc270eab542` | tensor-product affine pullback and stage structure-sheaf isomorphism proof |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_exists_isUnit_map_eq_mul_of_iso_tensorUnit.lean` | `fe5358910da3cc91331b58a422c36819259b28cd` | frame-section transition unit criterion wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_exists_isUnit_map_eq_mul_of_iso_tensorUnit.lean` | `c27b913ba7b197d94ce3eba8b33c1df02313241b` | frame-section transition unit criterion proof |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_isFrameOn_pullback_stage_of_map_eq_smul.lean` | `b5733e09160e755779368ac7ff0f0771e2746b39` | two-chart pullback of a frame section under stage scalar comparison wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_isFrameOn_pullback_stage_of_map_eq_smul.lean` | `4548e600f81599dd4795b9e92bdab09052c6857f` | pullback local-section and frame comparison proof |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_Scheme_Modules_IsInvertible_nonempty_iso_unit_of_dualNumber_of_reduction.lean` | `e556adcf864462fa8e2c37824e29ed4fa1ffab27` | invertible-module trivialization from a dual-number reduction wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_Scheme_Modules_IsInvertible_nonempty_iso_unit_of_dualNumber_of_reduction.lean` | `8baf5b60867f2c02f24971c845b2c47531691d23` | lift of a trivialization across the square-zero extension proof |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_existsUnique_eq_appLE_add_eps_mul_appLE_of_isAffineOpen.lean` | `c8cfc0dd362e527b9dfa9748a8838b63e6e97e05` | unique affine-open stage-map description in dual-number coordinates wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_existsUnique_eq_appLE_add_eps_mul_appLE_of_isAffineOpen.lean` | `5dc6a59ced505f1c6a0be2c38c29bca9202961f9` | affine-open stage-map uniqueness proof |
+| `Theorems/Thm_Algebra_norm_one_add_eps_tmul.lean` | `4941b227bb76abb2bf58c558a07859b25e664280` | norm of a one-plus-epsilon tensor perturbation wrapper |
+| `P2M/Sol/S_Algebra_norm_one_add_eps_tmul.lean` | `4ebc70ad345c73b549b4d7383d349d1b8a2dbc6e` | one-plus-epsilon tensor norm identity proof |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup.lean` | `1850924dc209a0ead04e291ee100f2036962b913` | frame condition on a supremum of opens wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup.lean` | `b316d3171cab487468ad9b2fbef829fdaa0fb121` | restriction and gluing proof for a frame over a union |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_exists_isUnit_smul_eq.lean` | `3ac866512ab70909d56fdc7db0b37e358c87221e` | frame-section unit scalar criterion wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_exists_isUnit_smul_eq.lean` | `2c66017a48bc2b82132dadd1cc56738123daf89a` | frame-section unit scalar criterion proof |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_isPullback_baseChangeSnd.lean` | `15c2a867d3267b183876af7110c0c86350939228` | relative Picard base-change square along the second projection wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_isPullback_baseChangeSnd.lean` | `cd0ea0350b36458fd5bf40869c2b2f30c27b90ce` | relative Picard base-change pullback proof |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_baseChangeIsos_structureSheaf.lean` | `d8a7400ca35ab53ef4fa1bbdd1b5fc2662b9d2b4` | two-affine-cover structure sheaf base-change isomorphisms wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_baseChangeIsos_structureSheaf.lean` | `023d853f6c7158cb90b481ee71da96bf72f60366` | Cech-kernel and H0/H1 base-change equivalences proof |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_nonempty_iso_unit_of_pullback_squareZero.lean` | `867fc35c70107214e0e475be8741194a212d32d4` | invertible-module descent over a square-zero pullback wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_nonempty_iso_unit_of_pullback_squareZero.lean` | `3600d295abf28409cc6d6bec8980b4887613ffa2` | projective module lift through square-zero quotient proof |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_exists_algEquiv_sections_stage_baseChange_of_isAffineOpen.lean` | `010f94948e68a0c54098d73c9e76c23f5a9a72ee` | affine-open stage algebra equivalence after base change wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_algEquiv_sections_stage_baseChange_of_isAffineOpen.lean` | `c9b71460db3d85124abc8d14759deab6de26eefd` | affine-open algebra-equivalence and stage transport proof |
+| `Theorems/Thm_Module_Projective_nonempty_linearEquiv_of_baseChange_quotient_of_squareZero.lean` | `7f7e3f7514e722c2cc3341f57da445ae1a859130` | projective module equivalence after square-zero quotient base change wrapper |
+| `P2M/Sol/S_Module_Projective_nonempty_linearEquiv_of_baseChange_quotient_of_squareZero.lean` | `ebec7d8d489f2ea3ba7d3cb6a6537a8ff96deb63` | projective module base-change equivalence proof |
