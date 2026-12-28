@@ -36,6 +36,8 @@ Sections 6.93–6.94 now record source-body audits of the Hecke divisor-map theo
 
 Section 6.95 adds the constant-field span criterion and its principal-divisor descent consumer (4 exact pins). This closes that one named wrapper/solution layer only. The proof depends on unique place lifting, the already-pinned Gauss/linear-independence and place-valuation inputs; their recursive solution bodies are the next audit step. The wider constant-field place/genus/Riemann–Roch/constant-reduction, Frobenius/decomposition, abq-fibre/reduction-surjectivity/degeneracy, Hartogs/fppf, deeper Mathlib and Chebotarev/Eisenstein/Ribet obligations remain open.
 
+Section 6.96 pins the two genus inequalities comparing a function field with its constant-field extension (4 exact pins). The solutions transport degree-zero-index divisors and preserve Riemann–Roch dimensions. Their six direct theorem imports remain open, together with further constant-field place/ramification/residue, genus/Riemann–Roch, constant-reduction, Frobenius/decomposition, abq-fibre/reduction-surjectivity/degeneracy, Hartogs/fppf, deeper Mathlib and literature/replay obligations.
+
 The detailed source route and remaining boundary are recorded in [S5 p-step dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). S5 remains partially source-audited.
 
 ## S5 §6.92 — Hecke divisor-map support

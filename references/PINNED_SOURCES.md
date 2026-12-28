@@ -3366,3 +3366,15 @@ All entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e7535553
 | P2M/Sol/S_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension.lean | 4f6c13f36eb5c07cbbd71d2c4216e3dd485feefc | S5 constant-field divisor descent: trace-dual-basis proof of the span criterion from valuation nonnegativity away from lifted places |
 | Theorems/Thm_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean | 17e1cc53ef574305cc4f7c9e20f0f1576f5fadca | S5 constant-field divisor descent: principality descends when coefficients match at lifted places and vanish off the image |
 | P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean | 115c470094edb4ca1b5b8fa8554100198a01acc4 | S5 constant-field divisor descent: constructs the descended principal generator using unique place lifting, the span criterion and an effective degree-zero divisor |
+
+
+## 71. File-level pins for S5 constant-field genus comparison (§6.96)
+
+All four entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicCurve_genusFF_le_of_constantFieldExtension_of_isAlgClosed.lean | cad825e5de17fc500ad9bdb37f61bfdfbf69431c | S5 constant-field genus comparison: upper-extension genus is no greater than the lower function-field genus |
+| P2M/Sol/S_AlgebraicCurve_genusFF_le_of_constantFieldExtension_of_isAlgClosed.lean | 229cede8b8bd4f0da746c775a0eb39e1fe381344 | S5 constant-field genus comparison proof via constant-field place lifting, divisor mapDomain, index-of-specialty and Riemann–Roch dimension equality |
+| Theorems/Thm_AlgebraicCurve_le_genusFF_of_constantFieldExtension_of_isAlgClosed.lean | 940465d32d8a8355aa9bc094a6d0cd41089530cd | S5 constant-field genus comparison: lower function-field genus is no greater than the upper extension genus |
+| P2M/Sol/S_AlgebraicCurve_le_genusFF_of_constantFieldExtension_of_isAlgClosed.lean | deedf87ec2f94ef7b36c5b7e493345d163aa23fa | S5 constant-field genus comparison proof via Stichtenoth genus divisor transport and Riemann–Roch index bounds |

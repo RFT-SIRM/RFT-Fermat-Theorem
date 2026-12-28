@@ -517,3 +517,8 @@ Section 6.94 reviews the Abel–Jacobi converse: residue separation yields a mer
 ## S5 constant-field principality descent (§6.95)
 
 Section 6.95 adds a span criterion for elements of an upper function field that are integral at all places not lifted from the lower field, plus a divisor-principality descent theorem (two theorem/solution pairs, 4 exact pins). The span proof uses a basis over `K(x)`, a base-changed basis over `K'(x')`, trace-dual coordinates and valuation regularity. The parent proof lifts each lower place uniquely, bounds the target divisor by a principal divisor using a Gauss valuation inequality, and concludes from an effective degree-zero divisor. The helper's other direct custom imports are already pinned; their recursive proof bodies remain the next boundary. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 constant-field genus comparison (§6.96)
+
+Section 6.96 adds the two genus comparison inequalities (two theorem/solution pairs, four exact pins) under algebraically closed constants, finite-type function-field generators, compatible scalar towers and curve assumptions. The first direction transports a divisor with zero index of speciality and preserves its degree and Riemann–Roch dimension; the reverse direction transports a Stichtenoth genus divisor and applies the nonnegative index bound. The two solution headers expose six further theorem imports, listed in `docs/NEXT_SESSION.md`; their recursive dependencies remain open. S5 remains PARTIALLY_SOURCE_AUDITED.

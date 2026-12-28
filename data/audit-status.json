@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.95 pins the constant-field principality-descent helper `mem_span_range_algebraMap_of_constantFieldExtension` and its consumer `Divisor.isPrincipal_of_constantFieldExtension` (two theorem/solution pairs, 4 exact pins). The helper uses a finite basis of F over K(x), base-changes it to F' over K'(x'), constructs the trace-dual basis and expresses z as a finite trace sum; valuation hypotheses away from lifted places force each trace coefficient into the lower-field span. The parent uniquely lifts places across the constant-field extension, applies the span representation and a Gauss valuation inequality to bound D by a principal divisor, then uses degree zero and effectivity to prove equality. Its other observed direct custom imports were already pinned. Next recursively inspect the solution bodies of `Place.exists_comap_algebraMap_eq_of_constantFieldExtension`, `Place.mem_range_algebraMap_of_forall_ord_eq_zero_of_isAlgClosed`, `Place.exists_of_valuationSubring`, and `linearIndependent_of_constantFieldExtension`; then continue place ramification/residue, constant-reduction, genus/Riemann–Roch and Frobenius branches. S5 remains PARTIALLY_SOURCE_AUDITED; no external Lean replay is claimed.",
+      "next_action": "Section 6.96 adds the two genus comparison theorem/solution pairs (4 pins): genusFF(K' , F') ≤ genusFF(K , F) and the reverse inequality for algebraically closed constant fields under the finite-type function-field and generation hypotheses. The first transports an index-of-specialty-zero divisor from F to F' and compares degree and Riemann–Roch dimension; the second transports a Stichtenoth genus divisor and uses the index bound to compare the same invariant. The two solution headers expose six further unpinned theorem imports: constant-field place lifting, ell/mapDomain invariance, existence of a divisor with zero transported index, the genus-reached index-zero criterion, degree-one residue places over algebraically closed constants, and finite dimensionality of Riemann–Roch spaces. Audit those six wrapper/solution pairs and their proof bodies next. S5 remains PARTIALLY_SOURCE_AUDITED; this source audit is not the external Lean 4.33.1 replay.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2789,7 +2789,11 @@
         "Theorems/Thm_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension.lean",
         "P2M/Sol/S_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension.lean",
         "Theorems/Thm_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean",
-        "P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean"
+        "P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean",
+        "Theorems/Thm_AlgebraicCurve_genusFF_le_of_constantFieldExtension_of_isAlgClosed.lean",
+        "P2M/Sol/S_AlgebraicCurve_genusFF_le_of_constantFieldExtension_of_isAlgClosed.lean",
+        "Theorems/Thm_AlgebraicCurve_le_genusFF_of_constantFieldExtension_of_isAlgClosed.lean",
+        "P2M/Sol/S_AlgebraicCurve_le_genusFF_of_constantFieldExtension_of_isAlgClosed.lean"
       ],
       "remaining_obligations": [
         "Run the full upstream Lean 4.33.1 replay for the character-lattice/Gram-map/component-group/Kirchhoff-count chain; the source-level Mathlib PID/free-module/dual-basis/determinant/quotient-cardinality layer is now mapped and pinned but has not been independently compiled here.",

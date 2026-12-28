@@ -161,3 +161,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Audited the trace-dual-basis reconstruction, unique place lifting, Gauss valuation inequality and effective degree-zero divisor argument, preserving the curve/function-field and algebraically closed constant-field hypotheses.
 - Confirmed that the helper's remaining direct custom imports were already pinned; their recursive proof bodies remain open for the next pass.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; no full external Lean replay or literature comparison is claimed.
+
+
+### S5 source-audit update — 28 December 2026
+
+- Added four exact source pins for the two genus comparison theorem/solution pairs under algebraically closed constant-field extension (§6.96).
+- Audited both directions: transport of an index-of-speciality-zero divisor, preservation of degree/Riemann–Roch dimension and the Stichtenoth genus-divisor bound.
+- Recorded six further unpinned theorem imports from the two solution headers as the next recursive source-audit frontier.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or literature comparison is claimed.
