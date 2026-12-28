@@ -505,3 +505,10 @@ Section 6.91 adds two ProjSpaceCech definitions and eleven theorem-wrapper/solut
 ## S5 Hecke divisor-map inertia-degree support (§6.92)
 
 Section 6.92 adds the `inertiaDegAlong_eq_one_laurentBaseChange` theorem/solution pair (2 exact pins). Under an algebraically closed coefficient field and an integral Laurent-base-change map, it reduces inertia-degree one to the degree-one target-place result via the multiplicative degree relation. This was the only unpinned custom import in the inspected `heckeDivBar_single_pt` proof header; the helper's other custom imports were already pinned. The selected Hecke map-domain and prime-level-input proof headers have no other missing custom-import pin at this pass. Full theorem-content review, literature comparison and upstream Lean replay remain distinct gates; S5 stays PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 Hecke and Abel–Jacobi proof-body review (§§6.93–6.94)
+
+Section 6.93 reviews the Hecke divisor-map identity and the prime-level input package at proof-body level: a pointwise Hecke divisor formula lifts to finitely supported divisors, an equivariant primitive gives the Abel–Jacobi period relation, and degree zero removes the base-point correction. The `HeckeInputsAlong` theorem explicitly combines alpha/beta integrality, finite-along, beta ramification–inertia, alpha norm formula, characteristic-zero separability and a principal-divisor instance.
+
+Section 6.94 reviews the Abel–Jacobi converse: residue separation yields a meromorphic function with a multiplier; the cusp-form exponential correction kills the multiplier; realization in the Laurent-base-change field converts its meromorphic-order data to divisor valuations; the point-identification theorem handles places in the dictionary image and the realization criterion gives zero order outside it. The five selected solution headers have no unpinned direct custom import in the current registry. These are source-level inspections, not compilation or external kernel replay. S5 remains PARTIALLY_SOURCE_AUDITED.

@@ -32,6 +32,8 @@ The current source-level map and its limits are recorded in [S3 dependency map](
 10. Finish the prime-selection/Chebotarev and Eisenstein-component support chain; compare local hypotheses line-by-line with Ribet Theorem 6.1 and the Neron-model lemmas.
 11. Trace S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism.
 
+Sections 6.93–6.94 now record source-body audits of the Hecke divisor-map theorem, the prime-level `HeckeInputsAlong` bundle and the Abel–Jacobi converse. The converse proof constructs a prescribed-order meromorphic function and removes its multiplier via a cusp-form exponential correction; its five selected solution headers have all direct custom imports pinned. This is not an external Lean replay or a primary-literature comparison. Remaining obligations include constant-field divisor/place/genus/Riemann–Roch/valuation, Frobenius/decomposition, abq-fibre/reduction-surjectivity/degeneracy, Hartogs/sheaf gluing, fppf descent, deeper Mathlib foundations and Chebotarev/Eisenstein/Ribet comparison.
+
 The detailed source route and remaining boundary are recorded in [S5 p-step dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). S5 remains partially source-audited.
 
 ## S5 §6.92 — Hecke divisor-map support

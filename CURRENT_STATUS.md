@@ -22,7 +22,7 @@ An external MIT verification record reports successful checks of three equivalen
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.92 cover Abel–Jacobi/Hecke, valuation/residue, Tate/Frobenius, component-group/Eisenstein, overlap, proper-flat, generic-image/Hartogs, Cech/Leray/Proj and the first Hecke divisor-map support layer. §6.92 adds the `inertiaDegAlong_eq_one_laurentBaseChange` theorem/solution pair (2 exact pins), which closes the only unpinned custom import found in the inspected `heckeDivBar_single_pt` proof header. The selected Hecke map-domain and prime-level-input solution headers now have their direct custom imports pinned; theorem-contract review, deeper proof/literature comparison, Abel–Jacobi converse, constant-field/Frobenius/abq, Hartogs/fppf and external replay remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.94 cover the S5 source map, including Hecke divisor-action support, proper Cech/Leray/Proj and the Abel–Jacobi converse. §§6.93–6.94 review the Hecke map-domain proof and prime-level `HeckeInputsAlong` contracts, then the converse construction of a meromorphic function with prescribed orders and its cusp-form exponential multiplier correction. The five converse solution headers have no unpinned custom imports in the reviewed set and no `sorry`/`admit`/local `axiom` tokens. This is source-level review only: deeper Mathlib transitive closure, primary comparison and external Lean replay remain open. Constant-field/Frobenius/abq, Hartogs/fppf and wider S5 obligations are not complete. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
 Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.92 is `65cdc12a97f610eefc1629760d4710a33c1ae2ed`, Actions run [52182651458](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52182651458) completed successfully on this exact HEAD. The §6.92 commit requires its own exact-HEAD CI check; local CI does not replay the external Lean 4.33.1 project.
+- Last verified green baseline before §§6.93–6.94 is `40a649696c0e001a71d9608b902b0704a2ded0c0`, Actions run [52232367242](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52232367242) completed successfully on this exact HEAD. This workflow validates the registry, repository tests and local statement bridge; it does not replay the external Lean 4.33.1 proof.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates

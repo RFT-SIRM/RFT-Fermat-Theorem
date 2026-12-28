@@ -145,3 +145,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added the exact inertia-degree-one theorem-wrapper/solution pair (two immutable source pins) required by the single-place Hecke divisor-action proof (§6.92).
 - Recurred through the selected Hecke map-domain and prime-level-input solution headers; this pair was the only unpinned custom import found in the inspected set.
 - Kept the full Hecke divisor-map content review, prime-level norm/literature comparison, broader S5 obligations and external Lean 4.33.1 replay open. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+### S5 source-audit update — 28 December 2026
+
+- Completed source-body review of the Hecke divisor-map/Abel–Jacobi lift and the prime-level `HeckeInputsAlong` construction (§6.93), preserving the exact alpha/beta integrality, finiteness, ramification–inertia, norm, separability and principal-divisor hypotheses.
+- Completed source-body review of the Abel–Jacobi converse (§6.94): slash-invariant residue construction, multiplier character, Petersson/cusp-form exponential correction, and valuation recovery from Laurent-base-change realization.
+- Verified that the five selected converse solution headers have no unpinned direct custom imports and scanned the reviewed wrapper/solution text for `sorry`, `admit` and local `axiom` tokens; none were found.
+- These are source-level content checks, not external Lean 4.33.1 replay or primary-literature verification. S5 remains PARTIALLY_SOURCE_AUDITED.
