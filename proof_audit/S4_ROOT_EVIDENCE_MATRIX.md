@@ -8,7 +8,7 @@
 
 This matrix records the exact S4 contracts and the composition used by the pinned root proof. It is a static review of the named declarations and selected proof bodies at the immutable upstream revision. It is not a rebuild of the external Lean project, a complete transitive audit of the deformation/Hecke/patching infrastructure, or a proof that the restricted formal theorems are equivalent to Wiles's general theorems.
 
-**S4 remains PARTIALLY_SOURCE_AUDITED.** The root route and its two branches are now explicit. The direct deformation-ring/Hecke/patching support wrappers identified below are not all represented in this repository's source-pin registry, and the exact hypothesis-by-hypothesis comparison with Wiles and Taylor–Wiles remains open.
+**S4 remains PARTIALLY_SOURCE_AUDITED.** The root route and its two branches are explicit. The bounded direct proof-body crosswalk is complete: 16 theorem/solution pairs and three supporting definitions are registered and their contents inspected (see §6 and [PINNED_SOURCES §121](../references/PINNED_SOURCES.md)). The remaining work is the exact Wiles/Taylor–Wiles hypothesis comparison and any deeper transitive dependency shown to be material; no complete dependency closure or theorem equivalence is claimed.
 
 ## 1. Formal predicates: what the source actually calls modularity
 
