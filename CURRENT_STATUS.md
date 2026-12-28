@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.99 is `d8edfaa96cf675eb00facdd484f8693edeaaa54a`, Actions run [52235422610](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52235422610) completed successfully on this exact SHA. The §6.99 HEAD `60d1fc74b2de89b9c98818cc5b69196ff468f50d` has Actions run [52235668548](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52235668548) currently in progress. The workflow validates the registry, repository tests and local statement bridge; it does not replay the external Lean 4.33.1 proof.
+- Last verified green baseline before the handoff refresh is `60d1fc74b2de89b9c98818cc5b69196ff468f50d`, Actions run [52235668548](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52235668548) completed successfully on this exact SHA. The current handoff/status commit `efd44124dbea3edc92110dce20ba7317059458be` has Actions run [52235784656](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52235784656) in progress at the last check. The workflow validates the registry, repository tests and local statement bridge; it does not replay the external Lean 4.33.1 proof.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates
