@@ -4237,3 +4237,25 @@ Six exact source blobs (three theorem/solution pairs) are pinned at `anthropics/
 | `P2M/Sol/S_ModularCurve_exists_smoothProperModel_jZero_relCurve_finiteMapData_ratCurveModel.lean` | `97b21dd19ee005ac3295742226a5eac345e286e8` | §6.134 Igusa-chart construction of the smooth proper J-zero model proof |
 | `Theorems/Thm_ModularCurve_isCurveOver_modularFunctionFieldFullC.lean` | `41173fb5673fba0c827f5677d0e852bf629673b6` | §6.134 curve-over property for the full modular function field wrapper |
 | `P2M/Sol/S_ModularCurve_isCurveOver_modularFunctionFieldFullC.lean` | `b07f980fc84035bd9f8e5ea78a777c2aba667c35` | §6.134 curve-over property for the full modular function field proof |
+
+
+## 106. Relative Picard representability, finite-etale charts and Abel-Jacobi group law (§6.135)
+
+Fourteen exact source blobs (seven theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. They are the direct theorem imports of the relative Jacobian construction from finite-map data: Zariski sheaf property of the relative Picard presheaf, open representability charts, properness/geometric connectedness and smoothness of the relative Picard, finite-etale chart sections, finite-etale descent of representability, etale reducedness, and the Abel-Jacobi relative group law. All selected source files match the immutable snapshot and contain no `sorry`, `admit`, `axiom` or `unsafe` token. The next proof layer remains open and is recorded in the S5 machine status.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_algEquivZeroCut_of_finiteMapData_of_isReduced.lean` | `6a35be29cef4a0dc9046eb327bd9c1eb32141501` | §6.135 relative Picard representability from finite-map data wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_algEquivZeroCut_of_finiteMapData_of_isReduced.lean` | `fd32efb3926529bb6aaf8c5f0298402e2915e47c` | §6.135 relative Picard representability and zero-cut construction proof |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_exists_finite_etale_hasChartSections_of_finiteMapData.lean` | `e95456f215bc99748623557c2a4b96eddf9a1c18` | §6.135 finite-etale chart sections for the relative Picard wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_finite_etale_hasChartSections_of_finiteMapData.lean` | `9a600affebaeb84f3fc3403eb20950cf32c98c3d` | §6.135 Riemann-Roch chart sections over finite-etale covers proof |
+| `Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_FiniteMapData_exists_baseChange.lean` | `8cc5ba02e7905b7aa863f69e2414ec3695265804` | §6.135 smooth proper finite-map curve data base-change wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_FiniteMapData_exists_baseChange.lean` | `b0e91012f6551a3cdc3d3cf32668a71e58b7a729` | §6.135 smooth proper finite-map curve data base-change proof |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_exists_isAffineOpen_of_representsRelSubPic_algEquivZeroCut_of_finiteMapData.lean` | `0ba29058cd597305db41f549335f3d3e4025a905` | §6.135 affine-open representability locus for the relative Picard wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_isAffineOpen_of_representsRelSubPic_algEquivZeroCut_of_finiteMapData.lean` | `2775dcaeb1d980e23f31172951cc883c5f69d447` | §6.135 affine-open representability locus proof |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_of_finite_etale_descent_of_finiteMapData.lean` | `d3030f8649e96275bd2d259e73eb8fef580ee9de` | §6.135 relative Picard representability by finite-etale descent wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_of_finite_etale_descent_of_finiteMapData.lean` | `53fa55829a811b4892e5d867df78784173ed384c` | §6.135 representability descent along finite-etale covers proof |
+| `Theorems/Thm_Algebra_Etale_isReduced_of_isReduced_of_isNoetherianRing.lean` | `90a0b4caa899ca43c3ac104b2b2efedffb653658` | §6.135 reducedness preservation for etale algebras over Noetherian rings wrapper |
+| `P2M/Sol/S_Algebra_Etale_isReduced_of_isReduced_of_isNoetherianRing.lean` | `eab1ce6b866e5daa3bb340ccd7ef91adc734d5d2` | §6.135 etale reducedness proof |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_exists_relativeGroupLaw_abelJacobi_of_representsRelSubPic.lean` | `46242f687c7bab97ada98dcc496a32ecdfc65768` | §6.135 relative group law on the relative Picard via Abel-Jacobi wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_relativeGroupLaw_abelJacobi_of_representsRelSubPic.lean` | `314e414be43337c8188f2afeb2b41a96c1e3e16f` | §6.135 relative Picard group law and Abel-Jacobi construction proof |

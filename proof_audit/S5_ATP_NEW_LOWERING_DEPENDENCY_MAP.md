@@ -1915,3 +1915,10 @@ This closes only the compact dimension/counting/rank subgraph. Twenty-one theore
 Section 6.134 adds three theorem/solution pairs (six source blobs) at the immutable FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`: relative Jacobian existence from smooth relative-dimension-one finite-map data, the smooth proper model of the J-zero modular curve, and the curve-over property for the full modular function field. These are the immediate theorem dependencies of the J-zero abelian-scheme property bundle. All six SHAs match the immutable source tree.
 
 The first proof exposes seven missing theorem dependencies around relative-Picard representability, finite-etale chart sections, base-change, affine opens, finite-etale descent, reducedness and the relative Picard group law. The second proof exposes eight missing Igusa/chart/fibre-model declarations. The exact fifteen names are recorded in `data/audit-status.json`. This source boundary does not establish the model transitively. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 62. Relative Picard, finite-etale chart sections and Abel-Jacobi group law (§6.135)
+
+Section 6.135 adds seven theorem/solution pairs (14 source blobs) at the fixed FLT snapshot. They close the direct theorem imports of the relative Jacobian existence proof: relative Picard Zariski sheaf and open-chart representability, properness/geometric connectedness, smoothness, finite-etale chart sections, representability descent, etale reducedness, and the Abel-Jacobi relative group law. The selected source blobs match the upstream tree and contain no `sorry`, `admit`, `axiom` or `unsafe` token.
+
+The proof bodies expose the next unpinned imports: sheaf/representability and affine-limit criteria, Riemann-Roch/finite-etale chart sections, Cartier-divisor graph and universality/invertibility lemmas, Poincare pullback compatibility and point/ Picard equivalences. Exact module names are in `data/audit-status.json`. This closes one source layer, not the full relative Jacobian or abelian-scheme model. S5 remains **PARTIALLY_SOURCE_AUDITED**.

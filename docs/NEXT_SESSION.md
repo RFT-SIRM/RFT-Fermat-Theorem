@@ -378,3 +378,10 @@ The remaining 21 theorem imports are the larger J-zero model/abelian-scheme cons
 ## §6.134 — J-zero abelian-scheme model boundary
 
 Pinned the three direct theorem/solution dependencies of the J-zero abelian-scheme property bundle: relative Jacobian existence, smooth proper model construction for the J-zero modular curve and the curve-over property for the full modular function field. Exact wrapper/solution SHAs match the immutable upstream snapshot. Their direct custom theorem imports expose fifteen missing lower dependencies: seven Picard representability/descent/group-law declarations and eight Igusa/characteristic-p fibre model declarations. The exact names are in the S5 machine audit. This pins the immediate model boundary only; no transitive model construction is claimed. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## §6.135 — Relative Picard and finite-etale support
+
+Pinned seven theorem/solution pairs (14 exact blobs) at upstream FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. These close the direct theorem imports of the relative Jacobian construction: relative Picard representability from finite-map data; Zariski sheaf property; open representability charts; properness/geometric connectedness; smoothness; finite-etale chart-section existence and representability descent; etale reducedness; and the Abel-Jacobi relative group law.
+
+The next import layer contains representability/sheaf criteria, affine-limit local finite presentation/surjectivity, Riemann-Roch chart-section theorems, finite-etale descent, Cartier-divisor universality and invertibility, plus Poincare/Abel-Jacobi compatibility. The exact missing module names are in `data/audit-status.json`. After this Picard subgraph, continue the eight open Igusa chart/generic-fibre/fibre-model theorem declarations. No transitive closure or external Lean 4.33.1 replay is claimed.

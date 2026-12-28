@@ -470,3 +470,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added six exact pins for three theorem/solution pairs directly imported by the J-zero abelian-scheme property bundle: relative Jacobian existence, smooth proper J-zero modular curve model, and the full modular-function-field curve-over property.
 - Verified source blob SHA against the immutable upstream snapshot and scanned selected proof bodies; no `sorry`, `admit`, `axiom` or `unsafe` token was found.
 - Fifteen lower theorem imports remain open, including relative-Picard representability/descent and Igusa chart/fibre-model dependencies. This is an immediate source boundary, not a transitive model closure.
+
+
+### S5 relative Picard and finite-etale dependency layer — 28 December 2026 (§6.135)
+
+- Added fourteen exact source pins for seven theorem/solution pairs directly imported by the relative Jacobian construction.
+- The layer covers relative Picard representability, Zariski sheaf property, open charts, properness/geometric connectedness, smoothness, finite-etale chart sections and descent, etale reducedness and the Abel-Jacobi relative group law.
+- Exact wrapper/solution blobs match the immutable upstream source; selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+- Deeper representability, Riemann-Roch, Cartier-divisor and Poincare compatibility imports remain open; external Lean 4.33.1 replay remains NOT_RUN.

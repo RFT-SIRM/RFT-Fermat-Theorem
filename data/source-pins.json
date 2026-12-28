@@ -1323,6 +1323,11 @@
           "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of etale algebras over integrally closed domains are domains and integrally closed (proof)"
         },
         {
+          "path": "P2M/Sol/S_Algebra_Etale_isReduced_of_isReduced_of_isNoetherianRing.lean",
+          "blob_sha": "eab1ce6b866e5daa3bb340ccd7ef91adc734d5d2",
+          "role": "§6.135 etale reducedness proof"
+        },
+        {
           "path": "P2M/Sol/S_Algebra_Etale_natCard_algHom_eq_finrank_of_isAlgClosed.lean",
           "blob_sha": "9336e426143c0a0124911ee89115cafd432d5449",
           "role": "Geometric points/rank proof"
@@ -3568,9 +3573,19 @@
           "role": "§6.129: affine-open algebra-equivalence and stage transport proof"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_finite_etale_hasChartSections_of_finiteMapData.lean",
+          "blob_sha": "9a600affebaeb84f3fc3403eb20950cf32c98c3d",
+          "role": "§6.135 Riemann-Roch chart sections over finite-etale covers proof"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_forall_basis_pushforward_dualNumberThickening_of_forall_basis.lean",
           "blob_sha": "c8f0d8ec003376b92112ea8cb97bf11b01a5d216",
           "role": "§6.128: Basis transport through the dual-number thickening proof"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_isAffineOpen_of_representsRelSubPic_algEquivZeroCut_of_finiteMapData.lean",
+          "blob_sha": "2775dcaeb1d980e23f31172951cc883c5f69d447",
+          "role": "§6.135 affine-open representability locus proof"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_isFrameOn_and_map_eq_oneAddEpsMul_smul_of_nonempty_pullback_iso_unit.lean",
@@ -3581,6 +3596,21 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_isFrameOn_normModule_and_map_eq_oneAddEpsMul_trace_smul.lean",
           "blob_sha": "9d7ed0d7703df4db774b9095acfcab53420ded5a",
           "role": "§6.128: Norm-module frame identity from trace and transition data"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_relativeGroupLaw_abelJacobi_of_representsRelSubPic.lean",
+          "blob_sha": "314e414be43337c8188f2afeb2b41a96c1e3e16f",
+          "role": "§6.135 relative Picard group law and Abel-Jacobi construction proof"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_algEquivZeroCut_of_finiteMapData_of_isReduced.lean",
+          "blob_sha": "fd32efb3926529bb6aaf8c5f0298402e2915e47c",
+          "role": "§6.135 relative Picard representability and zero-cut construction proof"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_of_finite_etale_descent_of_finiteMapData.lean",
+          "blob_sha": "53fa55829a811b4892e5d867df78784173ed384c",
+          "role": "§6.135 representability descent along finite-etale covers proof"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_existsUnique_eq_appLE_add_eps_mul_appLE_of_isAffineOpen.lean",
@@ -4536,6 +4566,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_SmoothOfRelativeDimension_topologicalKrullDim_le.lean",
           "blob_sha": "b18282f3dec500477f08d53be0c1bdb865cba37b",
           "role": "§6.128: Krull-dimension bound from standard smoothness and Kähler differentials"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_FiniteMapData_exists_baseChange.lean",
+          "blob_sha": "b0e91012f6551a3cdc3d3cf32668a71e58b7a729",
+          "role": "§6.135 smooth proper finite-map curve data base-change proof"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_SplitTorus_moduleFinite_and_finrank_sections_preimage_opensRange_schemeKer_eq_pow.lean",
@@ -9023,6 +9058,11 @@
           "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of etale algebras over integrally closed domains are domains and integrally closed (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_Algebra_Etale_isReduced_of_isReduced_of_isNoetherianRing.lean",
+          "blob_sha": "90a0b4caa899ca43c3ac104b2b2efedffb653658",
+          "role": "§6.135 reducedness preservation for etale algebras over Noetherian rings wrapper"
+        },
+        {
           "path": "Theorems/Thm_Algebra_Etale_natCard_algHom_eq_finrank_of_isAlgClosed.lean",
           "blob_sha": "732731bc8ac093bfa3f5e9817df678f3e9ebe785",
           "role": "Finite etale algebra map count wrapper"
@@ -11268,9 +11308,19 @@
           "role": "§6.129: affine-open stage algebra equivalence after base change wrapper"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_finite_etale_hasChartSections_of_finiteMapData.lean",
+          "blob_sha": "e95456f215bc99748623557c2a4b96eddf9a1c18",
+          "role": "§6.135 finite-etale chart sections for the relative Picard wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_forall_basis_pushforward_dualNumberThickening_of_forall_basis.lean",
           "blob_sha": "ec2afb462ac9a1682da5cc14427c81ea67faaba6",
           "role": "§6.128: Basis transport to the dual-number thickening wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_isAffineOpen_of_representsRelSubPic_algEquivZeroCut_of_finiteMapData.lean",
+          "blob_sha": "0ba29058cd597305db41f549335f3d3e4025a905",
+          "role": "§6.135 affine-open representability locus for the relative Picard wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_isFrameOn_and_map_eq_oneAddEpsMul_smul_of_nonempty_pullback_iso_unit.lean",
@@ -11281,6 +11331,21 @@
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_isFrameOn_normModule_and_map_eq_oneAddEpsMul_trace_smul.lean",
           "blob_sha": "8d8c43a098c9b74e0cffbb3193eab10081305ea2",
           "role": "§6.128: Norm-module frame/trace comparison wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_relativeGroupLaw_abelJacobi_of_representsRelSubPic.lean",
+          "blob_sha": "46242f687c7bab97ada98dcc496a32ecdfc65768",
+          "role": "§6.135 relative group law on the relative Picard via Abel-Jacobi wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_algEquivZeroCut_of_finiteMapData_of_isReduced.lean",
+          "blob_sha": "6a35be29cef4a0dc9046eb327bd9c1eb32141501",
+          "role": "§6.135 relative Picard representability from finite-map data wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_representsRelSubPic_of_finite_etale_descent_of_finiteMapData.lean",
+          "blob_sha": "d3030f8649e96275bd2d259e73eb8fef580ee9de",
+          "role": "§6.135 relative Picard representability by finite-etale descent wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_existsUnique_eq_appLE_add_eps_mul_appLE_of_isAffineOpen.lean",
@@ -12236,6 +12301,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_SmoothOfRelativeDimension_topologicalKrullDim_le.lean",
           "blob_sha": "0db39c07107f2cd7e0221c49679d7745ce487cf7",
           "role": "§6.128: Smooth relative-dimension to topological Krull-dimension wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_FiniteMapData_exists_baseChange.lean",
+          "blob_sha": "8cc5ba02e7905b7aa863f69e2414ec3695265804",
+          "role": "§6.135 smooth proper finite-map curve data base-change wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_SplitTorus_moduleFinite_and_finrank_sections_preimage_opensRange_schemeKer_eq_pow.lean",

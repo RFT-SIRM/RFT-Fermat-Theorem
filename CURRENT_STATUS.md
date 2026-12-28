@@ -86,3 +86,8 @@ The joint-zero abq-fibre/toric-kernel argument and both lower-level torsion rout
 ## Current S5 state after §6.134 — 28 December 2026
 
 §6.134 pins the three direct theorem/solution dependencies of the J-zero abelian-scheme property bundle: relative Jacobian existence, the smooth proper J-zero modular-curve model and the full modular-function-field curve-over theorem. This adds **three pairs (six files)**: **3,322** external FLT pins, **3,040** unique S5 paths and **115** Mathlib pins. The model-construction proofs still have fifteen unpinned theorem imports; these are listed in `data/audit-status.json`. The model branch is therefore not transitively closed. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.
+
+
+## Current S5 state after §6.135 — 28 December 2026
+
+§6.135 adds **seven theorem/solution pairs (14 files)** directly beneath the relative Jacobian/abelian-scheme model construction: relative Picard representability, Zariski sheaf property, open charts, properness/geometric connectedness, smoothness, finite-etale chart sections/descent, etale reducedness and Abel-Jacobi group law. Registry counts are now **3,336** external FLT source pins, **3,054** unique S5 source paths and **115** Mathlib file pins. These direct model imports now resolve to pins. Their next representability/Riemann–Roch/Cartier-divisor/Abel-Jacobi dependencies remain open and are listed in `data/audit-status.json`. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.
