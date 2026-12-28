@@ -127,3 +127,26 @@ S3 remains PARTIALLY_SOURCE_AUDITED. This pass clarifies the modular-curve/Eisen
 ## Root-contract crosswalk
 
 The exact S3 root declarations, their theorem contracts, the p ≥ 17 branch, and the local p = 2 inertia/branch-swap composition are consolidated in [S3_ROOT_EVIDENCE_MATRIX.md](S3_ROOT_EVIDENCE_MATRIX.md). This does not close the remaining transitive dependencies described above.
+
+## 5. Direct source crosswalk — bounded update
+
+The selected direct theorem and solution bodies are pinned in [PINNED_SOURCES.md §122](../references/PINNED_SOURCES.md). This closes the direct interfaces, not the lower constructors instantiating their material hypotheses.
+
+| Direct support | Verified role | Remaining lower boundary |
+|---|---|---|
+| `eisensteinQuotientInvariantsFiniteAt...of_fg_of_isTorsion` | Finite generation plus pointwise torsion yields a finite invariant subgroup via a common annihilator and finite `ZMod N` module. | Finite-generation and torsion constructors below the rational Eisenstein quotient. |
+| `eisensteinQuotientRational_isTorsion...` + `exists_jKummerRow_admissibleChain...v5` | Constructs q-primary Kummer rows, admissible trivial/cyclotomic filtrations and H⁰/H¹ growth bounds; combines per-prime stabilization and a Hecke scalar. | Néron/Fppf sheaf existence, device/growth/H⁰ constructors, q=2 package and per-prime localization/Hecke support. |
+| `cuspidalClassSurvives...of_inputs` | Combines nonzero cuspidal class, Eisenstein annihilation and kernel/torsion disjointness. | Classical hypothesis comparison for Eisenstein quotient/cuspidal class. |
+| `heckeDivBar...` and `heckePic0Bar...` | Compute distinct-prime action `(1+ℓ)` and p-self action `1`, then transfer to Pic⁰. | No additional root-level gap is recorded for these selected action identities. |
+| `mazurQuotientSpecialization...doorV2` + `exists_jZeroGoodReductionSpecialization...` | Build and consume specialization map, torsion bijectivity, finite Pic⁰ torsion, Raynaud and cusp-rule predicates. | Lower characteristic-ℓ fibre-model constructors and Raynaud/PlaceSpecialization implementations. |
+| `tateCuspCriterion_jQuotVelu` and Vélu valuation inputs | Exact discriminant/product formula, c₄ unit valuation and toric/non-toric product-valuation alternatives yield cusp criterion. | Retain exact pinned Vélu boundary; no independent replay of full algebra development is claimed. |
+| p=2 critical-centre, discriminant, torsion-power and branch-ne addition results | Record node valuation, discriminant equality, torsion-point power relation and chord branch criterion. | Lower Kummer inertia-field automorphism lift and NodeChord slope/residue group-law support. |
+
+### S3 bounded residual boundary
+
+1. Finish only Néron/Fppf/Kummer constructor family (`hasJZeroNeronPrimaryTorsionSheaf_of_dvd`, device, growth, H⁰-bound and open-action/admissible-chain constructors), q=2 package and per-prime localization/Hecke scalar inputs.
+2. Finish characteristic-ℓ fibre-model/Raynaud/PlaceSpecialization support used to instantiate the four specialization predicates.
+3. Finish local p=2 field-automorphism lift and exact NodeChord slope/residue dependencies.
+4. Complete primary-source hypothesis comparison for Mazur's Eisenstein quotient, Ribenboim's quintic descent and the published regular-prime proof architecture.
+
+Do not recursively pin routine imports. Reopen a source only where it supplies one of these named material fields or resolves a specific classical hypothesis comparison.

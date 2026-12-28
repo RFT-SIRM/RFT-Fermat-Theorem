@@ -103,6 +103,67 @@ class ProjectIntegrityTests(unittest.TestCase):
         self.assertIn("S3 root-contract matrix", claim["next_step"])
 
 
+    def test_s3_direct_support_crosswalk_matches_exact_pinned_sources(self) -> None:
+        matrix = (ROOT / "proof_audit/S3_ROOT_EVIDENCE_MATRIX.md").read_text(encoding="utf-8")
+        self.assertIn("KummerPackageV5", matrix)
+        self.assertIn("TorsBijFor", matrix)
+        self.assertIn("valuation_pow_eq_of_torsion_of_not_inZeroComponentAt", matrix)
+        self.assertIn("S3 remains PARTIALLY_SOURCE_AUDITED", matrix)
+        pins = json.loads((ROOT / "data/source-pins.json").read_text(encoding="utf-8"))
+        source = next(item for item in pins["sources"] if item["id"] == "anthropic-flt-lean")
+        by_path = {item["path"]: item["blob_sha"] for item in source["files"]}
+        expected = {
+            "Theorems/Thm_ModularCurve_eisensteinQuotientInvariantsFiniteAt_heckeModuleBar_of_fg_of_isTorsion.lean": "2db2c94a33da372d748d9d447332761553075216",
+            "P2M/Sol/S_ModularCurve_eisensteinQuotientInvariantsFiniteAt_heckeModuleBar_of_fg_of_isTorsion.lean": "64ad79223d5aacd99cb6eafa4abfea60ad08a399",
+            "Theorems/Thm_ModularCurve_cuspidalClassSurvives_heckeModuleBar_of_inputs.lean": "9601de53c08ce803933bb3cea57ec742baa8c502",
+            "P2M/Sol/S_ModularCurve_cuspidalClassSurvives_heckeModuleBar_of_inputs.lean": "63c3b4a6ba141e13561fb9e71ae33251d4222d19",
+            "Theorems/Thm_ModularCurve_eisensteinIdeal_smul_cuspidalClass_heckeModuleBar.lean": "34f4e25e2e7b3516bb26b6a54ffce72d407fd1ea",
+            "P2M/Sol/S_ModularCurve_eisensteinIdeal_smul_cuspidalClass_heckeModuleBar.lean": "f9298012564dd0c1f2b6b6bd181358e20fa205bc",
+            "Theorems/Thm_ModularCurve_eisensteinKernelSubmodule_disjoint_eisensteinTorsion_heckeModuleBar.lean": "322627667c6b5a034178f524aea5e27070babe30",
+            "P2M/Sol/S_ModularCurve_eisensteinKernelSubmodule_disjoint_eisensteinTorsion_heckeModuleBar.lean": "86b71e3b426f307d50e7824fc2f18a8dc541e5c9",
+            "Theorems/Thm_ModularCurve_mazurQuotientSpecialization_heckeModuleBar_of_doorV2.lean": "8ac0876bdb2f4948c258d4b978f7f3efd65cf5e7",
+            "P2M/Sol/S_ModularCurve_mazurQuotientSpecialization_heckeModuleBar_of_doorV2.lean": "20170f2d0de50a6b528b2aa4db3fdef2c3fd2a34",
+            "Theorems/Thm_ModularCurve_exists_jZeroGoodReductionSpecialization_doorPredicates.lean": "df7ff12c66cfed943d6a7a354acc3c0a444b5b74",
+            "P2M/Sol/S_ModularCurve_exists_jZeroGoodReductionSpecialization_doorPredicates.lean": "27e11aae2b96f7c0ba93e25cdf4fc5be862b7992",
+            "Theorems/Thm_ModularCurve_exists_jKummerRow_admissibleChain_bounded_heckeModuleBar_v5.lean": "49c5ee36b51a3f220878622b87894f84e0b7d913",
+            "P2M/Sol/S_ModularCurve_exists_jKummerRow_admissibleChain_bounded_heckeModuleBar_v5.lean": "c195b82774152561e7b02f9fa77f19db1b8f289b",
+            "Theorems/Thm_ModularCurve_eisensteinQuotientRational_isTorsion_heckeModuleBar.lean": "d1397b4a786ab8b8183f8d7d6e7513b8194d4958",
+            "P2M/Sol/S_ModularCurve_eisensteinQuotientRational_isTorsion_heckeModuleBar.lean": "0c0b32a71499702136da3547615671d819912198",
+            "Theorems/Thm_ModularCurve_eisensteinQuotientRational_isTorsion_heckeModuleBar_of_perPrimeFinite.lean": "60ead3cc368f484f6620cfcaed5d81f7f8637fb0",
+            "P2M/Sol/S_ModularCurve_eisensteinQuotientRational_isTorsion_heckeModuleBar_of_perPrimeFinite.lean": "454492f9a51b6481ab98e8d3ce842e6656760fdf",
+            "Theorems/Thm_ModularCurve_heckeDivBar_cuspidalDivisor_of_prime.lean": "28c7449a6c1d483406bab16512d6f979b74b5d69",
+            "P2M/Sol/S_ModularCurve_heckeDivBar_cuspidalDivisor_of_prime.lean": "d1780e42d832598b2c70051d9248edd1d34d0c6b",
+            "Theorems/Thm_ModularCurve_heckeDivBar_cuspidalDivisor_self_of_prime.lean": "cb3373b4e90b1ecb9319b2b70b5eb6deb1c9043c",
+            "P2M/Sol/S_ModularCurve_heckeDivBar_cuspidalDivisor_self_of_prime.lean": "4075f691e7f8cdd246c563bc92c28baf957ddab2",
+            "Theorems/Thm_ModularCurve_heckePic0Bar_cuspidalClass.lean": "02f20507603a1d3655173781c09fa0cc605980a6",
+            "P2M/Sol/S_ModularCurve_heckePic0Bar_cuspidalClass.lean": "4b2a46fe2f546473f3eb3746e11532f89b3d0f88",
+            "Theorems/Thm_ModularCurve_heckePic0Bar_cuspidalClass_self.lean": "399c07644d39ee42d6d64f50026a01421c874705",
+            "P2M/Sol/S_ModularCurve_heckePic0Bar_cuspidalClass_self.lean": "11b346e690a434cd078a09f018ce7f94ebbe7dbd",
+            "Theorems/Thm_WeierstrassCurve_veluQuotient_oddOrderSummingSet_discriminant_prod_veluU_pow.lean": "d3a11369d406cc8dd079c62cb68ef15f8ebc53e4",
+            "P2M/Sol/S_WeierstrassCurve_veluQuotient_oddOrderSummingSet_discriminant_prod_veluU_pow.lean": "0c42a9282f1033d6d64cc213bb1f7c7c52b17d1e",
+            "Theorems/Thm_WeierstrassCurve_valuation_prod_veluU_oddOrderSummingSet_of_multiplicative.lean": "1172edb13853373e316d635746fb06321b1872d4",
+            "P2M/Sol/S_WeierstrassCurve_valuation_prod_veluU_oddOrderSummingSet_of_multiplicative.lean": "ab3a0dd4ff56f94ffde05be3e8aa3101d9c6929d",
+            "Theorems/Thm_WeierstrassCurve_valuation_veluQuotient_oddOrderSummingSet_c4_of_multiplicative.lean": "ea773524e0a277cc460da87cb4b9e59932f86057",
+            "P2M/Sol/S_WeierstrassCurve_valuation_veluQuotient_oddOrderSummingSet_c4_of_multiplicative.lean": "3cc425db800fb824f7030fb6592f50b7f6b8dde8",
+            "Theorems/Thm_WeierstrassCurve_exists_criticalCentre_of_multiplicativeReduction.lean": "72a10fb796ab0b6100d5d0d7e307722fcc00012d",
+            "P2M/Sol/S_WeierstrassCurve_exists_criticalCentre_of_multiplicativeReduction.lean": "e3a454fddddd39651f2791c4a538ec90c9e926d4",
+            "Theorems/Thm_WeierstrassCurve_valuation_pow_eq_of_torsion_of_not_inZeroComponentAt.lean": "2abcea2bade6b27952678df48b5fe02d9b888cab",
+            "P2M/Sol/S_WeierstrassCurve_valuation_pow_eq_of_torsion_of_not_inZeroComponentAt.lean": "94e0bb0c302237deddfc439eca64e6321c1f553c",
+            "Theorems/Thm_WeierstrassCurve_valuation_discriminant_eq_of_criticalCentre.lean": "4258bbee3a3bf608dc124fb3105a45116f2f78d0",
+            "P2M/Sol/S_WeierstrassCurve_valuation_discriminant_eq_of_criticalCentre.lean": "44b470a7f315fed83d13d4896c70308bb1754d63",
+            "Theorems/Thm_WeierstrassCurve_inZeroComponentAt_add_of_level_eq_of_branch_ne.lean": "9fd9e11ec7f60c7347b5fe9acf78e6f7013e8b18",
+            "P2M/Sol/S_WeierstrassCurve_inZeroComponentAt_add_of_level_eq_of_branch_ne.lean": "3d072d79d3734a624a6571e2af048f28b902b5d6",
+            "Theorems/Thm_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean": "fb10d2f9caca49fd2e816757bf92393ebc70f701",
+            "P2M/Sol/S_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean": "e9e776579e5cd983151c88a29bc0d3d151caa68a",
+            "Definitions/Def_ModularCurve_JZeroGoodReductionV2.lean": "1e38caad7bad75b851724e5f6d8bf91688ed26fa",
+            "Definitions/Def_ModularCurve_StepThreeDoorPredicates.lean": "d334d837c36c1223b055d934fe38c79ee9f2817c",
+            "Definitions/Def_MazurAdmissible_GaloisModule.lean": "f97a1aafbc240bb60d21be894f8e175983ef95ce",
+            "Definitions/Def_ModularCurve_JZeroNeronPrimaryTorsionSheaf.lean": "3b44af7bb798e21de036d4460c89e4a07688d13a",
+            "Definitions/Def_ModularCurve_FppfKummerInterface.lean": "56ec2f71e1fd1b44008a5dac5551755e42d46d86",
+        }
+        for path, sha in expected.items():
+            self.assertEqual(by_path.get(path), sha)
+
     def test_s3_root_evidence_matrix_matches_exact_pinned_wrappers(self) -> None:
         matrix = (ROOT / "proof_audit/S3_ROOT_EVIDENCE_MATRIX.md").read_text(encoding="utf-8")
         self.assertIn("FreyPackage.Mazur_Frey", matrix)
@@ -120,6 +181,54 @@ class ProjectIntegrityTests(unittest.TestCase):
             "Theorems/Thm_FreyPackage_frey_reducible_hasCofixedLine.lean": "17feeec2346da9d8b051ce73666c11d50a32ad74",
             "Theorems/Thm_FreyPackage_frey_no_cofixed_small.lean": "de035b3700dd399d375f168efa346afbc0e3c9bc",
             "Theorems/Thm_FreyPackage_frey_no_cofixed_eleven.lean": "759c572124017f1221af929d59274c6e2cb6e8cf",
+        }
+        for path, sha in expected.items():
+            self.assertEqual(by_path.get(path), sha)
+
+    def test_s4_direct_support_crosswalk_matches_exact_pinned_sources(self) -> None:
+        matrix = (ROOT / "proof_audit/S4_ROOT_EVIDENCE_MATRIX.md").read_text(encoding="utf-8")
+        self.assertIn("W3Glue.exists_curveBridgeResidual", matrix)
+        self.assertIn("quadratic field", matrix.lower())
+        self.assertIn("S4 remains PARTIALLY_SOURCE_AUDITED", matrix)
+        pins = json.loads((ROOT / "data/source-pins.json").read_text(encoding="utf-8"))
+        source = next(item for item in pins["sources"] if item["id"] == "anthropic-flt-lean")
+        by_path = {item["path"]: item["blob_sha"] for item in source["files"]}
+        expected = {
+            "Theorems/Thm_FLT_No2BridgeWiring_weightOneNewformExists_levelAtThree_not_cube_dvd.lean": "45a4edb2d3c2cf5ae08e153be5de8c0a6256ba92",
+            "P2M/Sol/S_FLT_No2BridgeWiring_weightOneNewformExists_levelAtThree_not_cube_dvd.lean": "eba88fdc95d240c88f2a297ec571bb09f2853a35",
+            "Theorems/Thm_FLT_AbstractIntegralStructure_exists_weight_two_eigenform_congruent_of_isLatticeRealized.lean": "122befe0ba0e03ee32c449616ee798df8f4416d8",
+            "P2M/Sol/S_FLT_AbstractIntegralStructure_exists_weight_two_eigenform_congruent_of_isLatticeRealized.lean": "e9a2553778fa0e5972a5ee4e315264ea571951f2",
+            "Theorems/Thm_WeierstrassCurve_exists_heckeGaloisRepDatum_of_isResiduallyModularOfLevel_capped.lean": "7612ad9d43ac304212b63b1e7c3cecaccef862e5",
+            "P2M/Sol/S_WeierstrassCurve_exists_heckeGaloisRepDatum_of_isResiduallyModularOfLevel_capped.lean": "be00efb9b05a43c125740c713f29aa4176fe9d60",
+            "Theorems/Thm_CuspForm_exists_galoisRep_of_point.lean": "ed0943eaf4c1f491fbd5f7f6e92c89c14c01d076",
+            "P2M/Sol/S_CuspForm_exists_galoisRep_of_point.lean": "875c3e5b98af6211ef1b3f89854ae619be60bb60",
+            "Theorems/Thm_CuspForm_exists_heckeGaloisRepDatum_pi_eq_and_isUnramifiedAt_of_exists_galoisRep_of_point.lean": "26109fa50b03405cd685fbd35ea1af9d8edff490",
+            "P2M/Sol/S_CuspForm_exists_heckeGaloisRepDatum_pi_eq_and_isUnramifiedAt_of_exists_galoisRep_of_point.lean": "d15e2a857db2c5341db766977ee8f396e18402a6",
+            "Theorems/Thm_CuspForm_HeckeGaloisRepDatum_residual_isEquiv_baseChangeAlong_residualGaloisRepOf.lean": "026368351a6dbc1aeb0b11841f3070a922846b2c",
+            "P2M/Sol/S_CuspForm_HeckeGaloisRepDatum_residual_isEquiv_baseChangeAlong_residualGaloisRepOf.lean": "876297e79256732ca20475e5c887ca80b78feafa",
+            "Theorems/Thm_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_ordinaryCondition.lean": "ce476ec47dcfa8fa4a3312a0eb1d9cd7d0b35ae5",
+            "P2M/Sol/S_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_ordinaryCondition.lean": "d6cd383acdb5431be7fab8db109da9041e34b35d",
+            "Theorems/Thm_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_flatCondition_of_ne_two.lean": "137a7074444c6ab04c0222779b44538f8b5a8263",
+            "P2M/Sol/S_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_flatCondition_of_ne_two.lean": "752feb6225bd2242c85bf9143a19f9bd8448fed6",
+            "Theorems/Thm_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_inertia_moves_torsion_of_eq_three_capped_of_not_cube_dvd.lean": "05b25a5878aca1582969e675f454312967185918",
+            "P2M/Sol/S_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_inertia_moves_torsion_of_eq_three_capped_of_not_cube_dvd.lean": "d44b4a6d3d4dd433d892b3ab0d66f001a0d268f0",
+            "Theorems/Thm_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_not_sq_dvd_capped_of_not_cube_dvd.lean": "11d545f6b4a297a23e1849266f9ed46fc6f9f7f4",
+            "P2M/Sol/S_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_not_sq_dvd_capped_of_not_cube_dvd.lean": "38e3b293456308ee261125a5cde4c9bd7425fc16",
+            "Theorems/Thm_WeierstrassCurve_nonempty_deformationRingData_ordinaryCondition_of_isSemistableModel.lean": "deb07e59fec99fd5aa6aacc801108c6d407cc370",
+            "P2M/Sol/S_WeierstrassCurve_nonempty_deformationRingData_ordinaryCondition_of_isSemistableModel.lean": "94e4a4329a77696d9c5972522f0c20584c06bbf0",
+            "Theorems/Thm_WeierstrassCurve_nonempty_deformationRingData_flatCondition_of_isSemistableModel.lean": "ce77239eddcc58ce75b69748f39abba74cb6047a",
+            "P2M/Sol/S_WeierstrassCurve_nonempty_deformationRingData_flatCondition_of_isSemistableModel.lean": "459626e722c4be652ee8cee69215aeae4f127d93",
+            "Theorems/Thm_GaloisRep_DeformationRingData_exists_surjective_algHom_of_heckeGaloisRepDatum.lean": "44ff7aadab1dc3590d99455ffe211c8072f0cf7f",
+            "P2M/Sol/S_GaloisRep_DeformationRingData_exists_surjective_algHom_of_heckeGaloisRepDatum.lean": "55a1cf73bf3ecc9a4d9fbbdc9e9041a785169ac4",
+            "Theorems/Thm_WeierstrassCurve_isModularModelOfLevel_of_patchingDatum.lean": "b52039f2b391e688a91dd39d8a23c39ed2378572",
+            "P2M/Sol/S_WeierstrassCurve_isModularModelOfLevel_of_patchingDatum.lean": "8ed7bc6c8911cb52bda73cc11496fbc5158c6828",
+            "Theorems/Thm_WeierstrassCurve_isModularModelOfLevel_conductorLevel_of_not_cube_dvd_of_modRepIsIrreducible_of_not_sq_dvd.lean": "7fc80b9d100d6f66bd0565d2e559a3444630f669",
+            "P2M/Sol/S_WeierstrassCurve_isModularModelOfLevel_conductorLevel_of_not_cube_dvd_of_modRepIsIrreducible_of_not_sq_dvd.lean": "4e34038171064df8cbc87a816196d5917ed49b47",
+            "Theorems/Thm_WeierstrassCurve_isModularModelOfExactConductorLevel_of_level_conductorLevel.lean": "95c8cdbbb32c2df23b2f3d80b30ba970021221f9",
+            "P2M/Sol/S_WeierstrassCurve_isModularModelOfExactConductorLevel_of_level_conductorLevel.lean": "a629924b126f355f88527560130477734c948005",
+            "Definitions/Def_GaloisRep_DeformationRingData.lean": "96516e01f35e9b2ebff11ec480480054826003c3",
+            "Definitions/Def_CuspForm_HeckeGaloisRepDatum.lean": "4c2fe87db4cf09766c1f480ca1421af15a28a4a3",
+            "Definitions/Def_Algebra_PatchingDatum.lean": "9556a753af871ed626420f3c3ce63a2a8920cb56",
         }
         for path, sha in expected.items():
             self.assertEqual(by_path.get(path), sha)

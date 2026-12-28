@@ -8,8 +8,8 @@ Fermat's Last Theorem is established in the literature. This repository audits t
 
 ## Latest verified main-branch checkpoint
 
-- Exact `main` HEAD: [`ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb).
-- GitHub Actions: [run 52338187854](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52338187854), completed `success` on that exact SHA.
+- Exact `main` HEAD: [`b83c00a48416038f89ad91508bba0a36e8a44f7d`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/b83c00a48416038f89ad91508bba0a36e8a44f7d).
+- GitHub Actions: [run 52349150364](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52349150364), completed `success` on that exact SHA.
 - All three jobs passed: local Lean statement bridge/axiom audit, Python 3.11 and Python 3.13 project-integrity checks.
 
 The CI validates this repository's statement bridge and integrity checks; it does not rebuild or replay the external FLT Lean 4.33.1 project.
@@ -18,7 +18,7 @@ The CI validates this repository's statement bridge and integrity checks; it doe
 
 | Registry | Count | Meaning |
 |---|---:|---|
-| External FLT source blobs | 3,706 | Exact source pins at the immutable upstream FLT snapshot. |
+| External FLT source blobs | 3,786 |
 | Unique S5 source paths | 3,418 | S5 paths represented in the selected source registry. |
 | Mathlib source blobs | 115 | Selected Mathlib files pinned at the immutable external Mathlib revision. |
 
@@ -44,8 +44,8 @@ The external build, Comparator and independent-kernel sequence have not been rer
 |---|---|---|---|
 | S1 — target and exponent reduction | SOURCE_AUDITED | Exact statement, exponent 3/4 branches and prime-exponent hand-off. | Reopen only if source pins change. |
 | S2 — Frey package | SOURCE_AUDITED | Normalization, integral model, discriminant, c₄ and semistability predicate. | Do not extend this to conductor or modularity-lifting claims. |
-| S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Root-contract matrix records the Mazur_Frey case split, reducible-to-cofixed bridge, p ≥ 17 wrapper, specialised Mazur/Eisenstein contract, and local p = 2 inertia/branch-swap composition. | Still partial: deeper specialised Mazur/Eisenstein inputs, p = 2 valuation/critical-centre chain, and hypothesis-by-hypothesis literature comparison remain open. |
-| S4 — modularity | PARTIALLY_SOURCE_AUDITED | Root matrix records the exact trace-based predicates, mod-3/mod-5 split, both restricted lifting contracts, public switch theorem and conductor-level output. | Direct weight-one/weight-two and deformation/Hecke/patching support bodies still need content audit; primary-paper comparison remains open. The abstract switch-predicate naming boundary is mapped. |
+| S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Direct p≥17 support is mapped: finite Eisenstein invariants (finite generation + torsion), Kummer–Néron/Fppf q-primary package, cuspidal Hecke divisor/Pic⁰ identities, characteristic-ℓ specialization, degree-one modular-polynomial point and Vélu/Tate cusp criterion. The p=2 critical-centre, discriminant valuation, torsion power and chord/branch layer is also source-pinned. | Remaining: Néron/Fppf/Kummer constructors and growth bounds, characteristic-ℓ fibre-model/Raynaud/PlaceSpecialization support, local inertia-field/NodeChord dependencies and classical hypothesis comparison. |
+| S4 — modularity | PARTIALLY_SOURCE_AUDITED | Direct proof spine is source-pinned: Langlands–Tunnell weight-one output, weight-two congruent newform, Frey residual/Hecke–Galois bridge, ordinary/flat p-local conditions, deformation rings, patching/R→T and conductor output. | Remaining boundary: clause-level Wiles 0.2/Taylor–Wiles local-hypothesis comparison, especially quadratic-restriction absolute irreducibility and ramified q ≡ −1 conditions. Do not equate formal types with those statements. |
 | S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Conductor representation, q ≡ 1 route, q'-removal, characteristic-p finite-flat model and abq-to-lower-torsion bridge are recorded. Both prime selectors and the degree-one analytic wrappers are source-traced. The Frobenius² fixed-point theorem, finite coset representatives, scheme-kernel/section bound and factorial scalar step are also implemented (§10.7). | Remaining proof-critical support is lower DR/Čech/Igusa/Picard/Néron/Raynaud and component-group construction, supersingular-node/toric-rank foundations and material classical comparisons. The 47 theorem-module §6.144 frontier remains deferred. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact weight-two vanishing result, index-three calculation and weight-six norm argument. | Preserve the exact output type at the S5/S6 interface. |
 
@@ -62,10 +62,8 @@ The S3 root matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_RO
 
 ## Next bounded action
 
-Do **not** start another recursive import-pin batch. The q' selector and p-step non-Eisenstein good-prime selector are implemented through FrobeniusDensity; the abq hS1 bridge is mapped through both degeneracy cases into `fin_heckeTorsion_detectsLowerLevel`.
+The direct S4 proof-body gate is closed and pinned in S4 matrix §6 / PINNED_SOURCES §121. Do not reopen those source bodies or expand their routine import graph. The only S4 residual is the precisely recorded Wiles/Taylor–Wiles local-hypothesis comparison.
 
-The degree-one analytic wrappers are source-traced and their pinned Mathlib trust boundary is recorded in S5 matrix §10.6. The Frobenius² fixed-point finiteness, finite kernel-coset representatives, scheme-kernel/section estimate and factorial scalar step are also implemented and source-traced in §10.7. Do not list those root-level mechanisms as missing.
-
-The remaining geometric audit is below the Néron package: relative-Picard/DR/Čech/Igusa and Néron/Raynaud/component-group construction, together with supersingular-node and toric-rank inputs. Reopen a lower declaration only when it supports a named root inference or resolves an exact classical-hypothesis comparison. Finish the S3/S4 primary-source comparisons and material support gates under [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md).
+Finish remaining R1-B proof-spine gates: (i) S3's p ≥ 17 specialised Mazur/Eisenstein support and p=2 valuation/critical-centre chain, with exact primary-source comparisons; (ii) S5's lower LevelModel/DR/relative-Picard construction, Igusa/place-specialization/ProlongationTuple, toric-monodromy/child assembly, supersingular count/genus and Raynaud/component-group fields; and (iii) exact S5/S6 output-interface comparison. Reopen a lower source only for a named theorem hypothesis, output or classical mismatch. Keep §6.144 deferred.
 
 Historical section-by-section changes remain in [CHANGELOG.md](CHANGELOG.md); this file is the concise current snapshot.

@@ -4,20 +4,23 @@ The theorem is established in the literature. The open items below concern this 
 
 ## S3 — residual irreducibility
 
-- Inspect the theorem-critical content and hypotheses beneath the specialised Mazur/Eisenstein inputs; the machine register identifies four direct obligation groups.
-- Review the p = 2 valuation, critical-centre, inertia and branch-swap argument at the exact pinned source revision.
-- Compare the p = 5 descent and p = 7/11/13 regular-prime/PID statements with their primary literature.
-- Preserve the distinction between the Frey-specific results and unrestricted formulations of named theorems.
+- **Direct crosswalk complete:** finite Eisenstein invariants; Kummer–Néron/Fppf rational torsion and admissible q-primary chains; cuspidal Hecke divisor/Pic⁰ identities; characteristic-ℓ specialization interface and constructor; degree-one modular-polynomial place selector; Vélu/Tate cusp criterion; p=2 critical-centre, discriminant, torsion-power and chord-addition layer. Exact SHAs: [S3 matrix §8](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md) and [PINNED_SOURCES §122](references/PINNED_SOURCES.md).
+- **Remaining Néron/Fppf/Kummer support:** `hasJZeroNeronPrimaryTorsionSheaf_of_dvd`, `jZeroNeronTorsionSheaf_device_v5`, `jZeroNeronTorsionSheaf_growth_v5`, `jZeroNeronTorsionSheaf_h0_bounded_v5`, `exists_openAction_admissibleChain_eisensteinPrimaryTorsionBar`, q=2 package and per-prime localization/Hecke-scalar constructors.
+- **Remaining specialization support:** material `CharPModel.FibreModel` finite-flat model, principal-divisor preservation, torsion-bijectivity, Raynaud and `PlaceSpecialization` cusp-rule constructors beneath mapped `doorPredicates` interface.
+- **Remaining p=2 support:** Kummer radical/inertia field-automorphism lift and `NodeChord` slope/residue group-law dependencies beneath mapped critical-centre and branch-addition theorems.
+- **Literature gate:** finish hypothesis-level comparison with Mazur's Eisenstein-ideal argument, Ribenboim's quintic descent and published regular-prime formalization; this source crosswalk is not a completed classical reconstruction.
+- Keep S3 `PARTIALLY_SOURCE_AUDITED`; do not expand routine imports or mark it complete merely because direct proof interfaces are pinned.
 
-Root theorem contracts: [S3 root evidence matrix](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). Deeper proof dependencies and literature comparison remain open. Detailed evidence: [S1–S3 audit](proof_audit/STAGE_01_03_AUDIT.md) and [S3 dependency map](proof_audit/S3_MAZUR_EISENSTEIN_DEPENDENCY_MAP.md).
+Evidence: [S3 root evidence matrix](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md) §8, [S3 dependency map](proof_audit/S3_MAZUR_EISENSTEIN_DEPENDENCY_MAP.md) §5 and [pinned source ledger](references/PINNED_SOURCES.md) §122.
 
 ## S4 — semistable modularity
 
-- Audit the direct weight-one-to-weight-two conversion and the deformation-ring, Hecke/Galois and patching support wrappers listed in the S4 matrix. Expand deeper imports only where they carry a necessary mathematical hinge.
-- Compare the two restricted lifting contracts and the p = 3 residual-modularity hypotheses clause by clause with Wiles and Taylor–Wiles; record any unresolved difference.
-- Keep S4 PARTIALLY_SOURCE_AUDITED until these content and literature gates pass.
+- **Direct proof-body audit completed:** the 16 wrapper/solution pairs and three supporting structures are pinned in `data/source-pins.json` and [S4 matrix §6](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). The traced route is weight one → weight two → residual/Hecke Galois datum → ordinary/flat deformation ring → patching/R→T → conductor level.
+- **Remaining literature gate:** Wiles Theorem 0.2 requires absolute irreducibility after restriction to a specified quadratic field and a ramified-prime alternative at q ≡ −1 (mod p). The formal deformation types carry global residual absolute irreducibility and explicit ordinary/flat p-local conditions with unramifiedness outside S. Do not treat these as theorem-equivalent. The formal minimal variants add unipotent inertia at S\{p}; that predicate is not textually Wiles's ramified-prime alternative.
+- Compare the p=3 inertia condition when 9|M₀, the p²∤M₀ route for p∈{3,5}, and local q conditions against exact Wiles/Taylor–Wiles pages. Keep unresolved clauses explicit; do not reopen the 16 source bodies or recursively audit routine imports.
+- Keep S4 `PARTIALLY_SOURCE_AUDITED` until the primary-source comparison is complete or each remaining difference is classified as a genuine contract mismatch.
 
-Root theorem contracts and the 3–5 switch type distinctions are recorded in [S4 root evidence matrix](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). Broader proof evidence: [S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md).
+Evidence: [S4 root evidence matrix](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md) §§6–8 and [pinned-source ledger](references/PINNED_SOURCES.md) §121.
 
 ## S5 — level lowering
 
