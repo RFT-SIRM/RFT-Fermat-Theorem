@@ -328,3 +328,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Closed the selected direct dependency chain from `GradedOAlgebra.isPullback_projMap_of_isBaseChange` to `HomogeneousLocalization.Away.isPushout_map_of_isBaseChange`.
 - Inspected both solution bodies; no further direct custom theorem/definition imports, `sorry`, `admit` or local `axiom` declarations were found in the supporting homogeneous-localization proof.
 - Kept the geometric root's nine other theorem imports, three custom definitions, remaining section-ring/Proj/invertible-module/RelativePicard descent and external replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.117)
+
+- Added five exact source pins for the module ProjPresentation base-change theorem/solution, its definition and the supporting section-action pullback theorem/solution.
+- Reused the previously pinned ProjSpace definition and ProjSpace map/pullback theorem pairs; the newly pinned section-action helper has no further custom imports.
+- Inspected the relevant wrappers and helper solution; no `sorry`, `admit` or local `axiom` declaration was found in the selected helper body.
+- Kept the geometric root's eight other direct theorem imports, two custom definitions, remaining section-ring/Proj and invertible-module/RelativePicard descent and external replay open.

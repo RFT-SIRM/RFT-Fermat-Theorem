@@ -3797,3 +3797,16 @@ These four theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last
 | `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_isPullback_projMap_of_isBaseChange.lean` | `347814fbe6ed4017ab04d4de60e35431ae90c541` | S5 §6.116 Proj descent support: pullback square for Proj under componentwise graded base change (proof; uses §6.116 homogeneous-localization pushout) |
 | `Theorems/Thm_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean` | `13e8a206fdd40c298131409419dc2c04f6a69d50` | S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (theorem wrapper) |
 | `P2M/Sol/S_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean` | `2d43c5112e9bc5da1046f12773dd67b1e263b73b` | S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (proof) |
+
+
+## 91. Module ProjPresentation base-change and section-action support (§6.117)
+
+These five source blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The ProjPresentation definition depends only on the already pinned `Def_AlgebraicGeometry_ProjSpace`. The ProjPresentation base-change theorem reuses the already pinned ProjSpace pullback and basic-open map theorem pairs, plus the section-action pullback helper pinned here. That helper solution has no further direct custom theorem/definition imports.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Definitions/Def_AlgebraicGeometry_ModulesProjPresentation.lean` | `ef3e0622eb05e02359a7fdcc02513aaf5fe02ef2` | S5 §6.117 geometric Proj descent definition: module projective presentation and finite/closed immersion by sections (imports pinned ProjSpace definition) |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_ProjPresentation_exists_baseChange_of_isPullback.lean` | `b2b22dc7edcbc18b4b818cc108e995efae9666d7` | S5 §6.117 geometric Proj descent: pullback/base-change of a module ProjPresentation (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_ProjPresentation_exists_baseChange_of_isPullback.lean` | `97acb514797a514cdb2b1ef001d87f607728dd87` | S5 §6.117 geometric Proj descent: pullback/base-change of a module ProjPresentation (proof; reuses pinned ProjSpace maps) |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_bijective_smul_unit_app_of_bijective_smul.lean` | `ceefbbd19a28e9a21e16252b409e0c211ecac4b1` | S5 §6.117 module Proj presentation support: pullback preserves a bijective section action (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_bijective_smul_unit_app_of_bijective_smul.lean` | `8e5111f6b44f381d3f00ae95b53d6d223ec3f337` | S5 §6.117 module Proj presentation support: pullback preserves a bijective section action (proof) |

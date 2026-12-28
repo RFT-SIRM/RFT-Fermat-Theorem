@@ -10,7 +10,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 1. Inspect live branch HEAD and latest Actions runs.
 2. Read README.md, CURRENT_STATUS.md, ROADMAP.md and this handoff.
 3. Open exact pinned external source files before making mathematical claims.
-4. §§6.110–6.116 close selected fppf quotient/sheaf and faithfully-flat descent source slices. §6.112 remains conditional on its stated Amitsur-triviality hypothesis; §§6.113–6.116 close only the algebraic coface/coboundary path and six selected direct dependencies of the larger geometric descent consumer. Nine other theorem imports and three custom definitions remain before that root's direct source frontier is closed. Continue the remaining section-ring/Proj/invertible-module/Picard imports, then the full relative-group-law open-overlap/cocycle chart proof, deeper Mathlib transitive foundations, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature comparison and external Lean replay.
+4. §§6.110–6.117 close selected fppf quotient/sheaf and faithfully-flat descent source slices. §6.112 remains conditional on its stated Amitsur-triviality hypothesis; §§6.113–6.117 close the algebraic coface/coboundary path and seven selected direct dependencies of the larger geometric descent consumer. Eight other theorem imports and two custom definitions remain before that root's direct source frontier is closed. Continue the remaining section-ring/Proj/invertible-module/Picard imports, then the full relative-group-law open-overlap/cocycle chart proof, deeper Mathlib transitive foundations, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature comparison and external Lean replay.
 5. Inspect the exact diff before each source update.
 
 ## Verified foundation
@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.114: `f1bfcf4547224deb8f06b47d347b84ae0af90365`, Actions run [52261963351](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52261963351) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
+- Last verified green baseline before §6.117: `8eedf44f8db02e88c8d37c8220ebcc56e0bdc236`, Actions run [52263017896](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52263017896) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -263,3 +263,10 @@ The root geometric descent solution still has ten direct theorem imports and thr
 Section 6.116 pins the direct Proj-map pullback theorem used by the geometric faithfully-flat cocycle-descent solution, together with its homogeneous-localization pushout helper. The Proj theorem shows the square induced by the graded algebra map and base change is a pullback under componentwise graded base-change and irrelevant-ideal inclusion hypotheses. Its solution imports only `HomogeneousLocalization.Away.isPushout_map_of_isBaseChange`; the helper solution has no further custom theorem/definition imports. All four source blobs match the exact pinned upstream snapshot. No unsafe declaration tokens were found in the selected solutions.
 
 Nine other theorem imports and three custom definitions remain in the geometric root solution. The broader section-ring/Proj construction, invertible-module/RelativePicard descent and external Lean 4.33.1 replay remain open. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## 43. Module ProjPresentation base-change and section-action support (§6.117)
+
+Section 6.117 pins the `Scheme.Modules.ProjPresentation.exists_baseChange_of_isPullback` theorem/solution, the definition `Def_AlgebraicGeometry_ModulesProjPresentation`, and the supporting `Scheme.Modules.bijective_smul_unit_app_of_bijective_smul` theorem/solution. The definition imports only `Def_AlgebraicGeometry_ProjSpace`, already pinned. The ProjPresentation solution uses the two already pinned ProjSpace map/pullback theorem pairs and the new section-action pullback helper. The helper's solution has no additional direct custom theorem/definition imports. All five source blobs match the exact upstream snapshot.
+
+This closes one direct ProjPresentation theorem import and the corresponding definition/helper support. The geometric root solution still has eight other direct theorem imports and two custom definitions unpinned. The remaining section-ring/Proj, invertible-module/RelativePicard descent and external Lean 4.33.1 replay remain open. S5 remains PARTIALLY_SOURCE_AUDITED.

@@ -1070,3 +1070,10 @@ This does not close the geometric root solution: ten direct theorem imports and 
 Section 6.116 pins two theorem/solution pairs (four exact blobs) for the Proj-map pullback square used by the geometric faithfully-flat cocycle-descent solution and its homogeneous-localization pushout helper. The Proj theorem assumes componentwise graded base-change and the irrelevant-ideal image inclusion; its proof's only custom theorem import is the homogeneous-localization pushout lemma. The homogeneous-localization proof is direct-import self-contained. All selected solutions were inspected at the pinned upstream commit; no `sorry`, `admit` or local `axiom` declaration was found.
 
 The root geometric descent solution remains open with nine other direct theorem imports and three custom definitions; no external Lean 4.33.1 replay is claimed. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 module ProjPresentation base-change support (§6.117)
+
+Section 6.117 pins five exact source blobs: the ProjPresentation definition, its base-change theorem/solution, and the section-action pullback theorem/solution. The definition's only custom definition import is the already pinned ProjSpace definition. The ProjPresentation solution reuses the two already pinned ProjSpace map/pullback theorem pairs and the selected section-action helper. The helper proof has no direct custom theorem/definition imports; no unsafe declaration tokens were found in the inspected selected proof.
+
+This closes one direct root theorem dependency only. Eight other direct theorem imports and two custom definitions remain in the geometric faithfully-flat root solution; its broader section-ring/Proj and invertible-module/RelativePicard graph and external Lean 4.33.1 replay remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.

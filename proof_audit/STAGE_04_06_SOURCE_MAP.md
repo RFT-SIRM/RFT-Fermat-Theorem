@@ -624,3 +624,8 @@ Four exact source pins now cover two further direct theorem dependencies of the 
 ## S5 geometric descent Proj pullback support (§6.116)
 
 Four exact source pins close one direct Proj pullback dependency of the geometric faithfully-flat cocycle-descent solution and its homogeneous-localization pushout support. The Proj proof depends only on the pinned `HomogeneousLocalization.Away.isPushout_map_of_isBaseChange` pair; the latter solution has no further direct custom theorem imports. Nine other root theorem imports and three custom definitions remain unpinned.
+
+
+## S5 module ProjPresentation base-change support (§6.117)
+
+Five exact pins add the ProjPresentation definition, the module ProjPresentation base-change theorem/solution and the section-action pullback helper theorem/solution. The definition and base-change proof's ProjSpace dependencies are closed by earlier pins; the helper solution is direct-import self-contained. Eight theorem imports and two custom definitions remain in the geometric faithfully-flat root proof.
