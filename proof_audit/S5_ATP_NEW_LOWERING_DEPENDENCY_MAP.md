@@ -1825,3 +1825,19 @@ All 19 unique custom imports of the Néron-glue wrapper/solution resolve to exac
 The proof selects normalized representatives of the component group and a group-compatible generic-fibre identification with inertia invariants; defines the correction defect `v(φ,ψ)=y′(φ)+y′(ψ)−y′(φ+ψ)`; lifts its zero-component class to an integral correction section; and proves the generic-fibre correction formula and unit normalization. It defines the generic-fibre transition element `d(φ,ψ)=y(φ)y(ψ)⁻¹`, constructs transition isomorphisms and proves identity/composition. Only then does it invoke the scheme cocycle-gluing theorem. It derives the pairwise chart-overlap condition, proves separatedness by the non-extension criterion for distinct component indices, and calls the separate relative-group-law gluing theorem. That lemma glues chart multiplication and inverse maps; it proves overlap compatibility on the generic fibre and lifts it using generic-fibre restriction injectivity; group axioms are reduced to chart zero and the original group law. The component-group map is then recovered by the chart uniqueness argument over the local target.
 
 This section closes the content review of these selected source bodies, not their theorem hypotheses or every transitive dependency. The model-specific Jacobian and inertia inputs, lower Mathlib foundations, other fppf/Frobenius/abq obligations, literature comparison and external Lean 4.33.1 replay remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 52. Inertia-invariant generic-fibre points and fixed-field factorization (§6.126)
+
+The selected source declarations are pinned at upstream commit `6e837e75355538c7f80bab5b956861e86c4eacc2`:
+
+- `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_inertiaInvariants_to_schemeHomOver_specGenericFibreInclusion_bijective.lean` — `3fc7c6352a4a6f0b6b85b870409bce3d4008eb70`.
+- `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_inertiaInvariants_to_schemeHomOver_specGenericFibreInclusion_bijective.lean` — `4957d041a1aafc9640f6c1f59423b4cc3b3060f4`.
+- `Theorems/Thm_AlgebraicGeometry_Scheme_exists_specMap_fixedField_comp_eq_of_forall_comp_eq.lean` — `955d9b37d8e31e88b31b061ead5c20df49ff100c`.
+- `P2M/Sol/S_AlgebraicGeometry_Scheme_exists_specMap_fixedField_comp_eq_of_forall_comp_eq.lean` — `60153f1779a571bc142c4d90c1a2e7c3228a52e4`.
+- `Definitions/Def_ModularCurve_JZeroNeronObjectAtP.lean` — `de9d11d096be26ee2ff83743efb9cc457422e4ea`.
+- `Definitions/Def_ModularCurve_JZeroNeronObjectAtP_NeronExtension.lean` — `1d2993b3ba759e708a0eb0b069341de5fee6afbf`.
+
+Every SHA matches the current pin registry. The proof uses the supplied `pts` equivalence, its Galois equivariance and its additive compatibility; it does not derive those fields from a lower construction. The fixed-field helper takes an inertia-invariant map `Spec L → X`, lifts it to an affine open around its image point, observes that the induced map on global sections has image in the fixed field, and factors the map through `Spec(L^H)`. The Néron-specific proof then checks the relative-group-law homomorphism, injectivity through the point equivalence, and surjectivity by descending arbitrary fixed-field points back to inertia-fixed Jacobian points.
+
+The selected proof bodies are source-audited, not externally replayed. The next connected source frontier is the DVR theorem for the valuation ring obtained by restricting to the inertia fixed field; the full input model, lower Mathlib dependencies and remaining S5 acceptance gates remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.

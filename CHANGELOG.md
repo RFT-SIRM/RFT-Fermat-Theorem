@@ -401,3 +401,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Verified all 19 unique direct custom imports of the Néron-glue wrapper/solution against exact source pins. The reviewed wrapper/proof bodies contain no `sorry`, `admit`, `axiom` or `unsafe` token.
 - Audited normalized component representatives, correction sections, transition-isomorphism identity/composition, chart gluing, separatedness and relative-group-law operations. No new pins were necessary.
 - This is source-body review, not an external Lean 4.33.1 replay. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+### S5 source-body audit — 28 December 2026 (§6.126)
+
+- Reviewed the inertia-invariant to generic-fibre point bijection and its fixed-field factorization helper at the immutable external snapshot.
+- Verified all six relevant theorem/definition blobs match the existing exact source pins; no new pins were needed.
+- Checked that the fixed-field helper factors an inertia-invariant Spec-point map by restricting its affine-open global-section map to the fixed field. The Néron-specific proof uses the supplied Jacobian point equivalence, Galois equivariance and addition compatibility to prove homomorphism, injectivity and surjectivity.
+- The reviewed theorem/solution bodies contain no `sorry`, `admit`, `axiom` or `unsafe` token. This remains source-level inspection, not the external Lean 4.33.1 replay.
