@@ -214,19 +214,19 @@ For q≠P.p, unramifiedness is the local finite condition at q in the usual resi
 
 ## 9. Remaining acceptance boundary
 
-This matrix closes the root theorem contracts and the inspected transition logic. It does **not** close:
+This matrix records the root theorem contracts and the directly inspected proof mechanisms. It does **not** close the complete transitive S5 support graph. The status at the root level is:
 
-- the deeper Tate/Kummer and Néron/Raynaud proof graph below the inspected finite-flat Hopf prolongation and JZero lower-torsion transfer;
-- the full proof arguments in the q≡1 and q≠1 residual-modularity division branches, including toric/Hecke and CastEqOneDescent support;
-- the both-degeneracy-pushforwards-zero abq-fibre/reduction-surjectivity branch;
-- the complete Chebotarev/Eisenstein prime-selection and Ribet/Néron-model hypothesis comparison;
-- all lower S3/S4 dependency and literature gates;
-- the external Lean 4.33.1 replay or an independent local FLT proof.
+- The q ≡ 1 auxiliary-prime detour and q' removal are mapped; q' removal has a contract-level Ribet 6.1 comparison. The two-new torsion helper is not equivalent to Ribet 5.3 as currently encoded.
+- The residual-characteristic p-step constructs a finite-flat E[p] Hopf model over ℤ_(p) and transfers lower-level Hecke torsion through the finite-flat/rank-two theorem.
+- The abq hS1 bridge, including the both-degeneracy-zero case, is traced to the Néron-data field `fin_heckeTorsion_detectsLowerLevel` in §10.4.
+- The q' auxiliary-prime selector and the p-step non-Eisenstein good-prime selector are implemented through the FrobeniusDensity chain; §10.5 records their exact use. The `Φ_eisenstein` property is supplied by the constructed Néron data. Prime selection is not an absent root branch.
+- Still partial below the root mechanisms: the degree-one Frobenius-density analytic proof and material imports; the relative-Picard/DR-model/Čech/Igusa/Néron/Raynaud construction; component-group and finite-part foundations; supersingular-node/toric-rank counts; Frobenius-square fixed-point finiteness; and finite kernel-coset/section cardinality estimates.
+- The lower support of the q ≡ 1 and q ≠ 1 division proof bodies (including toric/Hecke/CastEqOneDescent) remains bounded but not transitively closed. S3/S4 material-dependency and primary-literature gates are also open.
+- The external Lean 4.33.1 replay and an independent local FLT proof are separate workstreams and are not claimed.
 
-The 47 theorem modules and one definition exposed by §6.144 remain a deferred inventory, not a mandatory continuation batch. A dependency may be reopened only when the finite proof-spine matrix identifies it as necessary for a named inference or a concrete hypothesis mismatch is found.
+The 47 theorem modules and one definition exposed by §6.144 remain a deferred inventory, not a mandatory continuation batch. Reopen a lower dependency only when the finite proof-spine matrix identifies it as necessary for a named inference or a concrete hypothesis mismatch.
 
-**Status: S5 remains PARTIALLY_SOURCE_AUDITED.** This matrix records exact source contracts and proof mechanics; it does not promote S5 to complete.
-
+**Status: S5 remains PARTIALLY_SOURCE_AUDITED.** Direct root routes and prime-selection mechanisms are recorded; the deeper source graph is not transitively closed.
 
 ## 10. Detailed q ≡ 1 (mod p) auxiliary-prime proof route
 
