@@ -326,6 +326,32 @@ The abq package itself is part of the Néron-data contract: its kernel is exactl
 
 These are immutable blob identifiers at external source revision `6e837e75355538c7f80bab5b956861e86c4eacc2`. This is static source inspection, not an external Lean replay.
 
+### 10.5 FrobeniusDensity supplies the q' and p-step good-prime selectors
+
+The two prime selectors used on the S5 root route are implemented, not open theorem-name placeholders.
+
+**Density statement.** `FrobeniusDensity.Statement L` states that for every `σ : L ≃ₐ[ℚ] L` and every finite excluded set S, there is a rational prime ℓ outside S such that every prime of `𝓞 L` above ℓ with finite residue field realises a conjugate of a power `σ^k` (with k coprime to the order of σ) as arithmetic Frobenius. The source derives this statement from `FrobeniusDensity.DegOneAsymptotic`: the solution of `FrobeniusDensity.statement` invokes `statement_of_degOneAsymptotic`, whose solution supplies the summability and logarithmic asymptotic using `summable_degOne_term` and `degOneSum_add_log_isBigO`.
+
+**Auxiliary q' selector.** `WeierstrassCurve.exists_prime_isGoodPrimeFor_dvd_apOfModel_dvd_add_one` constructs the finite-level residual Galois representation and its open kernel, applies the Frobenius-density selector to complex conjugation, and uses trace(complex conjugation)=0 and determinant(complex conjugation)=−1. Frobenius trace/determinant compatibility then yields a good prime q' outside the excluded level, p and discriminant factors (and outside {2,3}) with `p | a_q'(W)` and `p | q'+1`. This is the q' required for the q ≡ 1 detour.
+
+**p-step non-Eisenstein selector.** `WeierstrassCurve.exists_isGoodPrimeFor_not_dvd_apOfModel_sub_of_galoisRepIsIrreducible` argues by contradiction: if every good prime outside M had `a_ℓ(W) ≡ ℓ+1 (mod p)`, the open-kernel/Frobenius-density selector would produce an element whose trace and determinant force a nonzero fixed vector. Applying this across the residual Galois group gives a stable line, contradicting irreducibility. It returns a good ℓ outside M with `p ∤ (a_ℓ(W)−(ℓ+1))`.
+
+**Use on the component group.** The constructed Néron data include `Φ_eisenstein`, which says the relevant Hecke operators `T_ℓ−(ℓ+1)` annihilate the component group Φ. The selected ℓ makes this operator nonzero modulo the maximal Hecke ideal, so Φ has no corresponding maximal-ideal torsion. Combined with the Raynaud finite-part inclusion and the toric/inertia exclusion, this feeds the `fin_heckeTorsion_detectsLowerLevel` step. Thus the good-prime/Eisenstein mechanism is implemented in the proof spine; the lower construction and analytic foundations still require bounded audit.
+
+**Remaining lower-source boundary.** This inspection does not claim a new proof of the degree-one Frobenius-density asymptotic or complete closure of its number-field/analytic imports. The direct wrapper composes `summable_degOne_term` and `degOneSum_add_log_isBigO`; those support bodies and the literature boundary for the exact degree-one density statement remain the relevant analytic audit. The Néron `Φ_eisenstein`, specialization, Raynaud and finite-part fields are outputs of a constructed data package, whose relative-Picard/DR/Čech/Igusa/Néron support graph remains partial.
+
+| Inspected external source | Upstream blob SHA |
+|---|---|
+| `Definitions/Def_TaylorWiles_Primes.lean` | `450dd6e896c8cb43c23b4bd93b04f4e77204deba` |
+| `Definitions/Def_FrobeniusDensity_DegOneAsymptotic.lean` | `a43b42173f51ab8fc573798c7a43f3684395c900` |
+| `P2M/Sol/S_FrobeniusDensity_degOneAsymptotic.lean` | `ed9529c6ca54e3f5b2fa5daa8ed1a9d14d2b2c3e` |
+| `P2M/Sol/S_FrobeniusDensity_statement.lean` | `544b5cbac650d2433aaba8eda1f5d1e14123582b` |
+| `P2M/Sol/S_FrobeniusDensity_frobeniusPowerDense_of_le_ker.lean` | `3bd603b02e1e54f64b2fe8e96eb5a6a7908e0a77` |
+| `P2M/Sol/S_Subgroup_exists_prime_isFrobeniusAt_conj_pow_mem_of_isOpen.lean` | `59315ced5ac728e4656a3ebf50b6b4cf91c1633b` |
+| `P2M/Sol/S_WeierstrassCurve_exists_prime_isGoodPrimeFor_dvd_apOfModel_dvd_add_one.lean` | `9f7757afb750a7fa2d3ca4c8775ef6233387fc9e` |
+| `P2M/Sol/S_WeierstrassCurve_exists_isGoodPrimeFor_not_dvd_apOfModel_sub_of_galoisRepIsIrreducible.lean` | `bd6731ecd53093beb25bab5b956861e86c4eacc2` |
+
+
 ### Direct source set
 
 The ten direct files for this route are SHA-pinned in [PINNED_SOURCES.md §118](../references/PINNED_SOURCES.md). Their text scans found no `sorry`, `admit`, `axiom` or `unsafe` token. This is static source evidence only; the external Lean project was not rebuilt.
