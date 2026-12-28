@@ -77,3 +77,11 @@ The direct theorem/proof pair for `WeierstrassCurve.mazurStepThree_not_inZeroCom
 
 
 Section 6.99 adds the Riemann–Roch coefficient-recovery theorem and the valuation-order estimate it consumes (two theorem/solution pairs, four exact pins). Together with §§6.97–6.98, the selected constant-field genus/Riemann–Roch solution headers now have no observed unpinned direct custom theorem imports. This closes only the inspected source-import boundary; deeper constant-field reduction, Frobenius/decomposition, abq-fibre/reduction-surjectivity/degeneracy, Hartogs/sheaf and fppf descent, wider Mathlib dependencies, literature comparison and full external Lean 4.33.1 replay remain open. S5 remains partially source-audited.
+
+
+Historical closure note: The six theorem wrappers listed as open at the §6.97 checkpoint were subsequently pinned with their solutions in §6.98; the two Riemann–Roch/valuation descendants were then pinned in §6.99.
+
+Historical closure note: The two helper pairs listed as the next imports at the §6.98 checkpoint were subsequently pinned in §6.99.
+
+
+Section 6.100 pins fifteen theorem/solution pairs (30 exact source entries) and one `PoleDivisorPackage` definition for the period-lattice quotient/torsion-cardinality route. The selected JZero/Pic0/period-lattice maps, real-spanning basis, quotient torsion count, constant-field divisor torsion descent and eight direct Place/Riemann–Roch/constant-field helpers now have their observed direct custom theorem/definition imports source-pinned. Finite scheme-kernel section counts, special-fibre finiteness/flatness, reduction and supersingular-place descendants, Frobenius/decomposition, geometric abq-fibre/degeneracy, Hartogs/fppf, wider Mathlib, literature comparison and full external Lean 4.33.1 replay remain open. S5 remains partially source-audited.

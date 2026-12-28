@@ -128,6 +128,11 @@
           "role": "Places over discrete valuation rings and divisor push/pull"
         },
         {
+          "path": "Definitions/Def_AlgebraicCurve_PoleDivisorPackage.lean",
+          "blob_sha": "d9bfb4cc7f834f8d4529b63ef4e3d3012fe9a120",
+          "role": "S5 definition dependency (§6.100): packages a transcendence tower, pole divisor and linearly independent L-space family."
+        },
+        {
           "path": "Definitions/Def_AlgebraicCurve_RatFuncPlaceClassification.lean",
           "blob_sha": "caee0ccae148097a17229b920ba78c05d0ad85ae",
           "role": "S5 rational-function-field supporting definition: defines the finite/infinite place classification over algebraically closed constants and the option equivalence"
@@ -1398,6 +1403,11 @@
           "role": "descend divisor n-divisibility from a constant-field extension (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_exists_torsion_descent_of_constantFieldExtension_of_finite.lean",
+          "blob_sha": "110de72988aa404fc795e70d30f3c6c0510874e5",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Descends an n-torsion divisor-principality relation across a finite constant-field extension. (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_abelJacobiDiv_mem_pathPeriodLattice.lean",
           "blob_sha": "d39573e8889268b1aa992d3e6ea12e35eb7160b9",
           "role": "principal divisor criterion from Abel–Jacobi membership in the path-period lattice (proof)"
@@ -1426,6 +1436,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_ell_eq_zero_of_degree_neg.lean",
           "blob_sha": "9aa91435dfb830de1b39fd4936641dab80ec6e8a",
           "role": "vanishing of Riemann–Roch section dimension for negative-degree divisors (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_ell_le_ell_sub_single_add_deg.lean",
+          "blob_sha": "c3d42b07c01917b6712ccb7b693f625f78ba9672",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): One-place Riemann–Roch dimension inequality. (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_ell_mapDomain_eq_of_constantFieldExtension_of_isAlgClosed.lean",
@@ -1793,6 +1808,11 @@
           "role": "regularity of local differential coefficient at a unit (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_lSpace_eq_bot_of_degree_neg.lean",
+          "blob_sha": "5cc3a204f1746460d37480a724acd496b685ed1b",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Vanishing of divisor L-spaces for negative-degree divisors. (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_lSpace_mapDomain_subset_span_image_lSpace_of_constantFieldExtension_of_isAlgClosed.lean",
           "blob_sha": "61ace4f720fd444be5bff2ede8425c92f0af1919",
           "role": "S5 proof of L-space mapDomain span inclusion from the constant-field span criterion and Riemann–Roch membership"
@@ -1891,6 +1911,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_D_ne_zero_of_ord_ne_zero.lean",
           "blob_sha": "655500042235036f7bfc3e2a2a3fd0f4cf9b2831",
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve Place D ne zero of ord ne zero (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_deg_eq_one_iff_surjective_algebraMap_residueField.lean",
+          "blob_sha": "e7ef78a81d7aead56a050f4ee8c0881407f55283",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Characterizes degree-one places by surjectivity of the constant field map into the residue field. (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed_of_finite.lean",
@@ -2148,6 +2173,11 @@
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve Place min ord le ord add (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_mk_mem_maximalIdeal_iff.lean",
+          "blob_sha": "d63a0c2b963a48e82ee093d92695e0281dcbf098",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Characterizes maximal-ideal membership in a place valuation ring by zero or positive order. (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_add_eq_of_lt.lean",
           "blob_sha": "16288831aadf6619b43ee0b34be0138162fd2294",
           "role": "S5 Abel–Jacobi converse recursive dependency: Additivity of place order under a strict valuation inequality (proof)"
@@ -2211,6 +2241,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_ofHeightOneSpectrum_ne_zero_iff.lean",
           "blob_sha": "21c84ef28b2b6dc700662e980a0ff4551096a0c0",
           "role": "S5 rational-function-field curve-over dependency: reduces order nonvanishing to divisibility by the corresponding irreducible polynomial (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_smul_of_ne_zero.lean",
+          "blob_sha": "b4d4f714f82e999baf184370ce0150e8993a26a6",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Place order is invariant under multiplication by a nonzero base-field scalar. (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension.lean",
@@ -2413,6 +2448,11 @@
           "role": "S5 rational-function-field curve-over dependency: factors numerator and denominator in the polynomial ring and compares the induced valuations (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_RationalFunctionField_finiteDimensional_lSpace_zero_of_constantsAreBase.lean",
+          "blob_sha": "cbe11c0f6e81d9a03b9f948c14e0ea4818f0f379",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Finite-dimensionality of the zero-divisor L-space for a rational-function field when constants are the base field. (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_RationalFunctionField_hasPrincipalDivisors.lean",
           "blob_sha": "691bdf4bfdddf98ff334ad02aa1b6b24926c462d",
           "role": "S5 rational-function-field curve-over dependency: uses finite support of nonzero orders and the degree-zero calculation for polynomial algebra maps (proof module)"
@@ -2496,6 +2536,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_residueTraceCompletionCommute.lean",
           "blob_sha": "1c4798e56086f7e233b634a472687c44fa84f850",
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve residueTraceCompletionCommute (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_SemilinearAut_exists_baseAut_eq_of_constantFieldExtension.lean",
+          "blob_sha": "99f0042cfaed5b01f5adfe55cfceba30ab412502",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Lifts a base-field automorphism to a semilinear automorphism of the function-field extension. (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_SemilinearAut_ord_algebraMap_smul.lean",
@@ -4613,6 +4658,11 @@
           "role": "S5 proof: finite irreducible components force the target generic point into a dense image"
         },
         {
+          "path": "P2M/Sol/S_IsAlgClosed_exists_algEquiv_apply_eq_add_algebraMap_of_transcendental.lean",
+          "blob_sha": "b659a61f8b4443b90fddd3c866b37e1a79ec3c69",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Automorphism of an algebraically closed extension translating a transcendental element by a base-field scalar. (proof)"
+        },
+        {
           "path": "P2M/Sol/S_IsCyclotomicExtension_Rat_eleven_pid.lean",
           "blob_sha": "be79549cdd96ce13f78acea493c4bba8c387a22f",
           "role": "S3 source-level dependency audit"
@@ -5243,6 +5293,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_exists_aeval_jq_sub_holomorphicAtInfty (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_exists_basis_periodLattice_linearIndependent_real_span_eq_top.lean",
+          "blob_sha": "11e9dd5b0ec5f2bd395c58fe13f6e749d3d4f26d",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Integral basis of the period lattice whose image is real-linearly independent and spans the ambient real space. (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_exists_chain_periodAlong_add_petersson_eq_zero_of_multiplier_eq_exp.lean",
           "blob_sha": "43a8d5875fd74ec752d801a384450be331090d3c",
           "role": "S5 Abel–Jacobi recursive dependency: ModularCurve exists chain periodAlong add petersson eq zero of multiplier eq exp (proof)"
@@ -5286,6 +5341,26 @@
           "path": "P2M/Sol/S_ModularCurve_exists_hasEquivariantPrimitive.lean",
           "blob_sha": "ce6d4675ca9bde12ff65a7a0e9a6b5a564c58f6f",
           "role": "S5 JZero period-map foundation: constructs the primitive using periodicity and the equivariance cocycle (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_heckeEquivariant_addEquiv_pic0_complex_quotient_periodLattice.lean",
+          "blob_sha": "ecb908726b45c89dc253cf09b4c8e63cc36df2bd",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Hecke-equivariant Pic0/period-quotient equivalence through the complex-place dictionary and Abel–Jacobi period map. (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_injective_heckeEquivariant_addMonoidHom_jZero_pic0_complex.lean",
+          "blob_sha": "b2a5dcfdfcd1dcf3169b834b2f095cbcf1086126",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Hecke-equivariant injection from JZero to Pic0 over the complex Laurent base change. (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_injective_heckeEquivariant_addMonoidHom_jZero_quotient_periodLattice.lean",
+          "blob_sha": "741665889497b88de3a4a6e1dff6e59732db9c56",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Hecke-equivariant injection of JZero into the dual cusp-form module modulo the period lattice. (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_exists_injective_heckeEquivariant_addMonoidHom_pic0_complex_quotient_periodLattice.lean",
+          "blob_sha": "8412143544d43d868cf7d941bcbd1769540917a",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Injective Hecke-equivariant hom from the complex Pic0 group to the dual cusp-form quotient by periods. (proof)"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_exists_isBigO_slash_realize_mul_deriv_realize_of_forall_ordDifferential_nonneg.lean",
@@ -7118,6 +7193,11 @@
           "role": "S5 JZero period-map foundation: deduces a common positive period from arithmeticity (proof module)"
         },
         {
+          "path": "P2M/Sol/S_Submodule_natCard_torsionBy_quotient_eq_pow_finrank.lean",
+          "blob_sha": "0c8326b3f6e40ca9a6b400b25f8f9fd797fa7128",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Exact cardinality of n-torsion in a quotient by a finite free Z-lattice. (proof)"
+        },
+        {
           "path": "P2M/Sol/S_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean",
           "blob_sha": "ddbf26fccbe3616cd3d0adeb665850984d47a921",
           "role": "S3 source-level dependency audit"
@@ -7803,6 +7883,11 @@
           "role": "descend divisor n-divisibility from a constant-field extension (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_exists_torsion_descent_of_constantFieldExtension_of_finite.lean",
+          "blob_sha": "5502731801801b6315b2324cf0ce88ed4688cd1a",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Descends an n-torsion divisor-principality relation across a finite constant-field extension. (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_Divisor_isPrincipal_of_abelJacobiDiv_mem_pathPeriodLattice.lean",
           "blob_sha": "48da4e9f459f36bce9cf7cc25a37c1e714c9fdba",
           "role": "principal divisor criterion from Abel–Jacobi membership in the path-period lattice (theorem wrapper)"
@@ -7831,6 +7916,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_ell_eq_zero_of_degree_neg.lean",
           "blob_sha": "9a4cb9ccb8ac585f475bb12a51ea30cc3e5fa3c8",
           "role": "vanishing of Riemann–Roch section dimension for negative-degree divisors (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_ell_le_ell_sub_single_add_deg.lean",
+          "blob_sha": "f70f102c2ad4a9bc0fa49b7b8fffd9e4002724d9",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): One-place Riemann–Roch dimension inequality. (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_ell_mapDomain_eq_of_constantFieldExtension_of_isAlgClosed.lean",
@@ -8198,6 +8288,11 @@
           "role": "regularity of local differential coefficient at a unit (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_lSpace_eq_bot_of_degree_neg.lean",
+          "blob_sha": "fa5ccd8ced16502f832785c17ac5cd7a68567795",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Vanishing of divisor L-spaces for negative-degree divisors. (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_lSpace_mapDomain_subset_span_image_lSpace_of_constantFieldExtension_of_isAlgClosed.lean",
           "blob_sha": "7eb066c97dbc8c629e9acd19af1bfe3f427170ea",
           "role": "S5 constant-field genus support: upper L-space after divisor mapDomain lies in the span of the lower L-space image"
@@ -8296,6 +8391,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_Place_D_ne_zero_of_ord_ne_zero.lean",
           "blob_sha": "3e0f9a5a6af3fa4a68bdb5707341f39bda7bd8fc",
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve Place D ne zero of ord ne zero (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_deg_eq_one_iff_surjective_algebraMap_residueField.lean",
+          "blob_sha": "953d29750be59eadef04ba7c225a0eaf5eb0efed",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Characterizes degree-one places by surjectivity of the constant field map into the residue field. (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed_of_finite.lean",
@@ -8553,6 +8653,11 @@
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve Place min ord le ord add (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_mk_mem_maximalIdeal_iff.lean",
+          "blob_sha": "a060fab160e20434602fc475cba69e2f09662654",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Characterizes maximal-ideal membership in a place valuation ring by zero or positive order. (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_Place_ord_add_eq_of_lt.lean",
           "blob_sha": "e8d113df49e7009da95b19e2fa7402f78cbfc620",
           "role": "S5 Abel–Jacobi converse recursive dependency: Additivity of place order under a strict valuation inequality (theorem wrapper)"
@@ -8616,6 +8721,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_Place_ord_ofHeightOneSpectrum_ne_zero_iff.lean",
           "blob_sha": "e967eaf3eb5cdcb7e6ddeab4c56078a0f945f7a8",
           "role": "S5 rational-function-field curve-over dependency: criterion for a place order to be nonzero at a height-one polynomial place (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ord_smul_of_ne_zero.lean",
+          "blob_sha": "b4d98c3d5d59b200e14f3a1e3dc1686b1ca506ff",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Place order is invariant under multiplication by a nonzero base-field scalar. (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_Place_ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension.lean",
@@ -8818,6 +8928,11 @@
           "role": "S5 rational-function-field curve-over dependency: the order of a rational function is nonzero at only finitely many places (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_RationalFunctionField_finiteDimensional_lSpace_zero_of_constantsAreBase.lean",
+          "blob_sha": "e42064581f0acc7187b29627fe4b727d627620fc",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Finite-dimensionality of the zero-divisor L-space for a rational-function field when constants are the base field. (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_RationalFunctionField_hasPrincipalDivisors.lean",
           "blob_sha": "7d0f359e7938d1263f36cc4c4fd57c87423de4a9",
           "role": "S5 rational-function-field curve-over dependency: principal divisors on the rational function field have degree zero (theorem wrapper)"
@@ -8901,6 +9016,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_residueTraceCompletionCommute.lean",
           "blob_sha": "ad57f4cfd57e23ef09e74b57e4d430fc10773f9f",
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve residueTraceCompletionCommute (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_SemilinearAut_exists_baseAut_eq_of_constantFieldExtension.lean",
+          "blob_sha": "19214bf9bd31aef5de4378b1ef5aa9553ff42578",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Lifts a base-field automorphism to a semilinear automorphism of the function-field extension. (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_SemilinearAut_ord_algebraMap_smul.lean",
@@ -10973,6 +11093,11 @@
           "role": "S5 theorem wrapper: generic point belongs to a dense continuous image"
         },
         {
+          "path": "Theorems/Thm_IsAlgClosed_exists_algEquiv_apply_eq_add_algebraMap_of_transcendental.lean",
+          "blob_sha": "b830a0a96a1f750d508f1f5af3e41fe99e14b297",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Automorphism of an algebraically closed extension translating a transcendental element by a base-field scalar. (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_IsCyclotomicExtension_Rat_eleven_pid.lean",
           "blob_sha": "5a551a2d4bcfd29289e0b86e662f3b214748c225",
           "role": "S3 source-level dependency audit"
@@ -11603,6 +11728,11 @@
           "role": "S5 q-expansion/Hecke/PhiGen/function-field dependency: ModularCurve_exists_aeval_jq_sub_holomorphicAtInfty (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_exists_basis_periodLattice_linearIndependent_real_span_eq_top.lean",
+          "blob_sha": "822b44d1cf6ddb108b330b89ce0c17d96a2ede73",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Integral basis of the period lattice whose image is real-linearly independent and spans the ambient real space. (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_exists_chain_periodAlong_add_petersson_eq_zero_of_multiplier_eq_exp.lean",
           "blob_sha": "3fbf58e45d85dd06c1f880fd8eaed5f1f0586e76",
           "role": "S5 Abel–Jacobi recursive dependency: ModularCurve exists chain periodAlong add petersson eq zero of multiplier eq exp (theorem wrapper)"
@@ -11646,6 +11776,26 @@
           "path": "Theorems/Thm_ModularCurve_exists_hasEquivariantPrimitive.lean",
           "blob_sha": "114a7422011212dce8139eba361be0a82eb23ebb",
           "role": "S5 JZero period-map foundation: equivariant primitive for a weight-two cusp form with cusp limits (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_heckeEquivariant_addEquiv_pic0_complex_quotient_periodLattice.lean",
+          "blob_sha": "76a945421a83ac052f9e349d701a61cb7113c4ad",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Hecke-equivariant Pic0/period-quotient equivalence through the complex-place dictionary and Abel–Jacobi period map. (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_injective_heckeEquivariant_addMonoidHom_jZero_pic0_complex.lean",
+          "blob_sha": "9abd65cc35f68c30363181eee37a301ca4c69bd1",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Hecke-equivariant injection from JZero to Pic0 over the complex Laurent base change. (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_injective_heckeEquivariant_addMonoidHom_jZero_quotient_periodLattice.lean",
+          "blob_sha": "99df9780a9eb534df3b9068dc7177d1de6b15e5d",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Hecke-equivariant injection of JZero into the dual cusp-form module modulo the period lattice. (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_exists_injective_heckeEquivariant_addMonoidHom_pic0_complex_quotient_periodLattice.lean",
+          "blob_sha": "cc337d09304510479e74dafbb89251f9c6bcda25",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Injective Hecke-equivariant hom from the complex Pic0 group to the dual cusp-form quotient by periods. (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_exists_isBigO_slash_realize_mul_deriv_realize_of_forall_ordDifferential_nonneg.lean",
@@ -13461,6 +13611,11 @@
           "path": "Theorems/Thm_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean",
           "blob_sha": "090d038c033da8d283997e13bcf41d4d0946ab4e",
           "role": "S5 JZero period-map foundation: positive integer in the strict-period subgroup after conjugation (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Submodule_natCard_torsionBy_quotient_eq_pow_finrank.lean",
+          "blob_sha": "60e2ae12819f7628f78dfb1dbb5af745071ef669",
+          "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Exact cardinality of n-torsion in a quotient by a finite free Z-lattice. (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Submodule_not_exists_cofixed_line_of_inertia_and_branch_swap.lean",

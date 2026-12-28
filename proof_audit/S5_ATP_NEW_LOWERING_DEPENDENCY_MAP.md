@@ -1604,3 +1604,30 @@ Section 6.99 adds the two theorem/solution pairs exposed recursively by §6.98:
 - `AlgebraicCurve.Place.ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension` establishes nonvanishing and bounds the lifted-place order of the algebraMap-weighted sum by the order of each contributing lower coefficient. Its other direct custom theorem imports are the already pinned place-order membership criteria.
 
 These two pairs close the two direct custom theorem imports named in the §6.98 L-space proof. Together with §§6.97–6.98, the selected constant-field genus/Riemann–Roch solution headers now have no observed unpinned direct custom theorem imports. This does not close the deeper constant-field reduction, other S5 branches, Mathlib transitive dependencies, literature comparison or external Lean replay. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## 23. Period-lattice quotient and torsion-cardinality dependency slice (§6.100)
+
+The torsion-cardinality argument for `JZero(N)` is reduced to the quotient of the dual weight-two cusp-form space by the integral period lattice. The root theorem `natCard_torsion_jZero_eq_pow_finrank_periodLattice` uses an injective, Hecke-equivariant homomorphism with range containing all finite-order elements, an integral basis of the period lattice that is linearly independent over `ℝ` and spans the real vector space, Hecke-input data and Hecke stability of the period lattice. The selected missing source layer consists of these fifteen theorem/solution pairs:
+
+1. `exists_injective_heckeEquivariant_addMonoidHom_jZero_quotient_periodLattice` — the JZero-to-dual-period-quotient map used by the torsion-cardinality wrapper.
+2. `exists_injective_heckeEquivariant_addMonoidHom_jZero_pic0_complex` — the Hecke-compatible map from JZero into Pic0 over the complex Laurent base change.
+3. `exists_injective_heckeEquivariant_addMonoidHom_pic0_complex_quotient_periodLattice` — the injective Pic0-to-period-quotient homomorphism.
+4. `exists_heckeEquivariant_addEquiv_pic0_complex_quotient_periodLattice` — the stronger Hecke-equivariant Pic0/period-quotient equivalence used by the JZero comparison.
+5. `exists_basis_periodLattice_linearIndependent_real_span_eq_top` — an integral basis whose image is real-linearly independent and spans the ambient real vector space.
+6. `Submodule.natCard_torsionBy_quotient_eq_pow_finrank` — the exact `n ^ finrank` cardinality of torsion in a quotient by a finite free `ℤ`-submodule.
+7. `Divisor.exists_torsion_descent_of_constantFieldExtension_of_finite` — descends an `n`-torsion divisor-principality relation across a finite constant-field extension, with correction at lifted and non-lifted places.
+8. `Place.deg_eq_one_iff_surjective_algebraMap_residueField` — identifies degree-one places with surjectivity of the constant-to-residue-field map.
+9. `ell_le_ell_sub_single_add_deg` — the one-place Riemann–Roch dimension inequality.
+10. `RationalFunctionField.finiteDimensional_lSpace_zero_of_constantsAreBase` — finite dimensionality of the zero-divisor L-space under the constants-equal-base condition.
+11. `lSpace_eq_bot_of_degree_neg` — vanishing of L-spaces for negative-degree divisors.
+12. `Place.ord_smul_of_ne_zero` — invariance of place order under nonzero base-field scalar multiplication.
+13. `Place.mk_mem_maximalIdeal_iff` — maximal-ideal membership in a place valuation ring in terms of zero/positive order.
+14. `IsAlgClosed.exists_algEquiv_apply_eq_add_algebraMap_of_transcendental` — translates a transcendental element by a base-field scalar through an automorphism of the algebraic closure.
+15. `SemilinearAut.exists_baseAut_eq_of_constantFieldExtension` — lifts the prescribed base automorphism to a semilinear automorphism of the function-field extension.
+
+The rational-function-field finite-dimensionality solution also imports `Definitions.Def_AlgebraicCurve_PoleDivisorPackage`; §6.100 pins that 102-line structure, which packages the transcendence tower, pole divisor and linearly independent L-space family. Its two direct definition imports were already pinned.
+
+The fifteen theorem/solution pairs comprise 6,552 lines. A source scan found no `sorry`, `admit` or local `axiom` declarations in the selected wrappers/solutions; the definition was source-inspected as well. All selected direct custom theorem and definition imports resolve to this section or earlier pins. The period-lattice, Hecke-input and Hecke-stability source interfaces already pinned before this pass were reused rather than duplicated.
+
+This closes only the selected direct-import boundary for the period-lattice quotient/torsion-cardinality route. It does not independently compile the external project or establish the FLT theorem. The next recursive layer is finite scheme-kernel section counts, special-fibre finiteness/flatness, the reduction and supersingular-place descendants, and the remaining Frobenius/decomposition and geometric abq-fibre/degeneracy branches. S5 remains **PARTIALLY_SOURCE_AUDITED**.

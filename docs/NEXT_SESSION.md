@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before the handoff refresh is `60d1fc74b2de89b9c98818cc5b69196ff468f50d`; Actions run [52235668548](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52235668548) succeeded on that exact SHA. The current handoff/status commit `efd44124dbea3edc92110dce20ba7317059458be` has Actions run [52235784656](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52235784656) in progress at the last check. These workflows validate registry/repository tests and the local statement bridge; they do not replay the external Lean 4.33.1 project.
+- Last verified green baseline before §6.100 is `90fde0fee7ff16d0f2aee86fb94b206a9ed2e4bf`; Actions run [52236056470](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52236056470) succeeded on that exact SHA. The workflow validates registry/repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -31,7 +31,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 | S2 | SOURCE_AUDITED | Do not extend to conductor or lifting claims. |
 | S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs and the p=2 valuation/critical-centre graph. The p=5 and p=7,11,13 proof bodies and their main descent/PID certificates are mapped; finish the literature/hypothesis comparison. See the S3 dependency map. |
 | S4 | PARTIALLY_SOURCE_AUDITED | Trace both restricted modularity-lifting proofs through deformation, Hecke/Galois and patching dependencies; compare primary hypotheses. |
-| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.99 cover Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field principality and genus/Riemann–Roch. §§6.98–6.99 add nine theorem/solution pairs (18 pins) and close the observed direct custom theorem imports of the selected constant-field genus/Riemann–Roch solution headers. Deeper constant-field reduction, Frobenius/decomposition, abq-fibre, Hartogs/fppf, wider Mathlib, literature comparison and external Lean replay remain open. |
+| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.100 cover Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field genus/Riemann–Roch and the period-lattice quotient/torsion-cardinality route. §§6.98–6.100 add 24 theorem/solution pairs (48 pins) plus one definition pin; their selected direct imports are source-pinned. Finite scheme-kernel counts, special-fibre finiteness/flatness, reduction/supersingular-place descendants, Frobenius/decomposition, geometric abq-fibre/degeneracy, Hartogs/fppf, wider Mathlib, literature comparison and external Lean replay remain open. |
 | S6 | SOURCE_AUDITED | Keep the exact level-two weight-two type aligned with S5 output. |
 
 Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call inventory](../proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md), [S4–S6 audit](../proof_audit/STAGE_04_06_AUDIT.md), [source pins](../references/PINNED_SOURCES.md).

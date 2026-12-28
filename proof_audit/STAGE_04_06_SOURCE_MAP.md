@@ -537,3 +537,8 @@ Section 6.98 adds seven theorem/solution pairs (14 exact pins) for constant-fiel
 ## S5 Riemann–Roch coefficient recovery and valuation-sum support (§6.99)
 
 Section 6.99 adds two theorem/solution pairs (4 exact pins) beneath the §6.98 L-space mapDomain theorem. They establish the coefficient-wise lower L-space membership criterion and the valuation-order/nonvanishing estimate it consumes. Their other direct custom theorem imports are already pinned. Combined with §§6.97–6.98, the selected constant-field genus/Riemann–Roch dependency slice has no remaining unpinned direct custom theorem imports at the inspected header boundary; broader S5 dependencies and the external Lean replay remain open.
+
+
+## S5 period-lattice quotient and torsion-cardinality dependencies (§6.100)
+
+Fifteen theorem/solution pairs (30 exact pins) plus `PoleDivisorPackage` (one definition pin) now cover the selected direct-import slice from the JZero torsion-cardinality theorem through the Hecke-equivariant JZero/Pic0/period-lattice quotient maps, the real-spanning integral period-lattice basis, the generic quotient-torsion cardinality result, finite constant-field divisor torsion descent and eight direct Place/Riemann–Roch/constant-field helpers. Their observed direct custom imports resolve to the new set or existing registry entries. The source scan found no `sorry`, `admit` or local `axiom` declarations in the selected proof files. This remains a source-level audit; finite scheme-kernel/flatness and special-fibre geometry, Frobenius/abq descendants and the external Lean replay remain open.

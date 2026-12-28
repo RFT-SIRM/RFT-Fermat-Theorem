@@ -193,3 +193,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Closed the two direct custom theorem imports exposed by the §6.98 L-space mapDomain proof; their remaining custom dependencies were already pinned.
 - Together with §§6.97–6.98, the selected constant-field genus/Riemann–Roch solution headers now have no observed unpinned direct custom theorem imports. The nine-pair source scan found no `sorry`, `admit` or local `axiom` declarations.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or literature comparison is claimed.
+
+
+### S5 source-audit update — 28 December 2026 (§6.100)
+
+- Added fifteen theorem-wrapper/solution pairs (30 exact pins) and the `PoleDivisorPackage` definition (one pin) for the period-lattice quotient and torsion-cardinality path.
+- Covered the Hecke-equivariant JZero/Pic0/period-quotient maps, real-spanning integral period-lattice basis, generic quotient torsion count, constant-field divisor torsion descent and eight immediate Place/Riemann–Roch/constant-field helpers.
+- Their observed direct custom theorem/definition imports resolve to the new pins or prior registry entries; the selected proof sources contain no `sorry`, `admit` or local `axiom` declarations.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; finite scheme-kernel/flatness, special-fibre, reduction, Frobenius/abq, literature and external Lean replay gates remain open.
