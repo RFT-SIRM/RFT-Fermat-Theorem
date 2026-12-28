@@ -637,3 +637,12 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Inspected formal local-condition definitions: ordinary and finite-flat p-local conditions, cyclotomic determinant, unramifiedness outside S, and a separate unipotent-inertia predicate in the minimal variants.
 - Recorded the Wiles/Taylor–Wiles boundary: formal global residual absolute irreducibility is not the quadratic-restriction condition in Wiles 0.2; current ordinary/flat predicates are not textually Wiles's ramified q≡−1 alternative.
 - Preserved S4 PARTIALLY_SOURCE_AUDITED; only exact literature-hypothesis comparison and bounded lower support remain.
+
+### S3 direct Mazur/Eisenstein and p=2 proof-support crosswalk — 28 December 2026
+
+- Pinned 20 direct theorem/solution pairs and five supporting definitions for the finite-invariant, Kummer–Néron/Fppf torsion, cuspidal Hecke/Pic⁰, characteristic-ℓ specialization, Vélu/Tate valuation and p=2 critical-centre/branch layers. The degree-one modular-point pair was already pinned. Added 45 new source pins; the external FLT registry now contains 3,786 files.
+- Recorded rational Eisenstein torsion through `KummerPackageV5`, admissible q-primary filtrations and Fppf H⁰/H¹ growth bounds; lower Néron/Fppf constructors remain open.
+- Recorded Hecke action on cuspidal divisors (distinct-prime multiplier `1+ℓ`, p-self identity) and Pic⁰ transfer, plus kernel/torsion disjointness.
+- Recorded the good-reduction specialization fields and door-v2 composition, degree-one modular-polynomial place, and Vélu discriminant/c₄/product-valuation identities used by Tate's cusp criterion.
+- Mapped the p=2 critical-centre/discriminant/torsion-power/chord layer; lower inertia-field automorphism lift and NodeChord slope/residue implementation remain open.
+- Kept S3 PARTIALLY_SOURCE_AUDITED and narrowed remaining work to named lower constructors and exact classical hypothesis comparison.

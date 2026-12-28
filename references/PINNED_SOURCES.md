@@ -68,7 +68,6 @@ The local toolchain is intentionally separate from the external proof's Lean 4.3
 
 The external formalization and the Imperial College project are treated as read-only references. Their source trees are not copied into this repository. Every future source change requires a new immutable pin and a corresponding update to the claim ledger.
 
-
 ## 6. File-level pins used in the S1–S3 source audit
 
 The external FLT source remains pinned to 6e837e75355538c7f80bab5b956861e86c4eacc2. Exact opened file blob hashes are stored in data/source-pins.json. The pinned Mathlib dependency is db584cd6d46c92f209a44c0f1c829460d327499d.
@@ -106,7 +105,6 @@ The specific Mathlib source files inspected are:
 | Mathlib/NumberTheory/FLT/Three.lean | 272b0dff8b0449a629b19886770d2e87af1f4c56 | Exponent-three result |
 
 These external pins are not dependencies of the local Lean 4.37.1 statement bridge.
-
 
 ## 7. File-level pins used in the S4–S6 declaration audit
 
@@ -166,8 +164,6 @@ Mathlib revision: db584cd6d46c92f209a44c0f1c829460d327499d.
 | Mathlib/NumberTheory/ModularForms/DimensionFormulas/LevelOne.lean | 4beb412013a4e238463dff38723d589f07d81bb4 |
 | Mathlib/NumberTheory/ModularForms/LevelOne/DimensionFormula.lean | d64e0c83bf96cb7f2b9d49267b5bd4ba8115312b |
 
-
-
 ## 8. File-level pins for the S5 component-group and Neron-glue audit
 
 These 22 external FLT file blobs are pinned at anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. They close the direct custom import edges beneath the component-group/Kirchhoff determinant chain and the Neron chart/glue construction. The shared P2M/Util.lean file is included because the theorem wrappers invoke its elaborator/tactic infrastructure.
@@ -218,7 +214,6 @@ The external FLT lake-manifest.json blob at 2b5a9ec02a1d760170e6034ebcd43e72fa9a
 | Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean | d553504c27f68758b93fe42d0fe03276a842bea7 | Finite free-module quotient cardinality |
 | Mathlib/AlgebraicGeometry/Gluing.lean | 2be5518b2eb191f98708e4ff3c33575f6492eda0 | Scheme gluing along open subschemes |
 | Mathlib/AlgebraicGeometry/Pullbacks.lean | 2f852a88ce9af7d54bffdb6cf71e8444a976df0d | Pullbacks for glued open charts |
-
 
 ## 10. File-level pins for the S5 finite-part Hopf construction
 
@@ -285,7 +280,6 @@ These 58 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | Theorems/Thm_HopfAlgebra_exists_fin_lift_basis_ker_counitAlgHom_sq_of_finiteType.lean | 726d3e83df53c0e83c64cd4e61e1cbb2252e0af3 | S5 theorem wrapper: lift a finite basis modulo the square of the counit kernel |
 | P2M/Sol/S_HopfAlgebra_exists_fin_lift_basis_ker_counitAlgHom_sq_of_finiteType.lean | 3875abf5b1d7f9dbc4a386f58512f3cf2359560f | S5 proof: obtain finite basis lifts from finite type modulo the squared counit kernel |
 
-
 ## 11. File-level pins for the S5 Hopf-order and prime-power uniqueness audit
 
 These 38 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. They record the Hopf-order data, closure of its structure maps, convolution-power base change, and the characteristic-zero etale/evaluation proof path for prime-power uniqueness. The remaining FVect and faithfully-flat imports are explicitly open in the S5 map.
@@ -330,7 +324,6 @@ These 38 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_HopfAlgebra_surjective_of_bijective_of_bijOn_hopfKer.lean | 4b0f4b4c4c0cd26749ea4c240ef0eb023ba2b5e2 | Hopf-Galois and finite-projective kernel surjectivity proof |
 | Theorems/Thm_HopfAlgebra_surjective_of_injective_of_surjective_baseChange_of_pow_eq_one_of_simple.lean | 961762b62f6fd26bfd32c000a1b914c6fac9df4d | Simplified finite-exponent base-change surjectivity theorem wrapper |
 | P2M/Sol/S_HopfAlgebra_surjective_of_injective_of_surjective_baseChange_of_pow_eq_one_of_simple.lean | aa3c9c8e6fa843c65119cb9a4ebbada87ed2a8f0 | Finite-dimensional vector-space devissage and faithfully-flat base-change proof |
-
 
 ## 12. File-level pins for the S5 FVect and faithfully-flat devissage audit
 
@@ -404,7 +397,6 @@ These 65 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | Theorems/Thm_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean | 1e8597005755511ab8c355522876152bb7dbf9c3 | Injective-lift extensionality wrapper |
 | P2M/Sol/S_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean | 8f3f64543b3a77ffd226f68e7bb413df2dfb553e | Lifted algebra-map extensionality proof |
 
-
 ## 13. File-level pins for the S5 greatest/least Hopf-order and FVect comparison audit
 
 These 42 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. They cover the greatest/least Hopf-order constructions, Cartier dual/predual and dual-evaluation criterion, FVect generator/profile normal form, Raynaud valuation profile, action restriction and Hopf-order map/comap equality.
@@ -453,7 +445,6 @@ These 42 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_HopfOrder_isHopfOrder_comap_hopfKer.lean | b5f726929f3d2231c961ae5dda47ff9e429692f5 | Hopf-kernel comap Hopf-order proof |
 | Theorems/Thm_HopfAlgebra_FVect_hopfOrder_eq_of_le.lean | 645b1c9a7f65e6681b8804d908243050ce25f242 | FVect Hopf-order equality theorem wrapper |
 | P2M/Sol/S_HopfAlgebra_FVect_hopfOrder_eq_of_le.lean | 3c9386ac7a20d1b2c438366773a37a1c740ec9df | Greatest/least FVect Hopf-order equality proof |
-
 
 ## 14. File-level pins for the S5 Tate/Kummer finite-flat p-torsion audit
 
@@ -568,7 +559,6 @@ These 106 external FLT source blobs are pinned at anthropics/fermats-last-theore
 | Theorems/Thm_HopfAlgebra_exists_signTwist_withConv_mulEquiv_padicInt_of_odd_of_not_isSquare.lean | b36105c528cf7edf7b4e9a067c281f063559337d | Odd-prime nonsquare sign-twist convolution multiplication equivalence (theorem wrapper) |
 | P2M/Sol/S_HopfAlgebra_exists_signTwist_withConv_mulEquiv_padicInt_of_odd_of_not_isSquare.lean | 757a39bb1e8b7123520d0f25e2f25c21bfda90cb | Odd-prime nonsquare sign-twist convolution multiplication equivalence (proof module) |
 
-
 ## 15. File-level pins for the S5 NeronExtension ExtN/finPts audit
 
 These 11 external FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. They cover ExtN factorization from the finite-flat Hopf model, inertia-invariant ptsN descent, the Neron generic-fibre isomorphism and decomposition-group Galois stability.
@@ -586,7 +576,6 @@ These 11 external FLT source blobs are pinned at anthropics/fermats-last-theorem
 | P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_NeronExtension_isIso_genericFibreRestrict_openImm.lean | 393634e2052efda306ef34f8753fdb782c2fcb22 | S5 proof: use algebraically closed generic-fibre points and open-immersion surjectivity |
 | Theorems/Thm_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean | 20f3b0a455a464697e1da3321488f356ce03d18e | S5 theorem wrapper: an open immersion with the algebraically closed point-lifting property is an isomorphism |
 | P2M/Sol/S_AlgebraicGeometry_isIso_of_isOpenImmersion_of_forall_exists_comp_eq_of_isAlgClosed.lean | 4ec40e972cf8f492160d473f4e1999a279ea08ca | S5 proof: establish the open-immersion isomorphism from geometric-point lifting |
-
 
 ## 16. File-level pins for the S5 algebraic abq family
 
@@ -610,7 +599,6 @@ These 16 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_abq_smul_of_mem_decompositionSubgroup_of_forall_reductionModL_eq.lean | 391ae12d3867a36feae6236a8d8258ba1a5289a2 | S5 proof: compare twisted reduction sections and descend through the place action |
 | Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_abq_heckeGen_smul_of_forall_reductionModL_eq.lean | 116fe7673866678dbd44cb7f4ed9b6a62b68c336 | S5 theorem wrapper: abq intertwines Hecke-generator actions |
 | P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_abq_heckeGen_smul_of_forall_reductionModL_eq.lean | 1e726e99745bbc5444e5ab077f59e6383246ad3a | S5 proof: compare degeneracy pushforward, Frobenius and reduced Hecke actions |
-
 
 ## 17. File-level pins for the S5 abq reduction and Hecke/Frobenius support audit
 
@@ -700,7 +688,6 @@ These 82 FLT source blobs are pinned at anthropics/fermats-last-theorem @ 6e837e
 | P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_fixedPoints_frobSp_comp_self.lean | db5a69d50ae485120f528d65b7e66e6389d54e33 | Finite fixed points of the Frobenius specialization composite (proof module) |
 | Theorems/Thm_AddMonoidHom_exists_pos_forall_nsmul_eq_zero_of_add_eq_zero_of_finite_fixedPoints_comp_self.lean | 35d3ffa1679fdfb016527f3db229f0adbe0c80c2 | Finite-fixed-point argument forcing an integer annihilator (theorem wrapper) |
 | P2M/Sol/S_AddMonoidHom_exists_pos_forall_nsmul_eq_zero_of_add_eq_zero_of_finite_fixedPoints_comp_self.lean | 281f785745e6bc0ce808df6e83d501676e14c1c8 | Finite-fixed-point argument forcing an integer annihilator (proof module) |
-
 
 ## 18. File-level pins for the S5 geometric abq fibre and degeneracy audit
 
@@ -918,7 +905,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Definitions/Def_PresheafOfModules_ExteriorPower.lean | 01739614d64dc080865bb002f8dcc9bfc87095d6 | S5 supporting definition: Def_PresheafOfModules_ExteriorPower.lean |
 | Definitions/Def_SheafOfModules_MonoidalV2.lean | e92ef70d42a8dd4edf71668390e0142b9bce55a9 | S5 supporting definition: Def_SheafOfModules_MonoidalV2.lean |
 
-
 ## 19. File-level pins for the S5 recursive Picard/norm-module and Frobenius audit
 
 | Path | Blob SHA | Role |
@@ -960,7 +946,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Theorems/Thm_AlgebraicGeometry_Scheme_Modules_nonempty_normModule_unit_iso.lean | 606e01efb852c2a5ddf9b23c206f1ae2fd875e44 | S5 recursive Picard/norm-module dependency: Thm_AlgebraicGeometry_Scheme_Modules_nonempty_normModule_unit_iso (theorem wrapper) |
 | Theorems/Thm_AlgebraicGeometry_Scheme_Modules_projective_sections_of_locallyTrivial.lean | bd969db2a04849c21c1470bbda9b051df998b4fb | S5 recursive Picard/norm-module dependency: Thm_AlgebraicGeometry_Scheme_Modules_projective_sections_of_locallyTrivial (theorem wrapper) |
 | Theorems/Thm_CategoryTheory_IsPullback_fst_pullbackMap_of_comp_eq.lean | 7e5ec3c197aa421abc81fafd5ed03d79b21c6209 | S5 recursive Picard/norm-module dependency: Thm_CategoryTheory_IsPullback_fst_pullbackMap_of_comp_eq (theorem wrapper) |
-
 
 ## 20. File-level pins for the S5 Igusa chart properness and smoothness audit
 
@@ -1013,7 +998,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Theorems/Thm_ValuationSubring_nonempty_residueField_ringEquiv_algebraicClosure_zmod_of_liesOverPrime.lean | 3075930a0e8b173d133766494f9ddf8181b2798b | S5 Igusa chart/properness/smoothness dependency: Thm_ValuationSubring_nonempty_residueField_ringEquiv_algebraicClosure_zmod_of_liesOverPrime (theorem wrapper) |
 | Theorems/Thm_ValuationSubring_residueField_charP_of_liesOverPrime.lean | cff2a9cf5918c498d4695bde801a0605b7f0280a | S5 Igusa chart/properness/smoothness dependency: Thm_ValuationSubring_residueField_charP_of_liesOverPrime (theorem wrapper) |
 
-
 ## 21. File-level pins for the S5 Igusa chart normality and dimension audit
 
 | Path | Blob SHA | Role |
@@ -1041,7 +1025,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Theorems/Thm_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat.lean | 5de03a4ed84b3f91901e61a9951ed119f80f9311 | S5 Igusa chart integral-closedness/Krull-dimension support: Thm_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat (theorem wrapper) |
 | Theorems/Thm_Subalgebra_ringKrullDim_localization_tensor_eq_one_of_irreducible.lean | 6af08ef72ee362497cc9db119d9909539ea962d5 | S5 Igusa chart integral-closedness/Krull-dimension support: Thm_Subalgebra_ringKrullDim_localization_tensor_eq_one_of_irreducible (theorem wrapper) |
 
-
 ## 22. File-level pins for the S5 connected-Cech and residue-chart equivalence audit
 
 | Path | Blob SHA | Role |
@@ -1068,7 +1051,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Theorems/Thm_ModularCurve_IgusaScheme_nonempty_schemeHomOver_id_igusaTo.lean | bd7facc855aff9c4973082e3353f762c2514ade6 | S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_IgusaScheme_nonempty_schemeHomOver_id_igusaTo (theorem wrapper) |
 | Theorems/Thm_ModularCurve_modularFunctionFieldFullC_eq_modularFunctionFieldC_residueField.lean | 0f22f8d6fcde1b7e88f347f71eb587b94d29202b | S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_ModularCurve_modularFunctionFieldFullC_eq_modularFunctionFieldC_residueField (theorem wrapper) |
 | Theorems/Thm_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable.lean | 22f5310b9973303d96e5cee512322ccd4ee724b7 | S5 Igusa connected-Cech/residue-chart equivalence dependency: Thm_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable (theorem wrapper) |
-
 
 ## 23. File-level pins for the S5 special-fibre separability and chart reducedness audit
 
@@ -1138,7 +1120,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Theorems/Thm_ModularCurve_transcendental_jqModC.lean | d42bca6076af2e4d77a7f4be7444bc3594ea8ed2 | S5 special-fibre separability dependency: ModularCurve_transcendental_jqModC (theorem wrapper) |
 | Theorems/Thm_Polynomial_squarefree_of_squarefree_map.lean | ad761c0be3503db5321ef4d9caf3dcf6da146063 | S5 special-fibre separability dependency: Polynomial_squarefree_of_squarefree_map (theorem wrapper) |
 | Theorems/Thm_Subalgebra_isReduced_tensor_of_separable.lean | b6d37436e5af2897d6f0da3c117eca0a8fbd692e | S5 special-fibre separability dependency: Subalgebra_isReduced_tensor_of_separable (theorem wrapper) |
-
 
 ## 24. File-level pins for the S5 q-expansion, Hecke, PhiGen and function-field generation audit
 
@@ -1273,7 +1254,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Definitions/Def_ModularCurve_PhiGen.lean | 207cec345b032b931dd2599640394cc4eee2f17e | S5 PhiGen cyclotomic-conjugate, coefficient-descent and modular-polynomial data definition |
 | Definitions/Def_ModularForm_HeckeOperator.lean | 3f852a83541ad60554122d0fd7c511046a4a5394 | S5 Hecke matrix and modular-form operator definitions used by q-expansion coefficient proofs |
 
-
 ## 25. File-level pins for the S5 sheafification, norm-module, two-affine-cover Cech and Mumford K0 audit
 
 | Path | Blob SHA | Role |
@@ -1344,7 +1324,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_AlgebraicGeometry_tilde_pullbackSpecIso_unit.lean | 430fb1226e975ab767d019738fa72a5a649e34e7 | S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_tilde_pullbackSpecIso_unit (proof module) |
 | Theorems/Thm_TopCat_Sheaf_isIso_of_isIso_app_of_isBasis.lean | 08c29c03c89a9ef929229e4db16a18123ffb67c4 | S5 sheaf/frame/norm/Cech/K0 dependency: TopCat_Sheaf_isIso_of_isIso_app_of_isBasis (theorem wrapper) |
 | P2M/Sol/S_TopCat_Sheaf_isIso_of_isIso_app_of_isBasis.lean | 6467935a31229892150cb5be87370aff21e573e0 | S5 sheaf/frame/norm/Cech/K0 dependency: TopCat_Sheaf_isIso_of_isIso_app_of_isBasis (proof module) |
-
 
 ## 26. File-level pins for the S5 supersingular-place, genus/count and finite-flat norm-rank/DVR audit
 
@@ -1477,7 +1456,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Theorems/Thm_ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five.lean | 8e7ae9999061d570638605c00adfc813441c06c0 | S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five (theorem wrapper) |
 | P2M/Sol/S_ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five.lean | fe8f22f8e7e3f895bbb83243cec446102054cffc | S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: ModularCurve_card_eq_ssCountFormula_of_ssPlaces_of_lt_five (proof module) |
 
-
 ## 27. File-level pins for the S5 dual-number/Ribet-matrix reduced-pullback audit
 
 | Path | Blob SHA | Role |
@@ -1490,7 +1468,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_poincare_pullbackAlong_schemeHomOverComp_pullbackHom_iso_rigidify.lean | 316c486eeb663ce8c7ded305b5e54d1e78faa6bb | S5 dual-number/Ribet-matrix reducedness: Poincare pullback to the unit and rigidification (proof module) |
 | Theorems/Thm_AlgebraicGeometry_Scheme_Modules_nonempty_rigidify_iso_of_nonempty_pullback_iso_unit.lean | e8d5ad47db5b7e27fb0fd96845abc7e4e7953a9b | S5 dual-number/Ribet-matrix reducedness: rigidified-module isomorphism from a trivial pullback (theorem wrapper) |
 | P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_rigidify_iso_of_nonempty_pullback_iso_unit.lean | 751adb504843aee0707012aab5d6d25e02e921ae | S5 dual-number/Ribet-matrix reducedness: rigidified isomorphism via duality and pullback monoidality (proof module) |
-
 
 ## 28. File-level pins for the S5 Frobenius norm-pushforward dependency slice
 
@@ -1541,7 +1518,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Definitions/Def_AlgebraicCurve_RelCartier.lean | 464989b5a3a316a0b24022c820a26cbf16134fe7 | S5 Frobenius norm-pushforward: relative Cartier-divisor and section-kernel infrastructure |
 | Definitions/Def_AlgebraicGeometry_IdealSheafModuleMaps.lean | 8fc72773f72a4b313a23fc0a97a5923323421d99 | S5 Frobenius norm-pushforward: ideal-sheaf module pullback and comparison maps |
 
-
 ## 29. File-level pins for the S5 Poincare ideal-sheaf pullback subtree
 
 | Path | Blob SHA | Role |
@@ -1565,7 +1541,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_range_moduleIota_app_and_injective.lean | 791b957dbe2205edde16434e229453ba9b9b28ca | S5 Poincare ideal-sheaf subtree: range of ideal-sheaf module inclusion and its injectivity (theorem wrapper) |
 | P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_range_moduleIota_app_and_injective.lean | 33d44380bc33463a92e0f45d346f0964a60a1088 | S5 Poincare ideal-sheaf subtree: identifies ideal sections with the kernel of the quotient-scheme map (proof module) |
 
-
 ## 30. File-level pins for the S5 Igusa local-geometry dependency slice
 
 | Path | Blob SHA | Role |
@@ -1579,7 +1554,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Theorems/Thm_ModularCurve_IgusaScheme_isIntegral.lean | 5823f2dd455580620d4ec56af0ea59f120855ca3 | S5 Igusa local geometry: integrality of the Igusa scheme |
 | P2M/Sol/S_ModularCurve_IgusaScheme_isIntegral.lean | 12872cdf794cc4a6a119525296ae8783c85adb7a | S5 Igusa local geometry: irreducibility from the overlapping charts and reducedness of the scheme |
 
-
 ## 31. File-level pins for the S5 Igusa generic-fibre chart-isomorphism audit
 
 | Path | Blob SHA | Role |
@@ -1588,7 +1562,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_ModularCurve_IgusaScheme_exists_algEquiv_tensor_chartAlg_chartRing.lean | 067b183f149e674217a343f101dca0557869d0bc | S5 Igusa generic-fibre chart dependency: constructs the finite and infinite chart-ring algebra equivalences and proves coefficient-embedding compatibility |
 | Theorems/Thm_ModularCurve_IgusaScheme_exists_genericFibreIso_galoisCompat_of_algEquiv_chartAlg_chartRing.lean | df9d5957b536c277c720683df0ac81b27c760d6e | S5 Igusa generic-fibre chart dependency: theorem wrapper for the generic-fibre curve-model isomorphism and arithmetic Galois compatibility |
 | P2M/Sol/S_ModularCurve_IgusaScheme_exists_genericFibreIso_galoisCompat_of_algEquiv_chartAlg_chartRing.lean | a85afe662613661540736de5bd227dd80ce99aaf | S5 Igusa generic-fibre chart dependency: constructs the generic-fibre isomorphism from chart algebra equivalences and verifies the Galois action on point-place correspondence |
-
 
 ## 32. File-level pins for the S5 Igusa coefficient and transcendence inputs
 
@@ -1600,7 +1573,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_AlgebraicCurve_finiteDimensional_adjoin_of_transcendental.lean | aada242d6582806405e5b7a17b94839cdd915cb9 | S5 Igusa generic-fibre field input: transcendence-basis and algebraic-closure proof for the finite-dimensionality transfer |
 | Theorems/Thm_AlgebraicCurve_IsCurveOver_exists_separating_transcendental.lean | c61a7add539bf48c993fc48c5b2a3d9456e1b534 | S5 Igusa generic-fibre field input: existence of a separating transcendental generator for an essentially finite-type curve-over extension |
 | P2M/Sol/S_AlgebraicCurve_IsCurveOver_exists_separating_transcendental.lean | 9efacdf9fdd038fb93f1cd9db97aacfb87199f0b | S5 Igusa generic-fibre field input: constructs a separating transcendental element using transcendence degree and Kähler differentials |
-
 
 ## 33. File-level pins for the S5 curve-over and rational-function-field Place audit
 
@@ -1671,7 +1643,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Definitions/Def_AlgebraicCurve_RatFuncPlaceInfty.lean | 20593d045263fe2292cc1b9f0811c68f4f89d6d8 | S5 curve-over/rational-function-field supporting definition: exceptional place at infinity from the rational-function infinity valuation |
 | Definitions/Def_AlgebraicCurve_RatFuncPlaceClassification.lean | caee0ccae148097a17229b920ba78c05d0ad85ae | S5 curve-over/rational-function-field supporting definition: finite/infinite place classification over algebraically closed constants and the option equivalence |
 
-
 ## 34. File-level pins for the S5 jBar/jNBar essential-finite-type audit
 
 | Path | Blob SHA | Role |
@@ -1703,7 +1674,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | Definitions/Def_ModularCurve_QAdicPlace.lean | 7c4d7d245b63d8f90b4c62f0f3e17ed75a7fa5c5 | S5 generic-fibre essential-finite-type/jBar-jNBar subtree: q-adic valuation subring and cusp/infinity places on modular-function subfields |
 | Definitions/Def_HahnSeries_RamificationBound.lean | 308e97c5415f2ef49d1c5a2fe1698f83446a8559 | S5 generic-fibre essential-finite-type/jBar-jNBar subtree: rational ramification scaling, Puiseux embedding and ramification-bound subfield |
 
-
 ## 35. File-level pins for the S5 Laurent-base-change and Kähler curve-over audit
 
 | Path | Blob SHA | Role |
@@ -1734,7 +1704,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_ModularCurve_ModularPolynomialData_eval_jqNModC_mul_eq_zero.lean | e74d7f944952dae34a67719ef3d03724769d03f8 | S5 curve-over Laurent/Kähler dependency: transports the modular-polynomial evaluation identity through the q-expansion coefficient map |
 | Definitions/Def_ModularCurve_DegeneracyTower.lean | 24e22ccdfea6817e8adf39b46a9df9a9c87e65eb | S5 curve-over Laurent/Kähler dependency: defines the Laurent-base-changed Hecke tower inclusion/substitution maps and induced divisor-exchange predicate |
 
-
 ## 36. File-level pins for the S5 period-map and Hecke-stable lattice foundation
 
 | Path | Blob SHA | Role |
@@ -1759,7 +1728,6 @@ These 119 FLT source blobs are pinned at anthropics/fermats-last-theorem@6e837e7
 | P2M/Sol/S_ModularForm_levelOne_eq_zero_of_lt_order_qExpansion.lean | 34c60c8b1e5abc786bce9b85cd7993f6f7771076 | S5 JZero period-map foundation: uses the level-one dimension formula and q-expansion order comparison |
 | Definitions/Def_ModularCurve_PeriodMap.lean | 6c3b9e6eebd4ecf8942433264c5c7c6dc61e305f | S5 JZero period-map supporting definition: equivariant primitives, parabolic homomorphisms and period homomorphisms |
 | Definitions/Def_ModularCurve_PeriodMapBundled.lean | 09af41969f0f444f7a02842453394b421e24406b | S5 JZero period-map supporting definition: bundled cusp-form primitives and canonical period-map selection |
-
 
 ## 37. File-level pins for the S5 complex-place dictionary construction
 
@@ -3197,7 +3165,6 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isProper.lean | 3102ea0682f6ac53e798a35301d49867d508b1ac | S5 generic-image/Hartogs recursive dependency: Cech finiteness of the unit O-module presheaf for a proper morphism (proof) |
 | Definitions/Def_AlgebraicGeometry_OrderedAffineCoverCech.lean | 501e7295345c1073611e607326fd5e4b555bcda6 | S5 generic-image/Hartogs supporting definition: Ordered finite affine covers and their Cech intersections, faces and restriction data |
 
-
 ## 65. File-level pins for S5 Cech finite-proper induction and O-module presheaf constructions (§6.88)
 
 All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
@@ -3216,7 +3183,6 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_preimage_of_ih.lean | 9af60c7245fe4cedc65ff142813059b4ab6ca85c | S5 theorem wrapper transferring the support induction hypothesis to a closed subscheme preimage cover |
 | Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_pushforward_iff.lean | f55e3aa0b25dacb3b77bcffd6437a4173fab3bcd | S5 theorem wrapper equating Cech finiteness before and after closed-immersion pushforward |
 | Theorems/Thm_AlgebraicGeometry_OModulePresheaf_cechFinite_unit_of_isIntegral_of_ih.lean | 2b5c1844dba1a7e82bed5610e5aa3d30507cbc7c | S5 theorem wrapper for Cech finiteness of the unit presheaf on a proper integral scheme under a strict-support induction hypothesis |
-
 
 ## 66. File-level pins for S5 ideal-power Cech, Chow/Leray and spectral-sequence support (§6.89)
 
@@ -3268,7 +3234,6 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | P2M/Sol/S_DoubleComplex_boundedSpectralSequence.lean | ae48b6a4c080fa66341b0fe9afcea87ae0317ced | S5 proof of the bounded double-complex spectral-sequence interface |
 | P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_cechFinite_of_affSES_left.lean | 42d4fe3dc3f9f30a368ba426e3b5c519ebbe025a | S5 proof of the left-term Cech finiteness criterion for an affine short exact sequence |
 
-
 ## 67. File-level pins for S5 Leray, ordered-cover and projective Cech foundations (§6.90)
 
 All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
@@ -3313,7 +3278,6 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | P2M/Sol/S_Module_Finite_of_ker_le_range_of_isNoetherianRing.lean | c2fb2ab93a80817d9c4dac4749a9791f9aa58532 | S5 proof of finite generation from a kernel/range criterion over a Noetherian ring |
 | P2M/Sol/S_ProjSpaceCech_GradedModule_finite_cohomology_of_isFG.lean | f1efbba83b537f6dd2b50dbe687d91604b09a18f | S5 proof of finite generation of projective-space Cech cohomology for finitely generated graded modules |
 
-
 ## 68. File-level pins for S5 projective-Cech twist and graded-module closure (§6.91)
 
 All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
@@ -3345,7 +3309,6 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | P2M/Sol/S_ProjSpaceCech_Twist_finite_cohomology.lean | b613c7f93f49a22c6692353bc96bf8c41c977db9 | S5 proof of finite generation for projective-space twist Cech cohomology |
 | P2M/Sol/S_ProjSpaceCech_Twist_d_sq.lean | d23a13a26f1bca69743b6314580fb43457294773 | S5 proof of square-zero for the projective twist Cech differential |
 
-
 ## 69. File-level pins for S5 Hecke divisor-action inertia-degree support (§6.92)
 
 Both entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
@@ -3354,7 +3317,6 @@ Both entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e753555
 |---|---|---|
 | Theorems/Thm_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean | a707835f2f1b4c428870fe0bf12f5128fbf6ad89 | S5 Hecke divisor-map dependency: inertia degree one for an integral Laurent-base-change map over an algebraically closed coefficient field (theorem wrapper) |
 | P2M/Sol/S_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean | f1606e6f27dc9200ad563d921a43ebcdab101c1e | S5 Hecke divisor-map dependency: reduces the inertia-degree identity to degree-one places over algebraically closed fields (proof) |
-
 
 ## 70. File-level pins for S5 constant-field span and principality descent (§6.95)
 
@@ -3367,7 +3329,6 @@ All entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e7535553
 | Theorems/Thm_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean | 17e1cc53ef574305cc4f7c9e20f0f1576f5fadca | S5 constant-field divisor descent: principality descends when coefficients match at lifted places and vanish off the image |
 | P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean | 115c470094edb4ca1b5b8fa8554100198a01acc4 | S5 constant-field divisor descent: constructs the descended principal generator using unique place lifting, the span criterion and an effective degree-zero divisor |
 
-
 ## 71. File-level pins for S5 constant-field genus comparison (§6.96)
 
 All four entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
@@ -3378,7 +3339,6 @@ All four entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75
 | P2M/Sol/S_AlgebraicCurve_genusFF_le_of_constantFieldExtension_of_isAlgClosed.lean | 229cede8b8bd4f0da746c775a0eb39e1fe381344 | S5 constant-field genus comparison proof via constant-field place lifting, divisor mapDomain, index-of-specialty and Riemann–Roch dimension equality |
 | Theorems/Thm_AlgebraicCurve_le_genusFF_of_constantFieldExtension_of_isAlgClosed.lean | 940465d32d8a8355aa9bc094a6d0cd41089530cd | S5 constant-field genus comparison: lower function-field genus is no greater than the upper extension genus |
 | P2M/Sol/S_AlgebraicCurve_le_genusFF_of_constantFieldExtension_of_isAlgClosed.lean | deedf87ec2f94ef7b36c5b7e493345d163aa23fa | S5 constant-field genus comparison proof via Stichtenoth genus divisor transport and Riemann–Roch index bounds |
-
 
 ## 72. File-level pins for S5 constant-field genus comparison and Stichtenoth support (§6.97)
 
@@ -3401,7 +3361,6 @@ All fourteen entries are source blobs at `anthropics/fermats-last-theorem @ 6e83
 | Theorems/Thm_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean | 01fcb03b56b1e07e62445205b10051f384559c10 | S5 auxiliary theorem producing a genus-reached multiple of a single place from Stichtenoth genus existence |
 | P2M/Sol/S_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean | ab845c51c88e1083889b451dd27953c697dc5464 | S5 short proof reducing the Stichtenoth genus witness to a multiple of a single place |
 
-
 ## 73. File-level pins for S5 constant-field linear independence and Riemann–Roch support (§6.98)
 
 All fourteen entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
@@ -3423,7 +3382,6 @@ All fourteen entries are source blobs at `anthropics/fermats-last-theorem @ 6e83
 | Theorems/Thm_AlgebraicCurve_omegaSpace_finite_of_genusReached.lean | 7fd8b2eb6cfc50fa573809f8d9c105b1bbafe8e8 | S5 supporting theorem: finite dimensionality of the omega space under a genus-reached hypothesis |
 | P2M/Sol/S_AlgebraicCurve_omegaSpace_finite_of_genusReached.lean | ec2cb48f6fdd12b117545a81cccdd78527b8ba9d | S5 supporting proof of omega-space finite dimensionality using the genus-reached adele/Riemann–Roch argument |
 
-
 ## 74. File-level pins for S5 Riemann–Roch coefficient and valuation-sum dependencies (§6.99)
 
 All four entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
@@ -3434,7 +3392,6 @@ All four entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75
 | P2M/Sol/S_AlgebraicCurve_mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain.lean | ac99daeeb7e62801c8d22ded02ab7767adcbfb18 | S5 recursive Riemann–Roch dependency (§6.99): recovers lower Riemann–Roch-space membership of each coefficient from an upper-space linear combination (proof) |
 | Theorems/Thm_AlgebraicCurve_Place_ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension.lean | 1c34901fede569a948ef21c067e19de09ec9ded2 | S5 recursive Riemann–Roch dependency (§6.99): valuation-order bound and nonvanishing for sums with linearly independent constant coefficients (theorem wrapper) |
 | P2M/Sol/S_AlgebraicCurve_Place_ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension.lean | 222e350c6e8bd17974c36402a361b433370a8bc5 | S5 recursive Riemann–Roch dependency (§6.99): valuation-order bound and nonvanishing for sums with linearly independent constant coefficients (proof) |
-
 
 ## 75. Period-lattice quotient and torsion-cardinality source pins (§6.100)
 
@@ -3474,7 +3431,6 @@ All thirty theorem/solution entries and the definition below are source blobs at
 | P2M/Sol/S_AlgebraicCurve_SemilinearAut_exists_baseAut_eq_of_constantFieldExtension.lean | 99f0042cfaed5b01f5adfe55cfceba30ab412502 | S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Lifts a base-field automorphism to a semilinear automorphism of the function-field extension. (proof) |
 | Definitions/Def_AlgebraicCurve_PoleDivisorPackage.lean | d9bfb4cc7f834f8d4529b63ef4e3d3012fe9a120 | S5 definition dependency (§6.100): packages a transcendence tower, pole divisor and linearly independent L-space family. |
 
-
 ## 76. Henselian finite-part idempotent decomposition (§6.101)
 
 Both theorem/solution source blobs are from `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
@@ -3486,7 +3442,6 @@ Both theorem/solution source blobs are from `anthropics/fermats-last-theorem @ 6
 
 The solution's only direct custom theorem import is `HenselianLocalRing.existsUnique_isIdempotentElem_mk_eq_of_moduleFinite`, whose theorem/solution pair was already pinned. That solution's direct étale-lifting theorem input was also already pinned. The new 241-line solution contains no `sorry`, `admit` or local `axiom` declaration. This closes the selected direct-import edge only; deeper Henselian polynomial lifting and standard-smooth presentation remain open.
 
-
 ## 77. Regular-local depth and patching-system types (§6.102)
 
 | External source file | Blob SHA | Role |
@@ -3494,7 +3449,6 @@ The solution's only direct custom theorem import is `HenselianLocalRing.existsUn
 | Definitions/Def_Patching_SystemTypes.lean | 013e3b7dfa5db55021deb21f3ea7108f0c0ed9aa | Defines `Module.depth`, `IsAdicTopology`, `Algebra.TopologicallyFG`, and uniformly-bounded-rank/patching-system predicates imported by the regular-local depth theorem and its solution. |
 
 The 59-line definition file imports only Mathlib modules. Both `Thm_IsRegularLocalRing_depth_self_eq_ringKrullDim` and its paired solution import this definition; the wrapper and 2,707-line solution are already pinned with exact upstream SHA matches. The selected associated-prime, normal-localization and DVR theorem/solution files were also checked; their direct custom theorem imports are already pinned. This closes the missing direct definition edge only. The radical-colon-to-exact-colon argument, determinant trick, broader DVR-localization closure and full Mathlib replay remain open.
-
 
 ## 78. External Mathlib sources for DVR colon and determinant support (§6.103)
 
@@ -3504,7 +3458,6 @@ Both files are pinned at the Mathlib revision used by the immutable external FLT
 |---|---|---|
 | Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean | 18d7ea9e81a6550d1fce6cf7d1981be31ad60e99 | §6.103 external Mathlib source: invariant finite-submodule integrality criterion `isIntegral_of_smul_mem_submodule`, the determinant-trick step in the associated-prime-to-DVR argument. |
 | Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean | dc8da4b5591c2126eb7b18f4f9cfb7bd0a15ba64 | §6.103 external Mathlib source: `IsDiscreteValuationRing.TFAE`, used to infer the DVR property from principality of the maximal ideal. |
-
 
 ## 79. Henselian polynomial regular-local criterion and direct proof dependencies (§6.104)
 
@@ -3525,7 +3478,6 @@ All twelve theorem/solution source blobs below are from anthropics/fermats-last-
 | Theorems/Thm_IsRegularLocalRing_quotient_span_singleton_of_notMem_sq_of_forall_minimalPrimes_notMem.lean | 78da589dd1a41a61cf21fc7d6904ac786756b26e | S5 Henselian polynomial/regular-local dependency (§6.104): regularity of a local quotient by an element in the maximal ideal but outside its square and all minimal primes (theorem wrapper) |
 | P2M/Sol/S_IsRegularLocalRing_quotient_span_singleton_of_notMem_sq_of_forall_minimalPrimes_notMem.lean | f619812559ed440627c8fb12be726e66595c2578 | S5 Henselian polynomial/regular-local dependency (§6.104): regularity of a local quotient by an element in the maximal ideal but outside its square and all minimal primes (proof) |
 
-
 ## 80. Neron chart overlap, inertia and smooth-stalk proof dependencies (§6.105)
 
 The thirteen source entries below are from anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2. The section-lifting wrapper is pinned from an earlier pass; this section adds its previously missing solution file only.
@@ -3545,7 +3497,6 @@ The thirteen source entries below are from anthropics/fermats-last-theorem @ 6e8
 | Theorems/Thm_Algebra_Etale_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean | 2302f67fa92ac5da92650386ffa29c00dbf1fe23 | S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of etale algebras over integrally closed domains are domains and integrally closed (theorem wrapper) |
 | P2M/Sol/S_Algebra_Etale_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean | f9ef98209ed98f5cb7a3ea34e59c281f1bfa317f | S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of etale algebras over integrally closed domains are domains and integrally closed (proof) |
 | P2M/Sol/S_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_specMap_comp_eq_of_isLocalHom.lean | 1f0883839bfd11199b613ffeead139db57e88373 | S5 Neron-glue, overlap and inertia dependency (§6.105): proof body for the previously pinned section-lifting wrapper, reducing to the closed-range section criterion (proof) |
-
 
 ## 82. Generic-graph image, birational DVR-stalk and fromSpecStalk chart-extension dependencies (§6.107)
 
@@ -3575,7 +3526,6 @@ All twenty theorem/solution entries and the WeakNeronModel definition below are 
 | Theorems/Thm_Topology_IsConstructible_mem_of_mem_closure_of_forall_specializes.lean | 698ba20cf6051b34385eee96de71ddded2baee81 | constructible subsets contain specialization-stable points lying in their closure |
 | P2M/Sol/S_Topology_IsConstructible_mem_of_mem_closure_of_forall_specializes.lean | 5396e279fd36459076e3fde56e7f3479f321dc91 | proof by Boolean-sublattice induction over constructible sets |
 
-
 ## 83. Relative-group-law image and closed-immersion support (§6.108)
 
 All eight theorem/solution source blobs below are from anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2.
@@ -3590,7 +3540,6 @@ All eight theorem/solution source blobs below are from anthropics/fermats-last-t
 | P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_image_of_homomorphism_of_flat.lean | 422478e6024b664c9bf290d641815dfe646f953d | construction of the relative group law on the scheme-theoretic image, preserving commutativity |
 | Theorems/Thm_AlgebraicGeometry_exists_nonempty_flat_preimage_iota_comp_of_isReduced_of_locallyOfFiniteType.lean | 802b3608df26b3d13a724df8bd2930ac3d0591eb | nonempty open subset of the base over which the preimage morphism is flat |
 | P2M/Sol/S_AlgebraicGeometry_exists_nonempty_flat_preimage_iota_comp_of_isReduced_of_locallyOfFiniteType.lean | 22bb47447cdf1aea199724e7cf5070bdd2ed4f7a | proof of a nonempty flat open preimage by generic flatness |
-
 
 ## 84. Cohen–Macaulay depth, local dimension and prime-height dependencies (§6.109)
 
@@ -3608,7 +3557,6 @@ All ten theorem/solution source blobs below are from anthropics/fermats-last-the
 | P2M/Sol/S_Module_depth_quotient_eq_depth.lean | 0b960085e6d5da705066670550016f65d91424cf | proof identifying depth over a quotient ring with depth over the original local ring |
 | Theorems/Thm_Ideal_height_map_quotientMk_span_singleton_add_one.lean | cc271a938644bee012b8af23fef2d0f7e06e1f4c | prime-ideal height drops by one after quotienting by an element outside every smaller minimal prime |
 | P2M/Sol/S_Ideal_height_map_quotientMk_span_singleton_add_one.lean | 793a838e2184c35a643c1321787f186ae180c892 | proof of the prime-ideal height drop, using the local dimension-drop theorem |
-
 
 ## 85. Fppf action, kernel-pair quotient and saturated-slice dependencies (§6.110)
 
@@ -3694,7 +3642,6 @@ The 77 source entries below are from anthropics/fermats-last-theorem @ 6e837e753
 | P2M/Sol/S_AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections_of_isAffine.lean | a9ed70e9b3c22502798ce0580551205641ad0953 | S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections_of_isAffine (proof) |
 | Definitions/Def_GoodReductionJacobian_RelativeGroupLawAction.lean | 9ae71227fcb3db0e839b3b658c6cd7c87ec415cd | S5 fppf kernel-pair quotient/action dependency (§6.110): relative group-law action structure used to form the action relation and quotient |
 
-
 ## 86. Small-fppf site, representable sheaf and commutative relative-group-law sections (§6.111)
 
 All five source entries below are from anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2.
@@ -3706,7 +3653,6 @@ All five source entries below are from anthropics/fermats-last-theorem @ 6e837e7
 | P2M/Sol/S_AlgebraicGeometry_Scheme_isSheaf_smallFppfTopology_forget_op_comp_yoneda_obj.lean | 544f666d31de29afd260d21bfcbaf247c4e608c9 | proof of the small fppf sheaf condition for the forgetful Yoneda presheaf |
 | Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_sheaf_smallFppfTopology_sectionsEquiv_of_isCommutative.lean | 4c5a6cd2e01c921febd350c7335979442c5ad4df | sheaf of sections of a commutative relative group law on the small fppf site |
 | P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_sheaf_smallFppfTopology_sectionsEquiv_of_isCommutative.lean | be091132c0ed82147ec29cab211ce7ead345de53 | proof of the section-sheaf construction, compatible with multiplication, restriction and integer multiples |
-
 
 ## 87. Fppf Amitsur-triviality and section descent dependencies (§6.112)
 
@@ -3731,7 +3677,6 @@ All seventeen source entries below are from anthropics/fermats-last-theorem @ 6e
 | Definitions/Def_Algebra_DescentCofaces.lean | 256dbbb8431f3723542ab7d2776876a63be30441 | tensor-square/cube coface maps and their Amitsur identities |
 | Definitions/Def_AlgebraicGeometry_FppfCohomologyLES.lean | b304f16a0ab61dc7f2db76c92725d21f9ac02648 | fppf cohomology long-exact-sequence and restriction-map infrastructure |
 | Definitions/Def_AlgebraicGeometry_FppfGmRepresentable.lean | 6952b0dd5c0a1512cb3a1121812d36a018b4a8b3 | representability and sheaf infrastructure for the fppf multiplicative group |
-
 
 ## 87. Faithfully-flat DescentCofaces cocycle/coboundary source chain (§6.113)
 
@@ -3760,7 +3705,6 @@ These 20 theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last-t
 | `Theorems/Thm_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean` | `e9bb600495a747fb0af359804d6a8e9358ff6d12` | S5 §6.113 NumberField rank-one criterion under universal unramifiedness (theorem wrapper) |
 | `P2M/Sol/S_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean` | `f0ccf44dd302229daf818ec36755f059fe254c64` | S5 §6.113 NumberField rank-one criterion under universal unramifiedness (proof) |
 
-
 ## 88. Geometric faithfully-flat descent tensor and graded-algebra support (§6.114)
 
 These six theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. Each theorem is a direct import of the solution for `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle`. The equalizer solution reuses the §6.113 pin for `Module.FaithfullyFlat.isBaseChange_eqLocus_of_descentDatum`; the other two solutions have no direct custom theorem/definition imports.
@@ -3774,7 +3718,6 @@ These six theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last-
 | `Theorems/Thm_GradedAlgebra_bijective_tensorProduct_lift_of_forall_isBaseChange.lean` | `7ef27223bd0438d7b043c4a5ca8552ef8deede4f` | S5 §6.114 graded-algebra tensor-product lift from componentwise base-change (theorem wrapper) |
 | `P2M/Sol/S_GradedAlgebra_bijective_tensorProduct_lift_of_forall_isBaseChange.lean` | `907712d6983a68ad7f7bf068398f68e549048997` | S5 §6.114 graded-algebra tensor-product lift from componentwise base-change (proof) |
 
-
 ## 89. Geometric faithfully-flat descent graded-subalgebra and Proj support (§6.115)
 
 These four theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. Both are direct theorem imports of the solution for `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle`; both solutions have no additional direct custom theorem/definition imports.
@@ -3785,7 +3728,6 @@ These four theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last
 | `P2M/Sol/S_Subalgebra_exists_gradedAlgebra_isBaseChange_of_bijective_of_decompose_mem.lean` | `59bf2bb1844413ce2cad7d1dcef2810fa3c4c5d6` | S5 §6.115 geometric faithfully-flat descent support: graded subalgebra/base-change reconstruction from equalizer bijectivity (proof) |
 | `Theorems/Thm_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean` | `fdcc6262c5390935f26f8f2c9cd4044c5cec74ee` | S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (theorem wrapper) |
 | `P2M/Sol/S_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean` | `86cd00c58acd67eaf5ae1ef4747a0b6a5424cae6` | S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (proof) |
-
 
 ## 90. Geometric descent Proj pullback and homogeneous-localization support (§6.116)
 
@@ -3798,7 +3740,6 @@ These four theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last
 | `Theorems/Thm_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean` | `13e8a206fdd40c298131409419dc2c04f6a69d50` | S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (theorem wrapper) |
 | `P2M/Sol/S_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean` | `2d43c5112e9bc5da1046f12773dd67b1e263b73b` | S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (proof) |
 
-
 ## 91. Module ProjPresentation base-change and section-action support (§6.117)
 
 These five source blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The ProjPresentation definition depends only on the already pinned `Def_AlgebraicGeometry_ProjSpace`. The ProjPresentation base-change theorem reuses the already pinned ProjSpace pullback and basic-open map theorem pairs, plus the section-action pullback helper pinned here. That helper solution has no further direct custom theorem/definition imports.
@@ -3810,7 +3751,6 @@ These five source blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e7
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_ProjPresentation_exists_baseChange_of_isPullback.lean` | `97acb514797a514cdb2b1ef001d87f607728dd87` | S5 §6.117 geometric Proj descent: pullback/base-change of a module ProjPresentation (proof; reuses pinned ProjSpace maps) |
 | `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_bijective_smul_unit_app_of_bijective_smul.lean` | `ceefbbd19a28e9a21e16252b409e0c211ecac4b1` | S5 §6.117 module Proj presentation support: pullback preserves a bijective section action (theorem wrapper) |
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_bijective_smul_unit_app_of_bijective_smul.lean` | `8e5111f6b44f381d3f00ae95b53d6d223ec3f337` | S5 §6.117 module Proj presentation support: pullback preserves a bijective section action (proof) |
-
 
 ## 92. GradedOAlgebra canonical-map Proj composition graph (§6.118)
 
@@ -3834,7 +3774,6 @@ These 16 source blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e753
 | `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_comp_projMap_eq.lean` | `44e5d56636375e504066614ce15aea31b54d50ff` | S5 §6.118 Proj composition support: preimage of a basic open under canonical-map/Proj-map composition (proof; uses the Proj basic-open product identity below) |
 | `Theorems/Thm_AlgebraicGeometry_Proj_basicOpen_mul_eq_basicOpen_awayToSection.lean` | `4f94af417dd379b6d3dae4c9f88fd2413d54701a` | S5 §6.118 Proj basic-open support: basic-open product identity for away-to-section localization (theorem wrapper) |
 | `P2M/Sol/S_AlgebraicGeometry_Proj_basicOpen_mul_eq_basicOpen_awayToSection.lean` | `1f28bbd345e0cb56b5970869bcea802e439b3704` | S5 §6.118 Proj basic-open support: basic-open product identity for away-to-section localization (proof) |
-
 
 ## 93. Section-ring pullback and invertible-module reconstruction for includeLeft/includeRight (§6.119)
 
@@ -3889,7 +3828,6 @@ The following 46 paths form the selected dependency graph at `anthropics/fermats
 | `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_locallyTrivial.lean` | `f376f197ba62576eba9fba91f7d0b03528680e9c` | reused pre-existing source pin |
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_locallyTrivial.lean` | `67d919dc8623745baa93ad6ae17db8119fd76c62` | reused pre-existing source pin |
 
-
 ## 94. Section-ring construction and tensor-section monoidal support (§6.120)
 
 These 16 theorem/solution blobs (eight exact pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. They close the direct root dependency `AlgebraicGeometry.GradedOAlgebra.exists_isSectionRing` and its FrameOn/tensor-section proof graph. The seven helper pairs establish invertible-module FrameOn monoidality, FrameOn preservation for tensor powers/sections, tensor-power addition compatibility, and right-unitor/associator/sheafify multiplication on tensor sections. Their other custom imports are lower module/sheaf definitions and helper pairs already present in the registry.
@@ -3912,7 +3850,6 @@ These 16 theorem/solution blobs (eight exact pairs) are pinned at `anthropics/fe
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean` | `0fb0c1a008cbe54f233d0f597bac506a23bf8648` | §6.120 source pin |
 | `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean` | `a2b9d0c4729e5c94f865f29069bd6f168a50290e` | §6.120 source pin |
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean` | `c4f1a684c1afe33e3c6b0316583492f15580a00d` | §6.120 source pin |
-
 
 ## 95. Canonical-to-Proj construction and isomorphism support (§6.121)
 
@@ -3951,7 +3888,6 @@ These thirty source blobs (fifteen theorem/solution pairs) are pinned at `anthro
 | `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean` | `fbef71709a6409b2fbca1fbb94a23e6c2f36bdd9` | §6.121 source pin |
 | `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean` | `5f54faecfcc22863b1437a9e4ce68d799bc0070f` | §6.121 source pin |
 
-
 ## 96. Invertible-module cocycle pullback and faithfully-flat descent support (§6.122)
 
 These 30 theorem/solution blobs (fifteen exact pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. They close the direct root import `Scheme.Modules.IsInvertible.exists_isInvertible_pullback_iso_of_cocycle_of_isPullback` and the affine faithful-flat descent, stack, local-frame/rank-one and cocycle equalizer source chain. Lower rank-one section, Neron carrier and RelativePicard/TildePullback/DescentCofaces sources are reused from the existing registry.
@@ -3988,7 +3924,6 @@ These 30 theorem/solution blobs (fifteen exact pairs) are pinned at `anthropics/
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_unit_of_flat_of_surjective.lean` | `75ebfbb7b0d9a8a08dc69b39133624e073422d5c` | §6.122 descent-data map bijective for flat surjective unit (proof) |
 | `Theorems/Thm_Module_Invertible_of_invertible_tensorProduct_of_faithfullyFlat.lean` | `e3f230cb0b0b37a39396da33c09ce155356e0e43` | §6.122 invertibility from faithfully-flat tensor product (theorem wrapper) |
 | `P2M/Sol/S_Module_Invertible_of_invertible_tensorProduct_of_faithfullyFlat.lean` | `9200ddf8ce0f1aac3aad84289df3e95cf33f6dfb` | §6.122 invertibility from faithfully-flat tensor product (proof) |
-
 
 ## 97. Section-ring cocycle symmetry and tensor-product comparison support (§6.123)
 
@@ -4037,7 +3972,6 @@ These two exact source blobs pin the wrapper and proof of `AlgebraicGeometry.exi
 | `Theorems/Thm_AlgebraicGeometry_exists_descent_of_faithfullyFlat_of_cocycle.lean` | `645f0087952518d774165730b2366a2f9f0c2749` | §6.124 faithfully-flat geometric descent root theorem wrapper |
 | `P2M/Sol/S_AlgebraicGeometry_exists_descent_of_faithfullyFlat_of_cocycle.lean` | `dce7aeefde5fc92f60270f5ac99b7fa9fc3ee45d` | §6.124 faithfully-flat geometric descent root proof |
 
-
 ## 99. Discrete valuation ring, inertia and fixed-field Mathlib foundations (§6.127)
 
 Seven proof-critical Mathlib modules are pinned at `leanprover-community/mathlib4 @ db584cd6d46c92f209a44c0f1c829460d327499d`. They support the explicit DVR criterion, fixed-field/fixing-subgroup correspondence, valuation and inertia groups, residue-field action, and algebraic-closure/Galois setup used by the audited S5 valuation chain. Other general Mathlib imports remain version-anchored by the repository's Mathlib commit and are not expanded into the file-level pin graph.
@@ -4051,7 +3985,6 @@ Seven proof-critical Mathlib modules are pinned at `leanprover-community/mathlib
 | `Mathlib/RingTheory/Valuation/RamificationGroup.lean` | `526324963c84efb3d60a279fb7e868d0aa351178` | Valuation decomposition/inertia groups and ramification-group structures |
 | `Mathlib/RingTheory/LocalRing/ResidueField/Basic.lean` | `f0629b389ce617a1fd9766ccd8c2655d493d842a` | Residue-field action and kernel criterion for inertia |
 | `Mathlib/RingTheory/Valuation/ValuationSubring.lean` | `b65b444cac3bbd25df81094b3b330a1709d3f009` | Valuation-subring membership, units, maximal ideal and valuation inequalities |
-
 
 ## 100. Frobenius/dual-number Picard kernel and support layer (§6.128)
 
@@ -4085,7 +4018,6 @@ Twenty-six exact source blobs are pinned at `anthropics/fermats-last-theorem @ 6
 | `Definitions/Def_AlgebraicGeometry_TwoAffineOpenCoverH1BaseChange.lean` | `66eb2c29d6fbb8fb76559c5ed8d73d8ce45a8323` | Two-chart H1 base-change transition infrastructure definition |
 | `Definitions/Def_AlgebraicGeometry_PicDualNumberDeformationClassSpec.lean` | `65d1a8b72d43ca92217220b761202148cecb5042` | Picard dual-number deformation-class specification |
 | `Definitions/Def_AlgebraicGeometry_RelPicardStageHom.lean` | `c4e61b157055ae7ab3d2883544036dcf1b3afd9a` | Relative Picard stage morphism infrastructure |
-
 
 ## 101. Picard norm-module dual-number theorem support closure (§6.129)
 
@@ -4126,7 +4058,6 @@ Thirty-two exact source blobs (sixteen theorem/solution pairs) are pinned at `an
 | `Theorems/Thm_Module_Projective_nonempty_linearEquiv_of_baseChange_quotient_of_squareZero.lean` | `7f7e3f7514e722c2cc3341f57da445ae1a859130` | projective module equivalence after square-zero quotient base change wrapper |
 | `P2M/Sol/S_Module_Projective_nonempty_linearEquiv_of_baseChange_quotient_of_squareZero.lean` | `ebec7d8d489f2ea3ba7d3cb6a6537a8ff96deb63` | projective module base-change equivalence proof |
 
-
 ## 102. Joint-zero abq-fibre, toric cardinality and lower-level torsion graph (§6.131)
 
 Thirty-two exact FLT source blobs (sixteen theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The package covers the finite upper bound for the simultaneous zero locus of the degeneracy pushforward pair, the lower cardinality bound for the toric subgroup, the nonzero abq-fibre implication, and the two lower-level torsion routes. It also pins the twelve immediate theorem/solution helpers imported by the finite-bound and nonzero-fibre proofs. The four relevant root theorem/solution pairs' direct custom imports now resolve to the immutable source registry. The selected 32 files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens. Fourteen lower dependencies remain open and are listed in the current S5 machine status.
@@ -4166,7 +4097,6 @@ Thirty-two exact FLT source blobs (sixteen theorem/solution pairs) are pinned at
 | `Theorems/Thm_ModularCurve_jZeroTorsionFinite.lean` | `8c534487b8c9e88381361c04156030fe9c31842b` | §6.131 finiteness of J-zero torsion wrapper |
 | `P2M/Sol/S_ModularCurve_jZeroTorsionFinite.lean` | `dd95b8114336f8a9e11f6f26d186fb6dcd11555f` | §6.131 J-zero torsion finiteness proof |
 
-
 ## 103. Néron-kernel counting, valuation lifting and Frobenius torsion foundations (§6.132)
 
 Twenty-eight exact FLT source blobs (fourteen theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. They cover the direct support layer for the §6.131 joint-zero cardinality estimate and lower-level torsion proof: valuation Krull-dimension, finite geometric-section criterion, base change of the scheme-kernel pair, special-fibre kernel finiteness/rank, open immersion, section-count estimates, valuation-ring residue lift, Hecke action commutation, the J-zero abelian-scheme model bundle, Hopf-algebra torsion structure, finite-flat multiplication, Abel-Jacobi torsion cardinality and the localized DVR. Their own next theorem imports remain explicit open work.
@@ -4202,7 +4132,6 @@ Twenty-eight exact FLT source blobs (fourteen theorem/solution pairs) are pinned
 | `Theorems/Thm_GaloisRep_isDiscreteValuationRing_ratLocalizedAt.lean` | `c172ab2c9e62cdde46095e047da8660d912080c9` | Discrete valuation ring at a rational prime localization wrapper |
 | `P2M/Sol/S_GaloisRep_isDiscreteValuationRing_ratLocalizedAt.lean` | `b5ffcb4aaa6550de72c2c8977734410e7a7b4c89` | DVR structure at a rational prime localization proof |
 
-
 ## 104. Compact valuation, scheme-kernel rank and section-count closure (§6.133)
 
 Fourteen exact source blobs (seven theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The package closes the compact valuation/counting/rank dependencies beneath §6.132: Krull-dimension of a valuation-subring comap, finite scheme-kernel rank for an open torus immersion, finite section-count bounds by tensor-product rank, and residue-pullback equality of section ranks. It also pins the three direct theorem helpers used by these proofs: the comap/transcendence-degree dimension estimate, algebra-hom cardinality versus tensor rank, and the global-sections pullback/tensor-product equivalence. The selected seven wrapper/solution pairs were source-scanned; no `sorry`, `admit`, `axiom` or `unsafe` token was found.
@@ -4224,7 +4153,6 @@ Fourteen exact source blobs (seven theorem/solution pairs) are pinned at `anthro
 | `Theorems/Thm_AlgebraicGeometry_exists_algEquiv_globalSections_pullback_spec_tensorProduct.lean` | `3ce4b3e0867ad5e5ce3b91c863b79e167aff6f42` | §6.133 global-sections algebra equivalence for a pullback spectrum/tensor product wrapper |
 | `P2M/Sol/S_AlgebraicGeometry_exists_algEquiv_globalSections_pullback_spec_tensorProduct.lean` | `e78a5bdc9f2567f85e6d496a85ac0525b78a31ec` | §6.133 global-sections pullback/tensor-product algebra equivalence proof |
 
-
 ## 105. J-zero abelian-scheme model construction boundary (§6.134)
 
 Six exact source blobs (three theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. They are the direct theorem dependencies of the J-zero abelian-scheme property bundle: relative Jacobian existence from smooth relative-dimension-one finite-map data, the smooth proper model construction for the J-zero modular curve through the Igusa chart package, and the curve-over property for the full modular function field. All three wrapper/solution pairs match the immutable upstream snapshot. Their proofs expose fifteen next theorem imports, which remain open and are tracked in `data/audit-status.json`.
@@ -4237,7 +4165,6 @@ Six exact source blobs (three theorem/solution pairs) are pinned at `anthropics/
 | `P2M/Sol/S_ModularCurve_exists_smoothProperModel_jZero_relCurve_finiteMapData_ratCurveModel.lean` | `97b21dd19ee005ac3295742226a5eac345e286e8` | §6.134 Igusa-chart construction of the smooth proper J-zero model proof |
 | `Theorems/Thm_ModularCurve_isCurveOver_modularFunctionFieldFullC.lean` | `41173fb5673fba0c827f5677d0e852bf629673b6` | §6.134 curve-over property for the full modular function field wrapper |
 | `P2M/Sol/S_ModularCurve_isCurveOver_modularFunctionFieldFullC.lean` | `b07f980fc84035bd9f8e5ea78a777c2aba667c35` | §6.134 curve-over property for the full modular function field proof |
-
 
 ## 106. Relative Picard representability, finite-etale charts and Abel-Jacobi group law (§6.135)
 
@@ -4259,7 +4186,6 @@ Fourteen exact source blobs (seven theorem/solution pairs) are pinned at `anthro
 | `P2M/Sol/S_Algebra_Etale_isReduced_of_isReduced_of_isNoetherianRing.lean` | `eab1ce6b866e5daa3bb340ccd7ef91adc734d5d2` | §6.135 etale reducedness proof |
 | `Theorems/Thm_AlgebraicGeometry_RelPicard_exists_relativeGroupLaw_abelJacobi_of_representsRelSubPic.lean` | `46242f687c7bab97ada98dcc496a32ecdfc65768` | §6.135 relative group law on the relative Picard via Abel-Jacobi wrapper |
 | `P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_relativeGroupLaw_abelJacobi_of_representsRelSubPic.lean` | `314e414be43337c8188f2afeb2b41a96c1e3e16f` | §6.135 relative Picard group law and Abel-Jacobi construction proof |
-
 
 ## 107. Relative Picard, Riemann-Roch and Abel-Jacobi direct support imports (§6.136)
 
@@ -4344,7 +4270,6 @@ A combined custom-import scan of the 37 solution bodies against the full package
 | `Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi.lean` | `e74adf2bbfaec2f1b917040dc17a907b6a9ab832` | §6.136 AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi wrapper |
 | `P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi.lean` | `5ce056defe580c33ac99e05d4c31c9dad8f6a907` | §6.136 AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi solution |
 
-
 ## 108. Affine-limit, relative Cartier-divisor and Picard definition support (§6.137)
 
 Eighteen exact source files are pinned at the immutable upstream snapshot `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. This includes the fifteen definition imports beneath §6.136: AffineLimit, CoherentBaseChange, DescentAction, FGSubalgebra, LocalRepresentabilityULift, relative effective Cartier-divisor functor/sum/support/twist structures, relative Picard Abel-Jacobi/chart/Theta families, the relative sub-Picard presheaf, smooth-proper curve finite-map data, and OverTotalPresheaf. It also pins the SymmetricPower definition imported by Cartier-divisor sums and the theorem/solution pair for invertibility of the inverse ideal sheaf module. All source blobs match the upstream snapshot. The 15 definitions contain no `sorry`, `admit`, `axiom` or `unsafe` tokens; the added theorem solution is also free of these markers. Direct custom imports of this definitions-support package resolve to the existing registry or these pins.
@@ -4370,7 +4295,6 @@ Eighteen exact source files are pinned at the immutable upstream snapshot `anthr
 | `Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_invModule.lean` | `47b5815605ea9b505a4ce53a672d7778d9e76e1f` | §6.137 inverse-module invertibility theorem wrapper |
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_invModule.lean` | `5c0ce9e8c1f08902d7aaed9d047c8c73c7d9534b` | §6.137 inverse-module invertibility proof |
 
-
 ## 109. Curve-model, divisor-class and affine-cover theorem pairs (§6.138)
 
 Eighteen exact source files (nine theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The group covers the curve-model genus identity, the H0 section-rank/ideal-kernel tensor identity, divisor-class map construction, the rational-function-field polynomial map, stalk-range equality, closed-point range, affine-open refinement, affine-open cover supremum and a principal-divisor sum construction. Every wrapper and solution SHA was fetched from the immutable upstream snapshot; no selected solution contains `sorry`, `admit`, `axiom` or `unsafe` markers. The combined direct-import scan leaves twenty unpinned theorem modules, recorded in `data/audit-status.json`.
@@ -4395,7 +4319,6 @@ Eighteen exact source files (nine theorem/solution pairs) are pinned at `anthrop
 | `P2M/Sol/S_AlgebraicCurve_exists_isAffineOpen_sup_eq_top.lean` | `ded970d3a94b1ed9ca7befd2417de36f765e55c0` | §6.138 AlgebraicCurve_exists_isAffineOpen_sup_eq_top solution |
 | `Theorems/Thm_AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single.lean` | `bd688a3fb5599cf51b50db5231e5bb60b2119cda` | §6.138 AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single wrapper |
 | `P2M/Sol/S_AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single.lean` | `dbdbd65108b2f3d609252b42d461ab2d2faf2a4b` | §6.138 AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single solution |
-
 
 ## 110. Curve-model valuation, Cech and invertible-module dependencies (§6.139)
 
@@ -4678,7 +4601,6 @@ Fifty-five exact source files (27 theorem/solution pairs and one definition) are
 | `P2M/Sol/S_ModularCurve_CharPModel_chart_dichotomy_jBar.lean` | `6bac9d22688729edfbce985ee89c6ee14ec39046` | §6.144 ModularCurve_CharPModel_chart_dichotomy_jBar solution |
 | `Definitions/Def_ValuationSubring_RatPlaceCenterHelpers.lean` | `2656a5ac90386d3ab5aca95e7ae11b9ccea1fcec` | §6.144 rational-place centre helper definition |
 
-
 ## 116. S3 root-theorem wrapper pins for the bounded proof-spine matrix
 
 All six theorem wrappers below were fetched and SHA-checked at the immutable upstream FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. Their corresponding solution files are already represented in the registry. The matrix records their exact contracts and role in the S3 root composition.
@@ -4691,7 +4613,6 @@ All six theorem wrappers below were fetched and SHA-checked at the immutable ups
 | `Theorems/Thm_FreyPackage_frey_reducible_hasCofixedLine.lean` | `17feeec2346da9d8b051ce73666c11d50a32ad74` | S3 bridge from reducible residual representation to a stable cofixed submodule |
 | `Theorems/Thm_FreyPackage_frey_no_cofixed_small.lean` | `de035b3700dd399d375f168efa346afbc0e3c9bc` | S3 exceptional-prime exclusion wrapper for p = 5, 7, 13 |
 | `Theorems/Thm_FreyPackage_frey_no_cofixed_eleven.lean` | `759c572124017f1221af929d59274c6e2cb6e8cf` | S3 exceptional-prime exclusion wrapper for p = 11 |
-
 
 ## 117. S5 root proof-support sources and residual-modularity branch (§6.145)
 
@@ -4706,7 +4627,6 @@ The following five files were fetched from the exact external snapshot and SHA-c
 | P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.lean | f82fc4beff0448732350590dd89368da8c45e059 | CastEqOneDescent proof body (1126 lines) |
 
 The complete S5 root contract and evidence path is in proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. Deeper CastEqOneDescent, toric/Hecke, Néron and finite-flat branches remain open for content-level comparison.
-
 
 ## 118. S5 q ≡ 1 auxiliary-prime route (§6.146)
 
@@ -4786,3 +4706,39 @@ The theorem contracts, solution bodies and three supporting definitions below we
 | `Definitions/Def_Algebra_PatchingDatum.lean` | `9556a753af871ed626420f3c3ce63a2a8920cb56` | S4 Taylor–Wiles power-series level system and finite module presentations. |
 
 The ordinary/flat local-condition definitions were already pinned in the shared S5 source group; their roles in `data/source-pins.json` now identify their S4 use. See [S4_ROOT_EVIDENCE_MATRIX.md §§6–8](../proof_audit/S4_ROOT_EVIDENCE_MATRIX.md) for the proof-spine and exact literature boundary.
+## 122. S3 Mazur/Eisenstein and p=2 direct proof support
+
+The selected wrappers, proof bodies and definitions below were fetched at external FLT revision `6e837e75355538c7f80bab5b956861e86c4eacc2`. These pins cover the direct content-bearing S3 transitions beneath the specialised large-prime and local p=2 arguments. They do not form a transitive import closure; lower Néron/Fppf, characteristic-ℓ fibre-model and p=2 field/NodeChord constructors remain open.
+
+| Theorem contract | Wrapper blob SHA | Solution source | Solution blob SHA | Role |
+|---|---|---|---|---|
+| `Theorems/Thm_ModularCurve_eisensteinQuotientInvariantsFiniteAt_heckeModuleBar_of_fg_of_isTorsion.lean` | `2db2c94a33da372d748d9d447332761553075216` | `P2M/Sol/S_ModularCurve_eisensteinQuotientInvariantsFiniteAt_heckeModuleBar_of_fg_of_isTorsion.lean` | `64ad79223d5aacd99cb6eafa4abfea60ad08a399` | Finite invariants from finite generation plus torsion. |
+| `Theorems/Thm_ModularCurve_cuspidalClassSurvives_heckeModuleBar_of_inputs.lean` | `9601de53c08ce803933bb3cea57ec742baa8c502` | `P2M/Sol/S_ModularCurve_cuspidalClassSurvives_heckeModuleBar_of_inputs.lean` | `63c3b4a6ba141e13561fb9e71ae33251d4222d19` | Assembles nonzero cuspidal class, Eisenstein annihilation and kernel/torsion disjointness. |
+| `Theorems/Thm_ModularCurve_eisensteinIdeal_smul_cuspidalClass_heckeModuleBar.lean` | `34f4e25e2e7b3516bb26b6a54ffce72d407fd1ea` | `P2M/Sol/S_ModularCurve_eisensteinIdeal_smul_cuspidalClass_heckeModuleBar.lean` | `f9298012564dd0c1f2b6b6bd181358e20fa205bc` | Eisenstein ideal annihilates the cuspidal class. |
+| `Theorems/Thm_ModularCurve_eisensteinKernelSubmodule_disjoint_eisensteinTorsion_heckeModuleBar.lean` | `322627667c6b5a034178f524aea5e27070babe30` | `P2M/Sol/S_ModularCurve_eisensteinKernelSubmodule_disjoint_eisensteinTorsion_heckeModuleBar.lean` | `86b71e3b426f307d50e7824fc2f18a8dc541e5c9` | Eisenstein-kernel image is disjoint from torsion. |
+| `Theorems/Thm_ModularCurve_mazurQuotientSpecialization_heckeModuleBar_of_doorV2.lean` | `8ac0876bdb2f4948c258d4b978f7f3efd65cf5e7` | `P2M/Sol/S_ModularCurve_mazurQuotientSpecialization_heckeModuleBar_of_doorV2.lean` | `20170f2d0de50a6b528b2aa4db3fdef2c3fd2a34` | Builds quotient specialization interface from torsion, Raynaud and cusp-rule data. |
+| `Theorems/Thm_ModularCurve_exists_jZeroGoodReductionSpecialization_doorPredicates.lean` | `df7ff12c66cfed943d6a7a354acc3c0a444b5b74` | `P2M/Sol/S_ModularCurve_exists_jZeroGoodReductionSpecialization_doorPredicates.lean` | `27e11aae2b96f7c0ba93e25cdf4fc5be862b7992` | Builds characteristic-ℓ fibre specialization and torsion/Raynaud/cusp-rule fields. |
+| `Theorems/Thm_ModularCurve_exists_jKummerRow_admissibleChain_bounded_heckeModuleBar_v5.lean` | `49c5ee36b51a3f220878622b87894f84e0b7d913` | `P2M/Sol/S_ModularCurve_exists_jKummerRow_admissibleChain_bounded_heckeModuleBar_v5.lean` | `c195b82774152561e7b02f9fa77f19db1b8f289b` | Constructs q-primary filtration from Néron–Fppf torsion sheaf and Kummer rows. |
+| `Theorems/Thm_ModularCurve_eisensteinQuotientRational_isTorsion_heckeModuleBar.lean` | `d1397b4a786ab8b8183f8d7d6e7513b8194d4958` | `P2M/Sol/S_ModularCurve_eisensteinQuotientRational_isTorsion_heckeModuleBar.lean` | `0c0b32a71499702136da3547615671d819912198` | Derives rational Eisenstein torsion from per-prime Kummer packages. |
+| `Theorems/Thm_ModularCurve_eisensteinQuotientRational_isTorsion_heckeModuleBar_of_perPrimeFinite.lean` | `60ead3cc368f484f6620cfcaed5d81f7f8637fb0` | `P2M/Sol/S_ModularCurve_eisensteinQuotientRational_isTorsion_heckeModuleBar_of_perPrimeFinite.lean` | `454492f9a51b6481ab98e8d3ce842e6656760fdf` | Combines prime stabilization, H¹ bounds, local torsion and Hecke scalar. |
+| `Theorems/Thm_ModularCurve_heckeDivBar_cuspidalDivisor_of_prime.lean` | `28c7449a6c1d483406bab16512d6f979b74b5d69` | `P2M/Sol/S_ModularCurve_heckeDivBar_cuspidalDivisor_of_prime.lean` | `d1780e42d832598b2c70051d9248edd1d34d0c6b` | For ℓ≠p computes Hecke action on cuspidal divisor as 1+ℓ. |
+| `Theorems/Thm_ModularCurve_heckeDivBar_cuspidalDivisor_self_of_prime.lean` | `cb3373b4e90b1ecb9319b2b70b5eb6deb1c9043c` | `P2M/Sol/S_ModularCurve_heckeDivBar_cuspidalDivisor_self_of_prime.lean` | `4075f691e7f8cdd246c563bc92c28baf957ddab2` | For ℓ=p computes Hecke action on cuspidal divisor as identity. |
+| `Theorems/Thm_ModularCurve_heckePic0Bar_cuspidalClass.lean` | `02f20507603a1d3655173781c09fa0cc605980a6` | `P2M/Sol/S_ModularCurve_heckePic0Bar_cuspidalClass.lean` | `4b2a46fe2f546473f3eb3746e11532f89b3d0f88` | Transfers distinct-prime Hecke divisor identity to Pic⁰. |
+| `Theorems/Thm_ModularCurve_heckePic0Bar_cuspidalClass_self.lean` | `399c07644d39ee42d6d64f50026a01421c874705` | `P2M/Sol/S_ModularCurve_heckePic0Bar_cuspidalClass_self.lean` | `11b346e690a434cd078a09f018ce7f94ebbe7dbd` | Transfers p-self Hecke divisor identity to Pic⁰. |
+| `Theorems/Thm_WeierstrassCurve_veluQuotient_oddOrderSummingSet_discriminant_prod_veluU_pow.lean` | `d3a11369d406cc8dd079c62cb68ef15f8ebc53e4` | `P2M/Sol/S_WeierstrassCurve_veluQuotient_oddOrderSummingSet_discriminant_prod_veluU_pow.lean` | `0c42a9282f1033d6d64cc213bb1f7c7c52b17d1e` | Exact Vélu discriminant/product identity. |
+| `Theorems/Thm_WeierstrassCurve_valuation_prod_veluU_oddOrderSummingSet_of_multiplicative.lean` | `1172edb13853373e316d635746fb06321b1872d4` | `P2M/Sol/S_WeierstrassCurve_valuation_prod_veluU_oddOrderSummingSet_of_multiplicative.lean` | `ab3a0dd4ff56f94ffde05be3e8aa3101d9c6929d` | Determines Vélu U-product valuation by component case. |
+| `Theorems/Thm_WeierstrassCurve_valuation_veluQuotient_oddOrderSummingSet_c4_of_multiplicative.lean` | `ea773524e0a277cc460da87cb4b9e59932f86057` | `P2M/Sol/S_WeierstrassCurve_valuation_veluQuotient_oddOrderSummingSet_c4_of_multiplicative.lean` | `3cc425db800fb824f7030fb6592f50b7f6b8dde8` | Vélu quotient c₄ has unit valuation in multiplicative reduction. |
+| `Theorems/Thm_WeierstrassCurve_exists_criticalCentre_of_multiplicativeReduction.lean` | `72a10fb796ab0b6100d5d0d7e307722fcc00012d` | `P2M/Sol/S_WeierstrassCurve_exists_criticalCentre_of_multiplicativeReduction.lean` | `e3a454fddddd39651f2791c4a538ec90c9e926d4` | Constructs node/critical centre with valuation and inertia-fixation properties. |
+| `Theorems/Thm_WeierstrassCurve_valuation_pow_eq_of_torsion_of_not_inZeroComponentAt.lean` | `2abcea2bade6b27952678df48b5fe02d9b888cab` | `P2M/Sol/S_WeierstrassCurve_valuation_pow_eq_of_torsion_of_not_inZeroComponentAt.lean` | `94e0bb0c302237deddfc439eca64e6321c1f553c` | Relates torsion-point distance from critical centre to discriminant valuation. |
+| `Theorems/Thm_WeierstrassCurve_valuation_discriminant_eq_of_criticalCentre.lean` | `4258bbee3a3bf608dc124fb3105a45116f2f78d0` | `P2M/Sol/S_WeierstrassCurve_valuation_discriminant_eq_of_criticalCentre.lean` | `44b470a7f315fed83d13d4896c70308bb1754d63` | Derives discriminant valuation from critical-centre node equation. |
+| `Theorems/Thm_WeierstrassCurve_inZeroComponentAt_add_of_level_eq_of_branch_ne.lean` | `9fd9e11ec7f60c7347b5fe9acf78e6f7013e8b18` | `P2M/Sol/S_WeierstrassCurve_inZeroComponentAt_add_of_level_eq_of_branch_ne.lean` | `3d072d79d3734a624a6571e2af048f28b902b5d6` | Local chord/branch addition criterion at critical centre. |
+
+| Definition source | Blob SHA | Role |
+|---|---|---|
+| `Definitions/Def_ModularCurve_JZeroGoodReductionV2.lean` | `1e38caad7bad75b851724e5f6d8bf91688ed26fa` | Specialization datum: Pic⁰ map, inertia/Frobenius compatibility and torsion behavior. |
+| `Definitions/Def_ModularCurve_StepThreeDoorPredicates.lean` | `d334d837c36c1223b055d934fe38c79ee9f2817c` | Predicates for torsion bijectivity, Pic⁰ torsion, Raynaud and cusp rule. |
+| `Definitions/Def_MazurAdmissible_GaloisModule.lean` | `f97a1aafbc240bb60d21be894f8e175983ef95ce` | Open Galois action and admissible trivial/cyclotomic filtration with q-sized factors. |
+| `Definitions/Def_ModularCurve_JZeroNeronPrimaryTorsionSheaf.lean` | `3b44af7bb798e21de036d4460c89e4a07688d13a` | Néron/Fppf q-primary torsion sheaf, Hopf models, Kummer rows and H⁰/H¹ pins. |
+| `Definitions/Def_ModularCurve_FppfKummerInterface.lean` | `56ec2f71e1fd1b44008a5dac5551755e42d46d86` | Kummer row interface linking torsion groups and Fppf cohomology. |
+
+The degree-one `moduliPointExists_jQuotVelu_of_mult_two` pair was already pinned in the S3 source group and is included in [S3_ROOT_EVIDENCE_MATRIX.md §8](../proof_audit/S3_ROOT_EVIDENCE_MATRIX.md) for completeness. The lower Kummer–Néron/Fppf constructors, CharPModel.FibreModel/Raynaud/PlaceSpecialization constructors and local p=2 inertia-field/NodeChord support remain material open obligations.

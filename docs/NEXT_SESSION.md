@@ -33,13 +33,13 @@ Use exact pinned upstream source files to verify declaration types and proof bod
 
 ## 3. Immediate task — finish the remaining R1-B proof-spine gates
 
-The direct S4 proof-body crosswalk is complete and pinned: weight one/weight two, Frey residual-to-Hecke Galois comparison, ordinary/flat local conditions, finite-extension patching, R→T modularity and conductor-level output. Its exact unresolved Wiles/Taylor–Wiles condition differences are written in [S4_ROOT_EVIDENCE_MATRIX.md §§6–8](../proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). Do not repeat the S4 source-body audit or open routine imports.
+The direct S3 and S4 proof-support crosswalks are recorded and pinned. S3 §8 covers finite Eisenstein invariants, the Kummer–Néron/Fppf torsion mechanism, cuspidal Hecke/Pic⁰ action, characteristic-ℓ specialization, the Vélu/Tate cusp criterion and the p=2 critical-centre/valuation/chord layer. Do not repeat these direct-body audits or recursively pin routine imports.
 
-1. **S3:** inspect only material support below the specialised p≥17 Mazur/Eisenstein result and the p=2 valuation/critical-centre branch; compare exact hypotheses with cited primary sources.
-2. **S5:** audit lower LevelModel/DR/relative-Picard construction, Igusa/place-specialization/ProlongationTuple, toric-monodromy/child assembly, supersingular count/genus and Raynaud/component-group outputs. The Frobenius²/coset/scheme-kernel/Henselian/factorial mechanisms in §10.7 are already source-traced.
-3. **S5/S6 interface:** compare exact lower-level residual torsion output with the hypothesis consumed by the level-two vanishing theorem.
+1. **S3 residual:** finish only lower Néron/Fppf/Kummer sheaf constructors and H⁰/H¹ growth; characteristic-ℓ fibre-model/Raynaud/PlaceSpecialization constructors; and local p=2 inertia-field/NodeChord support. Then finish exact Mazur/Ribenboim/regular-prime hypothesis comparison.
+2. **S4 residual:** complete clause-level Wiles 0.2/Taylor–Wiles comparison, preserving distinction between global and quadratic-restriction absolute irreducibility and between formal p-local predicates and Wiles's ramified-prime alternative.
+3. **S5/S6:** finish lower LevelModel/DR/relative-Picard/Igusa/place-specialization/toric-monodromy/Raynaud/component-group support and compare exact lower-level residual-torsion output with the level-two vanishing hypothesis.
 
-Keep the 47 theorem-module §6.144 frontier deferred. Do not start recursive import-pin batches. R2 classical reconstruction and R4 independent external Lean replay remain separate workstreams.
+Keep the 47 theorem-module §6.144 frontier deferred. R2 classical reconstruction and R4 independent external Lean replay remain separate workstreams.
 
 ## 4. Dependency rule
 

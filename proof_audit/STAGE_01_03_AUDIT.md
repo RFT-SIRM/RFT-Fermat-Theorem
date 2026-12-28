@@ -173,3 +173,11 @@ The source-body pass now covers the exceptional-prime theorem wrappers and their
 The targeted proof bodies and all 16 wrapper/solution/PID source files listed in the S3 dependency map are already pinned in data/source-pins.json; no upstream source files were copied into this repository. This pass does not complete an independent line-by-line reconstruction or rebuild the external project.
 
 S3 remains **PARTIALLY_SOURCE_AUDITED**. The large-prime p≥17 graph below the four specialised Mazur inputs, the transitive valuation/critical-centre graph at 2, and the complete hypothesis-by-hypothesis comparison with the primary literature remain open.
+
+## S3 fourth pass — direct Mazur/Eisenstein and p=2 support crosswalk
+
+The direct proof-body layer beneath the specialised large-prime step is now inspected and pinned: finite Eisenstein invariants from finite generation plus torsion; the Kummer–Néron/Fppf torsion mechanism and admissible q-primary filtration; cuspidal-class survival from Hecke divisor identities and Pic⁰ transfer; characteristic-ℓ fibre-model specialization and its torsion/Raynaud/cusp-rule fields; the degree-one modular-polynomial place selector; and the Vélu/Tate valuation criterion. Exact wrapper and solution SHAs are in [PINNED_SOURCES.md §122](../references/PINNED_SOURCES.md).
+
+The p=2 direct layer is also mapped: critical-centre existence, discriminant/node valuation identity, torsion-point valuation-power theorem and branch-ne chord-addition criterion. Together with the already pinned Frey-specific inertia and branch-swap proofs, these identify the remaining field-automorphism lift and NodeChord slope/residue dependencies.
+
+**Remaining S3 boundary:** lower Néron/Fppf/Kummer sheaf constructors and H⁰/H¹ growth; characteristic-ℓ fibre-model/Raynaud/PlaceSpecialization constructors; local inertia-field and NodeChord support; and exact classical hypothesis comparison. These are material open gates, not generic import-count targets. S3 remains `PARTIALLY_SOURCE_AUDITED`; no external Lean 4.33.1 rebuild is claimed.
