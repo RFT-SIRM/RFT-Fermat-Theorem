@@ -775,12 +775,12 @@
         {
           "path": "Definitions/Def_GaloisRep_Flat.lean",
           "blob_sha": "a72d8d467c48eedb603d4147e8cd8142817ee8cd",
-          "role": "S5 definition: flat Galois representation and local flatness conditions"
+          "role": "S4/S5 definition: finite-flat Hopf-algebra representation condition and flat local deformation predicate."
         },
         {
           "path": "Definitions/Def_GaloisRep_LocalConditions.lean",
           "blob_sha": "89822c99384691d1da7e459a65796dfa24d61afa",
-          "role": "S5 definition: local conditions for adic and residual representations"
+          "role": "S4/S5 definition: determinant, ordinary, unipotent-inertia and local deformation-condition predicates."
         },
         {
           "path": "Definitions/Def_GaloisRep_Residual.lean",
@@ -18541,6 +18541,181 @@
           "path": "P2M/Sol/S_WeierstrassCurve_exists_prime_isGoodPrimeFor_dvd_apOfModel_dvd_add_one.lean",
           "blob_sha": "9f7757afb750a7fa2d3ca4c8775ef6233387fc9e",
           "role": "S5 q ≡ 1 branch: Frobenius-density construction of q'."
+        },
+        {
+          "path": "Theorems/Thm_FLT_No2BridgeWiring_weightOneNewformExists_levelAtThree_not_cube_dvd.lean",
+          "blob_sha": "45a4edb2d3c2cf5ae08e153be5de8c0a6256ba92",
+          "role": "S4 weight-one theorem contract: χ₋₃ weight-one eigensystem, integral lattice, good-prime trace congruence and conditional inertia package."
+        },
+        {
+          "path": "P2M/Sol/S_FLT_No2BridgeWiring_weightOneNewformExists_levelAtThree_not_cube_dvd.lean",
+          "blob_sha": "eba88fdc95d240c88f2a297ec571bb09f2853a35",
+          "role": "S4 weight-one proof body: χ₋₃ weight-one eigensystem, integral lattice, good-prime trace congruence and conditional inertia package."
+        },
+        {
+          "path": "Theorems/Thm_FLT_AbstractIntegralStructure_exists_weight_two_eigenform_congruent_of_isLatticeRealized.lean",
+          "blob_sha": "122befe0ba0e03ee32c449616ee798df8f4416d8",
+          "role": "S4 weight-two theorem contract: Converts integral weight-one Hecke lattice into normalized weight-two newform and maximal ideal above 3."
+        },
+        {
+          "path": "P2M/Sol/S_FLT_AbstractIntegralStructure_exists_weight_two_eigenform_congruent_of_isLatticeRealized.lean",
+          "blob_sha": "e9a2553778fa0e5972a5ee4e315264ea571951f2",
+          "role": "S4 weight-two proof body: Converts integral weight-one Hecke lattice into normalized weight-two newform and maximal ideal above 3."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_exists_heckeGaloisRepDatum_of_isResiduallyModularOfLevel_capped.lean",
+          "blob_sha": "7612ad9d43ac304212b63b1e7c3cecaccef862e5",
+          "role": "S4 hecke-seed theorem contract: Builds bad-prime set, capped level, Hecke character and Hecke–Galois datum; W3Glue builds Frey residual representation and Frobenius characteristic polynomials."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_exists_heckeGaloisRepDatum_of_isResiduallyModularOfLevel_capped.lean",
+          "blob_sha": "be00efb9b05a43c125740c713f29aa4176fe9d60",
+          "role": "S4 hecke-seed proof body: Builds bad-prime set, capped level, Hecke character and Hecke–Galois datum; W3Glue builds Frey residual representation and Frobenius characteristic polynomials."
+        },
+        {
+          "path": "Theorems/Thm_CuspForm_exists_galoisRep_of_point.lean",
+          "blob_sha": "ed0943eaf4c1f491fbd5f7f6e92c89c14c01d076",
+          "role": "S4 galois-from-point theorem contract: Constructs finite DVR coefficient extension and two-dimensional adic Galois representation, unramified outside N and p."
+        },
+        {
+          "path": "P2M/Sol/S_CuspForm_exists_galoisRep_of_point.lean",
+          "blob_sha": "875c3e5b98af6211ef1b3f89854ae619be60bb60",
+          "role": "S4 galois-from-point proof body: Constructs finite DVR coefficient extension and two-dimensional adic Galois representation, unramified outside N and p."
+        },
+        {
+          "path": "Theorems/Thm_CuspForm_exists_heckeGaloisRepDatum_pi_eq_and_isUnramifiedAt_of_exists_galoisRep_of_point.lean",
+          "blob_sha": "26109fa50b03405cd685fbd35ea1af9d8edff490",
+          "role": "S4 hecke-datum theorem contract: Promotes adic representation and Hecke map to HeckeGaloisRepDatum, retaining map and unramified-away-from-N property."
+        },
+        {
+          "path": "P2M/Sol/S_CuspForm_exists_heckeGaloisRepDatum_pi_eq_and_isUnramifiedAt_of_exists_galoisRep_of_point.lean",
+          "blob_sha": "d15e2a857db2c5341db766977ee8f396e18402a6",
+          "role": "S4 hecke-datum proof body: Promotes adic representation and Hecke map to HeckeGaloisRepDatum, retaining map and unramified-away-from-N property."
+        },
+        {
+          "path": "Theorems/Thm_CuspForm_HeckeGaloisRepDatum_residual_isEquiv_baseChangeAlong_residualGaloisRepOf.lean",
+          "blob_sha": "026368351a6dbc1aeb0b11841f3070a922846b2c",
+          "role": "S4 residual-equiv theorem contract: Identifies Hecke-datum residual representation with Frey p-torsion by absolute irreducibility, Frobenius polynomials and density."
+        },
+        {
+          "path": "P2M/Sol/S_CuspForm_HeckeGaloisRepDatum_residual_isEquiv_baseChangeAlong_residualGaloisRepOf.lean",
+          "blob_sha": "876297e79256732ca20475e5c887ca80b78feafa",
+          "role": "S4 residual-equiv proof body: Identifies Hecke-datum residual representation with Frey p-torsion by absolute irreducibility, Frobenius polynomials and density."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_ordinaryCondition.lean",
+          "blob_sha": "ce476ec47dcfa8fa4a3312a0eb1d9cd7d0b35ae5",
+          "role": "S4 ordinary-curve theorem contract: Derives ordinary p-local condition, cyclotomic determinant and unramifiedness outside S from semistable Frey representation."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_ordinaryCondition.lean",
+          "blob_sha": "d6cd383acdb5431be7fab8db109da9041e34b35d",
+          "role": "S4 ordinary-curve proof body: Derives ordinary p-local condition, cyclotomic determinant and unramifiedness outside S from semistable Frey representation."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_flatCondition_of_ne_two.lean",
+          "blob_sha": "137a7074444c6ab04c0222779b44538f8b5a8263",
+          "role": "S4 flat-curve theorem contract: Derives finite-flat p-local Hopf condition, cyclotomic determinant and unramifiedness outside S for good p with p|a_p."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_flatCondition_of_ne_two.lean",
+          "blob_sha": "752feb6225bd2242c85bf9143a19f9bd8448fed6",
+          "role": "S4 flat-curve proof body: Derives finite-flat p-local Hopf condition, cyclotomic determinant and unramifiedness outside S for good p with p|a_p."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_inertia_moves_torsion_of_eq_three_capped_of_not_cube_dvd.lean",
+          "blob_sha": "05b25a5878aca1582969e675f454312967185918",
+          "role": "S4 patch-three theorem contract: p=3 patching with conditional inertia-fixed-torsion exclusion when 9 divides starting level; outputs Hecke–Galois and Taylor–Wiles patching data."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_inertia_moves_torsion_of_eq_three_capped_of_not_cube_dvd.lean",
+          "blob_sha": "d44b4a6d3d4dd433d892b3ab0d66f001a0d268f0",
+          "role": "S4 patch-three proof body: p=3 patching with conditional inertia-fixed-torsion exclusion when 9 divides starting level; outputs Hecke–Galois and Taylor–Wiles patching data."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_not_sq_dvd_capped_of_not_cube_dvd.lean",
+          "blob_sha": "11d545f6b4a297a23e1849266f9ed46fc6f9f7f4",
+          "role": "S4 patch-threefive theorem contract: p∈{3,5}, p²∤M₀ patch path; constructs finite coefficient extension, Hecke datum and patching data."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_not_sq_dvd_capped_of_not_cube_dvd.lean",
+          "blob_sha": "38e3b293456308ee261125a5cde4c9bd7425fc16",
+          "role": "S4 patch-threefive proof body: p∈{3,5}, p²∤M₀ patch path; constructs finite coefficient extension, Hecke datum and patching data."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_nonempty_deformationRingData_ordinaryCondition_of_isSemistableModel.lean",
+          "blob_sha": "deb07e59fec99fd5aa6aacc801108c6d407cc370",
+          "role": "S4 ordinary-deformation theorem contract: Constructs universal ordinary deformation-ring datum."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_nonempty_deformationRingData_ordinaryCondition_of_isSemistableModel.lean",
+          "blob_sha": "94e4a4329a77696d9c5972522f0c20584c06bbf0",
+          "role": "S4 ordinary-deformation proof body: Constructs universal ordinary deformation-ring datum."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_nonempty_deformationRingData_flatCondition_of_isSemistableModel.lean",
+          "blob_sha": "ce77239eddcc58ce75b69748f39abba74cb6047a",
+          "role": "S4 flat-deformation theorem contract: Constructs universal finite-flat deformation-ring datum."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_nonempty_deformationRingData_flatCondition_of_isSemistableModel.lean",
+          "blob_sha": "459626e722c4be652ee8cee69215aeae4f127d93",
+          "role": "S4 flat-deformation proof body: Constructs universal finite-flat deformation-ring datum."
+        },
+        {
+          "path": "Theorems/Thm_GaloisRep_DeformationRingData_exists_surjective_algHom_of_heckeGaloisRepDatum.lean",
+          "blob_sha": "44ff7aadab1dc3590d99455ffe211c8072f0cf7f",
+          "role": "S4 R-to-T theorem contract: Universal deformation property and Hecke datum give local deformation-ring-to-Hecke-algebra map."
+        },
+        {
+          "path": "P2M/Sol/S_GaloisRep_DeformationRingData_exists_surjective_algHom_of_heckeGaloisRepDatum.lean",
+          "blob_sha": "55a1cf73bf3ecc9a4d9fbbdc9e9041a785169ac4",
+          "role": "S4 R-to-T proof body: Universal deformation property and Hecke datum give local deformation-ring-to-Hecke-algebra map."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_isModularModelOfLevel_of_patchingDatum.lean",
+          "blob_sha": "b52039f2b391e688a91dd39d8a23c39ed2378572",
+          "role": "S4 patch-to-modular theorem contract: Patched module proves R→T bijective; Frobenius matching constructs normalized weight-two form."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_isModularModelOfLevel_of_patchingDatum.lean",
+          "blob_sha": "8ed7bc6c8911cb52bda73cc11496fbc5158c6828",
+          "role": "S4 patch-to-modular proof body: Patched module proves R→T bijective; Frobenius matching constructs normalized weight-two form."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_isModularModelOfLevel_conductorLevel_of_not_cube_dvd_of_modRepIsIrreducible_of_not_sq_dvd.lean",
+          "blob_sha": "7fc80b9d100d6f66bd0565d2e559a3444630f669",
+          "role": "S4 conductor-level theorem contract: Removes auxiliary level factors under local support and exponent conditions."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_isModularModelOfLevel_conductorLevel_of_not_cube_dvd_of_modRepIsIrreducible_of_not_sq_dvd.lean",
+          "blob_sha": "4e34038171064df8cbc87a816196d5917ed49b47",
+          "role": "S4 conductor-level proof body: Removes auxiliary level factors under local support and exponent conditions."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_isModularModelOfExactConductorLevel_of_level_conductorLevel.lean",
+          "blob_sha": "95c8cdbbb32c2df23b2f3d80b30ba970021221f9",
+          "role": "S4 exact-conductor theorem contract: Exact squarefree discriminant-support conductor target."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_isModularModelOfExactConductorLevel_of_level_conductorLevel.lean",
+          "blob_sha": "a629924b126f355f88527560130477734c948005",
+          "role": "S4 exact-conductor proof body: Exact squarefree discriminant-support conductor target."
+        },
+        {
+          "path": "Definitions/Def_GaloisRep_DeformationRingData.lean",
+          "blob_sha": "96516e01f35e9b2ebff11ec480480054826003c3",
+          "role": "S4 complete local universal deformation ring and mapping property."
+        },
+        {
+          "path": "Definitions/Def_CuspForm_HeckeGaloisRepDatum.lean",
+          "blob_sha": "4c2fe87db4cf09766c1f480ca1421af15a28a4a3",
+          "role": "S4 Hecke map, residual compatibility, adic Galois representation and Frobenius polynomials."
+        },
+        {
+          "path": "Definitions/Def_Algebra_PatchingDatum.lean",
+          "blob_sha": "9556a753af871ed626420f3c3ce63a2a8920cb56",
+          "role": "S4 Taylor–Wiles power-series level system and finite module presentations."
         }
       ]
     },

@@ -124,6 +124,54 @@ class ProjectIntegrityTests(unittest.TestCase):
         for path, sha in expected.items():
             self.assertEqual(by_path.get(path), sha)
 
+    def test_s4_direct_support_crosswalk_matches_exact_pinned_sources(self) -> None:
+        matrix = (ROOT / "proof_audit/S4_ROOT_EVIDENCE_MATRIX.md").read_text(encoding="utf-8")
+        self.assertIn("W3Glue.exists_curveBridgeResidual", matrix)
+        self.assertIn("quadratic field", matrix.lower())
+        self.assertIn("S4 remains PARTIALLY_SOURCE_AUDITED", matrix)
+        pins = json.loads((ROOT / "data/source-pins.json").read_text(encoding="utf-8"))
+        source = next(item for item in pins["sources"] if item["id"] == "anthropic-flt-lean")
+        by_path = {item["path"]: item["blob_sha"] for item in source["files"]}
+        expected = {
+            "Theorems/Thm_FLT_No2BridgeWiring_weightOneNewformExists_levelAtThree_not_cube_dvd.lean": "45a4edb2d3c2cf5ae08e153be5de8c0a6256ba92",
+            "P2M/Sol/S_FLT_No2BridgeWiring_weightOneNewformExists_levelAtThree_not_cube_dvd.lean": "eba88fdc95d240c88f2a297ec571bb09f2853a35",
+            "Theorems/Thm_FLT_AbstractIntegralStructure_exists_weight_two_eigenform_congruent_of_isLatticeRealized.lean": "122befe0ba0e03ee32c449616ee798df8f4416d8",
+            "P2M/Sol/S_FLT_AbstractIntegralStructure_exists_weight_two_eigenform_congruent_of_isLatticeRealized.lean": "e9a2553778fa0e5972a5ee4e315264ea571951f2",
+            "Theorems/Thm_WeierstrassCurve_exists_heckeGaloisRepDatum_of_isResiduallyModularOfLevel_capped.lean": "7612ad9d43ac304212b63b1e7c3cecaccef862e5",
+            "P2M/Sol/S_WeierstrassCurve_exists_heckeGaloisRepDatum_of_isResiduallyModularOfLevel_capped.lean": "be00efb9b05a43c125740c713f29aa4176fe9d60",
+            "Theorems/Thm_CuspForm_exists_galoisRep_of_point.lean": "ed0943eaf4c1f491fbd5f7f6e92c89c14c01d076",
+            "P2M/Sol/S_CuspForm_exists_galoisRep_of_point.lean": "875c3e5b98af6211ef1b3f89854ae619be60bb60",
+            "Theorems/Thm_CuspForm_exists_heckeGaloisRepDatum_pi_eq_and_isUnramifiedAt_of_exists_galoisRep_of_point.lean": "26109fa50b03405cd685fbd35ea1af9d8edff490",
+            "P2M/Sol/S_CuspForm_exists_heckeGaloisRepDatum_pi_eq_and_isUnramifiedAt_of_exists_galoisRep_of_point.lean": "d15e2a857db2c5341db766977ee8f396e18402a6",
+            "Theorems/Thm_CuspForm_HeckeGaloisRepDatum_residual_isEquiv_baseChangeAlong_residualGaloisRepOf.lean": "026368351a6dbc1aeb0b11841f3070a922846b2c",
+            "P2M/Sol/S_CuspForm_HeckeGaloisRepDatum_residual_isEquiv_baseChangeAlong_residualGaloisRepOf.lean": "876297e79256732ca20475e5c887ca80b78feafa",
+            "Theorems/Thm_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_ordinaryCondition.lean": "ce476ec47dcfa8fa4a3312a0eb1d9cd7d0b35ae5",
+            "P2M/Sol/S_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_ordinaryCondition.lean": "d6cd383acdb5431be7fab8db109da9041e34b35d",
+            "Theorems/Thm_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_flatCondition_of_ne_two.lean": "137a7074444c6ab04c0222779b44538f8b5a8263",
+            "P2M/Sol/S_WeierstrassCurve_ofResidualGaloisRep_residualGaloisRepOf_flatCondition_of_ne_two.lean": "752feb6225bd2242c85bf9143a19f9bd8448fed6",
+            "Theorems/Thm_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_inertia_moves_torsion_of_eq_three_capped_of_not_cube_dvd.lean": "05b25a5878aca1582969e675f454312967185918",
+            "P2M/Sol/S_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_inertia_moves_torsion_of_eq_three_capped_of_not_cube_dvd.lean": "d44b4a6d3d4dd433d892b3ab0d66f001a0d268f0",
+            "Theorems/Thm_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_not_sq_dvd_capped_of_not_cube_dvd.lean": "11d545f6b4a297a23e1849266f9ed46fc6f9f7f4",
+            "P2M/Sol/S_WeierstrassCurve_exists_finite_extension_heckeGaloisRepDatum_patchingDatum_of_isResiduallyModular_of_level_of_not_sq_dvd_capped_of_not_cube_dvd.lean": "38e3b293456308ee261125a5cde4c9bd7425fc16",
+            "Theorems/Thm_WeierstrassCurve_nonempty_deformationRingData_ordinaryCondition_of_isSemistableModel.lean": "deb07e59fec99fd5aa6aacc801108c6d407cc370",
+            "P2M/Sol/S_WeierstrassCurve_nonempty_deformationRingData_ordinaryCondition_of_isSemistableModel.lean": "94e4a4329a77696d9c5972522f0c20584c06bbf0",
+            "Theorems/Thm_WeierstrassCurve_nonempty_deformationRingData_flatCondition_of_isSemistableModel.lean": "ce77239eddcc58ce75b69748f39abba74cb6047a",
+            "P2M/Sol/S_WeierstrassCurve_nonempty_deformationRingData_flatCondition_of_isSemistableModel.lean": "459626e722c4be652ee8cee69215aeae4f127d93",
+            "Theorems/Thm_GaloisRep_DeformationRingData_exists_surjective_algHom_of_heckeGaloisRepDatum.lean": "44ff7aadab1dc3590d99455ffe211c8072f0cf7f",
+            "P2M/Sol/S_GaloisRep_DeformationRingData_exists_surjective_algHom_of_heckeGaloisRepDatum.lean": "55a1cf73bf3ecc9a4d9fbbdc9e9041a785169ac4",
+            "Theorems/Thm_WeierstrassCurve_isModularModelOfLevel_of_patchingDatum.lean": "b52039f2b391e688a91dd39d8a23c39ed2378572",
+            "P2M/Sol/S_WeierstrassCurve_isModularModelOfLevel_of_patchingDatum.lean": "8ed7bc6c8911cb52bda73cc11496fbc5158c6828",
+            "Theorems/Thm_WeierstrassCurve_isModularModelOfLevel_conductorLevel_of_not_cube_dvd_of_modRepIsIrreducible_of_not_sq_dvd.lean": "7fc80b9d100d6f66bd0565d2e559a3444630f669",
+            "P2M/Sol/S_WeierstrassCurve_isModularModelOfLevel_conductorLevel_of_not_cube_dvd_of_modRepIsIrreducible_of_not_sq_dvd.lean": "4e34038171064df8cbc87a816196d5917ed49b47",
+            "Theorems/Thm_WeierstrassCurve_isModularModelOfExactConductorLevel_of_level_conductorLevel.lean": "95c8cdbbb32c2df23b2f3d80b30ba970021221f9",
+            "P2M/Sol/S_WeierstrassCurve_isModularModelOfExactConductorLevel_of_level_conductorLevel.lean": "a629924b126f355f88527560130477734c948005",
+            "Definitions/Def_GaloisRep_DeformationRingData.lean": "96516e01f35e9b2ebff11ec480480054826003c3",
+            "Definitions/Def_CuspForm_HeckeGaloisRepDatum.lean": "4c2fe87db4cf09766c1f480ca1421af15a28a4a3",
+            "Definitions/Def_Algebra_PatchingDatum.lean": "9556a753af871ed626420f3c3ce63a2a8920cb56",
+        }
+        for path, sha in expected.items():
+            self.assertEqual(by_path.get(path), sha)
+
     def test_six_stage_audit_status_is_acceptance_gated(self) -> None:
         audit = json.loads((ROOT / "data/audit-status.json").read_text(encoding="utf-8"))
         statuses = {stage["id"]: stage["status"] for stage in audit["stages"]}

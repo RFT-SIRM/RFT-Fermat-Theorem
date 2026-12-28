@@ -3,9 +3,9 @@
 **Snapshot:** 28 December 2026  
 **Repository:** https://github.com/RFT-SIRM/RFT-Fermat-Theorem  
 **Branch:** `main`  
-**Current verified main HEAD:** `ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`  
-**Latest integrity CI:** [run 52338187854 — success on the exact HEAD](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52338187854)
-**Previous green checkpoint (superseded by current `main`):** `51cc1883d983a44eb65786515197b4b6d71f8dac`; [run 52336450508 passed on that SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52336450508).
+**Current verified main HEAD:** `b83c00a48416038f89ad91508bba0a36e8a44f7d`  
+**Latest integrity CI:** [run 52349150364 — success on the exact HEAD](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52349150364)
+**Previous main checkpoint before PR #1 merge:** `ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`; [run 52338187854 passed on that SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52338187854).
 **External source:** `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`  
 **External Mathlib:** `db584cd6d46c92f209a44c0f1c829460d327499d`
 
@@ -13,7 +13,7 @@ This is the operational handoff. Historical section notes remain in [CHANGELOG.m
 
 ## 1. Verify the live state first
 
-At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA. At this snapshot, `main` is `ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`, and run [52338187854](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52338187854) passed on that exact commit. The newer PR branch has its own separate CI run; do not treat it as the `main` baseline.
+At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA. At this snapshot, `main` is `b83c00a48416038f89ad91508bba0a36e8a44f7d`, and run [52349150364](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52349150364) passed on that exact commit. The newer PR branch has its own separate CI run; do not treat it as the `main` baseline.
 
 All three main-branch jobs passed: local Lean target/statement bridge and axiom audit, plus Python 3.11 and 3.13 registry/source-pin/documentation/test checks. The PR red run was traced to one stale `data/claims.json` wording assertion; the test was not weakened, and the exact required phrase was restored. The PR-head run [52340662154](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52340662154) then passed all three jobs. Neither workflow replays the external FLT Lean 4.33.1 development.
 
@@ -31,13 +31,15 @@ Read, in this order:
 
 Use exact pinned upstream source files to verify declaration types and proof bodies before making mathematical claims.
 
-## 3. Immediate task — bounded S5 lower geometric support audit
+## 3. Immediate task — finish the remaining R1-B proof-spine gates
 
-The q ≡ 1 route, q' removal, finite-flat characteristic-p p-step, abq-to-lower-torsion bridge, both FrobeniusDensity prime selectors, and degree-one analytic wrappers are source-traced. The q'≠p removal has a contract-level Ribet 6.1 comparison; the two-new helper is not equivalent to Ribet 5.3 as stated.
+The direct S4 proof-body crosswalk is complete and pinned: weight one/weight two, Frey residual-to-Hecke Galois comparison, ordinary/flat local conditions, finite-extension patching, R→T modularity and conductor-level output. Its exact unresolved Wiles/Taylor–Wiles condition differences are written in [S4_ROOT_EVIDENCE_MATRIX.md §§6–8](../proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). Do not repeat the S4 source-body audit or open routine imports.
 
-The Frobenius² fixed-point theorem, finite kernel-coset representatives, scheme-kernel/section estimate and factorial scalar step are also implemented and source-traced; see [S5_ROOT_EVIDENCE_MATRIX.md §10.7](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md). Do not reopen these root-level mechanisms as missing.
+1. **S3:** inspect only material support below the specialised p≥17 Mazur/Eisenstein result and the p=2 valuation/critical-centre branch; compare exact hypotheses with cited primary sources.
+2. **S5:** audit lower LevelModel/DR/relative-Picard construction, Igusa/place-specialization/ProlongationTuple, toric-monodromy/child assembly, supersingular count/genus and Raynaud/component-group outputs. The Frobenius²/coset/scheme-kernel/Henselian/factorial mechanisms in §10.7 are already source-traced.
+3. **S5/S6 interface:** compare exact lower-level residual torsion output with the hypothesis consumed by the level-two vanishing theorem.
 
-The remaining S5 work is lower geometric support: relative-Picard/DR/Čech/Igusa and Néron/Raynaud/component-group construction, plus supersingular-node/toric-rank inputs. Audit a deeper declaration only where it justifies a named root inference or a precise classical-hypothesis comparison. S3/S4 primary-source comparisons and material-support gates remain open. Keep the §6.144 frontier deferred; do not start recursive import-pin batches.
+Keep the 47 theorem-module §6.144 frontier deferred. Do not start recursive import-pin batches. R2 classical reconstruction and R4 independent external Lean replay remain separate workstreams.
 
 ## 4. Dependency rule
 

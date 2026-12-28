@@ -629,3 +629,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Traced the common degeneracy kernel into Frobenius² fixed points using `ribet_coords'`, then to a finite union of torus cosets via the abq-fibre equality criterion.
 - Recorded the torus open-and-closed subgroup, the `S.card * m^toricRank` special-fibre rank bound, the Henselian lift to characteristic-zero sections and the factorial annihilator.
 - Removed these already-implemented root mechanisms from the open-work list; retained the lower DR/relative-Picard/Igusa/Néron/Raynaud/component-group and supersingular-node/toric-rank boundary.
+
+### S4 direct modularity proof-spine audit — 28 December 2026
+
+- Completed a bounded content audit of 16 direct theorem/solution pairs: p=3 weight-one output; weight-two congruent newform; capped Hecke datum and Frey residual bridge; adic Galois representation; Hecke–Galois datum and residual equivalence; ordinary/flat curve conditions; p=3 and p∈{3,5} patching constructors; deformation rings; R→T; patched modularity; and conductor-level output.
+- Added 32 exact theorem/proof blob SHAs and three supporting definition SHAs to `data/source-pins.json` and `references/PINNED_SOURCES.md` §121. Existing ordinary/flat definition roles now identify their shared S4/S5 use.
+- Inspected formal local-condition definitions: ordinary and finite-flat p-local conditions, cyclotomic determinant, unramifiedness outside S, and a separate unipotent-inertia predicate in the minimal variants.
+- Recorded the Wiles/Taylor–Wiles boundary: formal global residual absolute irreducibility is not the quadratic-restriction condition in Wiles 0.2; current ordinary/flat predicates are not textually Wiles's ramified q≡−1 alternative.
+- Preserved S4 PARTIALLY_SOURCE_AUDITED; only exact literature-hypothesis comparison and bounded lower support remain.

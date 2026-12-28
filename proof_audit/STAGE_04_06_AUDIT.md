@@ -52,7 +52,9 @@ The separate abstract predicate ThreeFiveSwitchCurve contains additional unipote
 
 ### Why S4 remains partial
 
-The two lifting proofs are substantial (385 and 376 lines) and import deformation-ring, Hecke/Galois representation, patching and Taylor–Wiles-related results. Their complete transitive dependency graphs and page-by-page comparison with primary-paper hypotheses have not been completed.
+The direct S4 proof-body crosswalk is now complete and pinned: weight-one/weight-two conversion; capped Hecke datum and Frey residual bridge; adic Galois/Hecke datum and residual equivalence; ordinary/flat local-condition constructors; both restricted p=3 and p∈{3,5} finite-extension/patching routes; universal deformation rings; R→T and patched modularity; and conductor-level output. Exact wrapper/solution blob SHAs are in S4 matrix §6 and `references/PINNED_SOURCES.md` §121. This closes the direct content-audit gate, not the full transitive import graph or external Lean replay.
+
+The remaining literature comparison is explicit: formal deformation types require global residual absolute irreducibility, while Wiles 0.2 states absolute irreducibility after restriction to a particular quadratic field; the formal ordinary/flat predicates do not textually state Wiles's ramified q≡−1 alternative. Taylor–Wiles is represented structurally by the power-series-level PatchingDatum and patched-module R→T proof, but exact local and auxiliary-prime hypothesis equivalence remains open. Keep S4 PARTIALLY_SOURCE_AUDITED.
 
 ## S5 — level lowering to level two
 

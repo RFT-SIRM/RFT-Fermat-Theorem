@@ -13,11 +13,12 @@ Root theorem contracts: [S3 root evidence matrix](proof_audit/S3_ROOT_EVIDENCE_M
 
 ## S4 — semistable modularity
 
-- Audit the direct weight-one-to-weight-two conversion and the deformation-ring, Hecke/Galois and patching support wrappers listed in the S4 matrix. Expand deeper imports only where they carry a necessary mathematical hinge.
-- Compare the two restricted lifting contracts and the p = 3 residual-modularity hypotheses clause by clause with Wiles and Taylor–Wiles; record any unresolved difference.
-- Keep S4 PARTIALLY_SOURCE_AUDITED until these content and literature gates pass.
+- **Direct proof-body audit completed:** the 16 wrapper/solution pairs and three supporting structures are pinned in `data/source-pins.json` and [S4 matrix §6](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). The traced route is weight one → weight two → residual/Hecke Galois datum → ordinary/flat deformation ring → patching/R→T → conductor level.
+- **Remaining literature gate:** Wiles Theorem 0.2 requires absolute irreducibility after restriction to a specified quadratic field and a ramified-prime alternative at q ≡ −1 (mod p). The formal deformation types carry global residual absolute irreducibility and explicit ordinary/flat p-local conditions with unramifiedness outside S. Do not treat these as theorem-equivalent. The formal minimal variants add unipotent inertia at S\{p}; that predicate is not textually Wiles's ramified-prime alternative.
+- Compare the p=3 inertia condition when 9|M₀, the p²∤M₀ route for p∈{3,5}, and local q conditions against exact Wiles/Taylor–Wiles pages. Keep unresolved clauses explicit; do not reopen the 16 source bodies or recursively audit routine imports.
+- Keep S4 `PARTIALLY_SOURCE_AUDITED` until the primary-source comparison is complete or each remaining difference is classified as a genuine contract mismatch.
 
-Root theorem contracts and the 3–5 switch type distinctions are recorded in [S4 root evidence matrix](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). Broader proof evidence: [S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md).
+Evidence: [S4 root evidence matrix](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md) §§6–8 and [pinned-source ledger](references/PINNED_SOURCES.md) §121.
 
 ## S5 — level lowering
 
