@@ -3988,3 +3988,51 @@ These 30 theorem/solution blobs (fifteen exact pairs) are pinned at `anthropics/
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_unit_of_flat_of_surjective.lean` | `75ebfbb7b0d9a8a08dc69b39133624e073422d5c` | §6.122 descent-data map bijective for flat surjective unit (proof) |
 | `Theorems/Thm_Module_Invertible_of_invertible_tensorProduct_of_faithfullyFlat.lean` | `e3f230cb0b0b37a39396da33c09ce155356e0e43` | §6.122 invertibility from faithfully-flat tensor product (theorem wrapper) |
 | `P2M/Sol/S_Module_Invertible_of_invertible_tensorProduct_of_faithfullyFlat.lean` | `9200ddf8ce0f1aac3aad84289df3e95cf33f6dfb` | §6.122 invertibility from faithfully-flat tensor product (proof) |
+
+
+## 97. Section-ring cocycle symmetry and tensor-product comparison support (§6.123)
+
+These 31 exact source blobs (fourteen theorem/solution pairs and three supporting definitions) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. They close the selected section-ring cocycle comparison path through the tensor-product comparison identity, graded tensor lift, section-evaluation/pullback compatibility, pullback-module cocycle composition, tensor-power pullback and unit-section coherence. Existing ProjPresentation, RelativePicard, module monoidal V2 and lower section/tensor definitions are reused from the registry.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_cocycle_trans_symm_of_cocycle.lean` | `2f0aebf1116a2bda381a087966d407e525be9b15` | §6.123 section-ring cocycle symmetry under faithfully-flat base change (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_cocycle_trans_symm_of_cocycle.lean` | `8c9b0fdb259b7c55825091b71c5e867b74f1a679` | §6.123 section-ring cocycle symmetry under faithfully-flat base change (proof) |
+| `Theorems/Thm_Algebra_TensorProduct_cocycle_trans_symm_of_comparison_identities.lean` | `401fcef530190b98fb1af0e26bcc0adfcacdeffd` | §6.123 tensor-product cocycle symmetry from comparison identities (theorem wrapper) |
+| `P2M/Sol/S_Algebra_TensorProduct_cocycle_trans_symm_of_comparison_identities.lean` | `8ee84298b9e1abd986e781ae078660b1589d74ef` | §6.123 tensor-product cocycle symmetry from comparison identities (proof) |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_tensorProduct_of_isPullback.lean` | `c7ff214996495ab50eb1e7b2567f923ab04ac54f` | §6.123 section-ring algebra-hom tensor-product lift under a pullback square (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_tensorProduct_of_isPullback.lean` | `8059463badf6b804ddfc8f306c5dacd38369eb6c` | §6.123 section-ring algebra-hom tensor-product lift under a pullback square (proof) |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_ringHom_apply_eq_of_apply_eq_pullback.lean` | `a906213e6d93a4d68d6064265f7d04e042226c39` | §6.123 equality of graded algebra maps from section-evaluation pullback agreement (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_ringHom_apply_eq_of_apply_eq_pullback.lean` | `800427c8842f731e4637b30b1ba121a279535a09` | §6.123 equality of graded algebra maps from section-evaluation pullback agreement (proof) |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_apply_comp_eq_pullback_comp_of_apply_eq_pullback.lean` | `803405de5cc2f1c7b91afb63224a3dd2e4bffc00` | §6.123 compatibility of graded algebra-map composition with pullback evaluation (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_apply_comp_eq_pullback_comp_of_apply_eq_pullback.lean` | `e9ebbbd8780f4908334608bfa4ae262e936fdca7` | §6.123 compatibility of graded algebra-map composition with pullback evaluation (proof) |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_apply_eq_pullback_congr_hom.lean` | `869b76c46f3ca4892d175374c15ca9e8ec633304` | §6.123 section-evaluation pullback congruence under hom equality (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_apply_eq_pullback_congr_hom.lean` | `d7254aa82c7654046a4ac5ea6a2f724e790703c7` | §6.123 section-evaluation pullback congruence under hom equality (proof) |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullback_iso_trans_eq_of_cocycle.lean` | `7f6a3ce29a1e7840e732d368128608ccbb633377` | §6.123 composition of pullback module isomorphisms from a cocycle (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullback_iso_trans_eq_of_cocycle.lean` | `fd4f4a48521a682b3dc672045065fe9a4d0b17f7` | §6.123 composition of pullback module isomorphisms from a cocycle (proof) |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_comp.lean` | `bf9193bfdb87da182ffcbb333c195e6e81e3f4ab` | §6.123 pullback tensor-power section-evaluation compatibility (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_comp.lean` | `b2eda051c96e214a1f43d58b3bc26ae5837a21bc` | §6.123 pullback tensor-power section-evaluation compatibility (proof) |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_unit_app_comp_pullbackComp_inv.lean` | `779359d250d23dfdeb55d3880ba3a8c6953211a1` | §6.123 unit-section adjunction compatibility under composed pullback (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_unit_app_comp_pullbackComp_inv.lean` | `54bff5de3cf8ff2989a91c8576062cae5dfe0754` | §6.123 unit-section adjunction compatibility under composed pullback (proof) |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorPowIso_trans_tensorPowMapIso_comp.lean` | `ac3013b4567c6a8b4668e183e52343d507694cd0` | §6.123 composition of tensor-power pullback and map isomorphisms (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorPowIso_trans_tensorPowMapIso_comp.lean` | `69142c98b4014b18670840efb794b622f239cd31` | §6.123 composition of tensor-power pullback and map isomorphisms (proof) |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackComp_app_tensorObj.lean` | `1fcab2c6dbe83dea81f5bb7838bfa8561dfcb304` | §6.123 pullback-composition comparison on tensor objects (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackComp_app_tensorObj.lean` | `18767b10dfca72d25d7bab2b059d92b54f2f2b2e` | §6.123 pullback-composition comparison on tensor objects (proof) |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_comp_pullbackUnitIso_hom.lean` | `1517f26a85f373298d261fe3e75bd017b5957dd6` | §6.123 pullback-composition and pullback-unit isomorphism compatibility (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_comp_pullbackUnitIso_hom.lean` | `ef693ef0058ad3e5f9f5acdf4fe52236736475f3` | §6.123 pullback-composition and pullback-unit isomorphism compatibility (proof) |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_eq_pullbackUnitIso.lean` | `d91eae9b4875b70aeedbc17cf1623f663fbe6801` | §6.123 tensor-unit pullback isomorphism comparison (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_eq_pullbackUnitIso.lean` | `7bd62e5b4f64a6256befe4bb0cc21a6e537000e9` | §6.123 tensor-unit pullback isomorphism comparison (proof) |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackUnitIso_hom_app_pullbackLocalSection_toUnitSection_monoidalV2.lean` | `742ea8525ab2cad5da606b58c9f12b318e41ec62` | §6.123 pullback-unit map on local unit sections for monoidal V2 (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackUnitIso_hom_app_pullbackLocalSection_toUnitSection_monoidalV2.lean` | `8bf90d55b714f2644ae95b231b5ca019b536762c` | §6.123 pullback-unit map on local unit sections for monoidal V2 (proof) |
+| `Definitions/Def_AlgebraicGeometry_ModulesSectionZeroSchemeV2.lean` | `04941585673ceb1649a49e171ea1def97f20e126` | §6.123 V2 section-zero scheme and ideal-sheaf module support definition |
+| `Definitions/Def_AlgebraicGeometry_ModulesSectionZeroScheme.lean` | `06ae010a4d2c9d60830391194dcf5a73f7a2d339` | §6.123 section-zero scheme and unit-section infrastructure definition |
+| `Definitions/Def_AlgebraicGeometry_IdealSheafModuleV2.lean` | `d48d4057caeb8ebeca5151c1ebc27203541e1c3a` | §6.123 V2 ideal-sheaf module infrastructure definition |
+
+## 98. Geometric faithfully-flat descent root wrapper and proof (§6.124)
+
+These two exact source blobs pin the wrapper and proof of `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle`. Its selected direct custom imports include the already pinned graded section-ring construction, tensor equalizer, canonical-to-Proj construction/isomorphism, Proj pullback, invertible-module cocycle pullback, ProjPresentation base change, graded tensor/base-change helpers, both section-ring pullback lifts, tensor descent-datum comparison and the §6.123 section-ring cocycle symmetry result. The direct custom theorem/definition imports in the root solution resolve to the existing registry after §§6.113–6.124; this is source-import closure, not an external Lean replay.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicGeometry_exists_descent_of_faithfullyFlat_of_cocycle.lean` | `645f0087952518d774165730b2366a2f9f0c2749` | §6.124 faithfully-flat geometric descent root theorem wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_exists_descent_of_faithfullyFlat_of_cocycle.lean` | `dce7aeefde5fc92f60270f5ac99b7fa9fc3ee45d` | §6.124 faithfully-flat geometric descent root proof |

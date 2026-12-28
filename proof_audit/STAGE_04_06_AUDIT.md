@@ -1112,3 +1112,17 @@ Two direct theorem imports remain in the geometric root: invertible-module cocyc
 Section 6.122 pins fifteen theorem/solution pairs (30 exact blobs) for invertible-module cocycle pullback under a pullback square. The supporting graph closes the affine faithfully-flat descent-data isomorphism, tensor-product pushout, cocycle descent-data object equality, generic pseudofunctor stack descent, open-cover stack and descent-data map criteria, tilde pullback/Spec compatibility, faithful-flat cocycle equalizer, projective rank-one tilde invertibility and the flat-surjective unit map. Already pinned Neron carrier, RelativePicard, TildePullback, DescentCofaces and rank-one/section helpers are reused. All selected proof bodies were inspected; no `sorry`, `admit` or local `axiom` declaration was found.
 
 This closes one direct theorem import of the geometric root. Only section-ring cocycle symmetry remains among its direct theorem imports; the root wrapper/solution and external Lean replay are still open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 section-ring cocycle symmetry and tensor-product comparison support (§6.123)
+
+Section 6.123 adds fourteen theorem/solution pairs and three supporting definitions (31 exact source pins) for the remaining direct theorem import `GradedOAlgebra.IsSectionRing.cocycle_trans_symm_of_cocycle` of the geometric faithfully-flat descent consumer. The audited chain includes the tensor-product cocycle comparison identity; the graded section-ring tensor-product lift; equality and composition criteria for graded algebra maps from section-evaluation pullback identities; pullback-module isomorphism cocycle composition; and the tensor-power, tensor-unit and unit-section coherence needed by those comparisons. The supporting definitions are the V2 ideal-sheaf module and section-zero scheme layers; their direct definition imports resolve to existing pins.
+
+All 31 source blobs match the exact upstream snapshot. The selected theorem wrappers and proof bodies were inspected for direct custom imports; the imported V2 module/sheaf, ProjPresentation, RelativePicard and lower tensor/pullback helpers resolve to this section or existing registry entries. Source scans of the selected new files found no `sorry`, `admit` or local `axiom` declarations. This is source-import auditing, not a Lean build or independent kernel replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 geometric faithfully-flat descent root wrapper and proof (§6.124)
+
+Section 6.124 adds the theorem wrapper and solution (two exact source pins) for `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle`. The root solution directly imports the section-ring, Proj, tensor-equalizer, graded-base-change, module-ProjPresentation, invertible-module cocycle, descent-datum and section-ring pullback support audited in §§6.113–6.123. After adding this root pair, all direct custom theorem and definition imports in the selected root wrapper/solution resolve to exact entries in the immutable source registry. The root proof body contains no `sorry`, `admit` or local `axiom` token.
+
+This closes the selected geometric root's direct source-import boundary; it does not establish the general fppf descent hypotheses, all transitive Mathlib foundations, the other open S5 branches, or the upstream Lean 4.33.1 replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.

@@ -218,6 +218,16 @@
           "role": "S5 small-fppf representable and commutative relative-group-law section sheaf (§6.111): small fppf site, topology and sheaf-cohomology support definition"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_GradedOAlgebraSectionRing.lean",
+          "blob_sha": "b2f18ca6b5d765a1442ebc4bad4951f2e0f4f83c",
+          "role": "S5 §6.118 GradedOAlgebra Proj composition: section-ring definition (depends on the two pinned V2 module definitions)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_GradedOAlgebraToProj.lean",
+          "blob_sha": "c7fd624cf8b026ab055ff424675422df29fb3a24",
+          "role": "S5 §6.118 GradedOAlgebra Proj composition: canonical morphism to Proj definition (depends on the pinned section-ring definition)"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_IdealSheafModule.lean",
           "blob_sha": "28d072facdcc1c46fac48fca9b477ccba4f849f1",
           "role": "Ideal sheaf module structure"
@@ -226,6 +236,16 @@
           "path": "Definitions/Def_AlgebraicGeometry_IdealSheafModuleMaps.lean",
           "blob_sha": "8fc72773f72a4b313a23fc0a97a5923323421d99",
           "role": "S5 Frobenius norm-pushforward supporting definition: ideal-sheaf module pullback and comparison maps"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_IdealSheafModuleV2.lean",
+          "blob_sha": "d48d4057caeb8ebeca5151c1ebc27203541e1c3a",
+          "role": "§6.123 V2 ideal-sheaf module infrastructure definition"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_KaehlerModule.lean",
+          "blob_sha": "ffbc98ebe82fb22f61f8757bcbf6c6ab1849f51c",
+          "role": "§6.119 Def_AlgebraicGeometry_KaehlerModule.lean"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_MazurRapoportAppendixGenericFibreOpenImmersionDVR.lean",
@@ -258,6 +278,11 @@
           "role": "Norm module for the Picard and degeneracy construction"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesProjPresentation.lean",
+          "blob_sha": "ef3e0622eb05e02359a7fdcc02513aaf5fe02ef2",
+          "role": "S5 §6.117 geometric Proj descent definition: module projective presentation and finite/closed immersion by sections (imports pinned ProjSpace definition)"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_ModulesPullbackLocalSection.lean",
           "blob_sha": "90abe59a47b487ce11c5e8e7efac2f097c9cfa44",
           "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesPullbackLocalSection.lean"
@@ -266,6 +291,11 @@
           "path": "Definitions/Def_AlgebraicGeometry_ModulesPullbackMonoidal.lean",
           "blob_sha": "a59f2450a96a8836cca3d485c6eac512bce2e0fb",
           "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesPullbackMonoidal.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesPullbackMonoidalV2.lean",
+          "blob_sha": "074b6526a9ef95f4ab7400f97e75d6827b628e77",
+          "role": "S5 §6.118 GradedOAlgebra Proj composition: pullback monoidal V2 definition (reuses already pinned lower module/sheaf definitions)"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_ModulesPushforwardRestrict.lean",
@@ -286,6 +316,21 @@
           "path": "Definitions/Def_AlgebraicGeometry_ModulesSectionsTensor.lean",
           "blob_sha": "b8bca2121579625bb6b374ca59c43785c51a8c7f",
           "role": "S5 supporting definition: Def_AlgebraicGeometry_ModulesSectionsTensor.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesSectionsTensorV2.lean",
+          "blob_sha": "73118b4df073415ba379bef7d95df438a567eab4",
+          "role": "S5 §6.118 GradedOAlgebra Proj composition: module sections tensor V2 definition (reuses already pinned lower module/sheaf definitions)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesSectionZeroScheme.lean",
+          "blob_sha": "06ae010a4d2c9d60830391194dcf5a73f7a2d339",
+          "role": "§6.123 section-zero scheme and unit-section infrastructure definition"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesSectionZeroSchemeV2.lean",
+          "blob_sha": "04941585673ceb1649a49e171ea1def97f20e126",
+          "role": "§6.123 V2 section-zero scheme and ideal-sheaf module support definition"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_ModulesTensorPow.lean",
@@ -346,6 +391,11 @@
           "path": "Definitions/Def_AlgebraicGeometry_OModulePresheafLerayDoubleComplex.lean",
           "blob_sha": "e2a43d5e76e897763c9b52f9c84817b01f51e656",
           "role": "S5 Leray double-complex construction for ordered affine covers and relative cohomology presheaves"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_OModulePresheafOfModules.lean",
+          "blob_sha": "25863056ca5c419ca7892b855eb012a5fdad4bed",
+          "role": "§6.119 Def_AlgebraicGeometry_OModulePresheafOfModules.lean"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_OrderedAffineCoverCech.lean",
@@ -1218,6 +1268,16 @@
           "role": "Finite-fixed-point argument forcing an integer annihilator (proof module)"
         },
         {
+          "path": "P2M/Sol/S_Algebra_bijective_tensorProduct_equalizer_of_faithfullyFlat_of_cocycle.lean",
+          "blob_sha": "8fa137c28e2785663bf2310943e875740b563cf2",
+          "role": "S5 §6.114 geometric faithfully-flat descent support: graded tensor equalizer under a cocycle (proof; imports §6.113 equalizer-locus base change)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_DescentCofaces_exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary.lean",
+          "blob_sha": "c5d540a678d6f8963cf8d971249a231b5d161b9b",
+          "role": "S5 faithfully-flat DescentCofaces cocycle/coboundary criterion (§6.113): proof"
+        },
+        {
           "path": "P2M/Sol/S_Algebra_Etale_algHom_ext_of_forall_comp_eq.lean",
           "blob_sha": "690a7568735bbd799820f26687231a3257d22ddd",
           "role": "S5 proof: use all algebraic-closure-valued points to prove equality"
@@ -1273,6 +1333,11 @@
           "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Algebra_FormallySmooth_etale_aeval_of_basis_kaehlerDifferential (proof)"
         },
         {
+          "path": "P2M/Sol/S_Algebra_FormallyUnramified_nonempty_ringHom_int.lean",
+          "blob_sha": "9e2fa5304fedaa651e57018f68b6c75eeb09eda4",
+          "role": "S5 §6.113 formally-unramified integer-point criterion (proof)"
+        },
+        {
           "path": "P2M/Sol/S_Algebra_IsStandardSmooth_exists_isStandardSmoothOfRelativeDimension_of_field.lean",
           "blob_sha": "2045fc8905f132aba5f57ba5bc6a646c5c0e8fc4",
           "role": "S5 standard-smooth dependency: standard smooth presentation over a field (proof)"
@@ -1306,6 +1371,16 @@
           "path": "P2M/Sol/S_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean",
           "blob_sha": "7ebfa163dd51cc50caaef0dc892258b4352bbe99",
           "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of smooth algebras over a UFD are domains and integrally closed via an etale localization (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_TensorProduct_cocycle_trans_symm_of_comparison_identities.lean",
+          "blob_sha": "8ee84298b9e1abd986e781ae078660b1589d74ef",
+          "role": "§6.123 tensor-product cocycle symmetry from comparison identities (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_TensorProduct_descent_datum_trans_symm_of_apply_tmul.lean",
+          "blob_sha": "0dfae81be08cbdebbb2916f37e579fffd9073514",
+          "role": "S5 §6.114 tensor descent-datum comparison identity from pure tensors (proof)"
         },
         {
           "path": "P2M/Sol/S_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean",
@@ -2748,6 +2823,11 @@
           "role": "S5 relative group-law overlap: extend a compatible morphism from an open immersion (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_descent_of_faithfullyFlat_of_cocycle.lean",
+          "blob_sha": "dce7aeefde5fc92f60270f5ac99b7fa9fc3ee45d",
+          "role": "§6.124 faithfully-flat geometric descent root proof"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_eq_snd_comp_of_comp_eq_const_of_isProper.lean",
           "blob_sha": "4cd1da35db3a9604629b3070e4a6c49fe6808f7f",
           "role": "S5 relative group-law overlap: factor a morphism through the second pullback projection under properness (proof)"
@@ -2933,6 +3013,136 @@
           "role": "S5 geometric-fibre dependency: geometric irreducibility over an algebraically closed field (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_apply_comp_eq_pullback_comp_of_apply_eq_pullback.lean",
+          "blob_sha": "e9ebbbd8780f4908334608bfa4ae262e936fdca7",
+          "role": "§6.123 compatibility of graded algebra-map composition with pullback evaluation (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_apply_eq_pullback_congr_hom.lean",
+          "blob_sha": "d7254aa82c7654046a4ac5ea6a2f724e790703c7",
+          "role": "§6.123 section-evaluation pullback congruence under hom equality (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean",
+          "blob_sha": "0bd187e5159a8851c688aba5117b1b20c1742313",
+          "role": "§6.120 S_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_map_eq_comp.lean",
+          "blob_sha": "8c866057912c23c3154866336fa851378c884962",
+          "role": "S5 §6.118 direct geometric-root dependency: composition identity for the canonical map to Proj (proof; imports four support pairs below)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_of_commSq.lean",
+          "blob_sha": "c8578be2e390c545ddf9dcf67e846c00d9cab3ca",
+          "role": "S5 §6.118 Proj composition support: canonical-map composition over a commutative square (proof; reuses §6.117 scalar-action helper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_projMap.lean",
+          "blob_sha": "a440c044691971cde95af15e2975fa4e7b2f2f3d",
+          "role": "S5 §6.118 Proj composition support: canonical map composed with a Proj map (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean",
+          "blob_sha": "5f54faecfcc22863b1437a9e4ce68d799bc0070f",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_eq_of_preimage_basicOpen_eq.lean",
+          "blob_sha": "7443ac1ca82ae8607ec3888c1454e082cce67fbb",
+          "role": "S5 §6.118 Proj composition support: equality of canonical maps from basic-open preimages (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean",
+          "blob_sha": "40c436076b3abf3de7c0f7c3e5493a08323c3685",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean",
+          "blob_sha": "abb95c4601cc4b4a552649c317432872bd3c4766",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean",
+          "blob_sha": "fa605b6ce8fa81efce6d27b11743c3dcdfe74a2c",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean",
+          "blob_sha": "418e94432acb707230ace68596afc4080e3770f0",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean",
+          "blob_sha": "c2eb9e8d91d6b026d3d7ca6ec9f47b011d3fba70",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_comp_projMap_eq.lean",
+          "blob_sha": "44e5d56636375e504066614ce15aea31b54d50ff",
+          "role": "S5 §6.118 Proj composition support: preimage of a basic open under canonical-map/Proj-map composition (proof; uses the Proj basic-open product identity below)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean",
+          "blob_sha": "e0f618602d569d4eb6d7706660cb2979a862db5a",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean",
+          "blob_sha": "b502c312cf87ab4fa8725a7329098fc86d067043",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_isPullback_projMap_of_isBaseChange.lean",
+          "blob_sha": "347814fbe6ed4017ab04d4de60e35431ae90c541",
+          "role": "S5 §6.116 Proj descent support: pullback square for Proj under componentwise graded base change (proof; uses §6.116 homogeneous-localization pushout)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_cocycle_trans_symm_of_cocycle.lean",
+          "blob_sha": "8c9b0fdb259b7c55825091b71c5e867b74f1a679",
+          "role": "§6.123 section-ring cocycle symmetry under faithfully-flat base change (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean",
+          "blob_sha": "071ba2c1d56885972f23f1b750e46062cbe0a413",
+          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean",
+          "blob_sha": "1fc2c719d1163fc6868ef977bfd143029915bd78",
+          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean",
+          "blob_sha": "cb2f8cdba015ebf121e3779e70b8873d3bf87cd3",
+          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_tensorProduct_of_isPullback.lean",
+          "blob_sha": "8059463badf6b804ddfc8f306c5dacd38369eb6c",
+          "role": "§6.123 section-ring algebra-hom tensor-product lift under a pullback square (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean",
+          "blob_sha": "75c7200689a4c4910978366b2543f43a783ae8ae",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean",
+          "blob_sha": "1f63daf4c23cc5055508ca9bac56505faf451d1b",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean",
+          "blob_sha": "63023163e5b836f74cb50fc1914f9ffb9ee67402",
+          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_ringHom_apply_eq_of_apply_eq_pullback.lean",
+          "blob_sha": "800427c8842f731e4637b30b1ba121a279535a09",
+          "role": "§6.123 equality of graded algebra maps from section-evaluation pullback agreement (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_isAffineOpen_of_dense_of_ringKrullDim_le_one.lean",
           "blob_sha": "4b553d8cf75b16f40ee347696f43dd46c540c84f",
           "role": "S5 generic-image/Hartogs dependency: Dense open subset of a Noetherian spectrum of dimension at most one is affine (proof)"
@@ -3011,6 +3221,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_IsSeparated_eq_of_spec_map_subtype_comp_eq.lean",
           "blob_sha": "2e2970c943ef890daccfcdd37ba43cfd321da1af",
           "role": "S5 Frobenius norm-pushforward dependency: uniqueness of valuative lifts from separatedness (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean",
+          "blob_sha": "b3dc29bf39a3804b133b502f3f7c758106719335",
+          "role": "§6.119 S_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_IsSeparated_of_isClosedImmersion_mapDesc_openCover.lean",
@@ -3173,6 +3388,11 @@
           "role": "S5 proof of quasicoherence for ideal-power quotient presheaves"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean",
+          "blob_sha": "6006d82e013aef115abc59ec435616a888a4e2a4",
+          "role": "§6.119 S_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_Leray_dV_comp_biAug.lean",
           "blob_sha": "e8b335fd30573cd6cf30cfded5679936abf506a0",
           "role": "S5 proof of compatibility between the Leray vertical differential and bi-augmentation"
@@ -3226,6 +3446,21 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_supportedIn_idealPowQuot.lean",
           "blob_sha": "ed2edd4659abff7f1450569f5cf22f42f6ab0c81",
           "role": "S5 proof that ideal-power quotients retain the support bound"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Proj_basicOpen_mul_eq_basicOpen_awayToSection.lean",
+          "blob_sha": "1f28bbd345e0cb56b5970869bcea802e439b3704",
+          "role": "S5 §6.118 Proj basic-open support: basic-open product identity for away-to-section localization (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean",
+          "blob_sha": "67ebd46e9b0998425c275f2676fa5dce4039f469",
+          "role": "§6.121 S_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean",
+          "blob_sha": "97b5ba9e28d5f7fc186710751d253d4b0f5f0376",
+          "role": "§6.121 S_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_ProjSpace_exists_algHom_away_apply_ratio_eq.lean",
@@ -3398,6 +3633,11 @@
           "role": "S5 recursive Picard/norm-module dependency: S_AlgebraicGeometry_Scheme_Hom_finrank_pullbackMap_of_comp_eq (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean",
+          "blob_sha": "e750e6b2ef4b05e30db20ba2afa85671586278af",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isIntegral_image_and_isIso_stalkMap_toImage_genericPoint.lean",
           "blob_sha": "11ed97a9e5841da1e92ceefcb4cf6e7ede1f3252",
           "role": "S5 proof of integral scheme-theoretic image"
@@ -3493,6 +3733,51 @@
           "role": "S5 small-fppf representable and commutative relative-group-law section sheaf (§6.111): proof of the small fppf sheaf condition for the forgetful Yoneda presheaf"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean",
+          "blob_sha": "4d100963dbb135edabad5eb954497b582adc6fe2",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_comp.lean",
+          "blob_sha": "b2eda051c96e214a1f43d58b3bc26ae5837a21bc",
+          "role": "§6.123 pullback tensor-power section-evaluation compatibility (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean",
+          "blob_sha": "81201192a693d5104ee79afca93cfbe3d9f61a1e",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean",
+          "blob_sha": "ffd2ff77cc85d3670ea9e4a924388b562bea584a",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "0fb0c1a008cbe54f233d0f597bac506a23bf8648",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_bijective_smul_unit_app_of_bijective_smul.lean",
+          "blob_sha": "8e5111f6b44f381d3f00ae95b53d6d223ec3f337",
+          "role": "S5 §6.117 module Proj presentation support: pullback preserves a bijective section action (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean",
+          "blob_sha": "3f0e562b4669e849ca4884fac5095067d886fa1d",
+          "role": "§6.121 S_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean",
+          "blob_sha": "af9e085cb53b716e3e97ac4da3bc000fc9fc10de",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_descentData_obj_eq_of_cocycle_of_isPullback.lean",
+          "blob_sha": "49bc8616e8514f8ccb196871f2b03956bd59abb9",
+          "role": "§6.122 descent datum object equality under cocycle and pullback (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage.lean",
           "blob_sha": "fc138458868f2a383aa58412f08dcb04bb1277c0",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage (proof module)"
@@ -3548,9 +3833,19 @@
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsFrameOn_existsUnique_ihomEval_eq"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean",
+          "blob_sha": "6ee01eb20b7f6dc69b8584f76b5a0003d2d9f182",
+          "role": "§6.121 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit.lean",
           "blob_sha": "461d760fc64f72861b61a138ac3072de2153fc34",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean",
+          "blob_sha": "85beec04cc22855cbeedc7fcae292724ba7c52c6",
+          "role": "§6.121 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection.lean",
@@ -3561,6 +3856,16 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isFrameOn_sheafificationAdjunction_unit_iotaMulti.lean",
           "blob_sha": "14f41c81c4caee2d7b24aa63be4deb4f9923f945",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_isFrameOn_sheafificationAdjunction_unit_iotaMulti (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean",
+          "blob_sha": "8cd5f47c02f6fc84babb235c7631a28138d93ef2",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean",
+          "blob_sha": "f8455e3ce1e2143e1c553607fadcdfb6f89640ab",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections.lean",
@@ -3578,14 +3883,49 @@
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_dual"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean",
+          "blob_sha": "7a8788942f99b77b18f9a00fc48547eac6d3563b",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean",
+          "blob_sha": "c7135f2a214d8ecda5dc427578b8b3a50421a084",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn.lean",
           "blob_sha": "c917f2cedae2c1ac9996d11588b4902012aa411e",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isInvertible_pullback_iso_of_cocycle_of_isPullback.lean",
+          "blob_sha": "1fdfef554a44d74f6809e40ff8f0499deb64cac3",
+          "role": "§6.122 invertible-module cocycle pullback (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffine_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "48306bc21609971e82eda5fcd0f2fd2517c3c2df",
+          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "6199096a10d04858e306ec7f0d7dca7da5e5d9eb",
+          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_nonempty_pullback_preimage_iso_tensorUnit_of_isFinite.lean",
           "blob_sha": "3612e99d8b497dd4b31ba655ecac1aed69ddc2cf",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_nonempty_pullback_preimage_iso_tensorUnit_of_isFinite"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean",
+          "blob_sha": "c5dc801da59bca99ed50b2ed020677841c87ef7b",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean",
+          "blob_sha": "60b84d1f8e177e149b7276ad356ff87da05610ae",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_of_locallySurjective.lean",
@@ -3613,9 +3953,29 @@
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_pullback_dual"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean",
+          "blob_sha": "fe99cc1493ed6f25606be46a11b287462c57e1fb",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor.lean",
           "blob_sha": "333086341a21c12183e6b06ff9a253c707486764",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean",
+          "blob_sha": "1b7390e841da10f4a638779e75c1aac065c1de55",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isInvertible_tilde_of_projective_rankOne.lean",
+          "blob_sha": "b6ad218259249e92930dc222943ed1db7322b276",
+          "role": "§6.122 locally free rank-one projective module is invertible after tilde (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_toDescentData_map_bijective_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "2d01a70e7dc6143774b551a8e6ec2a4249a3050e",
+          "role": "§6.122 invertible-module descent-data map bijectivity (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isIso_baseChange_sections_of_isIso_fromTildeGamma.lean",
@@ -3693,6 +4053,16 @@
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_tilde"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isStackFor_openCover.lean",
+          "blob_sha": "09e8ca0d5d3101545408c3d3ac47000a427bae13",
+          "role": "§6.122 module stack condition for open covers (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean",
+          "blob_sha": "4611a28f626c0d4fffddd66bd56f8cbc947ffe82",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_free_iso_unit.lean",
           "blob_sha": "d852f6d382d37bac83479ae421e9921ee5afe203",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_free_iso_unit"
@@ -3743,9 +4113,49 @@
           "role": "S5 recursive Picard/norm-module dependency: S_AlgebraicGeometry_Scheme_Modules_projective_sections_of_locallyTrivial (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_ProjPresentation_exists_baseChange_of_isPullback.lean",
+          "blob_sha": "97acb514797a514cdb2b1ef001d87f607728dd87",
+          "role": "S5 §6.117 geometric Proj descent: pullback/base-change of a module ProjPresentation (proof; reuses pinned ProjSpace maps)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullback_iso_trans_eq_of_cocycle.lean",
+          "blob_sha": "fd4f4a48521a682b3dc672045065fe9a4d0b17f7",
+          "role": "§6.123 composition of pullback module isomorphisms from a cocycle (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackComp_app_tensorObj.lean",
+          "blob_sha": "18767b10dfca72d25d7bab2b059d92b54f2f2b2e",
+          "role": "§6.123 pullback-composition comparison on tensor objects (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_comp_pullbackUnitIso_hom.lean",
+          "blob_sha": "ef693ef0058ad3e5f9f5acdf4fe52236736475f3",
+          "role": "§6.123 pullback-composition and pullback-unit isomorphism compatibility (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_pullbackLocalSection.lean",
           "blob_sha": "7fa9229ea06aa12ac8bed01f8fed9eeabb2e5417",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_pullbackLocalSection (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean",
+          "blob_sha": "8ad8f41f0e7f78304fc3bbded9844d5d382ecd67",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorPowIso_trans_tensorPowMapIso_comp.lean",
+          "blob_sha": "69142c98b4014b18670840efb794b622f239cd31",
+          "role": "§6.123 composition of tensor-power pullback and map isomorphisms (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_eq_pullbackUnitIso.lean",
+          "blob_sha": "7bd62e5b4f64a6256befe4bb0cc21a6e537000e9",
+          "role": "§6.123 tensor-unit pullback isomorphism comparison (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean",
+          "blob_sha": "c2a25018e48bd4fc62933ba8a62e63d5982d8a0a",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection.lean",
@@ -3753,9 +4163,19 @@
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackUnitIso_hom_app_pullbackLocalSection_toUnitSection_monoidalV2.lean",
+          "blob_sha": "8bf90d55b714f2644ae95b231b5ca019b536762c",
+          "role": "§6.123 pullback-unit map on local unit sections for monoidal V2 (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial.lean",
           "blob_sha": "f735af8821aa025d8a5e76f515e7994495f60c6a",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "bda622622c082d67e1680dea7f0cad47ed8a850c",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_sheafificationAdjunction_unit_iotaMulti_eq_det_smul_of_eq_sum_smul.lean",
@@ -3763,14 +4183,49 @@
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_sheafificationAdjunction_unit_iotaMulti_eq_det_smul_of_eq_sum_smul (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "c4f1a684c1afe33e3c6b0316583492f15580a00d",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections.lean",
           "blob_sha": "80517aec50fa4a388f5cf80d451be119fbced335",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "a15281fbfc332a6a01422ac742ad1c0ddf3373d8",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections.lean",
           "blob_sha": "fb10bf7f02b7260114e7a80716acb91882000ee4",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean",
+          "blob_sha": "1a9504f7cd70e4fad06e1b76443200ef5afaf7f0",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_toDescentData_essSurj_of_openCover.lean",
+          "blob_sha": "a9f8724bd640306355e7b4f30574741282978b6b",
+          "role": "§6.122 descent-data essential surjectivity for open covers (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_of_openCover.lean",
+          "blob_sha": "6fd608858b7822c70f8561914fb6936bcba9c844",
+          "role": "§6.122 descent-data map bijective for open covers (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_unit_of_flat_of_surjective.lean",
+          "blob_sha": "75ebfbb7b0d9a8a08dc69b39133624e073422d5c",
+          "role": "§6.122 descent-data map bijective for flat surjective unit (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_unit_app_comp_pullbackComp_inv.lean",
+          "blob_sha": "54bff5de3cf8ff2989a91c8576062cae5dfe0754",
+          "role": "§6.123 unit-section adjunction compatibility under composed pullback (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_aug_injective.lean",
@@ -3898,6 +4353,11 @@
           "role": "S5 proper-flat dependency: nonempty inverse-limit cone of subalgebra stages (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_tilde_pullback_map_pullbackSpecIso_hom_comp_pullbackSpecIso_hom.lean",
+          "blob_sha": "8e633fa342a38f7c886b31652537608d10a9a0b4",
+          "role": "§6.122 tilde pullback map compatibility with pullbackSpecIso (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_tilde_pullbackSpecIso_unit.lean",
           "blob_sha": "430fb1226e975ab767d019738fa72a5a649e34e7",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_tilde_pullbackSpecIso_unit (proof module)"
@@ -3931,6 +4391,16 @@
           "path": "P2M/Sol/S_CategoryTheory_MonoidalCategory_nonempty_iso_of_tensor_iso_tensorUnit.lean",
           "blob_sha": "d9c1f1e8ca360fc840031d0f42b89ac88fc578e5",
           "role": "S5 Poincare/ideal-sheaf pullback subtree: braided monoidal coherence argument (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_CategoryTheory_Pseudofunctor_DescentData_exists_iso_toDescentData_obj_of_isStackFor_of_forall_exists_iso_pullFunctor_obj.lean",
+          "blob_sha": "d7ca1c8fa1832b0ee374f99d723cbe508503750d",
+          "role": "§6.122 stack descent datum object isomorphism (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_CommRingCat_isPushout_tensorProduct_tensorProduct.lean",
+          "blob_sha": "3c22b748b38913700b57871c41cb8e9c992ff405",
+          "role": "§6.122 tensor-product pushout in CommRingCat (proof)"
         },
         {
           "path": "P2M/Sol/S_Complex_circleIntegral_eq_sum_residue_of_simplePole.lean",
@@ -4448,6 +4918,11 @@
           "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_pullback_action_slice_mono_and_equivalence_of_preimage_eq (proof)"
         },
         {
+          "path": "P2M/Sol/S_GradedAlgebra_bijective_tensorProduct_lift_of_forall_isBaseChange.lean",
+          "blob_sha": "907712d6983a68ad7f7bf068398f68e549048997",
+          "role": "S5 §6.114 graded-algebra tensor-product lift from componentwise base-change (proof)"
+        },
+        {
           "path": "P2M/Sol/S_HahnSeries_isAlgClosed_rat.lean",
           "blob_sha": "9c1018d6c295bb54e16e2ae7ca25d9b780527362",
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: Newton-polygon/Newton-slope argument in the Hahn series field"
@@ -4501,6 +4976,16 @@
           "path": "P2M/Sol/S_Homeomorph_exists_sheet_decomposition.lean",
           "blob_sha": "d008189a49eedf9e7620f48f4620958295129174",
           "role": "S5 paired-cell-family: homeomorphic decomposition into covering sheets (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean",
+          "blob_sha": "86cd00c58acd67eaf5ae1ef4747a0b6a5424cae6",
+          "role": "S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean",
+          "blob_sha": "2d43c5112e9bc5da1046f12773dd67b1e263b73b",
+          "role": "S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (proof)"
         },
         {
           "path": "P2M/Sol/S_HopfAlgebra_algebra_etale_of_module_finite_of_charZero.lean",
@@ -7303,6 +7788,26 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: Module_exists_notMem_and_free_localizedModule_of_isIntegrallyClosed_of_ringKrullDim_le_one (proof module)"
         },
         {
+          "path": "P2M/Sol/S_Module_FaithfullyFlat_exists_completeOrthogonalIdempotents_eq_sum_tmul_of_isBaseChange.lean",
+          "blob_sha": "91ebfadb616db5e7b1f6888eb364045b0f9eb23b",
+          "role": "S5 §6.113 faithfully-flat descent: reconstruction of complete orthogonal idempotents (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_FaithfullyFlat_exists_submodule_forall_mem_iff_sum_mul_tmul_isBaseChange.lean",
+          "blob_sha": "f6851e7f4351fab6011dd315292c9b410365e703",
+          "role": "S5 §6.113 faithfully-flat descent: equalizer submodule and base-change criterion (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_FaithfullyFlat_exists_submodule_isBaseChange_of_cocycle.lean",
+          "blob_sha": "4cb3a0f110bc72532983dbc6ae65a072fbac7b6a",
+          "role": "§6.122 faithfully-flat cocycle equalizer submodule base change (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_FaithfullyFlat_isBaseChange_eqLocus_of_descentDatum.lean",
+          "blob_sha": "96f13f142793685a61747c3c53c18a615fbe30fc",
+          "role": "S5 §6.113 faithfully-flat descent: descent-datum equalizer-locus base-change criterion (proof)"
+        },
+        {
           "path": "P2M/Sol/S_Module_Finite_of_ker_le_range_of_isNoetherianRing.lean",
           "blob_sha": "c2fb2ab93a80817d9c4dac4749a9791f9aa58532",
           "role": "S5 proof of finite generation from a kernel/range criterion over a Noetherian ring"
@@ -7346,6 +7851,11 @@
           "path": "P2M/Sol/S_Module_Flat_of_flat_of_faithfullyFlat_right.lean",
           "blob_sha": "4c9ba9d5d2e9c21cac3c0a0ae1aa8186d3f5c2f2",
           "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Module_Flat_of_flat_of_faithfullyFlat_right (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_Invertible_of_invertible_tensorProduct_of_faithfullyFlat.lean",
+          "blob_sha": "9200ddf8ce0f1aac3aad84289df3e95cf33f6dfb",
+          "role": "§6.122 invertibility from faithfully-flat tensor product (proof)"
         },
         {
           "path": "P2M/Sol/S_Module_Invertible_of_projective_of_forall_finrank_eq_one.lean",
@@ -7426,6 +7936,11 @@
           "path": "P2M/Sol/S_NeronModelInfra_not_mem_closure_image_fst_closure_range_of_forall_not_exists_extension.lean",
           "blob_sha": "6f597e98a36a8645af81ab75ed840758a0e780bc",
           "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): proof of the general closed-range obstruction from the integral case and smooth-stalk properties"
+        },
+        {
+          "path": "P2M/Sol/S_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean",
+          "blob_sha": "f0ccf44dd302229daf818ec36755f059fe254c64",
+          "role": "S5 §6.113 NumberField rank-one criterion under universal unramifiedness (proof)"
         },
         {
           "path": "P2M/Sol/S_omegaRow_T2.lean",
@@ -7513,6 +8028,26 @@
           "role": "S5 solution module: PresheafOfModules_isSheaf_ihomObj"
         },
         {
+          "path": "P2M/Sol/S_PrimeSpectrum_exists_completeOrthogonalIdempotents_forall_apply_eq_iff.lean",
+          "blob_sha": "4c9bd0a9686f4a418b9c4e23ad363e3c7100e809",
+          "role": "S5 §6.113 PrimeSpectrum: locally constant fibres to complete orthogonal idempotents (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_PrimeSpectrum_exists_locallyConstant_forall_apply_eq_iff.lean",
+          "blob_sha": "aa77446b106d7a541f2dce908fd81be7df72933b",
+          "role": "S5 §6.113 PrimeSpectrum: complete orthogonal idempotents to locally constant fibres (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_PrimeSpectrum_forall_sub_apply_eq_iff.lean",
+          "blob_sha": "da08ccf49b25fe97dd772d24fb804cf05c39237b",
+          "role": "S5 §6.113 PrimeSpectrum: subtraction and idempotent convolution criterion (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_PrimeSpectrum_sum_map_mul_map_eq_map_of_forall_comap_add.lean",
+          "blob_sha": "be538b046358a750f5c9fb52b81807b6bcf6ff03",
+          "role": "S5 §6.113 PrimeSpectrum: additive coface maps induce idempotent convolution identity (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ProjSpaceCech_GradedModule_d_sq.lean",
           "blob_sha": "ec5e8d2b1360cfcbbb9b450ba2cc010afe9cabe2",
           "role": "S5 proof of square-zero for the graded-module projective Cech differential"
@@ -7586,6 +8121,11 @@
           "path": "P2M/Sol/S_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat.lean",
           "blob_sha": "87832c348c8bc20a72d964fd1e274121e4158d45",
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: S_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_Subalgebra_exists_gradedAlgebra_isBaseChange_of_bijective_of_decompose_mem.lean",
+          "blob_sha": "59bf2bb1844413ce2cad7d1dcef2810fa3c4c5d6",
+          "role": "S5 §6.115 geometric faithfully-flat descent support: graded subalgebra/base-change reconstruction from equalizer bijectivity (proof)"
         },
         {
           "path": "P2M/Sol/S_Subalgebra_fg_restrictScalars_and_le_of_fg.lean",
@@ -8093,6 +8633,16 @@
           "role": "Finite-fixed-point argument forcing an integer annihilator (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_Algebra_bijective_tensorProduct_equalizer_of_faithfullyFlat_of_cocycle.lean",
+          "blob_sha": "c6a9cdea7e284b398ed9dab4bc26d0aff01eb7af",
+          "role": "S5 §6.114 geometric faithfully-flat descent support: graded tensor equalizer under a cocycle (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_DescentCofaces_exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary.lean",
+          "blob_sha": "3b6aa58963459ac4e5f16e33d8495b1f7a0298da",
+          "role": "S5 faithfully-flat DescentCofaces cocycle/coboundary criterion (§6.113): theorem wrapper"
+        },
+        {
           "path": "Theorems/Thm_Algebra_Etale_algHom_ext_of_forall_comp_eq.lean",
           "blob_sha": "33bf764d325cec00a4ef05adc869cd4808eaec75",
           "role": "S5 theorem wrapper: extensionality of maps from an etale algebra"
@@ -8148,6 +8698,11 @@
           "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Algebra_FormallySmooth_etale_aeval_of_basis_kaehlerDifferential (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_Algebra_FormallyUnramified_nonempty_ringHom_int.lean",
+          "blob_sha": "76afe28b8335e5e3ba8e8535aaefe68d8c0dda17",
+          "role": "S5 §6.113 formally-unramified integer-point criterion (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_Algebra_IsStandardSmooth_exists_isStandardSmoothOfRelativeDimension_of_field.lean",
           "blob_sha": "852f84e64b128734937464d5d1459420339831c3",
           "role": "S5 standard-smooth dependency: standard smooth presentation over a field (wrapper)"
@@ -8181,6 +8736,16 @@
           "path": "Theorems/Thm_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean",
           "blob_sha": "3bbfac41f8559324a83c639601ac9d144c1545ac",
           "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of smooth algebras over a UFD are domains and integrally closed via an etale localization (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_TensorProduct_cocycle_trans_symm_of_comparison_identities.lean",
+          "blob_sha": "401fcef530190b98fb1af0e26bcc0adfcacdeffd",
+          "role": "§6.123 tensor-product cocycle symmetry from comparison identities (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_TensorProduct_descent_datum_trans_symm_of_apply_tmul.lean",
+          "blob_sha": "98ed5590e6d0d8d7cf5ce544146eb4e83a3123e1",
+          "role": "S5 §6.114 tensor descent-datum comparison identity from pure tensors (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean",
@@ -9623,6 +10188,11 @@
           "role": "S5 relative group-law overlap: extend a compatible morphism from an open immersion (wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_descent_of_faithfullyFlat_of_cocycle.lean",
+          "blob_sha": "645f0087952518d774165730b2366a2f9f0c2749",
+          "role": "§6.124 faithfully-flat geometric descent root theorem wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_eq_snd_comp_of_comp_eq_const_of_isProper.lean",
           "blob_sha": "86356acde5a88275463a0501797ba3a6d2e902b0",
           "role": "S5 relative group-law overlap: factor a morphism through the second pullback projection under properness (wrapper)"
@@ -9808,6 +10378,136 @@
           "role": "S5 geometric-fibre dependency: geometric irreducibility over an algebraically closed field (wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_apply_comp_eq_pullback_comp_of_apply_eq_pullback.lean",
+          "blob_sha": "803405de5cc2f1c7b91afb63224a3dd2e4bffc00",
+          "role": "§6.123 compatibility of graded algebra-map composition with pullback evaluation (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_apply_eq_pullback_congr_hom.lean",
+          "blob_sha": "869b76c46f3ca4892d175374c15ca9e8ec633304",
+          "role": "§6.123 section-evaluation pullback congruence under hom equality (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean",
+          "blob_sha": "45e5035fa591f1b8fcad9e479b60287fb5af2bb3",
+          "role": "§6.120 Thm_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_map_eq_comp.lean",
+          "blob_sha": "7444344e3c85e4a7d9523d04358505a7a356f4d4",
+          "role": "S5 §6.118 direct geometric-root dependency: composition identity for the canonical map to Proj (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_of_commSq.lean",
+          "blob_sha": "a420cc80b950c21dc1e09ecaaf0765ccd99d417d",
+          "role": "S5 §6.118 Proj composition support: canonical-map composition over a commutative square (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_projMap.lean",
+          "blob_sha": "ff3ecdd0f3c8154c4aa9f1b918f78b482e847f85",
+          "role": "S5 §6.118 Proj composition support: canonical map composed with a Proj map (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean",
+          "blob_sha": "fbef71709a6409b2fbca1fbb94a23e6c2f36bdd9",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_eq_of_preimage_basicOpen_eq.lean",
+          "blob_sha": "807733cc0ff775cb5974c3d4cce69bc2b3cf0438",
+          "role": "S5 §6.118 Proj composition support: equality of canonical maps from basic-open preimages (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean",
+          "blob_sha": "ad66a7490b7dd8f7b4d2a6154fedf81e33fff5e3",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean",
+          "blob_sha": "3cd6579f1799dbeb4374a9fd9a99d8736e551a3f",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean",
+          "blob_sha": "1096667723232c054a2dad086bcd433da24cb094",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean",
+          "blob_sha": "9b93b20df6eb01bf3fee3ca6288a2bf35ad4e0f0",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean",
+          "blob_sha": "4e954356100de308da50437eaa7ed8652e0624c3",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_comp_projMap_eq.lean",
+          "blob_sha": "61943381237b4d38b55708aafe4cdfc459d8163b",
+          "role": "S5 §6.118 Proj composition support: preimage of a basic open under canonical-map/Proj-map composition (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean",
+          "blob_sha": "b2ef879fdb3a67515c6f82f9b959df562558e04f",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean",
+          "blob_sha": "07a5b2f51ed901284632bbadffee7688275a0143",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_isPullback_projMap_of_isBaseChange.lean",
+          "blob_sha": "02348523e60714220fe330ae1b4a048379db1317",
+          "role": "S5 §6.116 Proj descent support: pullback square for Proj under componentwise graded base change (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_cocycle_trans_symm_of_cocycle.lean",
+          "blob_sha": "2f0aebf1116a2bda381a087966d407e525be9b15",
+          "role": "§6.123 section-ring cocycle symmetry under faithfully-flat base change (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean",
+          "blob_sha": "5c56819c26ef23592cf621cc433207682136b2c2",
+          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean",
+          "blob_sha": "aff938785ad5defb83a8bac2bac33c4aeded7f27",
+          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean",
+          "blob_sha": "653ff392c01d5bcabddeddff02b5ef9fca4ffd02",
+          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_tensorProduct_of_isPullback.lean",
+          "blob_sha": "c7ff214996495ab50eb1e7b2567f923ab04ac54f",
+          "role": "§6.123 section-ring algebra-hom tensor-product lift under a pullback square (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean",
+          "blob_sha": "a62eb480e5502220c2651bf1bd1e63dd352c1b63",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean",
+          "blob_sha": "ee2ede9d3799765bc2688fec0ba223498abd336f",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean",
+          "blob_sha": "f401c18d7dcb3a056a1f9fe86194f4de12af93fe",
+          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_ringHom_apply_eq_of_apply_eq_pullback.lean",
+          "blob_sha": "a906213e6d93a4d68d6064265f7d04e042226c39",
+          "role": "§6.123 equality of graded algebra maps from section-evaluation pullback agreement (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_isAffineOpen_of_dense_of_ringKrullDim_le_one.lean",
           "blob_sha": "d84599d4063c34cc55afcca8b2aea3438f93755d",
           "role": "S5 generic-image/Hartogs dependency: Dense open subset of a Noetherian spectrum of dimension at most one is affine (theorem wrapper)"
@@ -9886,6 +10586,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_IsSeparated_eq_of_spec_map_subtype_comp_eq.lean",
           "blob_sha": "f963606c2683dd031a4c84ef45be26ff123d0cf0",
           "role": "S5 Frobenius norm-pushforward dependency: uniqueness of maps from a valuation ring into a separated scheme (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean",
+          "blob_sha": "ae6a2be685207314d3e506c388a40bb9966a9295",
+          "role": "§6.119 Thm_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_IsSeparated_of_isClosedImmersion_mapDesc_openCover.lean",
@@ -10048,6 +10753,11 @@
           "role": "S5 theorem wrapper preserving quasicoherence for ideal-power quotient presheaves"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean",
+          "blob_sha": "2dcdef16c7185537edf829c6a7def5ece1179d93",
+          "role": "§6.119 Thm_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_Leray_dV_comp_biAug.lean",
           "blob_sha": "243b9d32732b3f1b8ef7fc8b795c9607a6c6d4b6",
           "role": "S5 compatibility of the Leray vertical differential with the bi-augmentation map"
@@ -10101,6 +10811,21 @@
           "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_supportedIn_idealPowQuot.lean",
           "blob_sha": "2b31890590bae4ffce027fad43f4fb12e4891e03",
           "role": "S5 theorem wrapper preserving closed support under ideal-power quotient"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Proj_basicOpen_mul_eq_basicOpen_awayToSection.lean",
+          "blob_sha": "4f94af417dd379b6d3dae4c9f88fd2413d54701a",
+          "role": "S5 §6.118 Proj basic-open support: basic-open product identity for away-to-section localization (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean",
+          "blob_sha": "b8dae4914ad6d468fe43452b406ecac065eac4ee",
+          "role": "§6.121 Thm_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean",
+          "blob_sha": "c38a427c222e00274e892b4fff70249120b93cbb",
+          "role": "§6.121 Thm_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_ProjSpace_exists_algHom_away_apply_ratio_eq.lean",
@@ -10273,6 +10998,11 @@
           "role": "S5 recursive Picard/norm-module dependency: Thm_AlgebraicGeometry_Scheme_Hom_finrank_pullbackMap_of_comp_eq (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean",
+          "blob_sha": "f9d8eb0ff9a3705b4178d1fcae2a1baf183b03ef",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_isIntegral_image_and_isIso_stalkMap_toImage_genericPoint.lean",
           "blob_sha": "4a68edd9df1d4397abf681a185fbc570f15d2bd6",
           "role": "S5 integrality and generic-point stalk isomorphism for quasi-compact immersions"
@@ -10368,6 +11098,51 @@
           "role": "S5 small-fppf representable and commutative relative-group-law section sheaf (§6.111): representable presheaves on a scheme's small fppf site satisfy the sheaf condition"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean",
+          "blob_sha": "c9eab7d29f28c7a208cbf6a1541d089d52c8ddb6",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_comp.lean",
+          "blob_sha": "bf9193bfdb87da182ffcbb333c195e6e81e3f4ab",
+          "role": "§6.123 pullback tensor-power section-evaluation compatibility (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean",
+          "blob_sha": "e83d76367f9c5cdd11492476dbe8f0ea2e80ffdf",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean",
+          "blob_sha": "da739f2bb8519d228c5b667c46629584db430823",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "5c0c18546c73ff02f8a119670a85ffe8c0319435",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_bijective_smul_unit_app_of_bijective_smul.lean",
+          "blob_sha": "ceefbbd19a28e9a21e16252b409e0c211ecac4b1",
+          "role": "S5 §6.117 module Proj presentation support: pullback preserves a bijective section action (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean",
+          "blob_sha": "8309a97744caf232d169e071feb356b000f0d2ca",
+          "role": "§6.121 Thm_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean",
+          "blob_sha": "6d36713a8045c6d285a5011300d557705e6c3052",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_descentData_obj_eq_of_cocycle_of_isPullback.lean",
+          "blob_sha": "c43063b7bc62eb0b8d3c28e97dd2ed803f434a35",
+          "role": "§6.122 descent datum object equality under cocycle and pullback (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage.lean",
           "blob_sha": "1692b09ce66d9f6b48f9fbf648fa623f7b4f3659",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage (theorem wrapper)"
@@ -10423,9 +11198,19 @@
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsFrameOn_existsUnique_ihomEval_eq"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean",
+          "blob_sha": "052a368130eb763592834b27392763a8b83e641b",
+          "role": "§6.121 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit.lean",
           "blob_sha": "99cc33d4f7c9cac3485373dd6ad925dc0a516761",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean",
+          "blob_sha": "b4b9f88d4302ec790dd5aea840b4a52d5eba5f50",
+          "role": "§6.121 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection.lean",
@@ -10436,6 +11221,16 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isFrameOn_sheafificationAdjunction_unit_iotaMulti.lean",
           "blob_sha": "ea9acec2d6404562a13d6438384c70766fe441ed",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_isFrameOn_sheafificationAdjunction_unit_iotaMulti (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean",
+          "blob_sha": "e6814af32b3e08ddf5c0d7656d1cb8d5ac10b897",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean",
+          "blob_sha": "b930138122ab92c233eab54d61aa4a3f9b494c42",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections.lean",
@@ -10453,14 +11248,49 @@
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_dual"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean",
+          "blob_sha": "3673107fcb5a0aa291e7d8edd07ffb176374486d",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean",
+          "blob_sha": "2ad04fa03f08e0a54476b93d46d14e90b124c6a8",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn.lean",
           "blob_sha": "aafdc3c0e1c655ec72a104c55f9d67c5d751ec7a",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isInvertible_pullback_iso_of_cocycle_of_isPullback.lean",
+          "blob_sha": "9bcfb67c88db00a57d0e5fcb9cdccf7eea920347",
+          "role": "§6.122 invertible-module cocycle pullback (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffine_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "3e4bb8755a13922bbcb57da883367dc77dd914ff",
+          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "dcf5f0ff20f9135c86db53f4f66fa64205940ee7",
+          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_nonempty_pullback_preimage_iso_tensorUnit_of_isFinite.lean",
           "blob_sha": "279e138ce37343fe32c8f67199dd6a8c7e03ef19",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_nonempty_pullback_preimage_iso_tensorUnit_of_isFinite"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean",
+          "blob_sha": "8f264272f9e0b5441f45d1edfaa51336ef7aae35",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean",
+          "blob_sha": "27813a1397c7a3dcd96ba79c99f7daf8d021911c",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_of_locallySurjective.lean",
@@ -10488,9 +11318,29 @@
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_pullback_dual"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean",
+          "blob_sha": "b6fa9ba0710b23c7d2bbf386a21e33492dc51e33",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor.lean",
           "blob_sha": "4917d0b1db51f8a82e847a6c651e8161ae7f63b5",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean",
+          "blob_sha": "f16c0f0b4371d7b5027cc8807150176fd293213a",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isInvertible_tilde_of_projective_rankOne.lean",
+          "blob_sha": "fdd264f44da8d3300e5508581acdcd7671b804c6",
+          "role": "§6.122 locally free rank-one projective module is invertible after tilde (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_toDescentData_map_bijective_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "d08083270413e2eb95e225fd65ade86ead4de4ae",
+          "role": "§6.122 invertible-module descent-data map bijectivity (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isIso_baseChange_sections_of_isIso_fromTildeGamma.lean",
@@ -10568,6 +11418,16 @@
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_tilde"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isStackFor_openCover.lean",
+          "blob_sha": "a5d6b345f6679b7c33081230e632a33996b7ddfb",
+          "role": "§6.122 module stack condition for open covers (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean",
+          "blob_sha": "98e92fa6c1ac60e46491191adbafd230211cbac6",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_free_iso_unit.lean",
           "blob_sha": "c596773c951dd8b95e071a34a6c0359ac1521416",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_free_iso_unit"
@@ -10618,9 +11478,49 @@
           "role": "S5 recursive Picard/norm-module dependency: Thm_AlgebraicGeometry_Scheme_Modules_projective_sections_of_locallyTrivial (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_ProjPresentation_exists_baseChange_of_isPullback.lean",
+          "blob_sha": "b2b22dc7edcbc18b4b818cc108e995efae9666d7",
+          "role": "S5 §6.117 geometric Proj descent: pullback/base-change of a module ProjPresentation (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullback_iso_trans_eq_of_cocycle.lean",
+          "blob_sha": "7f6a3ce29a1e7840e732d368128608ccbb633377",
+          "role": "§6.123 composition of pullback module isomorphisms from a cocycle (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackComp_app_tensorObj.lean",
+          "blob_sha": "1fcab2c6dbe83dea81f5bb7838bfa8561dfcb304",
+          "role": "§6.123 pullback-composition comparison on tensor objects (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_comp_pullbackUnitIso_hom.lean",
+          "blob_sha": "1517f26a85f373298d261fe3e75bd017b5957dd6",
+          "role": "§6.123 pullback-composition and pullback-unit isomorphism compatibility (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_pullbackLocalSection.lean",
           "blob_sha": "7e12a47eb31cdbfabeee857aebb0d6fb77194cc2",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_pullbackComp_hom_app_pullbackLocalSection (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean",
+          "blob_sha": "f1bbb26ec47a667e6d7b3e1de21abc8878010c7b",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorPowIso_trans_tensorPowMapIso_comp.lean",
+          "blob_sha": "ac3013b4567c6a8b4668e183e52343d507694cd0",
+          "role": "§6.123 composition of tensor-power pullback and map isomorphisms (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_eq_pullbackUnitIso.lean",
+          "blob_sha": "d91eae9b4875b70aeedbc17cf1623f663fbe6801",
+          "role": "§6.123 tensor-unit pullback isomorphism comparison (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean",
+          "blob_sha": "f2ee23f3729cee57b16ec11ce1546c2dc75a199b",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection.lean",
@@ -10628,9 +11528,19 @@
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackUnitIso_hom_app_pullbackLocalSection_toUnitSection_monoidalV2.lean",
+          "blob_sha": "742ea8525ab2cad5da606b58c9f12b318e41ec62",
+          "role": "§6.123 pullback-unit map on local unit sections for monoidal V2 (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial.lean",
           "blob_sha": "bd4a70bb946f47b4ab00a1c35dfbcaccb62d9e0b",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_rankAtStalk_sections_eq_one_of_locallyTrivial"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "fff5f39f29f50b048659a008a99bf3615e80bc04",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_sheafificationAdjunction_unit_iotaMulti_eq_det_smul_of_eq_sum_smul.lean",
@@ -10638,14 +11548,49 @@
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_sheafificationAdjunction_unit_iotaMulti_eq_det_smul_of_eq_sum_smul (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "a2b9d0c4729e5c94f865f29069bd6f168a50290e",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections.lean",
           "blob_sha": "f322b2117ce74b2f943cfaa8cfc7d786d943af5f",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "f96b0dc25771f603a96d9644b64e378ec720dd28",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections.lean",
           "blob_sha": "fdac5a425b1745e9c4b980875ca56b59a9984641",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean",
+          "blob_sha": "5f775cb549a2b9783334ae46f66f7cfde2173cfd",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_toDescentData_essSurj_of_openCover.lean",
+          "blob_sha": "3a1705b32f009b60e508788f435854e3b47813cd",
+          "role": "§6.122 descent-data essential surjectivity for open covers (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_of_openCover.lean",
+          "blob_sha": "c2f9085a6c3dbc03890176e42616c1978e1dd31a",
+          "role": "§6.122 descent-data map bijective for open covers (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_unit_of_flat_of_surjective.lean",
+          "blob_sha": "c48b297d4606b512a704bf503c2be0b51a22fbd2",
+          "role": "§6.122 descent-data map bijective for flat surjective unit (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_unit_app_comp_pullbackComp_inv.lean",
+          "blob_sha": "779359d250d23dfdeb55d3880ba3a8c6953211a1",
+          "role": "§6.123 unit-section adjunction compatibility under composed pullback (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_aug_injective.lean",
@@ -10773,6 +11718,11 @@
           "role": "S5 proper-flat dependency: nonempty inverse-limit cone of subalgebra stages (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_tilde_pullback_map_pullbackSpecIso_hom_comp_pullbackSpecIso_hom.lean",
+          "blob_sha": "8523d43282f1f4987d8becca5a5bdc87ed11a07d",
+          "role": "§6.122 tilde pullback map compatibility with pullbackSpecIso (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_tilde_pullbackSpecIso_unit.lean",
           "blob_sha": "e8edec7fcf9027e913b6a4a1725decc10462aca9",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_tilde_pullbackSpecIso_unit (theorem wrapper)"
@@ -10806,6 +11756,16 @@
           "path": "Theorems/Thm_CategoryTheory_MonoidalCategory_nonempty_iso_of_tensor_iso_tensorUnit.lean",
           "blob_sha": "1fa5770a7872b1db68e688be89b37c5537a98272",
           "role": "S5 Poincare/ideal-sheaf pullback subtree: cancel an equivalence from nonempty tensor-unit isomorphisms (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_CategoryTheory_Pseudofunctor_DescentData_exists_iso_toDescentData_obj_of_isStackFor_of_forall_exists_iso_pullFunctor_obj.lean",
+          "blob_sha": "43db8dca94410638ba1d71b9831e3a9b0e324851",
+          "role": "§6.122 stack descent datum object isomorphism (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_CommRingCat_isPushout_tensorProduct_tensorProduct.lean",
+          "blob_sha": "683a39169d1e9bcc159869b605a78dadc8e60952",
+          "role": "§6.122 tensor-product pushout in CommRingCat (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Complex_circleIntegral_eq_sum_residue_of_simplePole.lean",
@@ -11273,6 +12233,11 @@
           "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_pullback_action_slice_mono_and_equivalence_of_preimage_eq (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_GradedAlgebra_bijective_tensorProduct_lift_of_forall_isBaseChange.lean",
+          "blob_sha": "7ef27223bd0438d7b043c4a5ca8552ef8deede4f",
+          "role": "S5 §6.114 graded-algebra tensor-product lift from componentwise base-change (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_HahnSeries_isAlgClosed_rat.lean",
           "blob_sha": "c70f585a812c23428cf71435ce9d83af6a0248af",
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: algebraic-closure theorem for the rationally indexed Hahn-series field over an algebraically closed coefficient field (theorem wrapper)"
@@ -11326,6 +12291,16 @@
           "path": "Theorems/Thm_Homeomorph_exists_sheet_decomposition.lean",
           "blob_sha": "ffc02e84d3b120f241cb6518635ebe66c1f1a71f",
           "role": "S5 paired-cell-family: homeomorphic decomposition into covering sheets (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean",
+          "blob_sha": "fdcc6262c5390935f26f8f2c9cd4044c5cec74ee",
+          "role": "S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean",
+          "blob_sha": "13e8a206fdd40c298131409419dc2c04f6a69d50",
+          "role": "S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_HopfAlgebra_algebra_etale_of_module_finite_of_charZero.lean",
@@ -14113,6 +15088,26 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: Module_exists_notMem_and_free_localizedModule_of_isIntegrallyClosed_of_ringKrullDim_le_one (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_Module_FaithfullyFlat_exists_completeOrthogonalIdempotents_eq_sum_tmul_of_isBaseChange.lean",
+          "blob_sha": "16694ceb870f32efb2706237de046d57e887ac52",
+          "role": "S5 §6.113 faithfully-flat descent: reconstruction of complete orthogonal idempotents (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Module_FaithfullyFlat_exists_submodule_forall_mem_iff_sum_mul_tmul_isBaseChange.lean",
+          "blob_sha": "ddd7537591ef52818d234e130f7b3fd26d543558",
+          "role": "S5 §6.113 faithfully-flat descent: equalizer submodule and base-change criterion (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Module_FaithfullyFlat_exists_submodule_isBaseChange_of_cocycle.lean",
+          "blob_sha": "ff6d97818884715b07dc7d59f2e8055c74b51f1e",
+          "role": "§6.122 faithfully-flat cocycle equalizer submodule base change (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Module_FaithfullyFlat_isBaseChange_eqLocus_of_descentDatum.lean",
+          "blob_sha": "9cc9989a2a047ccd8eeb31a332bda5d60868a4f8",
+          "role": "S5 §6.113 faithfully-flat descent: descent-datum equalizer-locus base-change criterion (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_Module_Finite_of_ker_le_range_of_isNoetherianRing.lean",
           "blob_sha": "8e30526d63ea6f4f5c97e6a744b07ceef89fa8f4",
           "role": "S5 finite generation from a kernel/range exactness condition over a Noetherian ring"
@@ -14156,6 +15151,11 @@
           "path": "Theorems/Thm_Module_Flat_of_flat_of_faithfullyFlat_right.lean",
           "blob_sha": "8c607706a3cbfa32dbde43f3f93d3cfb3449557f",
           "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Module_Flat_of_flat_of_faithfullyFlat_right (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Module_Invertible_of_invertible_tensorProduct_of_faithfullyFlat.lean",
+          "blob_sha": "e3f230cb0b0b37a39396da33c09ce155356e0e43",
+          "role": "§6.122 invertibility from faithfully-flat tensor product (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Module_Invertible_of_projective_of_forall_finrank_eq_one.lean",
@@ -14236,6 +15236,11 @@
           "path": "Theorems/Thm_NeronModelInfra_not_mem_closure_image_fst_closure_range_of_forall_not_exists_extension.lean",
           "blob_sha": "3d31eb29a36786ee821f1fa91006797895a898d1",
           "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): closed-range obstruction for a pair of generic-fibre charts under the no-local-extension hypothesis"
+        },
+        {
+          "path": "Theorems/Thm_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean",
+          "blob_sha": "e9bb600495a747fb0af359804d6a8e9358ff6d12",
+          "role": "S5 §6.113 NumberField rank-one criterion under universal unramifiedness (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_omegaRow_T2.lean",
@@ -14323,6 +15328,26 @@
           "role": "S5 theorem wrapper: PresheafOfModules_isSheaf_ihomObj"
         },
         {
+          "path": "Theorems/Thm_PrimeSpectrum_exists_completeOrthogonalIdempotents_forall_apply_eq_iff.lean",
+          "blob_sha": "ff364a20ae865130cfaec4768e633f38fd8746f8",
+          "role": "S5 §6.113 PrimeSpectrum: locally constant fibres to complete orthogonal idempotents (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_PrimeSpectrum_exists_locallyConstant_forall_apply_eq_iff.lean",
+          "blob_sha": "dfa88b375cc661530a4a52fe45089680ed85f9a0",
+          "role": "S5 §6.113 PrimeSpectrum: complete orthogonal idempotents to locally constant fibres (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_PrimeSpectrum_forall_sub_apply_eq_iff.lean",
+          "blob_sha": "560907285ba5d959c32992c394b70be4db91a9cb",
+          "role": "S5 §6.113 PrimeSpectrum: subtraction and idempotent convolution criterion (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_PrimeSpectrum_sum_map_mul_map_eq_map_of_forall_comap_add.lean",
+          "blob_sha": "19d119bdacd20264ca43de5bd8aad104e64b26e9",
+          "role": "S5 §6.113 PrimeSpectrum: additive coface maps induce idempotent convolution identity (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ProjSpaceCech_GradedModule_d_sq.lean",
           "blob_sha": "f349de80c434eda0233054c5be731d0faf0cf373",
           "role": "S5 square-zero identity for the projective Cech differential on graded modules"
@@ -14396,6 +15421,11 @@
           "path": "Theorems/Thm_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat.lean",
           "blob_sha": "5de03a4ed84b3f91901e61a9951ed119f80f9311",
           "role": "S5 Igusa chart integral-closedness/Krull-dimension support: Thm_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Subalgebra_exists_gradedAlgebra_isBaseChange_of_bijective_of_decompose_mem.lean",
+          "blob_sha": "f426c0b2fb73e3b75b379236aaf3f87acdfb7200",
+          "role": "S5 §6.115 geometric faithfully-flat descent support: graded subalgebra/base-change reconstruction from equalizer bijectivity (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Subalgebra_fg_restrictScalars_and_le_of_fg.lean",
@@ -14901,871 +15931,6 @@
           "path": "Theorems/Thm_ZMod_chordMatrix_transpose_eq_neg.lean",
           "blob_sha": "c5c40d99b9bd2006129f24f89421edeb57df7205",
           "role": "skew-symmetry of the chord intersection matrix over ZMod (theorem wrapper)"
-        },
-        {
-          "path": "Theorems/Thm_Algebra_DescentCofaces_exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary.lean",
-          "blob_sha": "3b6aa58963459ac4e5f16e33d8495b1f7a0298da",
-          "role": "S5 faithfully-flat DescentCofaces cocycle/coboundary criterion (§6.113): theorem wrapper"
-        },
-        {
-          "path": "P2M/Sol/S_Algebra_DescentCofaces_exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary.lean",
-          "blob_sha": "c5d540a678d6f8963cf8d971249a231b5d161b9b",
-          "role": "S5 faithfully-flat DescentCofaces cocycle/coboundary criterion (§6.113): proof"
-        },
-        {
-          "path": "Theorems/Thm_PrimeSpectrum_exists_completeOrthogonalIdempotents_forall_apply_eq_iff.lean",
-          "blob_sha": "ff364a20ae865130cfaec4768e633f38fd8746f8",
-          "role": "S5 §6.113 PrimeSpectrum: locally constant fibres to complete orthogonal idempotents (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_PrimeSpectrum_exists_completeOrthogonalIdempotents_forall_apply_eq_iff.lean",
-          "blob_sha": "4c9bd0a9686f4a418b9c4e23ad363e3c7100e809",
-          "role": "S5 §6.113 PrimeSpectrum: locally constant fibres to complete orthogonal idempotents (proof)"
-        },
-        {
-          "path": "Theorems/Thm_PrimeSpectrum_exists_locallyConstant_forall_apply_eq_iff.lean",
-          "blob_sha": "dfa88b375cc661530a4a52fe45089680ed85f9a0",
-          "role": "S5 §6.113 PrimeSpectrum: complete orthogonal idempotents to locally constant fibres (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_PrimeSpectrum_exists_locallyConstant_forall_apply_eq_iff.lean",
-          "blob_sha": "aa77446b106d7a541f2dce908fd81be7df72933b",
-          "role": "S5 §6.113 PrimeSpectrum: complete orthogonal idempotents to locally constant fibres (proof)"
-        },
-        {
-          "path": "Theorems/Thm_PrimeSpectrum_sum_map_mul_map_eq_map_of_forall_comap_add.lean",
-          "blob_sha": "19d119bdacd20264ca43de5bd8aad104e64b26e9",
-          "role": "S5 §6.113 PrimeSpectrum: additive coface maps induce idempotent convolution identity (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_PrimeSpectrum_sum_map_mul_map_eq_map_of_forall_comap_add.lean",
-          "blob_sha": "be538b046358a750f5c9fb52b81807b6bcf6ff03",
-          "role": "S5 §6.113 PrimeSpectrum: additive coface maps induce idempotent convolution identity (proof)"
-        },
-        {
-          "path": "Theorems/Thm_PrimeSpectrum_forall_sub_apply_eq_iff.lean",
-          "blob_sha": "560907285ba5d959c32992c394b70be4db91a9cb",
-          "role": "S5 §6.113 PrimeSpectrum: subtraction and idempotent convolution criterion (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_PrimeSpectrum_forall_sub_apply_eq_iff.lean",
-          "blob_sha": "da08ccf49b25fe97dd772d24fb804cf05c39237b",
-          "role": "S5 §6.113 PrimeSpectrum: subtraction and idempotent convolution criterion (proof)"
-        },
-        {
-          "path": "Theorems/Thm_Module_FaithfullyFlat_exists_submodule_forall_mem_iff_sum_mul_tmul_isBaseChange.lean",
-          "blob_sha": "ddd7537591ef52818d234e130f7b3fd26d543558",
-          "role": "S5 §6.113 faithfully-flat descent: equalizer submodule and base-change criterion (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_Module_FaithfullyFlat_exists_submodule_forall_mem_iff_sum_mul_tmul_isBaseChange.lean",
-          "blob_sha": "f6851e7f4351fab6011dd315292c9b410365e703",
-          "role": "S5 §6.113 faithfully-flat descent: equalizer submodule and base-change criterion (proof)"
-        },
-        {
-          "path": "Theorems/Thm_Module_FaithfullyFlat_exists_completeOrthogonalIdempotents_eq_sum_tmul_of_isBaseChange.lean",
-          "blob_sha": "16694ceb870f32efb2706237de046d57e887ac52",
-          "role": "S5 §6.113 faithfully-flat descent: reconstruction of complete orthogonal idempotents (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_Module_FaithfullyFlat_exists_completeOrthogonalIdempotents_eq_sum_tmul_of_isBaseChange.lean",
-          "blob_sha": "91ebfadb616db5e7b1f6888eb364045b0f9eb23b",
-          "role": "S5 §6.113 faithfully-flat descent: reconstruction of complete orthogonal idempotents (proof)"
-        },
-        {
-          "path": "Theorems/Thm_Module_FaithfullyFlat_isBaseChange_eqLocus_of_descentDatum.lean",
-          "blob_sha": "9cc9989a2a047ccd8eeb31a332bda5d60868a4f8",
-          "role": "S5 §6.113 faithfully-flat descent: descent-datum equalizer-locus base-change criterion (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_Module_FaithfullyFlat_isBaseChange_eqLocus_of_descentDatum.lean",
-          "blob_sha": "96f13f142793685a61747c3c53c18a615fbe30fc",
-          "role": "S5 §6.113 faithfully-flat descent: descent-datum equalizer-locus base-change criterion (proof)"
-        },
-        {
-          "path": "Theorems/Thm_Algebra_FormallyUnramified_nonempty_ringHom_int.lean",
-          "blob_sha": "76afe28b8335e5e3ba8e8535aaefe68d8c0dda17",
-          "role": "S5 §6.113 formally-unramified integer-point criterion (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_Algebra_FormallyUnramified_nonempty_ringHom_int.lean",
-          "blob_sha": "9e2fa5304fedaa651e57018f68b6c75eeb09eda4",
-          "role": "S5 §6.113 formally-unramified integer-point criterion (proof)"
-        },
-        {
-          "path": "Theorems/Thm_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean",
-          "blob_sha": "e9bb600495a747fb0af359804d6a8e9358ff6d12",
-          "role": "S5 §6.113 NumberField rank-one criterion under universal unramifiedness (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean",
-          "blob_sha": "f0ccf44dd302229daf818ec36755f059fe254c64",
-          "role": "S5 §6.113 NumberField rank-one criterion under universal unramifiedness (proof)"
-        },
-        {
-          "path": "Theorems/Thm_Algebra_bijective_tensorProduct_equalizer_of_faithfullyFlat_of_cocycle.lean",
-          "blob_sha": "c6a9cdea7e284b398ed9dab4bc26d0aff01eb7af",
-          "role": "S5 §6.114 geometric faithfully-flat descent support: graded tensor equalizer under a cocycle (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_Algebra_bijective_tensorProduct_equalizer_of_faithfullyFlat_of_cocycle.lean",
-          "blob_sha": "8fa137c28e2785663bf2310943e875740b563cf2",
-          "role": "S5 §6.114 geometric faithfully-flat descent support: graded tensor equalizer under a cocycle (proof; imports §6.113 equalizer-locus base change)"
-        },
-        {
-          "path": "Theorems/Thm_Algebra_TensorProduct_descent_datum_trans_symm_of_apply_tmul.lean",
-          "blob_sha": "98ed5590e6d0d8d7cf5ce544146eb4e83a3123e1",
-          "role": "S5 §6.114 tensor descent-datum comparison identity from pure tensors (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_Algebra_TensorProduct_descent_datum_trans_symm_of_apply_tmul.lean",
-          "blob_sha": "0dfae81be08cbdebbb2916f37e579fffd9073514",
-          "role": "S5 §6.114 tensor descent-datum comparison identity from pure tensors (proof)"
-        },
-        {
-          "path": "Theorems/Thm_GradedAlgebra_bijective_tensorProduct_lift_of_forall_isBaseChange.lean",
-          "blob_sha": "7ef27223bd0438d7b043c4a5ca8552ef8deede4f",
-          "role": "S5 §6.114 graded-algebra tensor-product lift from componentwise base-change (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_GradedAlgebra_bijective_tensorProduct_lift_of_forall_isBaseChange.lean",
-          "blob_sha": "907712d6983a68ad7f7bf068398f68e549048997",
-          "role": "S5 §6.114 graded-algebra tensor-product lift from componentwise base-change (proof)"
-        },
-        {
-          "path": "Theorems/Thm_Subalgebra_exists_gradedAlgebra_isBaseChange_of_bijective_of_decompose_mem.lean",
-          "blob_sha": "f426c0b2fb73e3b75b379236aaf3f87acdfb7200",
-          "role": "S5 §6.115 geometric faithfully-flat descent support: graded subalgebra/base-change reconstruction from equalizer bijectivity (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_Subalgebra_exists_gradedAlgebra_isBaseChange_of_bijective_of_decompose_mem.lean",
-          "blob_sha": "59bf2bb1844413ce2cad7d1dcef2810fa3c4c5d6",
-          "role": "S5 §6.115 geometric faithfully-flat descent support: graded subalgebra/base-change reconstruction from equalizer bijectivity (proof)"
-        },
-        {
-          "path": "Theorems/Thm_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean",
-          "blob_sha": "fdcc6262c5390935f26f8f2c9cd4044c5cec74ee",
-          "role": "S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean",
-          "blob_sha": "86cd00c58acd67eaf5ae1ef4747a0b6a5424cae6",
-          "role": "S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_isPullback_projMap_of_isBaseChange.lean",
-          "blob_sha": "02348523e60714220fe330ae1b4a048379db1317",
-          "role": "S5 §6.116 Proj descent support: pullback square for Proj under componentwise graded base change (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_isPullback_projMap_of_isBaseChange.lean",
-          "blob_sha": "347814fbe6ed4017ab04d4de60e35431ae90c541",
-          "role": "S5 §6.116 Proj descent support: pullback square for Proj under componentwise graded base change (proof; uses §6.116 homogeneous-localization pushout)"
-        },
-        {
-          "path": "Theorems/Thm_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean",
-          "blob_sha": "13e8a206fdd40c298131409419dc2c04f6a69d50",
-          "role": "S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean",
-          "blob_sha": "2d43c5112e9bc5da1046f12773dd67b1e263b73b",
-          "role": "S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (proof)"
-        },
-        {
-          "path": "Definitions/Def_AlgebraicGeometry_ModulesProjPresentation.lean",
-          "blob_sha": "ef3e0622eb05e02359a7fdcc02513aaf5fe02ef2",
-          "role": "S5 §6.117 geometric Proj descent definition: module projective presentation and finite/closed immersion by sections (imports pinned ProjSpace definition)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_ProjPresentation_exists_baseChange_of_isPullback.lean",
-          "blob_sha": "b2b22dc7edcbc18b4b818cc108e995efae9666d7",
-          "role": "S5 §6.117 geometric Proj descent: pullback/base-change of a module ProjPresentation (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_ProjPresentation_exists_baseChange_of_isPullback.lean",
-          "blob_sha": "97acb514797a514cdb2b1ef001d87f607728dd87",
-          "role": "S5 §6.117 geometric Proj descent: pullback/base-change of a module ProjPresentation (proof; reuses pinned ProjSpace maps)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_bijective_smul_unit_app_of_bijective_smul.lean",
-          "blob_sha": "ceefbbd19a28e9a21e16252b409e0c211ecac4b1",
-          "role": "S5 §6.117 module Proj presentation support: pullback preserves a bijective section action (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_bijective_smul_unit_app_of_bijective_smul.lean",
-          "blob_sha": "8e5111f6b44f381d3f00ae95b53d6d223ec3f337",
-          "role": "S5 §6.117 module Proj presentation support: pullback preserves a bijective section action (proof)"
-        },
-        {
-          "path": "Definitions/Def_AlgebraicGeometry_ModulesSectionsTensorV2.lean",
-          "blob_sha": "73118b4df073415ba379bef7d95df438a567eab4",
-          "role": "S5 §6.118 GradedOAlgebra Proj composition: module sections tensor V2 definition (reuses already pinned lower module/sheaf definitions)"
-        },
-        {
-          "path": "Definitions/Def_AlgebraicGeometry_ModulesPullbackMonoidalV2.lean",
-          "blob_sha": "074b6526a9ef95f4ab7400f97e75d6827b628e77",
-          "role": "S5 §6.118 GradedOAlgebra Proj composition: pullback monoidal V2 definition (reuses already pinned lower module/sheaf definitions)"
-        },
-        {
-          "path": "Definitions/Def_AlgebraicGeometry_GradedOAlgebraSectionRing.lean",
-          "blob_sha": "b2f18ca6b5d765a1442ebc4bad4951f2e0f4f83c",
-          "role": "S5 §6.118 GradedOAlgebra Proj composition: section-ring definition (depends on the two pinned V2 module definitions)"
-        },
-        {
-          "path": "Definitions/Def_AlgebraicGeometry_GradedOAlgebraToProj.lean",
-          "blob_sha": "c7fd624cf8b026ab055ff424675422df29fb3a24",
-          "role": "S5 §6.118 GradedOAlgebra Proj composition: canonical morphism to Proj definition (depends on the pinned section-ring definition)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_map_eq_comp.lean",
-          "blob_sha": "7444344e3c85e4a7d9523d04358505a7a356f4d4",
-          "role": "S5 §6.118 direct geometric-root dependency: composition identity for the canonical map to Proj (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_map_eq_comp.lean",
-          "blob_sha": "8c866057912c23c3154866336fa851378c884962",
-          "role": "S5 §6.118 direct geometric-root dependency: composition identity for the canonical map to Proj (proof; imports four support pairs below)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_eq_of_preimage_basicOpen_eq.lean",
-          "blob_sha": "807733cc0ff775cb5974c3d4cce69bc2b3cf0438",
-          "role": "S5 §6.118 Proj composition support: equality of canonical maps from basic-open preimages (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_eq_of_preimage_basicOpen_eq.lean",
-          "blob_sha": "7443ac1ca82ae8607ec3888c1454e082cce67fbb",
-          "role": "S5 §6.118 Proj composition support: equality of canonical maps from basic-open preimages (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_of_commSq.lean",
-          "blob_sha": "a420cc80b950c21dc1e09ecaaf0765ccd99d417d",
-          "role": "S5 §6.118 Proj composition support: canonical-map composition over a commutative square (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_of_commSq.lean",
-          "blob_sha": "c8578be2e390c545ddf9dcf67e846c00d9cab3ca",
-          "role": "S5 §6.118 Proj composition support: canonical-map composition over a commutative square (proof; reuses §6.117 scalar-action helper)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_projMap.lean",
-          "blob_sha": "ff3ecdd0f3c8154c4aa9f1b918f78b482e847f85",
-          "role": "S5 §6.118 Proj composition support: canonical map composed with a Proj map (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_projMap.lean",
-          "blob_sha": "a440c044691971cde95af15e2975fa4e7b2f2f3d",
-          "role": "S5 §6.118 Proj composition support: canonical map composed with a Proj map (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_comp_projMap_eq.lean",
-          "blob_sha": "61943381237b4d38b55708aafe4cdfc459d8163b",
-          "role": "S5 §6.118 Proj composition support: preimage of a basic open under canonical-map/Proj-map composition (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_comp_projMap_eq.lean",
-          "blob_sha": "44e5d56636375e504066614ce15aea31b54d50ff",
-          "role": "S5 §6.118 Proj composition support: preimage of a basic open under canonical-map/Proj-map composition (proof; uses the Proj basic-open product identity below)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Proj_basicOpen_mul_eq_basicOpen_awayToSection.lean",
-          "blob_sha": "4f94af417dd379b6d3dae4c9f88fd2413d54701a",
-          "role": "S5 §6.118 Proj basic-open support: basic-open product identity for away-to-section localization (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Proj_basicOpen_mul_eq_basicOpen_awayToSection.lean",
-          "blob_sha": "1f28bbd345e0cb56b5970869bcea802e439b3704",
-          "role": "S5 §6.118 Proj basic-open support: basic-open product identity for away-to-section localization (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean",
-          "blob_sha": "aff938785ad5defb83a8bac2bac33c4aeded7f27",
-          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean",
-          "blob_sha": "1fc2c719d1163fc6868ef977bfd143029915bd78",
-          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean",
-          "blob_sha": "653ff392c01d5bcabddeddff02b5ef9fca4ffd02",
-          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean",
-          "blob_sha": "cb2f8cdba015ebf121e3779e70b8873d3bf87cd3",
-          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean",
-          "blob_sha": "5c56819c26ef23592cf621cc433207682136b2c2",
-          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean",
-          "blob_sha": "071ba2c1d56885972f23f1b750e46062cbe0a413",
-          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean",
-          "blob_sha": "f401c18d7dcb3a056a1f9fe86194f4de12af93fe",
-          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean",
-          "blob_sha": "63023163e5b836f74cb50fc1914f9ffb9ee67402",
-          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean",
-          "blob_sha": "e83d76367f9c5cdd11492476dbe8f0ea2e80ffdf",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean",
-          "blob_sha": "81201192a693d5104ee79afca93cfbe3d9f61a1e",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean",
-          "blob_sha": "da739f2bb8519d228c5b667c46629584db430823",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean",
-          "blob_sha": "ffd2ff77cc85d3670ea9e4a924388b562bea584a",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean",
-          "blob_sha": "c9eab7d29f28c7a208cbf6a1541d089d52c8ddb6",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean",
-          "blob_sha": "4d100963dbb135edabad5eb954497b582adc6fe2",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean",
-          "blob_sha": "98e92fa6c1ac60e46491191adbafd230211cbac6",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean",
-          "blob_sha": "4611a28f626c0d4fffddd66bd56f8cbc947ffe82",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean",
-          "blob_sha": "f1bbb26ec47a667e6d7b3e1de21abc8878010c7b",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean",
-          "blob_sha": "8ad8f41f0e7f78304fc3bbded9844d5d382ecd67",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean",
-          "blob_sha": "f96b0dc25771f603a96d9644b64e378ec720dd28",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean",
-          "blob_sha": "a15281fbfc332a6a01422ac742ad1c0ddf3373d8",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean",
-          "blob_sha": "f2ee23f3729cee57b16ec11ce1546c2dc75a199b",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean",
-          "blob_sha": "c2a25018e48bd4fc62933ba8a62e63d5982d8a0a",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean",
-          "blob_sha": "8f264272f9e0b5441f45d1edfaa51336ef7aae35",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean",
-          "blob_sha": "c5dc801da59bca99ed50b2ed020677841c87ef7b",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean",
-          "blob_sha": "6d36713a8045c6d285a5011300d557705e6c3052",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean",
-          "blob_sha": "af9e085cb53b716e3e97ac4da3bc000fc9fc10de",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean",
-          "blob_sha": "27813a1397c7a3dcd96ba79c99f7daf8d021911c",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean",
-          "blob_sha": "60b84d1f8e177e149b7276ad356ff87da05610ae",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean",
-          "blob_sha": "ae6a2be685207314d3e506c388a40bb9966a9295",
-          "role": "§6.119 Thm_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean",
-          "blob_sha": "b3dc29bf39a3804b133b502f3f7c758106719335",
-          "role": "§6.119 S_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean",
-          "blob_sha": "3673107fcb5a0aa291e7d8edd07ffb176374486d",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean",
-          "blob_sha": "7a8788942f99b77b18f9a00fc48547eac6d3563b",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean",
-          "blob_sha": "f9d8eb0ff9a3705b4178d1fcae2a1baf183b03ef",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean",
-          "blob_sha": "e750e6b2ef4b05e30db20ba2afa85671586278af",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean",
-          "blob_sha": "2dcdef16c7185537edf829c6a7def5ece1179d93",
-          "role": "§6.119 Thm_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean",
-          "blob_sha": "6006d82e013aef115abc59ec435616a888a4e2a4",
-          "role": "§6.119 S_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean"
-        },
-        {
-          "path": "Definitions/Def_AlgebraicGeometry_OModulePresheafOfModules.lean",
-          "blob_sha": "25863056ca5c419ca7892b855eb012a5fdad4bed",
-          "role": "§6.119 Def_AlgebraicGeometry_OModulePresheafOfModules.lean"
-        },
-        {
-          "path": "Definitions/Def_AlgebraicGeometry_KaehlerModule.lean",
-          "blob_sha": "ffbc98ebe82fb22f61f8757bcbf6c6ab1849f51c",
-          "role": "§6.119 Def_AlgebraicGeometry_KaehlerModule.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean",
-          "blob_sha": "f16c0f0b4371d7b5027cc8807150176fd293213a",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean",
-          "blob_sha": "1b7390e841da10f4a638779e75c1aac065c1de55",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean",
-          "blob_sha": "b6fa9ba0710b23c7d2bbf386a21e33492dc51e33",
-          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean",
-          "blob_sha": "fe99cc1493ed6f25606be46a11b287462c57e1fb",
-          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean",
-          "blob_sha": "45e5035fa591f1b8fcad9e479b60287fb5af2bb3",
-          "role": "§6.120 Thm_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean",
-          "blob_sha": "0bd187e5159a8851c688aba5117b1b20c1742313",
-          "role": "§6.120 S_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean",
-          "blob_sha": "2ad04fa03f08e0a54476b93d46d14e90b124c6a8",
-          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean",
-          "blob_sha": "c7135f2a214d8ecda5dc427578b8b3a50421a084",
-          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean",
-          "blob_sha": "e6814af32b3e08ddf5c0d7656d1cb8d5ac10b897",
-          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean",
-          "blob_sha": "8cd5f47c02f6fc84babb235c7631a28138d93ef2",
-          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean",
-          "blob_sha": "b930138122ab92c233eab54d61aa4a3f9b494c42",
-          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean",
-          "blob_sha": "f8455e3ce1e2143e1c553607fadcdfb6f89640ab",
-          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean",
-          "blob_sha": "5f775cb549a2b9783334ae46f66f7cfde2173cfd",
-          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean",
-          "blob_sha": "1a9504f7cd70e4fad06e1b76443200ef5afaf7f0",
-          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean",
-          "blob_sha": "fff5f39f29f50b048659a008a99bf3615e80bc04",
-          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean",
-          "blob_sha": "bda622622c082d67e1680dea7f0cad47ed8a850c",
-          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean",
-          "blob_sha": "5c0c18546c73ff02f8a119670a85ffe8c0319435",
-          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean",
-          "blob_sha": "0fb0c1a008cbe54f233d0f597bac506a23bf8648",
-          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean",
-          "blob_sha": "a2b9d0c4729e5c94f865f29069bd6f168a50290e",
-          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean",
-          "blob_sha": "c4f1a684c1afe33e3c6b0316583492f15580a00d",
-          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean",
-          "blob_sha": "a62eb480e5502220c2651bf1bd1e63dd352c1b63",
-          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean",
-          "blob_sha": "75c7200689a4c4910978366b2543f43a783ae8ae",
-          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean",
-          "blob_sha": "4e954356100de308da50437eaa7ed8652e0624c3",
-          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean",
-          "blob_sha": "c2eb9e8d91d6b026d3d7ca6ec9f47b011d3fba70",
-          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean",
-          "blob_sha": "8309a97744caf232d169e071feb356b000f0d2ca",
-          "role": "§6.121 Thm_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean",
-          "blob_sha": "3f0e562b4669e849ca4884fac5095067d886fa1d",
-          "role": "§6.121 S_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean",
-          "blob_sha": "ee2ede9d3799765bc2688fec0ba223498abd336f",
-          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean",
-          "blob_sha": "1f63daf4c23cc5055508ca9bac56505faf451d1b",
-          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean",
-          "blob_sha": "052a368130eb763592834b27392763a8b83e641b",
-          "role": "§6.121 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean",
-          "blob_sha": "6ee01eb20b7f6dc69b8584f76b5a0003d2d9f182",
-          "role": "§6.121 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean",
-          "blob_sha": "b8dae4914ad6d468fe43452b406ecac065eac4ee",
-          "role": "§6.121 Thm_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean",
-          "blob_sha": "67ebd46e9b0998425c275f2676fa5dce4039f469",
-          "role": "§6.121 S_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean",
-          "blob_sha": "c38a427c222e00274e892b4fff70249120b93cbb",
-          "role": "§6.121 Thm_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean",
-          "blob_sha": "97b5ba9e28d5f7fc186710751d253d4b0f5f0376",
-          "role": "§6.121 S_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean",
-          "blob_sha": "b4b9f88d4302ec790dd5aea840b4a52d5eba5f50",
-          "role": "§6.121 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean",
-          "blob_sha": "85beec04cc22855cbeedc7fcae292724ba7c52c6",
-          "role": "§6.121 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean",
-          "blob_sha": "b2ef879fdb3a67515c6f82f9b959df562558e04f",
-          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean",
-          "blob_sha": "e0f618602d569d4eb6d7706660cb2979a862db5a",
-          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean",
-          "blob_sha": "1096667723232c054a2dad086bcd433da24cb094",
-          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean",
-          "blob_sha": "fa605b6ce8fa81efce6d27b11743c3dcdfe74a2c",
-          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean",
-          "blob_sha": "3cd6579f1799dbeb4374a9fd9a99d8736e551a3f",
-          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean",
-          "blob_sha": "abb95c4601cc4b4a552649c317432872bd3c4766",
-          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean",
-          "blob_sha": "ad66a7490b7dd8f7b4d2a6154fedf81e33fff5e3",
-          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean",
-          "blob_sha": "40c436076b3abf3de7c0f7c3e5493a08323c3685",
-          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean",
-          "blob_sha": "9b93b20df6eb01bf3fee3ca6288a2bf35ad4e0f0",
-          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean",
-          "blob_sha": "418e94432acb707230ace68596afc4080e3770f0",
-          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean",
-          "blob_sha": "07a5b2f51ed901284632bbadffee7688275a0143",
-          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean",
-          "blob_sha": "b502c312cf87ab4fa8725a7329098fc86d067043",
-          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean",
-          "blob_sha": "fbef71709a6409b2fbca1fbb94a23e6c2f36bdd9",
-          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean",
-          "blob_sha": "5f54faecfcc22863b1437a9e4ce68d799bc0070f",
-          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isInvertible_pullback_iso_of_cocycle_of_isPullback.lean",
-          "blob_sha": "9bcfb67c88db00a57d0e5fcb9cdccf7eea920347",
-          "role": "§6.122 invertible-module cocycle pullback (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isInvertible_pullback_iso_of_cocycle_of_isPullback.lean",
-          "blob_sha": "1fdfef554a44d74f6809e40ff8f0499deb64cac3",
-          "role": "§6.122 invertible-module cocycle pullback (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffineHom_of_flat_of_surjective.lean",
-          "blob_sha": "dcf5f0ff20f9135c86db53f4f66fa64205940ee7",
-          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffineHom_of_flat_of_surjective.lean",
-          "blob_sha": "6199096a10d04858e306ec7f0d7dca7da5e5d9eb",
-          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (proof)"
-        },
-        {
-          "path": "Theorems/Thm_CommRingCat_isPushout_tensorProduct_tensorProduct.lean",
-          "blob_sha": "683a39169d1e9bcc159869b605a78dadc8e60952",
-          "role": "§6.122 tensor-product pushout in CommRingCat (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_CommRingCat_isPushout_tensorProduct_tensorProduct.lean",
-          "blob_sha": "3c22b748b38913700b57871c41cb8e9c992ff405",
-          "role": "§6.122 tensor-product pushout in CommRingCat (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_descentData_obj_eq_of_cocycle_of_isPullback.lean",
-          "blob_sha": "c43063b7bc62eb0b8d3c28e97dd2ed803f434a35",
-          "role": "§6.122 descent datum object equality under cocycle and pullback (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_descentData_obj_eq_of_cocycle_of_isPullback.lean",
-          "blob_sha": "49bc8616e8514f8ccb196871f2b03956bd59abb9",
-          "role": "§6.122 descent datum object equality under cocycle and pullback (proof)"
-        },
-        {
-          "path": "Theorems/Thm_CategoryTheory_Pseudofunctor_DescentData_exists_iso_toDescentData_obj_of_isStackFor_of_forall_exists_iso_pullFunctor_obj.lean",
-          "blob_sha": "43db8dca94410638ba1d71b9831e3a9b0e324851",
-          "role": "§6.122 stack descent datum object isomorphism (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_CategoryTheory_Pseudofunctor_DescentData_exists_iso_toDescentData_obj_of_isStackFor_of_forall_exists_iso_pullFunctor_obj.lean",
-          "blob_sha": "d7ca1c8fa1832b0ee374f99d723cbe508503750d",
-          "role": "§6.122 stack descent datum object isomorphism (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffine_of_isAffineHom_of_flat_of_surjective.lean",
-          "blob_sha": "3e4bb8755a13922bbcb57da883367dc77dd914ff",
-          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffine_of_isAffineHom_of_flat_of_surjective.lean",
-          "blob_sha": "48306bc21609971e82eda5fcd0f2fd2517c3c2df",
-          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isStackFor_openCover.lean",
-          "blob_sha": "a5d6b345f6679b7c33081230e632a33996b7ddfb",
-          "role": "§6.122 module stack condition for open covers (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isStackFor_openCover.lean",
-          "blob_sha": "09e8ca0d5d3101545408c3d3ac47000a427bae13",
-          "role": "§6.122 module stack condition for open covers (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_toDescentData_map_bijective_of_isAffineHom_of_flat_of_surjective.lean",
-          "blob_sha": "d08083270413e2eb95e225fd65ade86ead4de4ae",
-          "role": "§6.122 invertible-module descent-data map bijectivity (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_toDescentData_map_bijective_of_isAffineHom_of_flat_of_surjective.lean",
-          "blob_sha": "2d01a70e7dc6143774b551a8e6ec2a4249a3050e",
-          "role": "§6.122 invertible-module descent-data map bijectivity (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_tilde_pullback_map_pullbackSpecIso_hom_comp_pullbackSpecIso_hom.lean",
-          "blob_sha": "8523d43282f1f4987d8becca5a5bdc87ed11a07d",
-          "role": "§6.122 tilde pullback map compatibility with pullbackSpecIso (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_tilde_pullback_map_pullbackSpecIso_hom_comp_pullbackSpecIso_hom.lean",
-          "blob_sha": "8e633fa342a38f7c886b31652537608d10a9a0b4",
-          "role": "§6.122 tilde pullback map compatibility with pullbackSpecIso (proof)"
-        },
-        {
-          "path": "Theorems/Thm_Module_FaithfullyFlat_exists_submodule_isBaseChange_of_cocycle.lean",
-          "blob_sha": "ff6d97818884715b07dc7d59f2e8055c74b51f1e",
-          "role": "§6.122 faithfully-flat cocycle equalizer submodule base change (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_Module_FaithfullyFlat_exists_submodule_isBaseChange_of_cocycle.lean",
-          "blob_sha": "4cb3a0f110bc72532983dbc6ae65a072fbac7b6a",
-          "role": "§6.122 faithfully-flat cocycle equalizer submodule base change (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isInvertible_tilde_of_projective_rankOne.lean",
-          "blob_sha": "fdd264f44da8d3300e5508581acdcd7671b804c6",
-          "role": "§6.122 locally free rank-one projective module is invertible after tilde (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isInvertible_tilde_of_projective_rankOne.lean",
-          "blob_sha": "b6ad218259249e92930dc222943ed1db7322b276",
-          "role": "§6.122 locally free rank-one projective module is invertible after tilde (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_of_openCover.lean",
-          "blob_sha": "c2f9085a6c3dbc03890176e42616c1978e1dd31a",
-          "role": "§6.122 descent-data map bijective for open covers (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_of_openCover.lean",
-          "blob_sha": "6fd608858b7822c70f8561914fb6936bcba9c844",
-          "role": "§6.122 descent-data map bijective for open covers (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_toDescentData_essSurj_of_openCover.lean",
-          "blob_sha": "3a1705b32f009b60e508788f435854e3b47813cd",
-          "role": "§6.122 descent-data essential surjectivity for open covers (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_toDescentData_essSurj_of_openCover.lean",
-          "blob_sha": "a9f8724bd640306355e7b4f30574741282978b6b",
-          "role": "§6.122 descent-data essential surjectivity for open covers (proof)"
-        },
-        {
-          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_unit_of_flat_of_surjective.lean",
-          "blob_sha": "c48b297d4606b512a704bf503c2be0b51a22fbd2",
-          "role": "§6.122 descent-data map bijective for flat surjective unit (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_unit_of_flat_of_surjective.lean",
-          "blob_sha": "75ebfbb7b0d9a8a08dc69b39133624e073422d5c",
-          "role": "§6.122 descent-data map bijective for flat surjective unit (proof)"
-        },
-        {
-          "path": "Theorems/Thm_Module_Invertible_of_invertible_tensorProduct_of_faithfullyFlat.lean",
-          "blob_sha": "e3f230cb0b0b37a39396da33c09ce155356e0e43",
-          "role": "§6.122 invertibility from faithfully-flat tensor product (theorem wrapper)"
-        },
-        {
-          "path": "P2M/Sol/S_Module_Invertible_of_invertible_tensorProduct_of_faithfullyFlat.lean",
-          "blob_sha": "9200ddf8ce0f1aac3aad84289df3e95cf33f6dfb",
-          "role": "§6.122 invertibility from faithfully-flat tensor product (proof)"
         }
       ]
     },

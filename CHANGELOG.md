@@ -380,3 +380,16 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Reused pre-existing rank-one/section theorem pairs and Neron/RelativePicard/TildePullback/DescentCofaces definitions.
 - Inspected all fifteen solution bodies; no `sorry`, `admit` or local `axiom` declaration was found.
 - Kept only the section-ring cocycle symmetry import, geometric root wrapper/solution and external Lean 4.33.1 replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.123)
+
+- Added fourteen theorem-wrapper/solution pairs and three supporting definitions (31 exact pins) for section-ring cocycle symmetry and its tensor-product, graded lift, section-evaluation, pullback-module and unit/tensor coherence dependencies.
+- Re-fetched the selected source blobs at the immutable upstream snapshot and matched all 31 SHAs; direct custom imports resolve to these entries or earlier pins. The selected source files contain no `sorry`, `admit` or local `axiom` declarations.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; this is source-import closure, not the external Lean 4.33.1 replay.
+
+### S5 source-audit update — 28 December 2026 (§6.124)
+
+- Pinned the theorem wrapper and proof for `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle` (two exact source blobs).
+- Verified that all direct custom theorem and definition imports of the selected root wrapper/solution resolve in the immutable source registry after §§6.113–6.123.
+- The selected root proof has no `sorry`, `admit` or local `axiom` token. This closes the root's direct source-import boundary only; broader S5 dependencies and external Lean replay remain open.

@@ -10,7 +10,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 1. Inspect live branch HEAD and latest Actions runs.
 2. Read README.md, CURRENT_STATUS.md, ROADMAP.md and this handoff.
 3. Open exact pinned external source files before making mathematical claims.
-4. §§6.110–6.122 close selected fppf quotient/sheaf and faithfully-flat descent source slices. §6.112 remains conditional on its stated Amitsur-triviality hypothesis; §§6.113–6.122 close the algebraic coface/coboundary path and selected tensor, Proj, section-ring, FrameOn/tensor-section, canonical-to-Proj and invertible-module cocycle descent support for the larger geometric descent consumer. One other direct theorem import remains: section-ring cocycle symmetry. Continue that comparison graph, then pin and verify the geometric root wrapper/solution; broader S5 obligations and external Lean replay remain separate.
+4. §§6.110–6.124 close selected fppf quotient/sheaf and faithfully-flat descent source slices. §6.112 remains conditional on its stated Amitsur-triviality hypothesis. §§6.113–6.123 close the selected algebraic coface/coboundary, tensor/equalizer, Proj, section-ring, module-pullback, unit/tensor coherence and cocycle-symmetry imports; §6.124 pins the geometric root wrapper/solution and verifies all its direct custom theorem/definition imports against the registry. This closes that selected root source-import boundary only. Broader S5 obligations and external Lean replay remain separate.
 5. Inspect the exact diff before each source update.
 
 ## Verified foundation
@@ -20,8 +20,9 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.122: `ae397762c8ef1e34ba02229d256713158cd62479`, Actions run [52272262374](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52272262374) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
+- Last verified green baseline before §§6.123–6.124: `ae397762c8ef1e34ba02229d256713158cd62479`, Actions run [52272262374](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52272262374) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
 - No independent RFT-SIRM proof of FLT is claimed.
+- Sections 6.123–6.124 pin the selected geometric faithfully-flat descent root's source import graph; see the S5 audit and pin registry. The root's direct source-import boundary is closed, while broader S5, S3/S4, literature comparison and external replay gates remain open.
 
 ## Current six-stage audit state
 
@@ -31,7 +32,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 | S2 | SOURCE_AUDITED | Do not extend to conductor or lifting claims. |
 | S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs and the p=2 valuation/critical-centre graph. The p=5 and p=7,11,13 proof bodies and their main descent/PID certificates are mapped; finish the literature/hypothesis comparison. See the S3 dependency map. |
 | S4 | PARTIALLY_SOURCE_AUDITED | Trace both restricted modularity-lifting proofs through deformation, Hecke/Galois and patching dependencies; compare primary hypotheses. |
-| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.122 cover source-audited Hecke/Abel–Jacobi, Cech/Leray/Proj, genus/Riemann–Roch, Henselian/regular-local, Hartogs/stalk, relative-group-law image, selected fppf quotient/sheaf and faithfully-flat cocycle descent paths. §§6.113–6.122 add direct-import closures for DescentCofaces, tensor/equalizer, graded-subalgebra, Proj pullback, module ProjPresentation, canonical-to-Proj construction/isomorphism and invertible-module cocycle descent. One direct theorem import remains in the geometric root: section-ring cocycle symmetry. General fppf descent, full group-law open-overlap/cocycle gluing, deeper Mathlib foundations, special-fibre, Frobenius/abq, literature comparison and external replay remain open. |
+| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.124 cover source-audited Hecke/Abel–Jacobi, Cech/Leray/Proj, genus/Riemann–Roch, Henselian/regular-local, Hartogs/stalk, relative-group-law image, selected fppf quotient/sheaf and faithfully-flat cocycle descent paths. §§6.113–6.124 add direct-import closures for DescentCofaces, tensor/equalizer, graded-subalgebra, Proj pullback, module ProjPresentation, canonical-to-Proj construction/isomorphism, invertible-module cocycle pullback and section-ring cocycle symmetry; the selected geometric root wrapper/solution is pinned and its direct custom imports resolve. General fppf descent, full group-law open-overlap/cocycle gluing, deeper Mathlib foundations, special-fibre, Frobenius/abq, literature comparison and external replay remain open. |
 | S6 | SOURCE_AUDITED | Keep the exact level-two weight-two type aligned with S5 output. |
 
 Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call inventory](../proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md), [S4–S6 audit](../proof_audit/STAGE_04_06_AUDIT.md), [source pins](../references/PINNED_SOURCES.md).
