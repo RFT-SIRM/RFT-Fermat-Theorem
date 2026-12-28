@@ -529,5 +529,5 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 
 - Added 51 exact source pins: 24 theorem/solution pairs and three definitions underpinning the generic-fibre, chart-algebra, cusp-chart, characteristic-p reduction and place-specialisation layer.
 - Re-fetched all 51 upstream blobs at the immutable FLT snapshot and matched their Git blob SHAs; source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
-- The complete registry-aware import union exposes 34 additional theorem modules. The J-zero/Igusa model branch remains open; external Lean 4.33.1 replay remains outstanding.
+- Follow-up inspection of the 34 theorem/solution sources exposed by the import scan leaves 27 genuinely unpinned theorem modules and one supporting definition; six similarly named definitions were already present in the live registry. The J-zero/Igusa model branch remains open; external Lean 4.33.1 replay remains outstanding.
 - Corrected the truncated blob SHA for the iotaInf PlaceOfPoint solution in the machine registry and consolidated pin table after the CI validator identified the missing final hexadecimal character.
