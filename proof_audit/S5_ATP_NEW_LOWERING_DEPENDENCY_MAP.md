@@ -1841,3 +1841,22 @@ The selected source declarations are pinned at upstream commit `6e837e75355538c7
 Every SHA matches the current pin registry. The proof uses the supplied `pts` equivalence, its Galois equivariance and its additive compatibility; it does not derive those fields from a lower construction. The fixed-field helper takes an inertia-invariant map `Spec L → X`, lifts it to an affine open around its image point, observes that the induced map on global sections has image in the fixed field, and factors the map through `Spec(L^H)`. The Néron-specific proof then checks the relative-group-law homomorphism, injectivity through the point equivalence, and surjectivity by descending arbitrary fixed-field points back to inertia-fixed Jacobian points.
 
 The selected proof bodies are source-audited, not externally replayed. The next connected source frontier is the DVR theorem for the valuation ring obtained by restricting to the inertia fixed field; the full input model, lower Mathlib dependencies and remaining S5 acceptance gates remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 53. DVR of the inertia-fixed valuation subring (§6.127)
+
+The selected proof chain is pinned at the immutable upstream FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. Its fourteen custom source files (the two DVR theorem/solution pairs, the finite-Galois integer-ring/inertia theorem pair, two valuation/inertia theorem pairs, and four supporting definitions) match the existing exact blob-SHA registry entries. The main 867-line proof uses the finite-dimensional Galois bridge to a maximal ideal of the integer ring, identifies the restricted inertia group with the local inertia group, passes to its fixed field, proves the induced prime is not contained in its square by a ramification-index-one argument, and iterates a Dedekind-domain valuation-step relation. A Bezout decomposition of integer factors into powers of `ℓ` and factors coprime to `ℓ` completes the valuation bound. This shows every nonunit in the inertia-fixed subring is divisible by `ℓ`; it then proves `ℓ` irreducible and every nonzero element associated to a power of `ℓ`, which yields the DVR criterion. Finally, the top-level 84-line solution constructs a ring equivalence between that subring and the valuation-ring comap to the infinite inertia fixed field.
+
+The exact Mathlib source pin snapshot is `leanprover-community/mathlib4 @ db584cd6d46c92f209a44c0f1c829460d327499d`. Seven critical file pins were added:
+
+| Mathlib path | Blob SHA | Role |
+|---|---|---|
+| `Mathlib/RingTheory/DiscreteValuationRing/Basic.lean` | `70c655827665ef8489b94d7c4eca1fd74ca54f79` | DVR criterion and irreducible-generator factorization used in the fixed-field subring proof |
+| `Mathlib/FieldTheory/Galois/Infinite.lean` | `c8a3b0151ec9807401efaa05ad6746996585988c` | Infinite-Galois fixed-field and fixing-subgroup correspondence for the closed inertia subgroup |
+| `Mathlib/FieldTheory/Galois/Basic.lean` | `2e094fd9f18736f2428d2146cc3b9ed17b2e42b5` | Algebraic Galois automorphism and fixed-field infrastructure over Q |
+| `Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean` | `b307f21014be3f0d63af3973f5ebcb5c1ce41bcc` | Algebraic-closure instances and Galois structure over the rational field |
+| `Mathlib/RingTheory/Valuation/RamificationGroup.lean` | `526324963c84efb3d60a279fb7e868d0aa351178` | Valuation decomposition/inertia groups and ramification-group structures |
+| `Mathlib/RingTheory/LocalRing/ResidueField/Basic.lean` | `f0629b389ce617a1fd9766ccd8c2655d493d842a` | Residue-field action and kernel criterion for inertia |
+| `Mathlib/RingTheory/Valuation/ValuationSubring.lean` | `b65b444cac3bbd25df81094b3b330a1709d3f009` | Valuation-subring membership, units, maximal ideal and valuation inequalities |
+
+The broader direct-import list includes general Mathlib infrastructure and is intentionally not fully expanded into this file-level pin graph; its version is anchored by the fixed Mathlib commit. All fourteen selected custom source files match the FLT pin registry and their text scans contain no `sorry`, `admit`, `axiom` or `unsafe` token. This is not a local external Lean 4.33.1 replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.

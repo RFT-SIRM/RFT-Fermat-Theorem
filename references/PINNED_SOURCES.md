@@ -4036,3 +4036,18 @@ These two exact source blobs pin the wrapper and proof of `AlgebraicGeometry.exi
 |---|---|---|
 | `Theorems/Thm_AlgebraicGeometry_exists_descent_of_faithfullyFlat_of_cocycle.lean` | `645f0087952518d774165730b2366a2f9f0c2749` | §6.124 faithfully-flat geometric descent root theorem wrapper |
 | `P2M/Sol/S_AlgebraicGeometry_exists_descent_of_faithfullyFlat_of_cocycle.lean` | `dce7aeefde5fc92f60270f5ac99b7fa9fc3ee45d` | §6.124 faithfully-flat geometric descent root proof |
+
+
+## 99. Discrete valuation ring, inertia and fixed-field Mathlib foundations (§6.127)
+
+Seven proof-critical Mathlib modules are pinned at `leanprover-community/mathlib4 @ db584cd6d46c92f209a44c0f1c829460d327499d`. They support the explicit DVR criterion, fixed-field/fixing-subgroup correspondence, valuation and inertia groups, residue-field action, and algebraic-closure/Galois setup used by the audited S5 valuation chain. Other general Mathlib imports remain version-anchored by the repository's Mathlib commit and are not expanded into the file-level pin graph.
+
+| Mathlib source file | Blob SHA | Audited role |
+|---|---|---|
+| `Mathlib/RingTheory/DiscreteValuationRing/Basic.lean` | `70c655827665ef8489b94d7c4eca1fd74ca54f79` | DVR criterion and irreducible-generator factorization used in the fixed-field subring proof |
+| `Mathlib/FieldTheory/Galois/Infinite.lean` | `c8a3b0151ec9807401efaa05ad6746996585988c` | Infinite-Galois fixed-field and fixing-subgroup correspondence for the closed inertia subgroup |
+| `Mathlib/FieldTheory/Galois/Basic.lean` | `2e094fd9f18736f2428d2146cc3b9ed17b2e42b5` | Algebraic Galois automorphism and fixed-field infrastructure over Q |
+| `Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean` | `b307f21014be3f0d63af3973f5ebcb5c1ce41bcc` | Algebraic-closure instances and Galois structure over the rational field |
+| `Mathlib/RingTheory/Valuation/RamificationGroup.lean` | `526324963c84efb3d60a279fb7e868d0aa351178` | Valuation decomposition/inertia groups and ramification-group structures |
+| `Mathlib/RingTheory/LocalRing/ResidueField/Basic.lean` | `f0629b389ce617a1fd9766ccd8c2655d493d842a` | Residue-field action and kernel criterion for inertia |
+| `Mathlib/RingTheory/Valuation/ValuationSubring.lean` | `b65b444cac3bbd25df81094b3b330a1709d3f009` | Valuation-subring membership, units, maximal ideal and valuation inequalities |

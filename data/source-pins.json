@@ -16110,6 +16110,21 @@
           "role": "Quotient-ring algebra"
         },
         {
+          "path": "Mathlib/FieldTheory/Galois/Basic.lean",
+          "blob_sha": "2e094fd9f18736f2428d2146cc3b9ed17b2e42b5",
+          "role": "§6.127: Algebraic Galois automorphism and fixed-field infrastructure over Q"
+        },
+        {
+          "path": "Mathlib/FieldTheory/Galois/Infinite.lean",
+          "blob_sha": "c8a3b0151ec9807401efaa05ad6746996585988c",
+          "role": "§6.127: Infinite-Galois fixed-field and fixing-subgroup correspondence for the closed inertia subgroup"
+        },
+        {
+          "path": "Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean",
+          "blob_sha": "b307f21014be3f0d63af3973f5ebcb5c1ce41bcc",
+          "role": "§6.127: Algebraic-closure instances and Galois structure over the rational field"
+        },
+        {
           "path": "Mathlib/GroupTheory/GroupAction/Ring.lean",
           "blob_sha": "7c2610e440e2b068ecd4b2d979ff416835b60e66",
           "role": "Direct import of Matrix.Basis: ring actions and scalar towers"
@@ -16420,6 +16435,11 @@
           "role": "Direct import of Matrix.ToLin: finite scalar-tower basis extension"
         },
         {
+          "path": "Mathlib/RingTheory/DiscreteValuationRing/Basic.lean",
+          "blob_sha": "70c655827665ef8489b94d7c4eca1fd74ca54f79",
+          "role": "§6.127: DVR criterion and irreducible-generator factorization used in the fixed-field subring proof"
+        },
+        {
           "path": "Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean",
           "blob_sha": "dc8da4b5591c2126eb7b18f4f9cfb7bd0a15ba64",
           "role": "§6.103 external Mathlib source: `IsDiscreteValuationRing.TFAE`, used to infer the DVR property from principality of the maximal ideal."
@@ -16480,6 +16500,11 @@
           "role": "Direct import of Dual.Lemmas: local-ring unit/nonunit criteria"
         },
         {
+          "path": "Mathlib/RingTheory/LocalRing/ResidueField/Basic.lean",
+          "blob_sha": "f0629b389ce617a1fd9766ccd8c2655d493d842a",
+          "role": "§6.127: Residue-field action and kernel criterion for inertia"
+        },
+        {
           "path": "Mathlib/RingTheory/Noetherian/Basic.lean",
           "blob_sha": "e2457ce2c3363d29576ca8202ace38adf5e8ae9a",
           "role": "Noetherian module foundations and finite-generation criteria"
@@ -16523,6 +16548,16 @@
           "path": "Mathlib/RingTheory/UniqueFactorizationDomain/Ideal.lean",
           "blob_sha": "7cfc828023914cb23efba911c800ddd2d34e4916",
           "role": "Unique-factorization-domain ideal divisibility foundation"
+        },
+        {
+          "path": "Mathlib/RingTheory/Valuation/RamificationGroup.lean",
+          "blob_sha": "526324963c84efb3d60a279fb7e868d0aa351178",
+          "role": "§6.127: Valuation decomposition/inertia groups and ramification-group structures"
+        },
+        {
+          "path": "Mathlib/RingTheory/Valuation/ValuationSubring.lean",
+          "blob_sha": "b65b444cac3bbd25df81094b3b330a1709d3f009",
+          "role": "§6.127: Valuation-subring membership, units, maximal ideal and valuation inequalities"
         },
         {
           "path": "Mathlib/Tactic/CrossRefAttribute.lean",

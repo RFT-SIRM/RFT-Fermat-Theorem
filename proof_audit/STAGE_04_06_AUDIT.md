@@ -1168,3 +1168,35 @@ The fixed-field helper starts with a map from the spectrum of the larger field t
 The Néron-specific bijection uses the explicit fields of `JZeroNeronObjectAtP`: `pts` is an equivalence from the Jacobian points to generic-fibre points, `pts_galois` expresses equivariance under the algebraic-closure action, and `pts_add` matches addition with the relative group law. For an inertia-fixed Jacobian point, the proof shows its generic-fibre point is fixed under the corresponding inertia action and factors through the fixed-field spectrum. It verifies the map lies over the generic fibre, preserves addition by `pts_add` and base-change naturality, and is injective by the point equivalence. Conversely, a point over the fixed field is pulled to the algebraic closure, converted back through `pts.symm`, and shown inertia-fixed using `pts_galois`; this gives surjectivity.
 
 **Evidence boundary.** The proof uses the Jacobian point equivalence, its Galois-equivariance and group-compatibility as explicit fields of the supplied object; it does not derive the existence of that object or independently prove those fields. The fixed-field lemma proves factorization of a fixed scheme map in this setting, not the remaining Néron, DVR, Frobenius or general fppf obligations. All checks are source-level, not a Lean rebuild or external kernel replay. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 inertia-fixed valuation subring is a DVR (§6.127)
+
+Section 6.127 follows the fixed-field/DVR construction used by the Néron chart proof. The selected FLT declarations all match upstream snapshot `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2` and existing exact source pins:
+
+| Source file | Exact upstream blob SHA | Role |
+|---|---|---|
+| `Theorems/Thm_ValuationSubring_isDiscreteValuationRing_comap_fixedField_inertiaSubgroupIn.lean` | `283208af8188c41c5a7e48a97f0138209175d9ac` | Comap-to-fixed-field DVR theorem wrapper |
+| `P2M/Sol/S_ValuationSubring_isDiscreteValuationRing_comap_fixedField_inertiaSubgroupIn.lean` | `de1ac6f88ff8d67294aa2e0dda3228cb653c9bc1` | Ring equivalence between the constructed fixed subring and the valuation-ring comap |
+| `Theorems/Thm_ValuationSubring_exists_dvr_subring_mem_inertiaSubgroupIn_iff_forall_apply_eq.lean` | `a7d20145eebc30a7836c671a2f67289c7b2a1750` | Fixed-subring construction theorem wrapper |
+| `P2M/Sol/S_ValuationSubring_exists_dvr_subring_mem_inertiaSubgroupIn_iff_forall_apply_eq.lean` | `445d272fe22f87084bf934fe9f102853cb5bf443` | 867-line fixed-subring and valuation-step proof |
+| `Theorems/Thm_ValuationSubring_exists_ideal_ringOfIntegers_inertia_eq_map_restrictNormalHom.lean` | `9bddf65fc5e17a3b454c8847654b8c37f00a2f67` | Finite-Galois integer-ring / inertia comparison wrapper |
+| `P2M/Sol/S_ValuationSubring_exists_ideal_ringOfIntegers_inertia_eq_map_restrictNormalHom.lean` | `2c5489294ab41fc3c2dacc6af2efbe5924e138d4` | 1,871-line local integer-ring, inertia and ramification proof |
+| `Theorems/Thm_ValuationSubring_valuation_sub_lt_one_of_mem_inertiaSubgroupIn.lean` | `d9a66936c98b6b28098eb9c873a414447810b2fd` | Valuation-sub-one implication theorem wrapper |
+| `P2M/Sol/S_ValuationSubring_valuation_sub_lt_one_of_mem_inertiaSubgroupIn.lean` | `9eff43f5685b910cb046208fd2437b7468d60808` | Residue-field kernel proof of inertia action |
+| `Theorems/Thm_ValuationSubring_mem_inertiaSubgroupIn_of_valuation_sub_lt_one.lean` | `494924ea9f089e7807fcd49cb383c758ac0613aa` | Converse inertia membership theorem wrapper |
+| `P2M/Sol/S_ValuationSubring_mem_inertiaSubgroupIn_of_valuation_sub_lt_one.lean` | `08254d5986e5dc765fbaece40a03750fc002b91a` | Converse valuation/inertia proof |
+| `Definitions/Def_FLTPrelim_Ramification.lean` | `718a9af252c4f10631ff70d4152977f046dccd0b` | Definition of `LiesOverPrime` and inertia subgroup in the algebraic closure |
+| `Definitions/Def_FieldTheory_RatAlgClosureGalois.lean` | `a6572b7209daf6e5bbd31ebade76baa83b157313` | Rational algebraic-closure Galois instance |
+| `Definitions/Def_FLTPrelim_FreyPackage.lean` | `db1cdbbec434a118a917b33580fc8c81c4fff221` | Frey-curve package dependency used by the ramification definitions |
+| `Definitions/Def_FLTPrelim_GaloisRep.lean` | `998083d1f0de2d0271a04e7e099cb0e3092d0b3e` | Galois representation setup imported by the ramification definitions |
+
+The main proof defines `O = {x | x ∈ A ∧ ∀ σ ∈ I, σ(x)=x}`, where `A` is the chosen valuation subring and `I` its inertia subgroup. It then proves a key valuation bound: if a nonzero element is fixed by inertia and lies in the maximal ideal of `A`, its valuation is at most the valuation of the rational prime `ℓ`.
+
+For that bound, the proof multiplies the element by a nonzero integer to make it integral, chooses a finite Galois subextension containing it, and uses the pinned integer-ring bridge to select a maximal ideal above `ℓ`. The bridge identifies the restricted inertia subgroup with the inertia group of that finite extension and provides the valuation/ideal correspondence. Passing to the fixed field of the finite inertia group, the proof shows the prime over `ℓ` is not in the square of the corresponding prime ideal: the ramification-index comparison forces that index to be one. In the Dedekind ring of integers, the non-square condition gives a step relation `s·a = ℓ·b` with `s` outside the prime ideal. Iterating this relation yields an exact power law for the valuation of the integral element. A separate Bezout argument shows that integer factors coprime to `ℓ` have valuation one; combining these facts gives the key valuation bound for the original element.
+
+The bound implies every nonunit of `O` is divisible by `ℓ). The proof establishes that `ℓ` is irreducible, that every nonzero element of `O` is associated to a power of `ℓ), and then invokes the Mathlib discrete-valuation criterion based on irreducible power factorization. The 84-line top-level solution constructs a ring equivalence from `O` to the valuation-subring comap over the infinite inertia fixed field, transferring the DVR structure, irreducibility and characteristic zero.
+
+Seven proof-critical Mathlib modules directly supporting the DVR, inertia, residue and fixed-field argument are now pinned at `leanprover-community/mathlib4 @ db584cd6d46c92f209a44c0f1c829460d327499d` in §99 of `PINNED_SOURCES.md`. The repository's general Mathlib transitive closure remains version-anchored by the commit and is intentionally not expanded into this file-level pin graph.
+
+**Evidence boundary.** All fourteen selected FLT wrapper/solution/definition files match the source registry and their source-text scans found no `sorry`, `admit`, `axiom` or `unsafe` token. This establishes a source-level review of the selected valuation/DVR construction, not an external Lean build or kernel replay. It does not independently establish every valuation-theoretic Mathlib dependency, the model-specific Jacobian inputs, the remaining S5 branches or the final classical literature comparison. S5 remains **PARTIALLY_SOURCE_AUDITED**.

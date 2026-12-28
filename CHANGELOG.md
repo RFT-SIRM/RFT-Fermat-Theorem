@@ -409,3 +409,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Verified all six relevant theorem/definition blobs match the existing exact source pins; no new pins were needed.
 - Checked that the fixed-field helper factors an inertia-invariant Spec-point map by restricting its affine-open global-section map to the fixed field. The Néron-specific proof uses the supplied Jacobian point equivalence, Galois equivariance and addition compatibility to prove homomorphism, injectivity and surjectivity.
 - The reviewed theorem/solution bodies contain no `sorry`, `admit`, `axiom` or `unsafe` token. This remains source-level inspection, not the external Lean 4.33.1 replay.
+
+
+### S5 DVR and inertia-fixed subring source audit — 28 December 2026 (§6.127)
+
+- Reviewed the wrapper/solution for `ValuationSubring.isDiscreteValuationRing_comap_fixedField_inertiaSubgroupIn` and the lower theorem/solution constructing the DVR subring of inertia-fixed elements.
+- Audited the finite-Galois subextension and ring-of-integers bridge, the residue/inertia characterization, fixed-field factorization, valuation-step lemma, ramification-index comparison, and the resulting irreducible/uniformizer factorization criterion.
+- Verified all selected custom theorem/definition blobs against the immutable upstream FLT snapshot. Added seven proof-critical Mathlib file pins at `db584cd6d46c92f209a44c0f1c829460d327499d`; general transitive Mathlib closure remains outside the file-level source-pin graph.
+- The reviewed selected custom proof bodies contain no `sorry`, `admit`, `axiom` or `unsafe` token. This is source-level audit, not external Lean 4.33.1 replay. S5 remains PARTIALLY_SOURCE_AUDITED.
