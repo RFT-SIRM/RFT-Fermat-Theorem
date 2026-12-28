@@ -249,3 +249,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Confirmed that the Hartogs solution's sole direct custom theorem import is the already-pinned height-one fraction-field criterion, whose solution imports the already-pinned associated-prime height-one theorem.
 - Inspected the 423-line Hartogs solution: affine height-one denominator argument, integral-closure localization, integral affine-neighbourhood construction, uniqueness on overlaps, and `Scheme.Cover.glueMorphisms` local-to-global assembly.
 - Removed the affine Hartogs/sheaf-affine-cover task from S5 remaining obligations. No new source pins were required; deeper Mathlib transitive foundations and external Lean replay remain open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.107)
+
+- Added ten theorem-wrapper/solution pairs (20 exact pins) and the `WeakNeronModel` definition (one pin) for the generic-graph scheme-theoretic image, birational DVR-stalk, index-one extension and fromSpecStalk chart-neighbourhood chain.
+- Recursively covered the generic-point stalk-image isomorphism, local chart extension, equality from `fromSpecStalk`, closed-range obstruction, generic-fibre open-immersion/range formula, constructible-image specialization and the constructible topology lemma.
+- Verified the selected solution headers' direct custom theorem/definition imports resolve to these new pins or previously pinned sources; no `sorry`, `admit` or local `axiom` declarations were found in the checked files.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; broader relative-group-law chart correction/overlap, Mathlib scheme foundations, fppf, literature and external Lean replay remain open.

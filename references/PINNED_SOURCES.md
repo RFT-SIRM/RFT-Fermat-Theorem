@@ -3545,3 +3545,32 @@ The thirteen source entries below are from anthropics/fermats-last-theorem @ 6e8
 | Theorems/Thm_Algebra_Etale_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean | 2302f67fa92ac5da92650386ffa29c00dbf1fe23 | S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of etale algebras over integrally closed domains are domains and integrally closed (theorem wrapper) |
 | P2M/Sol/S_Algebra_Etale_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean | f9ef98209ed98f5cb7a3ea34e59c281f1bfa317f | S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of etale algebras over integrally closed domains are domains and integrally closed (proof) |
 | P2M/Sol/S_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_specMap_comp_eq_of_isLocalHom.lean | 1f0883839bfd11199b613ffeead139db57e88373 | S5 Neron-glue, overlap and inertia dependency (§6.105): proof body for the previously pinned section-lifting wrapper, reducing to the closed-range section criterion (proof) |
+
+
+## 82. Generic-graph image, birational DVR-stalk and fromSpecStalk chart-extension dependencies (§6.107)
+
+All twenty theorem/solution entries and the WeakNeronModel definition below are from anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_NeronModelInfra_isIso_stalkMap_imageInc_fst_of_fst_eq.lean | 180541e539cf55d90d29e20108cb7464646b5b55 | isomorphism of the stalk map from the scheme-theoretic image into the pullback along a morphism whose first projection agrees |
+| P2M/Sol/S_NeronModelInfra_isIso_stalkMap_imageInc_fst_of_fst_eq.lean | 816b77ea630568baf30b1ba29aa9fbd166d136fb | proof of the generic-point stalk-image isomorphism using integral image and the DVR stalk criterion |
+| Theorems/Thm_NeronModelInfra_exists_nhds_extension_chart_of_catchesIndexOnePoints.lean | 7aea691de198b5d6d442cb2a74bc0820f8a75865 | extends a generic-fibre chart map to a neighbourhood of a closed-fibre point under the index-one catch condition |
+| P2M/Sol/S_NeronModelInfra_exists_nhds_extension_chart_of_catchesIndexOnePoints.lean | 400b953ae7f1bc3f8653f82e1b00ec3b5f1e14b2 | proof of the chart-neighbourhood extension using the index-one stalk, fromSpecStalk spreading and irreducible-component control |
+| Theorems/Thm_AlgebraicGeometry_Scheme_Hom_eq_of_fromSpecStalk_genericPoint_comp_eq.lean | 9049dc1312c7b954af905a980ccc65c4834d757e | identifies scheme morphisms from the generic-point composite on a local Spec stalk |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_eq_of_fromSpecStalk_genericPoint_comp_eq.lean | 027ffb4b51b7a39f99091ade06d024cf61d776d0 | proof of equality of scheme morphisms from a generic-point stalk comparison |
+| Theorems/Thm_NeronModelInfra_isIndexOneExtension_stalk_of_smooth_of_forall_specializes.lean | 5434022fc6a2a9a12065306049e297cb9cb8bf80 | shows the relevant local extension ring is index one under smoothness and specialization hypotheses |
+| P2M/Sol/S_NeronModelInfra_isIndexOneExtension_stalk_of_smooth_of_forall_specializes.lean | 10d3a68fcdff4602eb9068ab1ccabe1501144aac | proof of index-one local extension using smooth DVR stalks and regular-local ring criteria |
+| Theorems/Thm_NeronModelInfra_not_mem_closure_image_fst_closure_range_of_forall_not_exists_extension_of_isIntegral.lean | 2d55f901d4fcb46f05addfcc0af07e4e3e3ddc9c | shows a closed-fibre point is outside the closure of the scheme-theoretic image range when no local extension exists |
+| P2M/Sol/S_NeronModelInfra_not_mem_closure_image_fst_closure_range_of_forall_not_exists_extension_of_isIntegral.lean | d867f40685bd22c1bdc05f5117609df4d2519b4d | proof of the integral closed-range obstruction through the stalk-image isomorphism and neighbourhood extension |
+| Definitions/Def_NeronModelInfra_WeakNeronModel.lean | 317269f696f1554debb2c7fb1b7c3536ab96d65d | definition package for weak Neron models, including the generic-fibre morphism, special-fibre data and model conditions |
+| Theorems/Thm_NeronModelInfra_exists_nhds_extension_of_isIso_stalkMap_imageInc_fst.lean | 564db42fb8676ea18105de191c368cccbe6dda71 | extends the generic-fibre comparison to a neighbourhood from an isomorphism on a stalk of the image inclusion |
+| P2M/Sol/S_NeronModelInfra_exists_nhds_extension_of_isIso_stalkMap_imageInc_fst.lean | 07494ee7a82c75fc902e5c0c56f388755e117bc8 | constructs the local extension by the open-immersion criterion for an isomorphism on a stalk |
+| Theorems/Thm_NeronModelInfra_isOpenImmersion_toImage_and_range_toImage_and_range_imageInc_of_genericFibre.lean | 10189dea7b53015a24f5bcf75640dcec14b49dd4 | identifies the image closure of the generic-fibre pullback map as an open immersion with the prescribed range |
+| P2M/Sol/S_NeronModelInfra_isOpenImmersion_toImage_and_range_toImage_and_range_imageInc_of_genericFibre.lean | 66c446ea83ac212aecb50b2de88319aab53ff7c1 | proof of the open-immersion and image-range description over the generic fibre |
+| Theorems/Thm_AlgebraicGeometry_mem_image_of_mem_closure_image_of_forall_specializes.lean | 1175ce18b7685c06096083ef5bf990149d78d9a1 | constructible-image closure criterion when the target point specializes to every point in the image |
+| P2M/Sol/S_AlgebraicGeometry_mem_image_of_mem_closure_image_of_forall_specializes.lean | ed27737adfb66c88cc7718d85332d1b67c9ca1d3 | proof of the constructible-image closure criterion by constructible induction |
+| Theorems/Thm_NeronModelInfra_not_mem_closure_image_fst_closure_range_of_forall_not_exists_extension.lean | 3d31eb29a36786ee821f1fa91006797895a898d1 | closed-range obstruction for a pair of generic-fibre charts under the no-local-extension hypothesis |
+| P2M/Sol/S_NeronModelInfra_not_mem_closure_image_fst_closure_range_of_forall_not_exists_extension.lean | 6f597e98a36a8645af81ab75ed840758a0e780bc | proof of the general closed-range obstruction from the integral case and smooth-stalk properties |
+| Theorems/Thm_Topology_IsConstructible_mem_of_mem_closure_of_forall_specializes.lean | 698ba20cf6051b34385eee96de71ddded2baee81 | constructible subsets contain specialization-stable points lying in their closure |
+| P2M/Sol/S_Topology_IsConstructible_mem_of_mem_closure_of_forall_specializes.lean | 5396e279fd36459076e3fde56e7f3479f321dc91 | proof by Boolean-sublattice induction over constructible sets |

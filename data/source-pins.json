@@ -1048,6 +1048,11 @@
           "role": "S5 Hecke matrix and modular-form operator definitions used by q-expansion coefficient proofs"
         },
         {
+          "path": "Definitions/Def_NeronModelInfra_WeakNeronModel.lean",
+          "blob_sha": "317269f696f1554debb2c7fb1b7c3536ab96d65d",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): definition package for weak Neron models, including the generic-fibre morphism, special-fibre data and model conditions"
+        },
+        {
           "path": "Definitions/Def_PadicInt_KummerCarrier.lean",
           "blob_sha": "3215ba0e0cc6c7f65dfd5a18c25babe93ddfb9a6",
           "role": "Kummer carrier: product of finite root algebras over Z_p"
@@ -2928,6 +2933,11 @@
           "role": "S5 proof of local and quasi-compact properties"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_mem_image_of_mem_closure_image_of_forall_specializes.lean",
+          "blob_sha": "ed27737adfb66c88cc7718d85332d1b67c9ca1d3",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): proof of the constructible-image closure criterion by constructible induction"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_mem_of_isSeparated_of_forall_smoothProperCurve_opens_mem.lean",
           "blob_sha": "ad88080a82389cad0c80622072005419651c77e1",
           "role": "S5 relative group-law overlap: membership in a separated scheme from smooth proper curve opens (proof)"
@@ -3216,6 +3226,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq.lean",
           "blob_sha": "ad32c6853d0cea9adb5889a1d1d8001209d8dc33",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_eq_of_fromSpecStalk_genericPoint_comp_eq.lean",
+          "blob_sha": "027ffb4b51b7a39f99091ade06d024cf61d776d0",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): proof of equality of scheme morphisms from a generic-point stalk comparison"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isDomain.lean",
@@ -7043,6 +7058,16 @@
           "role": "S5 associated-prime dependency: nonzero polynomial preserving irreducibility under algebraic-closure specialization (proof)"
         },
         {
+          "path": "P2M/Sol/S_NeronModelInfra_exists_nhds_extension_chart_of_catchesIndexOnePoints.lean",
+          "blob_sha": "400b953ae7f1bc3f8653f82e1b00ec3b5f1e14b2",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): proof of the chart-neighbourhood extension using the index-one stalk, fromSpecStalk spreading and irreducible-component control"
+        },
+        {
+          "path": "P2M/Sol/S_NeronModelInfra_exists_nhds_extension_of_isIso_stalkMap_imageInc_fst.lean",
+          "blob_sha": "07494ee7a82c75fc902e5c0c56f388755e117bc8",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): constructs the local extension by the open-immersion criterion for an isomorphism on a stalk"
+        },
+        {
           "path": "P2M/Sol/S_NeronModelInfra_exists_nhds_extension_of_surjective_genericFibreRestrict_of_smooth.lean",
           "blob_sha": "2636b5a244fb84e8f39422ca28b7d0cd75aaff97",
           "role": "S5 proof of local-neighbourhood extension"
@@ -7058,6 +7083,21 @@
           "role": "S5 proof of generic-fibre uniqueness via scheme-theoretic dominance"
         },
         {
+          "path": "P2M/Sol/S_NeronModelInfra_isIndexOneExtension_stalk_of_smooth_of_forall_specializes.lean",
+          "blob_sha": "10d3a68fcdff4602eb9068ab1ccabe1501144aac",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): proof of index-one local extension using smooth DVR stalks and regular-local ring criteria"
+        },
+        {
+          "path": "P2M/Sol/S_NeronModelInfra_isIso_stalkMap_imageInc_fst_of_fst_eq.lean",
+          "blob_sha": "816b77ea630568baf30b1ba29aa9fbd166d136fb",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): proof of the generic-point stalk-image isomorphism using integral image and the DVR stalk criterion"
+        },
+        {
+          "path": "P2M/Sol/S_NeronModelInfra_isOpenImmersion_toImage_and_range_toImage_and_range_imageInc_of_genericFibre.lean",
+          "blob_sha": "66c446ea83ac212aecb50b2de88319aab53ff7c1",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): proof of the open-immersion and image-range description over the generic fibre"
+        },
+        {
           "path": "P2M/Sol/S_NeronModelInfra_NeronModelPropertyBundle_exists_section_comp_eq.lean",
           "blob_sha": "5a46aca291cb444177bb3b37b4b2736eca7c9378",
           "role": "S5 proof of Neron mapping property extension"
@@ -7071,6 +7111,16 @@
           "path": "P2M/Sol/S_NeronModelInfra_neronUniqueExtension_of_forall_quasiCompact.lean",
           "blob_sha": "c547418ff019ff2b90507cfa58530610a00bf2a0",
           "role": "S5 proof of Neron uniqueness from generic-fibre injectivity"
+        },
+        {
+          "path": "P2M/Sol/S_NeronModelInfra_not_mem_closure_image_fst_closure_range_of_forall_not_exists_extension_of_isIntegral.lean",
+          "blob_sha": "d867f40685bd22c1bdc05f5117609df4d2519b4d",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): proof of the integral closed-range obstruction through the stalk-image isomorphism and neighbourhood extension"
+        },
+        {
+          "path": "P2M/Sol/S_NeronModelInfra_not_mem_closure_image_fst_closure_range_of_forall_not_exists_extension.lean",
+          "blob_sha": "6f597e98a36a8645af81ab75ed840758a0e780bc",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): proof of the general closed-range obstruction from the integral case and smooth-stalk properties"
         },
         {
           "path": "P2M/Sol/S_omegaRow_T2.lean",
@@ -7341,6 +7391,11 @@
           "path": "P2M/Sol/S_TopCat_Sheaf_isIso_of_isIso_app_of_isBasis.lean",
           "blob_sha": "6467935a31229892150cb5be87370aff21e573e0",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TopCat_Sheaf_isIso_of_isIso_app_of_isBasis (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_Topology_IsConstructible_mem_of_mem_closure_of_forall_specializes.lean",
+          "blob_sha": "5396e279fd36459076e3fde56e7f3479f321dc91",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): proof by Boolean-sublattice induction over constructible sets"
         },
         {
           "path": "P2M/Sol/S_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable.lean",
@@ -9478,6 +9533,11 @@
           "role": "S5 local finite type and quasi-compactness from finite chart cover"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_mem_image_of_mem_closure_image_of_forall_specializes.lean",
+          "blob_sha": "1175ce18b7685c06096083ef5bf990149d78d9a1",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): constructible-image closure criterion when the target point specializes to every point in the image"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_mem_of_isSeparated_of_forall_smoothProperCurve_opens_mem.lean",
           "blob_sha": "5c0694258d9922c616b8ac4d80db8bb1ddb949c8",
           "role": "S5 relative group-law overlap: membership in a separated scheme from smooth proper curve opens (wrapper)"
@@ -9766,6 +9826,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq.lean",
           "blob_sha": "1acc360b8883845f8b78c3e0f8e7ccd2b8085429",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_eq_of_fromSpecStalk_genericPoint_comp_eq.lean",
+          "blob_sha": "9049dc1312c7b954af905a980ccc65c4834d757e",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): identifies scheme morphisms from the generic-point composite on a local Spec stalk"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_exists_lift_schemeTheoreticImage_of_isDomain.lean",
@@ -13528,6 +13593,16 @@
           "role": "S5 associated-prime dependency: nonzero polynomial preserving irreducibility under algebraic-closure specialization (wrapper)"
         },
         {
+          "path": "Theorems/Thm_NeronModelInfra_exists_nhds_extension_chart_of_catchesIndexOnePoints.lean",
+          "blob_sha": "7aea691de198b5d6d442cb2a74bc0820f8a75865",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): extends a generic-fibre chart map to a neighbourhood of a closed-fibre point under the index-one catch condition"
+        },
+        {
+          "path": "Theorems/Thm_NeronModelInfra_exists_nhds_extension_of_isIso_stalkMap_imageInc_fst.lean",
+          "blob_sha": "564db42fb8676ea18105de191c368cccbe6dda71",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): extends the generic-fibre comparison to a neighbourhood from an isomorphism on a stalk of the image inclusion"
+        },
+        {
           "path": "Theorems/Thm_NeronModelInfra_exists_nhds_extension_of_surjective_genericFibreRestrict_of_smooth.lean",
           "blob_sha": "51cf6baf2fdf78f638f97f6372623e037043b6a1",
           "role": "S5 local extension around points using smoothness and generic-fibre surjectivity"
@@ -13543,6 +13618,21 @@
           "role": "S5 injectivity of generic-fibre restriction"
         },
         {
+          "path": "Theorems/Thm_NeronModelInfra_isIndexOneExtension_stalk_of_smooth_of_forall_specializes.lean",
+          "blob_sha": "5434022fc6a2a9a12065306049e297cb9cb8bf80",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): shows the relevant local extension ring is index one under smoothness and specialization hypotheses"
+        },
+        {
+          "path": "Theorems/Thm_NeronModelInfra_isIso_stalkMap_imageInc_fst_of_fst_eq.lean",
+          "blob_sha": "180541e539cf55d90d29e20108cb7464646b5b55",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): isomorphism of the stalk map from the scheme-theoretic image into the pullback along a morphism whose first projection agrees"
+        },
+        {
+          "path": "Theorems/Thm_NeronModelInfra_isOpenImmersion_toImage_and_range_toImage_and_range_imageInc_of_genericFibre.lean",
+          "blob_sha": "10189dea7b53015a24f5bcf75640dcec14b49dd4",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): identifies the image closure of the generic-fibre pullback map as an open immersion with the prescribed range"
+        },
+        {
           "path": "Theorems/Thm_NeronModelInfra_NeronModelPropertyBundle_exists_section_comp_eq.lean",
           "blob_sha": "bd4ce87740df9987b3eb243c3abe5d1c014bd63d",
           "role": "S5 Neron mapping property extension theorem"
@@ -13556,6 +13646,16 @@
           "path": "Theorems/Thm_NeronModelInfra_neronUniqueExtension_of_forall_quasiCompact.lean",
           "blob_sha": "ec833230ff916797fc052f959480903f1accab8c",
           "role": "S5 Neron uniqueness for quasi-compact smooth test schemes"
+        },
+        {
+          "path": "Theorems/Thm_NeronModelInfra_not_mem_closure_image_fst_closure_range_of_forall_not_exists_extension_of_isIntegral.lean",
+          "blob_sha": "2d55f901d4fcb46f05addfcc0af07e4e3e3ddc9c",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): shows a closed-fibre point is outside the closure of the scheme-theoretic image range when no local extension exists"
+        },
+        {
+          "path": "Theorems/Thm_NeronModelInfra_not_mem_closure_image_fst_closure_range_of_forall_not_exists_extension.lean",
+          "blob_sha": "3d31eb29a36786ee821f1fa91006797895a898d1",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): closed-range obstruction for a pair of generic-fibre charts under the no-local-extension hypothesis"
         },
         {
           "path": "Theorems/Thm_omegaRow_T2.lean",
@@ -13826,6 +13926,11 @@
           "path": "Theorems/Thm_TopCat_Sheaf_isIso_of_isIso_app_of_isBasis.lean",
           "blob_sha": "08c29c03c89a9ef929229e4db16a18123ffb67c4",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: TopCat_Sheaf_isIso_of_isIso_app_of_isBasis (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Topology_IsConstructible_mem_of_mem_closure_of_forall_specializes.lean",
+          "blob_sha": "698ba20cf6051b34385eee96de71ddded2baee81",
+          "role": "S5 generic-graph image, birational DVR-stalk and fromSpecStalk dependency (§6.107): constructible subsets contain specialization-stable points lying in their closure"
         },
         {
           "path": "Theorems/Thm_TwoChartCech_Cover_exists_overlap_eq_sub_mem_span_of_H1_torsion_stable.lean",
