@@ -4,7 +4,7 @@
 **Navigation source:** upstream PROOF-PATH.md  
 **Status:** S1/S2/S6 SOURCE_AUDITED; S3/S4/S5 PARTIALLY_SOURCE_AUDITED. Exact declaration interfaces and selected proof bodies for S4–S6 are recorded in [STAGE_04_06_AUDIT.md](STAGE_04_06_AUDIT.md); S1–S3 evidence is in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
 
-This index records pinned upstream declaration names and the current source-audit depth. The S3 root theorem contracts and exact case composition are set out in [S3_ROOT_EVIDENCE_MATRIX.md](S3_ROOT_EVIDENCE_MATRIX.md). A name in this file is not an audit of its full type. The S4 root theorem contracts, two lifting branches and 3–5 switch output are set out in [S4_ROOT_EVIDENCE_MATRIX.md](S4_ROOT_EVIDENCE_MATRIX.md). Completed and partial source checks are distinguished in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
+This index records pinned upstream declaration names and the current source-audit depth. The S3 root theorem contracts and exact case composition are set out in [S3_ROOT_EVIDENCE_MATRIX.md](S3_ROOT_EVIDENCE_MATRIX.md). A name in this file is not an audit of its full type. The S4 root theorem contracts, two lifting branches and 3–5 switch output are set out in [S4_ROOT_EVIDENCE_MATRIX.md](S4_ROOT_EVIDENCE_MATRIX.md). The S5 conductor-to-level-two theorem contracts, p-new/finite-flat input and S5/S6 interface are set out in [S5_ROOT_EVIDENCE_MATRIX.md](S5_ROOT_EVIDENCE_MATRIX.md). Completed and partial source checks are distinguished in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
 
 ## Final theorem and target bridge
 

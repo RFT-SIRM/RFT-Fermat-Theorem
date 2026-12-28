@@ -22,12 +22,12 @@ Root theorem contracts and the 3–5 switch type distinctions are recorded in [S
 ## S5 — level lowering
 
 - Audit the exact `AtPNewLowering` theorem contract and the newform bad-prime coefficient path.
-- Verify the mathematical transition from the conductor-level trace representation through odd-prime removal and the separate residual-prime step to levels 1 or 2.
+- Verify the mathematical transition from the conductor-level trace representation through odd-prime removal and the separate residual-prime step to levels 1 or 2; preserve the proof body's contradiction-based use of the S6 vanishing theorem.
 - Compare the hypotheses with Ribet's level-lowering result and the Néron-model inputs actually used.
 - Keep the remaining Hecke divisor/norm, constant-field, Frobenius/decomposition, abq-fibre, Hartogs, fppf, Néron chart-model and deeper Mathlib branches explicitly classified.
 - The 47 theorem modules and one definition exposed by §6.144 are preserved as a deferred source frontier. Do not process them as a batch unless the theorem-to-evidence crosswalk shows that a specific item is proof-critical.
 
-Detailed evidence: [S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md), [S5 dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md), and [machine status](data/audit-status.json).
+Detailed evidence: [S5 root evidence matrix](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md), [S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md), [S5 dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md), and [machine status](data/audit-status.json).
 
 ## S7 — primary-literature comparison
 

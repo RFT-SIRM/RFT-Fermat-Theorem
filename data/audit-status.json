@@ -159,7 +159,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Build the S5 row of the finite proof-spine evidence matrix from the conductor-level representation, odd-prime lowering, the separate residual-prime step and the exact AtPNewLowering/newform bad-prime interface. Compare its hypotheses with Ribet's result. The §6.144 frontier is deferred; do not start another recursive pin batch unless a named proof-critical transition requires a specific item.",
+      "next_action": "The S5 root theorem contracts and proof path are recorded in proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. Next, complete the line-by-line Ribet comparison for the q ≡ 1 (mod P.p) residual-modularity branch and the finite-flat/Néron inputs beneath AtPNewLoweringAtUniform; classify the remaining abq-fibre and Chebotarev/Eisenstein branches under docs/FINISH_CRITERIA.md. Do not process the 47-module §6.144 frontier as a batch.",
       "source_paths": [
         "Definitions/Def_Algebra_DescentCofaces.lean",
         "Definitions/Def_AlgebraicCurve_AdelicIndex.lean",
@@ -3563,7 +3563,12 @@
         "P2M/Sol/S_ModularCurve_jqNModC_prime_not_mem_adjoin_of_charZero.lean",
         "Theorems/Thm_ModularCurve_CharPModel_chart_dichotomy_jBar.lean",
         "P2M/Sol/S_ModularCurve_CharPModel_chart_dichotomy_jBar.lean",
-        "Definitions/Def_ValuationSubring_RatPlaceCenterHelpers.lean"
+        "Definitions/Def_ValuationSubring_RatPlaceCenterHelpers.lean",
+        "P2M/Sol/S_FreyPackage_atPNewLowering.lean",
+        "Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isUnramifiedAt_sqf.lean",
+        "P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isUnramifiedAt_sqf.lean",
+        "Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.lean",
+        "P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.lean"
       ],
       "remaining_obligations": [
         "§6.144 pins 27 theorem/solution pairs and one supporting definition (55 exact source paths). All wrapper, solution and definition blobs match the immutable upstream snapshot 6e837e75355538c7f80bab5b956861e86c4eacc2; source scans found no sorry, admit, axiom or unsafe tokens in the selected 55 files. The union of their imports resolves to the current registry or this batch except for 47 theorem modules and one definition, listed in next_action. The source dependency audit remains partial and is not an external Lean 4.33.1 replay.",
@@ -3660,7 +3665,9 @@
       ],
       "deferred_definition": "Definitions/Def_Deformations_ContinuousSMulDiscrete.lean",
       "deferred_frontier_status": "DEFERRED_NOT_DEFAULT_NEXT_TASK",
-      "deferred_frontier_note": "These 47 theorem modules and one definition are the unresolved custom imports exposed by the §6.144 source package. They are retained as a candidate inventory. Do not pin them as a batch unless the bounded S3/S4/S5 proof-spine matrix identifies a particular item as necessary for a named mathematical transition."
+      "deferred_frontier_note": "These 47 theorem modules and one definition are the unresolved custom imports exposed by the §6.144 source package. They are retained as a candidate inventory. Do not pin them as a batch unless the bounded S3/S4/S5 proof-spine matrix identifies a particular item as necessary for a named mathematical transition.",
+      "evidence_matrix": "proof_audit/S5_ROOT_EVIDENCE_MATRIX.md",
+      "root_matrix_recorded_at": "2026-12-28"
     },
     {
       "id": "S6",
@@ -3690,6 +3697,7 @@
     "S6 is source-audited at the declaration/proof level, including the exact index-3 and weight-6 norm calculation; this is not an upstream rebuild.",
     "Bounded continuation rule: do not add source pins solely to clear an import frontier. Expand a dependency only when its mathematical content is required for a named proof-spine inference or a concrete source/literature discrepancy.",
     "The S3 root proof-spine contract is recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md. Its status remains partial because selected lower source dependencies and primary-literature comparisons remain open.",
-    "The S4 root contracts, two-case proof composition and public 3–5 switch interface are recorded in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md. S4 remains partial because direct deformation/Hecke/patching support bodies and primary-literature comparison remain open."
+    "The S4 root contracts, two-case proof composition and public 3–5 switch interface are recorded in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md. S4 remains partial because direct deformation/Hecke/patching support bodies and primary-literature comparison remain open.",
+    "S5 root-matrix boundary: conductor-level input, odd-prime lowering, residual-prime lowering and the S5/S6 level-two interface are mapped at exact declaration/proof-source level. The q ≡ 1 (mod P.p) CastEqOneDescent route, deeper finite-flat/Néron inputs and primary-source comparison remain open."
   ]
 }

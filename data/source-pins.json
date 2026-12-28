@@ -18466,6 +18466,31 @@
           "path": "Theorems/Thm_FreyPackage_frey_no_cofixed_eleven.lean",
           "blob_sha": "759c572124017f1221af929d59274c6e2cb6e8cf",
           "role": "S3 exceptional-prime exclusion wrapper for p = 11"
+        },
+        {
+          "path": "P2M/Sol/S_FreyPackage_atPNewLowering.lean",
+          "blob_sha": "ae0e307910574297051ea122ac220136df1964dd",
+          "role": "S5 AtPNewLowering proof body: transfers the finite-at-p interface from the uniform construction to the Frey integral model."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isUnramifiedAt_sqf.lean",
+          "blob_sha": "45129dc000f19257d721afe7fb9ff2ed783da78c",
+          "role": "S5 residual-modularity level-division wrapper for an unramified prime q on a squarefree level."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isUnramifiedAt_sqf.lean",
+          "blob_sha": "3b3495afa280c4b2f875855c085d30b3af8ff5ee",
+          "role": "S5 q-lowering proof body: splits q congruent to 1 or not congruent to 1 modulo the residual prime."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.lean",
+          "blob_sha": "c97c038dcd8da2b4bc01a1961bd27603712ac637",
+          "role": "S5 q congruent to 1 modulo the residual prime residual-modularity lowering wrapper."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.lean",
+          "blob_sha": "f82fc4beff0448732350590dd89368da8c45e059",
+          "role": "S5 q congruent to 1 modulo the residual prime CastEqOneDescent proof body."
         }
       ]
     },

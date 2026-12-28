@@ -4691,3 +4691,18 @@ All six theorem wrappers below were fetched and SHA-checked at the immutable ups
 | `Theorems/Thm_FreyPackage_frey_reducible_hasCofixedLine.lean` | `17feeec2346da9d8b051ce73666c11d50a32ad74` | S3 bridge from reducible residual representation to a stable cofixed submodule |
 | `Theorems/Thm_FreyPackage_frey_no_cofixed_small.lean` | `de035b3700dd399d375f168efa346afbc0e3c9bc` | S3 exceptional-prime exclusion wrapper for p = 5, 7, 13 |
 | `Theorems/Thm_FreyPackage_frey_no_cofixed_eleven.lean` | `759c572124017f1221af929d59274c6e2cb6e8cf` | S3 exceptional-prime exclusion wrapper for p = 11 |
+
+
+## 117. S5 root proof-support sources and residual-modularity branch (§6.145)
+
+The following five files were fetched from the exact external snapshot and SHA-checked. They are direct proof-critical sources for the S5 residual-prime interface and odd-prime residual-modularity division theorem. Text scans of these five files found no sorry, admit, axiom or unsafe token; this is a static source observation, not a Lean rebuild.
+
+| External source path | Blob SHA | Role |
+|---|---|---|
+| P2M/Sol/S_FreyPackage_atPNewLowering.lean | ae0e307910574297051ea122ac220136df1964dd | S5 finite-at-p proof body implementing AtPNewLowering via the uniform local construction |
+| Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isUnramifiedAt_sqf.lean | 45129dc000f19257d721afe7fb9ff2ed783da78c | Residual-modularity level-division wrapper for an unramified prime on a squarefree level |
+| P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isUnramifiedAt_sqf.lean | 3b3495afa280c4b2f875855c085d30b3af8ff5ee | Proof body splitting q congruent to 1 and not congruent to 1 modulo p |
+| Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.lean | c97c038dcd8da2b4bc01a1961bd27603712ac637 | q congruent to 1 modulo p residual-modularity division wrapper |
+| P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.lean | f82fc4beff0448732350590dd89368da8c45e059 | CastEqOneDescent proof body (1126 lines) |
+
+The complete S5 root contract and evidence path is in proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. Deeper CastEqOneDescent, toric/Hecke, Néron and finite-flat branches remain open for content-level comparison.

@@ -1,0 +1,222 @@
+# S5 root evidence matrix — conductor level to level two
+
+**Snapshot:** 28 December 2026  
+**External Lean source:** [anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2](https://github.com/anthropics/fermats-last-theorem/tree/6e837e75355538c7f80bab5b956861e86c4eacc2)  
+**External Mathlib:** db584cd6d46c92f209a44c0f1c829460d327499d  
+**Primary comparison:** K. A. Ribet, “On modular representations of Gal(Q̄/Q) arising from modular forms,” Inventiones Mathematicae 100 (1990), 431–476; Theorems 1.1, 5.3 and 6.1. [DOI](https://doi.org/10.1007/BF01231195) · [Author PDF](https://math.berkeley.edu/~ribet/Articles/invent_100.pdf).
+
+## 1. Scope and evidence boundary
+
+This matrix records the exact public contracts and selected proof-body transitions on the S5 → S6 part of the pinned FLT development. It is a source-level audit at the named root and direct proof-support boundary. It is **not** a local Lean 4.33.1 replay, a closure of every imported theorem, or a complete independent proof.
+
+The route starts with the Frey package P and its residual representation at exponent P.p:
+
+1. obtain a modular representation at a conductor level;
+2. remove prime divisors other than 2 and P.p;
+3. remove P.p using the separate AtPNewLowering input;
+4. use squarefreeness to leave a level dividing 2;
+5. contradict the exact weight-two cusp-form vanishing result at levels 1 and 2.
+
+S5 remains **PARTIALLY_SOURCE_AUDITED**. The 47-module §6.144 frontier remains deferred and is not the next batch.
+
+## 2. Exact data contracts
+
+### 2.1 Conductor-level predicate
+
+FreyPackage.IsConductorLevel P N is a structure with exactly these fields:
+
+- pos: 0 < N;
+- squarefree: Squarefree N;
+- support: for every prime q dividing N, (q : ℤ) divides P.a * P.b * P.c.
+
+This is more than squarefreeness: its support clause ties every prime in the level to a bad prime of the normalized Frey package. The proof uses it to show that a prime good for the selected integral model cannot divide the conductor level. The squarefree field gives q² ∤ N for every prime q dividing N, used in both lowering steps.
+
+Source: Definitions/Def_FreyPackage_IsConductorLevel.lean, blob 06604803cff4e4d099641459c1dfb40c0ae8f470.
+
+### 2.2 Modular representation at level N
+
+FreyPackage.ModularRepOfLevel P N means that there exist:
+
+- a weight-two cusp form f on Γ₀(N), normalized and an eigenform;
+- an integral Weierstrass model W of the Frey curve;
+- a maximal ideal 𝔪 of the integral closure of ℤ in ℂ, containing P.p;
+
+such that for every prime ℓ which is good for W, does not divide N, and is different from P.p, the Fourier coefficient of f is congruent to the Frobenius trace of W modulo 𝔪.
+
+This is the formal trace-congruence package consumed by the level-lowering chain. It must **not** be strengthened to an isomorphism of Galois representations.
+
+Source: Definitions/Def_FLTPrelim_ModularRep.lean, blob a5d3ac59296b51d65e1834af835084c94557aab2.
+
+## 3. Conductor-level input supplied by S4
+
+FreyPackage.modularRepOfConductorLevel (P : FreyPackage) has output:
+
+    ∃ N : ℕ, P.IsConductorLevel N ∧ P.ModularRepOfLevel N
+
+Its proof assembles the exact-conductor modularity result from the semistable Frey model and the restricted S4 residual-modularity/modularity-lifting routes. It supplies the input required by the rest of S5; it does not remove any prime from N.
+
+| Source | Blob SHA |
+|---|---|
+| Theorems/Thm_FreyPackage_modularRepOfConductorLevel.lean | 2902b2532b3d1e60b5bff50d8de4b928b425e987 |
+| P2M/Sol/S_FreyPackage_modularRepOfConductorLevel.lean | 4bb9b0ba45106d3195d208cc4706fb3f2a44a26f |
+
+## 4. Removing a prime q different from 2 and P.p
+
+The public theorem FreyPackage.level_lowering_odd_prime_of_conductorLevel takes a conductor-level package, a prime q with q ≠ 2 and q ≠ P.p dividing N, residual irreducibility, modular representation at N and unramifiedness at q. It concludes an M with M|N, q∤M and a modular representation at M.
+
+### 4.1 Why the Frey residual representation is unramified at q
+
+The helper FreyPackage.freyGaloisRep_isUnramifiedAt splits according to whether q divides abc.
+
+- If q does not divide abc, the integral Frey model has good reduction at q, and the good-reduction criterion gives unramifiedness.
+- If q divides abc, q ≠ 2 lets the proof show q divides the integral discriminant; the Frey c₄ identity gives q∤c₄; the multiplicative-reduction criterion then applies. The exact valuation identity used is:
+
+    v_q(Δ_Frey_integral) = 2 * P.p * v_q(P.a * P.b * P.c)
+
+so the residual exponent P.p divides the discriminant valuation, yielding unramifiedness of the residual representation at q.
+
+### 4.2 The residual-modularity division theorem has two q mod P.p branches
+
+The odd-prime solution converts P.ModularRepOfLevel N to residual modularity for the integral Frey model and calls WeierstrassCurve.isResiduallyModularOfLevel_div_of_isUnramifiedAt_sqf. Its contract assumes q prime, q ≠ P.p, q|N, q²∤N, N squarefree, unramifiedness at q and residual modularity at N; it concludes residual modularity at N/q.
+
+**Important internal split.** The proof does not apply one uniform argument:
+
+- **q ≡ 1 (mod P.p):** it calls the CastEqOneDescent.roadA route through isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.
+- **q ≠ 1 (mod P.p):** it calls the separate R1ResModDivSqf route, which constructs a Mazur realization family and uses the lower-level toric/Hecke torsion dichotomy.
+
+The wrappers and immediate proof bodies for these branches are now pinned. Their deeper proof arguments are **not** declared complete. The q ≡ 1 branch contains a substantial 1126-line solution and remains a proof-critical literature-comparison target.
+
+| Source | Blob SHA |
+|---|---|
+| Theorems/Thm_FreyPackage_level_lowering_odd_prime_of_conductorLevel.lean | 082b4706760d898157647a449a02b75b7d09a54f |
+| P2M/Sol/S_FreyPackage_level_lowering_odd_prime_of_conductorLevel.lean | 27e1e73b5bf4a5a069d7b02a13bcc59f41ef948d |
+| Theorems/Thm_FreyPackage_freyGaloisRep_isUnramifiedAt.lean | 33da1e8296dce284733bbbf9f8cce3fa4d027061 |
+| P2M/Sol/S_FreyPackage_freyGaloisRep_isUnramifiedAt.lean | 4db5218f902ba98cfb2863276bc39e0160503090 |
+| Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isUnramifiedAt_sqf.lean | 45129dc000f19257d721afe7fb9ff2ed783da78c |
+| P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isUnramifiedAt_sqf.lean | 3b3495afa280c4b2f875855c085d30b3af8ff5ee |
+| Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.lean | c97c038dcd8da2b4bc01a1961bd27603712ac637 |
+| P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.lean | f82fc4beff0448732350590dd89368da8c45e059 |
+
+## 5. Removing the residual prime P.p
+
+FreyPackage.level_lowering_at_p_of_conductorLevel takes hcond, P.p|N, residual irreducibility and P.ModularRepOfLevel N. It concludes an M with M|N, P.p∤M and a modular representation at M.
+
+The proof first descends the normalized eigenform to a genuine newform at a divisor M₀|N, preserving good-prime coefficients outside N. If P.p does not divide M₀, that level already works. Otherwise squarefreeness of N gives P.p²∤M₀. The newform bad-prime coefficient theorem then gives qCoeff f P.p squared equals 1, exactly the local CuspForm.IsNewAt P.p condition. Writing N₀=M₀/P.p gives P.p∤N₀ and p-new representation data at level N₀*P.p.
+
+### 5.1 Exact local condition
+
+WeierstrassCurve.IsPeuRamifieeAt W p ℓ is defined by p dividing padicValRat ℓ W.Δ. The p-step consumes it at W=P.freyCurve and p=ℓ=P.p. The Frey proof transports the integral-model discriminant valuation to this condition:
+
+    v_{P.p}(Δ_Frey_integral) = 2 * P.p * v_{P.p}(P.a * P.b * P.c)
+
+Thus P.p divides the valuation. The assumption P.p≥5 is used in the odd-prime Frey multiplicative-reduction and peu-ramifiée arguments.
+
+### 5.2 The AtPNewLowering bridge
+
+The exact predicate is:
+
+    P.AtPNewLowering :=
+      ∀ N₀, 0 < N₀ → ¬ P.p ∣ N₀ →
+        GaloisRepIsIrreducible ... →
+        P.freyCurve.IsPeuRamifieeAt P.p P.p →
+        P.ModularRepOfLevelNewAt (N₀ * P.p) P.p →
+        P.ModularRepOfLevel N₀
+
+The wrapper theorem FreyPackage.atPNewLowering supplies this predicate. Its proof body passes p-new eigenform data and the peu-ramifiée condition to FreyPackage.atPNewLoweringAtUniform, then identifies the resulting integral model with the fixed integral Frey model.
+
+The existing S5 dependency map records the deeper realization: the local finite-flat model of E[P.p], Tate/Kummer Hopf-algebra construction, passage to the Néron model of the modular Jacobian, toric/finite special-fibre decomposition, and lower-level Hecke-torsion detector. Those deeper constructions remain source-audit boundaries.
+
+### 5.3 Newform coefficient source contracts
+
+- CuspForm.IsNewform includes a normalized eigenform and excludes a normalized eigenform with identical good-prime coefficients at any proper divisor level.
+- CuspForm.IsNewAt q is the local condition qCoeff f q squared equals 1.
+- CuspForm.NewformBadPrimeCoeff N says that for a newform and prime q|N, q²∤N implies qCoeff(f,q)²=1, while q²|N implies qCoeff(f,q)=0.
+
+The second implication is not used in the squarefree conductor-level p-step; the first is. The proof converts that coefficient identity into the ModularRepOfLevelNewAt input required by AtPNewLowering.
+
+| Source | Blob SHA |
+|---|---|
+| Theorems/Thm_FreyPackage_level_lowering_at_p_of_conductorLevel.lean | 80e5c6a6efe77c725110a0eb6e303d53107fa241 |
+| P2M/Sol/S_FreyPackage_level_lowering_at_p_of_conductorLevel.lean | fa782521b86875598f9f707dbc43f85de34001f0 |
+| Theorems/Thm_FreyPackage_atPNewLowering.lean | 077d19eada8d9a516ee71ad4dcdb2195d7c44755 |
+| P2M/Sol/S_FreyPackage_atPNewLowering.lean | ae0e307910574297051ea122ac220136df1964dd |
+| Theorems/Thm_FreyPackage_atPNewLoweringAtUniform.lean | 47ee8ffb109c8017cd2421e33df145838d780c74 |
+| P2M/Sol/S_FreyPackage_atPNewLoweringAtUniform.lean | e9313210fb9ecc891bb90a0aac2f720d53d9fad3 |
+| Theorems/Thm_CuspForm_newformBadPrimeCoeff.lean | 8eb4467e7a013ba2d83e50fd8989718872d39608 |
+| P2M/Sol/S_CuspForm_newformBadPrimeCoeff.lean | cb2521499b743fe2b3226d15f5c9fa86ce331003 |
+
+## 6. Strong-induction reduction from conductor level to a divisor of 2
+
+The proof of FreyPackage.level_lowering_to_two_of_conductorLevel uses strong induction on positive conductor-level integer N.
+
+1. If some prime q|N has q≠2 and q≠P.p, apply the odd-prime theorem. Its output M|N with q∤M is strictly smaller than N, so the induction hypothesis applies.
+2. Otherwise, if P.p|N, apply the residual-prime theorem. Its output M|N with P.p∤M is strictly smaller than N, so induction applies.
+3. If neither case applies, every prime divisor of N is 2. Squarefreeness and positivity imply N|2.
+
+The final helper returns M with 0<M, M|2 and a modular representation at level M. Thus M is either 1 or 2, and the proof handles both.
+
+## 7. The S5/S6 boundary — what the root theorem actually proves
+
+The public theorem FreyPackage.level_lowering_to_two (P : FreyPackage) takes modularity of the Frey curve and residual irreducibility and advertises:
+
+    ∃ f : CuspForm (CongruenceSubgroup.Gamma0 2) 2, f ≠ 0
+
+Its proof obtains conductor-level data and delegates to level_lowering_to_two_of_conductorLevel.
+
+**The actual proof body does not construct a nonzero form on Γ₀(2).** After strong induction it obtains a normalized eigenform at a level M|2, then applies ModularForm.S2_Gamma0_eq_zero_of_dvd_two. That helper splits M=1 or M=2 and applies the corresponding vanishing theorem. The normalized eigenform is nonzero, so the proof derives a contradiction. The advertised existential output is discharged from that contradiction by Lean's absurd/false-elimination path.
+
+This is not labelled a defect: it is a contradiction-producing theorem packaged with an existential conclusion. Descriptions of the proof must say the output is obtained by contradiction, not by constructing a cusp form.
+
+### 7.1 Exact level-two vanishing proof
+
+ModularForm.S2_Gamma0_2_eq_zero proves every weight-two cusp form on Γ₀(2) is zero. Its proof:
+
+1. identifies the index of Γ₀(2) in Γ(1) as 3 (the nonzero vectors of F₂² give the three cosets);
+2. takes the modular-form norm from Γ₀(2) to Γ(1), changing weight 2 to weight 6;
+3. applies the level-one cusp-form rank-zero theorem for weight below 12;
+4. uses that the norm vanishes only when the original form vanishes.
+
+The level-one zero result is also used when the induction leaves M=1.
+
+| Source | Blob SHA |
+|---|---|
+| Theorems/Thm_FreyPackage_level_lowering_to_two_of_conductorLevel.lean | 6c374ba72de5002dcdf0f8aa697e946bb3d29f59 |
+| P2M/Sol/S_FreyPackage_level_lowering_to_two_of_conductorLevel.lean | 4de6d343e14cd4f7c12cd5a6d221010b9bca150a |
+| Theorems/Thm_FreyPackage_level_lowering_to_two.lean | c4612f847f4ed77c205d994a41d81ab189b97cb5 |
+| P2M/Sol/S_FreyPackage_level_lowering_to_two.lean | 2122a495a2dae849dc3d6e53d5d7e54bd1aaadf8 |
+| Theorems/Thm_ModularForm_S2_Gamma0_2_eq_zero.lean | 308964318e901e3f9395f40e4b9b389b4a0320c7 |
+| P2M/Sol/S_ModularForm_S2_Gamma0_2_eq_zero.lean | 883075bd8ea836b04dd889fb018b17d7d2b0c9b1 |
+
+## 8. Primary-literature comparison
+
+Ribet's paper states the relevant level-lowering conditions in two forms:
+
+- **Theorem 1.1 (printed p. 432):** if the residual representation is finite at a prime q with q∥N, it lowers from N to N/q when q is not 1 modulo the residual characteristic ℓ, or when N is prime to ℓ.
+- **Theorem 6.1 (printed p. 469, Mazur):** assumes irreducibility, odd residual characteristic ℓ, finiteness at q and q not congruent to 1 modulo ℓ; it concludes modularity at level N/q. “Finite at q” is defined by a finite-flat ℓ-vector-space scheme over ℤ_q realizing the local representation.
+
+### 8.1 The formal residual-prime step
+
+In the Frey application the lowered prime and residual characteristic coincide: q=ℓ=P.p. Since P.p≥5, ℓ is odd, and q=0 in ZMod(P.p), hence q is not 1 modulo ℓ. The formal AtPNewLowering predicate carries irreducibility and the peu-ramifiée local datum; the existing S5 dependency map traces that datum into the finite-flat Hopf model and Néron-model construction. This is the intended characteristic-p/finite-at-p comparison with Ribet Theorem 6.1.
+
+The exact finite-flat group-scheme realization is a material mathematical hinge. The dependency map records its construction; the full line-by-line comparison of every formal field and every cited Néron/Raynaud input with Ribet's hypotheses remains open.
+
+### 8.2 The formal odd-prime q≠P.p step
+
+For q≠P.p, unramifiedness is the local finite condition at q in the usual residue-characteristic-distinct setting. When q is not 1 modulo P.p, Ribet's Theorem 6.1 supplies the directly corresponding lowering criterion. When q is 1 modulo P.p, that theorem's congruence condition does not apply; the formal source uses its separate CastEqOneDescent/toric-Hecke route. The exact identification of this branch with Ribet's Theorem 5.3 and the broader Theorem 1.1 hypotheses has not yet been established line by line.
+
+This is a concrete remaining comparison task, not a reason to flatten the two source branches into one generic statement.
+
+## 9. Remaining acceptance boundary
+
+This matrix closes the root theorem contracts and the inspected transition logic. It does **not** close:
+
+- the full Tate/Kummer finite-flat and Néron-model proof graph beneath AtPNewLoweringAtUniform;
+- the full proof arguments in the q≡1 and q≠1 residual-modularity division branches, including toric/Hecke and CastEqOneDescent support;
+- the both-degeneracy-pushforwards-zero abq-fibre/reduction-surjectivity branch;
+- the complete Chebotarev/Eisenstein prime-selection and Ribet/Néron-model hypothesis comparison;
+- all lower S3/S4 dependency and literature gates;
+- the external Lean 4.33.1 replay or an independent local FLT proof.
+
+The 47 theorem modules and one definition exposed by §6.144 remain a deferred inventory, not a mandatory continuation batch. A dependency may be reopened only when the finite proof-spine matrix identifies it as necessary for a named inference or a concrete hypothesis mismatch is found.
+
+**Status: S5 remains PARTIALLY_SOURCE_AUDITED.** This matrix records exact source contracts and proof mechanics; it does not promote S5 to complete.

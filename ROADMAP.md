@@ -25,14 +25,14 @@ This roadmap separates a bounded source-audit deliverable from the larger goals 
 | S2 — Frey package and semistable model | SOURCE_AUDITED | Keep conductor and lifting claims in their later stages. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | The S3 root-contract matrix is recorded in [S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). Deeper Mazur/Eisenstein and p = 2 valuation/critical-centre dependencies, together with the primary-source comparison, remain open. |
 | S4 — semistable modularity | PARTIALLY_SOURCE_AUDITED | The root-contract matrix is recorded in [S4_ROOT_EVIDENCE_MATRIX.md](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). Direct deformation/Hecke/patching proof inputs and the primary-source comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Review the AtPNewLowering/newform bad-prime boundary and the actual path from the conductor-level representation to level two; compare the hypotheses with Ribet. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | The root evidence matrix records conductor input, odd-prime removal, residual-prime AtPNewLowering, the S5/S6 interface and the Ribet comparison boundary. The q ≡ 1 (mod p) CastEqOneDescent route and deeper finite-flat/Néron assumptions remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Preserve the exact level/weight match with the S5 output. |
 
 The exact evidence and the remaining machine-recorded obligations are in [the stage audits](proof_audit/STAGE_01_03_AUDIT.md), [the S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md), and [data/audit-status.json](data/audit-status.json).
 
 ### R1-B — Bounded source-audit snapshot
 
-**IN PROGRESS — S3 and S4 root matrices recorded; S5 is next**
+**IN PROGRESS — S3, S4 and S5 root matrices recorded; literature comparison and deferred-dependency classification remain**
 
 This is a bounded evidence report, not a declaration that S3, S4 or S5 is complete. Its acceptance criteria are:
 
@@ -43,7 +43,7 @@ This is a bounded evidence report, not a declaration that S3, S4 or S5 is comple
 5. Keep all six stage statuses unchanged unless their original acceptance gates are actually met.
 6. Run the repository integrity workflow and verify the exact resulting commit and CI run.
 
-The S3 matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md), and the S4 matrix is [proof_audit/S4_ROOT_EVIDENCE_MATRIX.md](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). Next, build the bounded S5 matrix and the S5/S6 interface. The 47 theorem modules and one definition exposed by §6.144 remain a deferred S5 inventory. They are not a required batch for R1-B and must not be pinned merely because they are the next unresolved imports in that local branch.
+The S3 matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md), and the S4 matrix is [proof_audit/S4_ROOT_EVIDENCE_MATRIX.md](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). The S5 matrix is [proof_audit/S5_ROOT_EVIDENCE_MATRIX.md](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md). Next, compare the q ≡ 1 (mod p) residual-modularity branch and the finite-flat p-step against Ribet, and classify the remaining proof-critical/deferred branches. The 47 theorem modules and one definition exposed by §6.144 remain a deferred S5 inventory. They are not a required batch for R1-B and must not be pinned merely because they are the next unresolved imports in that local branch.
 
 The stopping rule is in [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md). R1-B may be closed only when its finite evidence report and integrity checks pass; its conclusion must still state that S3/S4/S5 are partial where their deeper dependencies remain unaudited.
 
@@ -85,6 +85,6 @@ Any new mathematical contribution must begin with a precise proposition, a compa
 
 ## Verified source-audit checkpoint — 28 December 2026
 
-The pre-S4-matrix verified checkpoint is commit `3601030aea20f5916dcae5e77874959da9baea51`. GitHub Actions run [52309629363](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52309629363) passed on that exact SHA. Its jobs built the local statement bridge and passed the Python 3.11/3.13 registry, source-pin, documentation and test checks. This workflow did not rebuild the external FLT project.
+The pre-S4-matrix verified checkpoint is commit `3601030aea20f5916dcae5e77874959da9baea51`. GitHub Actions run [52318026402](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52318026402) passed on that exact SHA. Its jobs built the local statement bridge and passed the Python 3.11/3.13 registry, source-pin, documentation and test checks. This workflow did not rebuild the external FLT project.
 
-The source inventory at that checkpoint is 3,691 external FLT source pins, 3,403 unique S5 source paths and 115 Mathlib file pins.
+The source inventory at that checkpoint was 3,691 external FLT source pins, 3,403 unique S5 source paths and 115 Mathlib file pins. The S5 matrix update adds five directly relevant source files, bringing the current registry snapshot to 3,696 external FLT source pins and 3,408 unique S5 source paths.

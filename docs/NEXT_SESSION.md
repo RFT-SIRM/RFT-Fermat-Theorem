@@ -34,21 +34,18 @@ Read, in this order:
 
 Use exact pinned upstream source files to verify declaration types and proof bodies before making mathematical claims.
 
-## 3. Immediate task — build the S5 root evidence matrix
+## 3. Immediate task — complete the S5 literature comparison and classify open branches
 
-**Do not repeat the S3 or S4 root matrices.** They are now recorded at [S3_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S3_ROOT_EVIDENCE_MATRIX.md) and [S4_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). Their lower dependency and literature gates remain open as stated in those files.
+**The S5 root matrix is now complete at the root-contract/proof-path boundary.** Read [S5_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md) before starting; do not rebuild it or repeat S3/S4.
 
-Build the S5 row and the S5/S6 output interface. Start from the exact pinned declarations already named in the S4–S6 audit:
+The next proof-critical comparison is specific:
 
-- **S5 conductor-level input:** `FreyPackage.modularRepOfConductorLevel` and the exact `FreyPackage.ModularRepOfLevel` contract passed into level lowering.
-- **Odd-prime lowering:** `FreyPackage.level_lowering_odd_prime_of_conductorLevel`; record its prime hypotheses, residual unramifiedness condition and divisor-level output.
-- **Residual-prime lowering:** `FreyPackage.level_lowering_at_p_of_conductorLevel` and the exact `AtPNewLowering` / newform bad-prime interface. Preserve the finite-flat or peu-ramifiée local condition exactly as stated.
-- **S5 root:** `FreyPackage.level_lowering_to_two`; record the complete output type.
-- **S6 interface:** compare that output to `ModularForm.S2_Gamma0_2_eq_zero`, including the exact level and weight.
+1. Compare the q ≡ 1 (mod P.p) CastEqOneDescent route with Ribet's Theorems 5.3 and 1.1. The matrix records the exact formal split; the theorem-by-theorem classical match remains open.
+2. Compare the residual-prime finite-flat/Néron/Raynaud assumptions in AtPNewLowering with Ribet's Theorem 6.1 (printed p. 469). Preserve the equality of residual characteristic and lowered prime in the Frey application.
+3. Classify the remaining S5 branches as central proof-critical or deferred: both-degeneracy-pushforwards-zero abq fibre, reduction-surjectivity, Frobenius/decomposition, Chebotarev/Eisenstein and deeper Néron/Mathlib foundations.
+4. Keep the exact logical boundary of the S5/S6 interface: the public S5 theorem advertises a nonzero level-two cusp form, while its actual proof derives a contradiction from the level-one/level-two vanishing results and obtains the existential by false elimination. Do not describe it as a construction.
 
-For each transition record the full statement, hypotheses, produced output, proof body, direct content-bearing support inputs, and Ribet's corresponding theorem/page. Keep any hypothesis mismatch explicit. Do not claim that trace congruence is an isomorphism of representations.
-
-The §6.144 list of 47 theorem modules and one definition remains deferred. It is not the next batch. Only reopen an individual item if the S5 matrix establishes that it supplies a necessary assertion for a named level-lowering transition.
+Do not recursively pin all imports. Only add a source pin when a named step in this comparison requires its exact statement or proof body. The §6.144 47-module frontier remains deferred.
 
 ## 4. Dependency rule
 
@@ -85,5 +82,5 @@ At that point, close the bounded snapshot. Keep deeper transitive closure, full 
 - The local Lean package checks the statement bridge only; its axiom report is `[propext]`.
 - `SOURCE_AUDITED` means static source inspection, not a local kernel build.
 - S3, S4 and S5 remain `PARTIALLY_SOURCE_AUDITED`; S1, S2 and S6 remain `SOURCE_AUDITED`.
-- The source registry contains 3,691 external FLT source pins, 3,403 unique S5 paths and 115 Mathlib file pins at the last verified source checkpoint.
+- The source registry now contains 3,696 external FLT source pins, 3,408 unique S5 paths and 115 Mathlib file pins in the S5 matrix commit; the last pre-update verified checkpoint contained 3,691 and 3,403 respectively.
 - Never claim a new proof of FLT or an external replay that has not been performed.
