@@ -1809,3 +1809,19 @@ All 31 blobs match the immutable external snapshot `6e837e75355538c7f80bab5b9568
 Section 6.124 pins the theorem wrapper and solution for `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle` (two exact source blobs). The root solution's direct custom imports cover the graded section-ring construction, tensor equalizer, canonical-to-Proj construction/isomorphism, Proj pullback, invertible-module cocycle pullback, module ProjPresentation base change, graded tensor/base-change lifts, both section-ring pullback lifts, tensor descent-datum comparison and the §6.123 section-ring cocycle-symmetry theorem. All direct custom theorem and definition imports of the selected root wrapper/solution resolve in the immutable source registry. The root proof contains no `sorry`, `admit` or local `axiom` token.
 
 This closes the selected root's direct source-import boundary only. General fppf descent, full relative-group-law open-overlap/cocycle gluing, deeper Mathlib foundations, special-fibre, Frobenius/abq, literature comparison and external Lean 4.33.1 replay remain separate S5 obligations. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 51. Néron chart transitions and relative-group-law gluing body audit (§6.125)
+
+The Néron-object source construction is reviewed at exact upstream snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`:
+
+- `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_neronGlue.lean` — `2fa721bbfb8413f8b57b11b041e5a8b4d2553435`.
+- `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_neronGlue.lean` — `0579263062e7b558bffc71176d50e94362623596`.
+- `Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_glued_charts_mul_eq.lean` — `0ff92d5b3a97a800e24dc08c50a15fe9b8b30c64`.
+- `P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_glued_charts_mul_eq.lean` — `04ea7891f77f709cab10709ad754cf437872e753`.
+
+All 19 unique custom imports of the Néron-glue wrapper/solution resolve to exact pinned modules. No new source pin was necessary. Text scans of the four selected wrapper/solution files found no `sorry`, `admit`, `axiom` or `unsafe` token.
+
+The proof selects normalized representatives of the component group and a group-compatible generic-fibre identification with inertia invariants; defines the correction defect `v(φ,ψ)=y′(φ)+y′(ψ)−y′(φ+ψ)`; lifts its zero-component class to an integral correction section; and proves the generic-fibre correction formula and unit normalization. It defines the generic-fibre transition element `d(φ,ψ)=y(φ)y(ψ)⁻¹`, constructs transition isomorphisms and proves identity/composition. Only then does it invoke the scheme cocycle-gluing theorem. It derives the pairwise chart-overlap condition, proves separatedness by the non-extension criterion for distinct component indices, and calls the separate relative-group-law gluing theorem. That lemma glues chart multiplication and inverse maps; it proves overlap compatibility on the generic fibre and lifts it using generic-fibre restriction injectivity; group axioms are reduced to chart zero and the original group law. The component-group map is then recovered by the chart uniqueness argument over the local target.
+
+This section closes the content review of these selected source bodies, not their theorem hypotheses or every transitive dependency. The model-specific Jacobian and inertia inputs, lower Mathlib foundations, other fppf/Frobenius/abq obligations, literature comparison and external Lean 4.33.1 replay remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.

@@ -393,3 +393,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Pinned the theorem wrapper and proof for `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle` (two exact source blobs).
 - Verified that all direct custom theorem and definition imports of the selected root wrapper/solution resolve in the immutable source registry after §§6.113–6.123.
 - The selected root proof has no `sorry`, `admit` or local `axiom` token. This closes the root's direct source-import boundary only; broader S5 dependencies and external Lean replay remain open.
+
+
+### S5 source-body audit — 28 December 2026 (§6.125)
+
+- Reviewed the already-pinned `ModularCurve.JZeroNeronObjectAtP.exists_neronGlue` wrapper/solution and `GoodReductionJacobian.RelativeGroupLaw.exists_relativeGroupLaw_glued_charts_mul_eq` wrapper/solution at the immutable upstream snapshot.
+- Verified all 19 unique direct custom imports of the Néron-glue wrapper/solution against exact source pins. The reviewed wrapper/proof bodies contain no `sorry`, `admit`, `axiom` or `unsafe` token.
+- Audited normalized component representatives, correction sections, transition-isomorphism identity/composition, chart gluing, separatedness and relative-group-law operations. No new pins were necessary.
+- This is source-body review, not an external Lean 4.33.1 replay. S5 remains PARTIALLY_SOURCE_AUDITED.
