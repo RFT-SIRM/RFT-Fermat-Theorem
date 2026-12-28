@@ -4677,3 +4677,17 @@ Fifty-five exact source files (27 theorem/solution pairs and one definition) are
 | `Theorems/Thm_ModularCurve_CharPModel_chart_dichotomy_jBar.lean` | `0edb967f4a5358f0218cfea1862baf2dd03c75b9` | §6.144 ModularCurve_CharPModel_chart_dichotomy_jBar theorem wrapper |
 | `P2M/Sol/S_ModularCurve_CharPModel_chart_dichotomy_jBar.lean` | `6bac9d22688729edfbce985ee89c6ee14ec39046` | §6.144 ModularCurve_CharPModel_chart_dichotomy_jBar solution |
 | `Definitions/Def_ValuationSubring_RatPlaceCenterHelpers.lean` | `2656a5ac90386d3ab5aca95e7ae11b9ccea1fcec` | §6.144 rational-place centre helper definition |
+
+
+## 116. S3 root-theorem wrapper pins for the bounded proof-spine matrix
+
+All six theorem wrappers below were fetched and SHA-checked at the immutable upstream FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. Their corresponding solution files are already represented in the registry. The matrix records their exact contracts and role in the S3 root composition.
+
+| External source path | Blob SHA | Role |
+|---|---|---|
+| `Theorems/Thm_FreyPackage_frey_no_cofixed_large.lean` | `8a7b6f2bbccdb1cbe5f91e9ffab5c127f5cc3bf4` | S3 large-prime root theorem wrapper: no Galois-stable cofixed line for p ≥ 17 |
+| `Theorems/Thm_FreyPackage_Mazur_Frey_of_a_mod_eight.lean` | `9ee637b4e76c36d0c3bc30e79343130983ad13ea` | S3 local a mod 8 irreducibility wrapper |
+| `Theorems/Thm_FreyPackage_frey_no_cofixed_of_a_mod_eight.lean` | `3cf723e5eeb0b8115866e55dab3bde5ef241bf2f` | S3 local a mod 8 cofixed-line exclusion wrapper |
+| `Theorems/Thm_FreyPackage_frey_reducible_hasCofixedLine.lean` | `17feeec2346da9d8b051ce73666c11d50a32ad74` | S3 bridge from reducible residual representation to a stable cofixed submodule |
+| `Theorems/Thm_FreyPackage_frey_no_cofixed_small.lean` | `de035b3700dd399d375f168efa346afbc0e3c9bc` | S3 exceptional-prime exclusion wrapper for p = 5, 7, 13 |
+| `Theorems/Thm_FreyPackage_frey_no_cofixed_eleven.lean` | `759c572124017f1221af929d59274c6e2cb6e8cf` | S3 exceptional-prime exclusion wrapper for p = 11 |

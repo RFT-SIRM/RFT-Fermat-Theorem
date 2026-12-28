@@ -55,7 +55,7 @@ The last source-audit checkpoint before this documentation synchronization is co
 - Python 3.11 registry, source-pin and documentation checks passed.
 - Python 3.13 registry, source-pin and documentation checks passed.
 
-The immutable source registry contains **3,685 external FLT source pins**, **3,403 unique S5 source paths**, and **115 Mathlib file pins**. These counts describe source provenance and inventory; they are not a measure of mathematical completion or a claim that every transitive dependency has been audited.
+The immutable source registry contains **3,691 external FLT source pins**, **3,403 unique S5 source paths**, and **115 Mathlib file pins**. These counts describe source provenance and inventory; they are not a measure of mathematical completion or a claim that every transitive dependency has been audited.
 
 ## Project finish policy
 
@@ -63,7 +63,7 @@ The work must not continue as an unbounded sequence of import-pin batches. The n
 
 The 47 theorem modules and one definition exposed by §6.144 are preserved as a **deferred dependency frontier**, not as the automatic next task. See [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md), [ROADMAP.md](ROADMAP.md), and [docs/NEXT_SESSION.md](docs/NEXT_SESSION.md).
 
-A bounded source-audit snapshot can be completed with S3/S4/S5 still honestly marked partial, provided that the six-stage proof spine, root theorem contracts, material assumptions, literature comparisons, and remaining trust boundaries are explicit. Such a snapshot is **not** a complete transitive audit, a human-readable proof, or an independent replay of the external Lean project. Those are separate workstreams.
+The S3 root-contract matrix is now recorded. The next finite task is the S4 root-contract matrix, followed by S5. S3 remains partial because lower proof-critical dependencies and complete literature comparisons remain open. A bounded source-audit snapshot can be completed with S3/S4/S5 still honestly marked partial, provided that the six-stage proof spine, root theorem contracts, material assumptions, literature comparisons, and remaining trust boundaries are explicit. Such a snapshot is **not** a complete transitive audit, a human-readable proof, or an independent replay of the external Lean project. Those are separate workstreams.
 
 ## Research architecture
 
@@ -72,6 +72,7 @@ A bounded source-audit snapshot can be completed with S3/S4/S5 still honestly ma
 | [Proof spine](proof_audit/PROOF_SPINE.md) | Six-stage mathematical route and current audit coverage. |
 | [Declaration map](proof_audit/DECLARATION_MAP.md) | Exact external theorem entry points and their audit status. |
 | [S1–S3 audit](proof_audit/STAGE_01_03_AUDIT.md) | Target, Frey package and residual irreducibility evidence. |
+| [S3 root evidence matrix](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md) | Exact S3 root contracts, case split, local p = 2 route and Mazur/Eisenstein input. |
 | [S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md) | Modularity, level lowering and final contradiction evidence. |
 | [S4–S6 source map](proof_audit/STAGE_04_06_SOURCE_MAP.md) | Navigation through the selected source dependencies. |
 | [S5 dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) | Detailed S5 branches and deferred dependency work. |

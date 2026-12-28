@@ -52,6 +52,7 @@ REQUIRED_FILES = (
     "references/PINNED_SOURCES.md",
     "proof_audit/PROOF_SPINE.md",
     "proof_audit/STAGE_01_03_AUDIT.md",
+    "proof_audit/S3_ROOT_EVIDENCE_MATRIX.md",
     "proof_audit/STAGE_04_06_SOURCE_MAP.md",
     "proof_audit/STAGE_04_06_AUDIT.md",
     "proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md",

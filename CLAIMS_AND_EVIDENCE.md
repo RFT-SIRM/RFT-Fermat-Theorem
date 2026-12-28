@@ -63,3 +63,8 @@ The bridge axiom report is `[propext]`. This does not replay the external Lean 4
 - Source-pin counts are provenance inventory, not proof-completion metrics.
 - The bounded audit snapshot described in [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md) does not promote S3/S4/S5 or the human reconstruction to complete.
 - A bookkeeping test validates the registry only; it is not evidence for FLT.
+
+
+## S3 root contract record
+
+The S3 root theorem contracts are documented in [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). The matrix records the irreducibility case split, the specialised p ≥ 17 input and the separate p = 2 route. It does not close the lower S3 dependency graphs or the primary-literature comparison; S3 remains PARTIALLY_SOURCE_AUDITED.

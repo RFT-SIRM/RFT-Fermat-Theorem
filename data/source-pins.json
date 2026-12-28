@@ -18436,6 +18436,36 @@
           "path": "Definitions/Def_ValuationSubring_RatPlaceCenterHelpers.lean",
           "blob_sha": "2656a5ac90386d3ab5aca95e7ae11b9ccea1fcec",
           "role": "§6.144 rational-place centre helper definition"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_frey_no_cofixed_large.lean",
+          "blob_sha": "8a7b6f2bbccdb1cbe5f91e9ffab5c127f5cc3bf4",
+          "role": "S3 large-prime root theorem wrapper: no Galois-stable cofixed line for p ≥ 17"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_Mazur_Frey_of_a_mod_eight.lean",
+          "blob_sha": "9ee637b4e76c36d0c3bc30e79343130983ad13ea",
+          "role": "S3 local a mod 8 irreducibility wrapper"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_frey_no_cofixed_of_a_mod_eight.lean",
+          "blob_sha": "3cf723e5eeb0b8115866e55dab3bde5ef241bf2f",
+          "role": "S3 local a mod 8 cofixed-line exclusion wrapper"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_frey_reducible_hasCofixedLine.lean",
+          "blob_sha": "17feeec2346da9d8b051ce73666c11d50a32ad74",
+          "role": "S3 bridge from reducible residual representation to a stable cofixed submodule"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_frey_no_cofixed_small.lean",
+          "blob_sha": "de035b3700dd399d375f168efa346afbc0e3c9bc",
+          "role": "S3 exceptional-prime exclusion wrapper for p = 5, 7, 13"
+        },
+        {
+          "path": "Theorems/Thm_FreyPackage_frey_no_cofixed_eleven.lean",
+          "blob_sha": "759c572124017f1221af929d59274c6e2cb6e8cf",
+          "role": "S3 exceptional-prime exclusion wrapper for p = 11"
         }
       ]
     },

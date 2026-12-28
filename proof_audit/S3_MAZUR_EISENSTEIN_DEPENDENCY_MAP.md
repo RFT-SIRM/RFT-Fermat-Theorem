@@ -122,3 +122,8 @@ The exact wrapper/proof bodies for p=5 and p=7,11,13 have now been opened and th
 ## 4. S3 status
 
 S3 remains PARTIALLY_SOURCE_AUDITED. This pass clarifies the modular-curve/Eisenstein mechanism, the local inertia/branch-swap contradiction, and the way the small exponents are discharged. It does not close every transitive custom dependency or complete the primary-literature comparison.
+
+
+## Root-contract crosswalk
+
+The exact S3 root declarations, their theorem contracts, the p ≥ 17 branch, and the local p = 2 inertia/branch-swap composition are consolidated in [S3_ROOT_EVIDENCE_MATRIX.md](S3_ROOT_EVIDENCE_MATRIX.md). This does not close the remaining transitive dependencies described above.

@@ -9,7 +9,7 @@ The theorem is established in the literature. The open items below concern this 
 - Compare the p = 5 descent and p = 7/11/13 regular-prime/PID statements with their primary literature.
 - Preserve the distinction between the Frey-specific results and unrestricted formulations of named theorems.
 
-Detailed evidence: [S1–S3 audit](proof_audit/STAGE_01_03_AUDIT.md) and [S3 dependency map](proof_audit/S3_MAZUR_EISENSTEIN_DEPENDENCY_MAP.md).
+Root theorem contracts: [S3 root evidence matrix](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). Deeper proof dependencies and literature comparison remain open. Detailed evidence: [S1–S3 audit](proof_audit/STAGE_01_03_AUDIT.md) and [S3 dependency map](proof_audit/S3_MAZUR_EISENSTEIN_DEPENDENCY_MAP.md).
 
 ## S4 — semistable modularity
 

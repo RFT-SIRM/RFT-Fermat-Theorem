@@ -546,3 +546,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added explicit bounded-audit finish criteria. The 47 theorem modules and one definition exposed by §6.144 are retained as a deferred frontier, not an automatic next pin batch.
 - Preserved the S1/S2/S6 SOURCE_AUDITED and S3/S4/S5 PARTIALLY_SOURCE_AUDITED status map.
 - Recorded the successful local CI checkpoint (run 52299496811) without presenting it as a replay of the external Lean 4.33.1 proof.
+
+
+### S3 root-contract matrix and six exact wrapper pins — 28 December 2026
+
+- Added [S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md), recording the exact irreducibility/cofixed-line predicates, the Mazur_Frey case split, the specialised p ≥ 17 Mazur/Eisenstein contract and the p = 2 inertia/branch-swap argument.
+- Added six theorem-wrapper blob pins fetched and SHA-checked at the immutable external FLT snapshot; their matching solution files were already pinned.
+- Added the official bibliographic record for Mazur's 1977 Modular curves and the Eisenstein ideal as a structural comparator only. No exact theorem equivalence is claimed.
+- Kept S3 PARTIALLY_SOURCE_AUDITED; lower proof dependencies and hypothesis-level primary-source comparisons remain open. The next bounded matrix task is S4.

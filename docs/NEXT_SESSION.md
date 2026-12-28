@@ -3,7 +3,7 @@
 **Snapshot:** 28 December 2026  
 **Repository:** https://github.com/RFT-SIRM/RFT-Fermat-Theorem  
 **Branch:** `main`  
-**Last source-audit checkpoint:** `7dd00c4c2532c7bd55d6086dc80aac8ea37d7b2f`  
+**Last verified checkpoint:** `3e827102394be182ac287b12b853e10868bfba7f`  
 **External source:** `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`  
 **External Mathlib:** `db584cd6d46c92f209a44c0f1c829460d327499d`
 
@@ -11,7 +11,7 @@ This is the operational handoff. Historical section notes remain in [CHANGELOG.m
 
 ## 1. Verify the live state first
 
-At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA. Do not assume the checkpoint above is still HEAD. The last verified pre-documentation checkpoint was `7dd00c4`; Actions run [52299496811](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52299496811) succeeded on that exact commit.
+At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA. Do not assume the checkpoint above is still HEAD. The last verified checkpoint was `3e827102`; Actions run [52306423755](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52306423755) succeeded on that exact commit.
 
 That run passed:
 - local Lean target and statement bridge build plus the local axiom audit;
@@ -34,18 +34,18 @@ Read, in this order:
 
 Use exact pinned upstream source files to verify declaration types and proof bodies before making mathematical claims.
 
-## 3. Immediate task — build the finite proof-spine evidence matrix
+## 3. Immediate task — build the S4 root evidence matrix
 
 **Do not start §6.145 by pinning the 47 unresolved imports from §6.144.** That list is a deferred dependency frontier, not the next mandatory batch.
 
-Build one concise matrix for the mathematical transitions S3 → S4 → S5 → S6. Start from the exact declarations already identified in the audit:
+The S3 root-contract matrix is complete at [S3_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). Do not repeat it. Build the S4 row next, then S5 and the S5/S6 interface. Recover exact wrappers and solution paths from the existing S4–S6 source audit and pinned registry; fetch and compare the complete source before editing. The S4 entry points already identified in the source audit are:
 
-- **S3:** `FreyPackage.Mazur_Frey`, `FreyPackage.frey_no_cofixed_large`, and `WeierstrassCurve.mazurStepThree_not_inZeroComponentAt`, together with the separate p = 2 inertia/branch-swap path.
+- **S3:** already recorded in [S3_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). Keep its lower-dependency and literature obligations open.
 - **S4:** `WeierstrassCurve.modularity_of_semistableModel`, the restricted p = 3 and p ∈ {3,5} modularity-lifting theorems, and the public 3–5 switch output. Preserve the exact distinction between the `ThreeFiveSwitchCurve` predicate and the public auxiliary-curve theorem.
 - **S5:** `FreyPackage.level_lowering_to_two`, `FreyPackage.level_lowering_odd_prime_of_conductorLevel`, `FreyPackage.level_lowering_at_p_of_conductorLevel`, and the exact `AtPNewLowering`/newform bad-prime interface consumed by the p-step.
 - **S6:** `ModularForm.S2_Gamma0_2_eq_zero` and the exact weight-two cusp-form output produced by S5.
 
-For each row record the full statement and hypotheses, the exact output used by the next stage, the proof body, the imports that carry mathematical content, the matching primary-literature statement, and any unresolved difference.
+For S4, record the full statement and hypotheses, exact output used by the next stage, proof body, proof-critical imported results, primary-literature comparison and any unresolved difference. Preserve the distinction between restricted formal statements and general textbook theorems.
 
 Do not invent paths or theorem names. Recover exact wrapper and solution paths from the declaration map, source audit and pinned registry, then fetch those exact upstream files.
 
@@ -84,5 +84,5 @@ At that point, close the bounded snapshot. Keep deeper transitive closure, full 
 - The local Lean package checks the statement bridge only; its axiom report is `[propext]`.
 - `SOURCE_AUDITED` means static source inspection, not a local kernel build.
 - S3, S4 and S5 remain `PARTIALLY_SOURCE_AUDITED`; S1, S2 and S6 remain `SOURCE_AUDITED`.
-- The source registry contains 3,685 external FLT source pins, 3,403 unique S5 paths and 115 Mathlib file pins at the last verified source checkpoint.
+- The source registry contains 3,691 external FLT source pins, 3,403 unique S5 paths and 115 Mathlib file pins at the last verified source checkpoint.
 - Never claim a new proof of FLT or an external replay that has not been performed.

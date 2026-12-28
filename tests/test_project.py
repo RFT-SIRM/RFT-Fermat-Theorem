@@ -100,8 +100,29 @@ class ProjectIntegrityTests(unittest.TestCase):
         self.assertIn("p >= 17", claim["scope"])
         self.assertIn("dependency graph remains open", claim["scope"].lower())
         self.assertTrue(claim["remaining_obligations"])
-        self.assertIn("Continue S3", claim["next_step"])
+        self.assertIn("S3 root-contract matrix", claim["next_step"])
 
+
+    def test_s3_root_evidence_matrix_matches_exact_pinned_wrappers(self) -> None:
+        matrix = (ROOT / "proof_audit/S3_ROOT_EVIDENCE_MATRIX.md").read_text(encoding="utf-8")
+        self.assertIn("FreyPackage.Mazur_Frey", matrix)
+        self.assertIn("17 ≤ P.p", matrix)
+        self.assertIn("mazurStepThree_not_inZeroComponentAt", matrix)
+        self.assertIn("frey_exists_inertia_not_fixed_at_two", matrix)
+        self.assertIn("S3 remains PARTIALLY_SOURCE_AUDITED", matrix)
+        pins = json.loads((ROOT / "data/source-pins.json").read_text(encoding="utf-8"))
+        source = next(item for item in pins["sources"] if item["id"] == "anthropic-flt-lean")
+        by_path = {item["path"]: item["blob_sha"] for item in source["files"]}
+        expected = {
+            "Theorems/Thm_FreyPackage_frey_no_cofixed_large.lean": "8a7b6f2bbccdb1cbe5f91e9ffab5c127f5cc3bf4",
+            "Theorems/Thm_FreyPackage_Mazur_Frey_of_a_mod_eight.lean": "9ee637b4e76c36d0c3bc30e79343130983ad13ea",
+            "Theorems/Thm_FreyPackage_frey_no_cofixed_of_a_mod_eight.lean": "3cf723e5eeb0b8115866e55dab3bde5ef241bf2f",
+            "Theorems/Thm_FreyPackage_frey_reducible_hasCofixedLine.lean": "17feeec2346da9d8b051ce73666c11d50a32ad74",
+            "Theorems/Thm_FreyPackage_frey_no_cofixed_small.lean": "de035b3700dd399d375f168efa346afbc0e3c9bc",
+            "Theorems/Thm_FreyPackage_frey_no_cofixed_eleven.lean": "759c572124017f1221af929d59274c6e2cb6e8cf",
+        }
+        for path, sha in expected.items():
+            self.assertEqual(by_path.get(path), sha)
 
     def test_six_stage_audit_status_is_acceptance_gated(self) -> None:
         audit = json.loads((ROOT / "data/audit-status.json").read_text(encoding="utf-8"))

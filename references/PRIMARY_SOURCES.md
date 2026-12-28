@@ -49,3 +49,11 @@ When using a specific statement, theorem or formula, cite the exact page or decl
 9. Paulo Ribenboim, *13 Lectures on Fermat's Last Theorem*, Springer-Verlag, 1979.  
    DOI: https://doi.org/10.1007/978-1-4684-9342-9  
    The exposition of the quintic equation describes Dirichlet's approach through the quadratic field Q(√5) and infinite descent; the regular-prime material gives the class-group criterion and Kummer's theorem. It is an expository comparison source, not a substitute for the pinned Lean proof.
+
+
+## Mazur's Eisenstein-ideal source
+
+10. Barry Mazur, “Modular curves and the Eisenstein ideal,” *Publications Mathématiques de l'IHÉS* 47 (1977), 33–186.  
+   DOI: https://doi.org/10.1007/BF02684339  
+   Official journal entry: https://pmihes.centre-mersenne.org/articles/10.1007/BF02684339/  
+   This is the structural primary-source comparator for the modular curve J₀(p), Eisenstein ideal, quotient and cuspidal-class portion of the S3 specialised input. The formal theorem has additional Frey-specific point-order, Galois-fixedness, valuation and local component hypotheses. No exact theorem-level equivalence is claimed in the current audit.

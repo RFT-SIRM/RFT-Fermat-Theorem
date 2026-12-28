@@ -8,12 +8,12 @@ Fermat's Last Theorem is established in the literature. This repository audits t
 
 ## Verified repository checkpoint
 
-The latest source-audit checkpoint before the documentation synchronization is:
+The last fully verified checkpoint before the S3 root-matrix update is:
 
-- Commit: `7dd00c4c2532c7bd55d6086dc80aac8ea37d7b2f`
+- Commit: `3e827102394be182ac287b12b853e10868bfba7f`
 - Commit message: `Pin regular-prolongation and modular-curve dependencies`
 - Parent: `5af0a3e1d3ad0e1c655277ca7c4d5d26c7a23991`
-- GitHub Actions: [run 52299496811](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52299496811), completed successfully on that exact SHA.
+- GitHub Actions: [run 52306423755](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52306423755), completed successfully on that exact SHA.
 
 All three jobs passed. The Lean job installed the pinned local toolchain, restored the Lake cache, built the local FLT statement library and completed the axiom audit. Python 3.11 and 3.13 jobs both passed registry/source-pin/documentation validation and project tests.
 
@@ -23,7 +23,7 @@ This is the last verified code-and-audit checkpoint before this documentation-on
 
 | Registry | Count | Meaning |
 |---|---:|---|
-| External FLT source blobs | 3,685 | Exact source pins at the immutable upstream FLT snapshot. |
+| External FLT source blobs | 3,691 | Exact source pins at the immutable upstream FLT snapshot. |
 | Unique S5 source paths | 3,403 | S5 paths represented in the selected source registry. |
 | Mathlib source blobs | 115 | Selected Mathlib files pinned at the immutable external Mathlib revision. |
 
@@ -49,12 +49,12 @@ The external build, Comparator and independent-kernel sequence have not been rer
 |---|---|---|---|
 | S1 — target and exponent reduction | SOURCE_AUDITED | Exact statement, exponent 3/4 branches and prime-exponent hand-off. | Reopen only if source pins change. |
 | S2 — Frey package | SOURCE_AUDITED | Normalization, integral model, discriminant, c₄ and semistability predicate. | Do not extend this to conductor or modularity-lifting claims. |
-| S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Representation predicate, cofixed-line reduction, mod-8 branch, p = 5 descent, and p = 7/11/13 regular-prime route; selected Mazur/Eisenstein inputs. | Four recorded obligations: deeper specialised Mazur/Eisenstein imports, p = 2 valuation/critical-centre chain, and literature comparison. |
+| S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Root-contract matrix records the Mazur_Frey case split, reducible-to-cofixed bridge, p ≥ 17 wrapper, specialised Mazur/Eisenstein contract, and local p = 2 inertia/branch-swap composition. | Still partial: deeper specialised Mazur/Eisenstein inputs, p = 2 valuation/critical-centre chain, and hypothesis-by-hypothesis literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace-based modularity predicates, restricted lifting interfaces and 3–5 switch. | Three recorded obligations: deeper deformation/Hecke/patching inputs, primary-paper comparison, and exact ThreeFiveSwitch predicate boundary. |
 | S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Conductor representation, odd-prime lowering, separate p-step and selected Hecke/Cech/Proj/Néron/Frobenius/J-zero source slices through §6.144. | Forty-one machine-recorded obligations remain. AtPNewLowering/newform dependencies, other S5 branches and literature comparison remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact weight-two vanishing result, index-three calculation and weight-six norm argument. | Preserve the exact output type at the S5/S6 interface. |
 
-The six-stage status and obligations are maintained in [data/audit-status.json](data/audit-status.json). Source-audit detail is in [STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md) and [STAGE_04_06_AUDIT.md](proof_audit/STAGE_04_06_AUDIT.md).
+The S3 root matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). The six-stage status and obligations are maintained in [data/audit-status.json](data/audit-status.json). Source-audit detail is in [STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md) and [STAGE_04_06_AUDIT.md](proof_audit/STAGE_04_06_AUDIT.md).
 
 ## What the evidence does and does not establish
 
@@ -67,7 +67,7 @@ The six-stage status and obligations are maintained in [data/audit-status.json](
 
 ## Next bounded action
 
-Do **not** start another recursive import-pin batch. Build the finite S3/S4/S5 theorem-to-evidence crosswalk described in [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md): exact root declarations, hypotheses, mathematical outputs, proof-critical imported results, literature comparison, and explicit deferred dependencies.
+Do **not** start another recursive import-pin batch. Continue with the S4 theorem-to-evidence matrix under [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md). S3 root contracts are now recorded, but its lower dependencies and full literature comparison remain explicitly open.
 
 The 47 theorem modules and one definition exposed by §6.144 are retained as a deferred inventory in [data/audit-status.json](data/audit-status.json). They are not the default next operation.
 

@@ -15,7 +15,7 @@ The proof-spine review is limited to the mathematical transitions that connect:
 3. level lowering to level two (S5);
 4. the vanishing of the level-two weight-two cusp-form space (S6).
 
-S1 and S2 remain the already-audited foundation. The exact declarations are listed in [DECLARATION_MAP.md](../proof_audit/DECLARATION_MAP.md) and the detailed contracts are in [STAGE_01_03_AUDIT.md](../proof_audit/STAGE_01_03_AUDIT.md) and [STAGE_04_06_AUDIT.md](../proof_audit/STAGE_04_06_AUDIT.md).
+S1 and S2 remain the already-audited foundation. The S3 root theorem contracts are recorded in [S3_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S3_ROOT_EVIDENCE_MATRIX.md); S3 remains partial pending its lower dependencies and literature comparison. The exact declarations are listed in [DECLARATION_MAP.md](../proof_audit/DECLARATION_MAP.md) and the detailed contracts are in [STAGE_01_03_AUDIT.md](../proof_audit/STAGE_01_03_AUDIT.md) and [STAGE_04_06_AUDIT.md](../proof_audit/STAGE_04_06_AUDIT.md).
 
 ## Dependency expansion rule
 

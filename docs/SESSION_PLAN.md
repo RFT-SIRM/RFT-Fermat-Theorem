@@ -7,8 +7,8 @@ Each session must produce one bounded evidence deliverable. The aim is to close 
 | S0 | Research foundation and local target | COMPLETE | Reopen only if target or toolchain pins change. |
 | S1 | Target and exponent reduction | SOURCE_AUDITED | Preserve exact statement and divisor-exponent reduction. |
 | S2 | Frey package | SOURCE_AUDITED | Preserve normalization, integral model and semistability boundary. |
-| S3 | Residual irreducibility | PARTIALLY_SOURCE_AUDITED | Root-contract and p = 2 / specialised Mazur evidence matrix; primary-source comparison. |
-| S4 | Semistable modularity | PARTIALLY_SOURCE_AUDITED | Restricted lifting hypothesis/output matrix; primary-source comparison. |
+| S3 | Residual irreducibility | PARTIALLY_SOURCE_AUDITED | Root-contract matrix recorded in `proof_audit/S3_ROOT_EVIDENCE_MATRIX.md`; lower dependencies and primary-source comparison remain open. |
+| S4 | Semistable modularity | PARTIALLY_SOURCE_AUDITED | NEXT: restricted modularity-lifting hypothesis/output matrix; primary-source comparison. |
 | S5 | Level lowering | PARTIALLY_SOURCE_AUDITED | AtPNewLowering/newform interface and conductor-to-level-two matrix; Ribet comparison. |
 | S6 | Level-two contradiction | SOURCE_AUDITED | Confirm exact S5 output type matches the level-two vanishing theorem. |
 | R1-B | Bounded source-audit snapshot | NEXT | Evidence matrix, deferred-dependency classification, consistent docs and green CI. |
