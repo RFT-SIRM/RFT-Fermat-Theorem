@@ -35,11 +35,11 @@ Use exact pinned upstream source files to verify declaration types and proof bod
 
 The q ≡ 1 (mod P.p) formal route is now source-mapped in [S5_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md): choose q' with q' ≡ -1 (mod P.p), raise the level at q', split the q-new/q-old cases, use lower-level JZero torsion/support transfer in the q-new case, then remove q' through MazurFamilies.
 
-The next proof-critical checks are:
+The direct contract comparison is now in [S5_ROOT_EVIDENCE_MATRIX.md §10](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md):
 
-1. Compare `exists_hasLowerLevelTorsion_jZero_of_twoNewEigenformCongruence_sqf_five` with Ribet Theorem 5.3. Check the two-new hypotheses, residual Hecke module, ideal, finite-level Jacobian torsion and the output `HasLowerLevelTorsion`; do not call it an equivalent theorem without matching all fields.
-2. Compare `isResiduallyModularOfLevel_div_of_mazurFamilies` and its `mazurPrinciple_of_ne_one_of_toricDichotomy` input with Ribet Theorem 6.1. Inspect the exact two-dimensional module, its embedding into JZero torsion, inertia invariance, Frobenius determinant and toric-dichotomy assumptions.
-3. Finish the separate finite-flat/Néron/Raynaud comparison for the residual-prime `AtPNewLoweringAtUniform` path.
+1. The auxiliary q'-removal via `isResiduallyModularOfLevel_div_of_mazurFamilies` has a documented contract-level correspondence with Ribet Theorem 6.1. Do not reopen it as a broad search; reopen only to prove the exact identification of the constructed module V with the paper's `ρ_m` or resolve a concrete mismatch.
+2. The two-new helper `exists_hasLowerLevelTorsion_jZero_of_twoNewEigenformCongruence_sqf_five` is **not** identified with Ribet Theorem 5.3. Its `HasLowerLevelTorsion` output differs from Ribet's dimension-two `J₀(N)[m]` conclusion, and the formal input does not state the paper's non-modularity-at-level-N/ℓ hypothesis. The bounded next task is to establish a bridge for the exact module, maximal ideal and level, or record the precise reason they are not equivalent.
+3. Finish the separate finite-flat/Néron/Raynaud comparison for the residual-prime `AtPNewLoweringAtUniform` path; this is distinct from the q'≠p unramified case.
 4. Classify the remaining abq-fibre/reduction-surjectivity and Chebotarev/Eisenstein branches as proof-critical or deferred.
 
 The ten direct q ≡ 1 route files are SHA-pinned in the source registry and listed in PINNED_SOURCES.md §118. Do not recurse through all imports of those files. Open a further dependency only where one of the theorem-contract comparisons requires it.

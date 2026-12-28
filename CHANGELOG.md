@@ -579,3 +579,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Restored the exact `S3 root-contract matrix` anchor in `FLT-SOURCE-001.next_step`, preserving the S3/S4/S5 matrix references and the newer q ≡ 1 auxiliary-prime route description.
 - Kept the integrity test unchanged; no stage status, proof claim or audit boundary was promoted.
 - Synchronized the README, current status, roadmap, claims ledger, session plan and next-session handoff with the recorded S5 matrix and the last fully green CI baseline.
+
+
+### S5 primary-source contract comparison — 28 December 2026
+
+- Added a field-level comparison of the auxiliary q'-removal with Ribet Theorem 6.1, tracing the rank-two Hecke module, local inertia/Frobenius data, toric dichotomy and support-transfer witness through the pinned proof bodies.
+- Distinguished this q' != p unramified case from the residual-characteristic p finite-flat/Néron p-step.
+- Recorded that the two-new eigenform helper's `HasLowerLevelTorsion` output is not the dimension-two `J₀(N)[m]` conclusion of Ribet Theorem 5.3; no theorem equivalence is claimed, and the exact module/level bridge remains open.
+- Kept S5 `PARTIALLY_SOURCE_AUDITED`; no proof, replay, or stage-status claim was promoted.

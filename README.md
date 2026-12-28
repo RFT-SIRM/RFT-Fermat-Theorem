@@ -42,7 +42,7 @@ The local Lean target is aligned with Mathlib's `FermatLastTheorem` formulation 
 | S2 — Frey package | SOURCE_AUDITED | Normalization, integral model, discriminant, c₄ and semistability criterion inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Small-prime routes and selected large-prime inputs inspected; the remaining p ≥ 17 and p = 2 dependency branches and literature comparison are open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Exact modularity predicates and restricted lifting interfaces inspected; deeper patching/deformation dependencies and literature comparison are open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Conductor-level input, odd-prime lowering including the q ≡ 1 (mod p) auxiliary-prime route, residual-prime AtPNewLowering, and the S5/S6 interface inspected; exact Ribet comparisons, deeper finite-flat/Néron inputs and other proof-critical branches remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Conductor-level input, odd-prime lowering including the q ≡ 1 (mod p) auxiliary-prime route, residual-prime AtPNewLowering, and the S5/S6 interface inspected; the q'-removal has a documented contract-level match to Ribet 6.1, while the exact Ribet 5.3 bridge, residual-prime finite-flat/Néron inputs and other proof-critical branches remain open. |
 | S6 — final contradiction | SOURCE_AUDITED | The level-two weight-two vanishing argument and its exact output type inspected. |
 
 The machine-readable stage register is [data/audit-status.json](data/audit-status.json). A status of `SOURCE_AUDITED` means static inspection of pinned declarations and proof files; it does not mean a local rebuild of the external project.
@@ -63,7 +63,7 @@ The work must not continue as an unbounded sequence of import-pin batches. The S
 
 The 47 theorem modules and one definition exposed by §6.144 are preserved as a **deferred dependency frontier**, not as the automatic next task. See [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md), [ROADMAP.md](ROADMAP.md), and [docs/NEXT_SESSION.md](docs/NEXT_SESSION.md).
 
-The S3, S4 and S5 root-contract matrices and the S5/S6 output interface are recorded. The next bounded task is to compare the q ≡ 1 (mod p) auxiliary-prime route with Ribet Theorems 5.3 and 6.1, complete the separate finite-flat/Néron comparison for the residual-prime step, and classify the remaining proof-critical and deferred branches. S3, S4 and S5 remain partial wherever deeper dependencies or literature comparisons are open. The bounded source-audit snapshot is **not** a complete transitive audit, a human-readable proof, or an independent replay of the external Lean project. Those are separate workstreams.
+The S3, S4 and S5 root-contract matrices and the S5/S6 output interface are recorded. The q ≡ 1 (mod p) detour and its auxiliary q'-removal are now mapped; the latter has a contract-level comparison with Ribet 6.1, while no equivalence with Ribet 5.3 is claimed for the two-new torsion helper. The next bounded S5 work is the exact 5.3 module/level comparison, the residual-prime finite-flat/Néron/Raynaud comparison, and classification of remaining proof-critical and deferred branches. S3, S4 and S5 remain partial wherever deeper dependencies or literature comparisons are open. The bounded source-audit snapshot is **not** a complete transitive audit, a human-readable proof, or an independent replay of the external Lean project. Those are separate workstreams.
 
 ## Research architecture
 
