@@ -4739,3 +4739,20 @@ The external FLT source at `anthropics/fermats-last-theorem @ 6e837e75355538c7f8
 | `Mathlib/Algebra/Module/ZLattice/Covolume.lean` | `dcdd7b8ea7fba5b14a100d8c77d7110b1e3cc65e` | Geometry-of-numbers lattice-point counting limit used in the ideal-count asymptotic |
 
 The FLT proof-body hashes for the two degree-one wrappers and the intermediate reduction are recorded in [S5_ROOT_EVIDENCE_MATRIX.md §10.6](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md).
+## 120. Frobenius² fixed points and finite-to-toric cardinality chain
+
+All entries below are pinned to FLT revision `6e837e75355538c7f80bab5b956861e86c4eacc2`. They are the root-level proof bodies behind the finite-to-toric scalar used by the abq lower-torsion bridge. This is a source trace, not a complete transitive dependency audit or an independent Lean replay.
+
+| FLT source file | Blob SHA | Role |
+|---|---|---|
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_finite_fixedPoints_frobSp_comp_self.lean` | `facde2d179a06e515db218d3e94ae05b686fbdbb` | Néron Frobenius² fixed-point contract |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_fixedPoints_frobSp_comp_self.lean` | `db5a69d50ae485120f528d65b7e66e6389d54e33` | Reduction to modular-function-field Frobenius |
+| `P2M/Sol/S_ModularCurve_finite_fixedPoints_frobeniusPushforwardModL_comp_self.lean` | `69230148e0e4c2e80974ba7d21800178d7740779` | Finite-field embedding and Pic0/resultant fixed-point argument |
+| `P2M/Sol/S_AlgebraicCurve_Pic0_exists_monic_natCard_fixedPoints_iterate_eq_resultant_of_pushforwardAlong_frobenius.lean` | `99c8ec3c71f64ad1ca8ec60cfe28d11026001b44` | General Pic0 characteristic-polynomial/resultant proof |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_nsmul_mem_toricPts_of_mem_finPts.lean` | `bb71723d560d3a8f6f04cf0b350d8850eec91c51` | Kernel cosets, torus quotient and factorial scalar |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_and_card_le_of_kernel_coset_representatives.lean` | `772b63cbeeb924e743c5ce2aeb3dce95fb2d24cb` | Scheme-kernel and Henselian section count |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_isFinite_schemeKerStr_kerPairLaw_special_and_finrank_le.lean` | `100b7520bb7dbed659ba277bd269b8a4d86afb5e` | Torus open-and-closed immersion and special-fibre rank bound |
+| `P2M/Sol/S_AlgebraicGeometry_isFinite_schemeKerStr_and_finrank_le_of_isOpenImmersion_torus.lean` | `c0591c35a94b4555732a8d40f8aff522fec1f820` | General torus/kernel scheme calculation |
+| `P2M/Sol/S_AlgebraicGeometry_finite_and_natCard_sections_le_of_finrank_specialFibre_le.lean` | `aa91ea06f94d4c090186bc89b68b6d29b5e6a8a7` | Henselian generic-to-special fibre section bound |
+
+The theorem contracts and the full role-by-role chain are in [S5_ROOT_EVIDENCE_MATRIX.md §10.7](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md).

@@ -381,6 +381,37 @@ The two prime selectors used on the S5 root route are implemented, not open theo
 | Mathlib `Mathlib/Algebra/Module/ZLattice/Covolume.lean` | `dcdd7b8ea7fba5b14a100d8c77d7110b1e3cc65e` | Geometry-of-numbers lattice-counting limit |
 
 
+### 10.7 Frobenius² fixed points, kernel cosets and the finite-to-toric scalar
+
+**Finite fixed points are implemented.** The theorem `JZeroNeronObjectAtP.finite_fixedPoints_frobSp_comp_self` rewrites the special-fibre Frobenius operator using `frobSp_eq_frobeniusPushforwardModL`, then applies `ModularCurve.finite_fixedPoints_frobeniusPushforwardModL_comp_self`. The latter constructs the modular function field over `ZMod p`, embeds it into the algebraically closed residue-field version, identifies Frobenius on constants, and applies the generic function-field/Pic0 theorem `AlgebraicCurve.Pic0.exists_monic_natCard_fixedPoints_iterate_eq_resultant_of_pushforwardAlong_frobenius`. That theorem supplies a polynomial of degree `2g`, fixed-point finiteness and the resultant/characteristic-polynomial count. The finite-field constant-field and curve hypotheses are built in the proof; this is a source trace, not a claim that the external FLT project was independently rebuilt here.
+
+**Finite kernel-coset representatives.** In `exists_finset_kernel_coset_representatives`, the set `K` consists of special-fibre points whose two degeneracy pushforwards are both zero. The map `a` sends such a point to the second abq-fibre coordinate, transported through `ptsSp.symm`. `ribet_coords'` places `a '' K` inside the finite fixed-point set of `frobSp ∘ frobSp`; a finite set of representatives is then chosen. If two points have the same second coordinate, `ribet_coords'` also identifies their first coordinate, and `exists_torus_mul_of_abqFibre_eq` shows that they differ by multiplication by a torus point. Thus the common degeneracy kernel is covered by finitely many torus cosets.
+
+**Special-fibre scheme-kernel bound.** `isFinite_schemeKerStr_kerPairLaw_special_and_finrank_le` embeds the torus into the special-fibre common-kernel group scheme. The finite coset decomposition makes that map an open immersion; the proof also proves it is a closed immersion. The generic torus rank is `O.toricRank`, and its `m`-torsion has coordinate-algebra dimension `m^toricRank`. The generic algebraic-geometric lemma therefore gives a finite scheme kernel and a special-fibre global-section rank bound `S.card * m^toricRank`.
+
+**Lift from special fibre and kill the finite quotient.** `finite_and_card_le_of_kernel_coset_representatives` injects the characteristic-zero extending torsion points into sections of the relative kernel. Its Henselian-local-ring argument splits the locally quasi-finite scheme into a finite part and an open part, factors sections through the generic fibre, and uses the pullback square plus the special-fibre rank bound to bound their number by `S.card * m^toricRank`. Finally, `exists_nsmul_mem_toricPts_of_mem_finPts` applies the finite-subgroup factorial lemma to the quotient of the common degeneracy kernel by the toric subgroup; `pow_toricRank_le_card_toricPts` supplies the lower bound for the toric `m`-torsion. The factorial multiple therefore lands in the toric subgroup.
+
+**Classification.** These root-level finite-fixed-point, coset-representative, scheme-kernel/section-count and factorial-annihilator proof bodies are present and source-traced. Do not list them as missing S5 branches. The remaining material geometric boundary is lower: construction and comparison of the relative-Picard/DR/Čech/Igusa/Néron/Raynaud package and its component-group/finite-part fields, together with the supersingular-node and toric-rank inputs. A fully transitive lower-support audit has not been claimed.
+
+| Pinned FLT source | Blob SHA | Role |
+|---|---|---|
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_finite_fixedPoints_frobSp_comp_self.lean` | `facde2d179a06e515db218d3e94ae05b686fbdbb` | Néron Frobenius² fixed-point contract |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_fixedPoints_frobSp_comp_self.lean` | `db5a69d50ae485120f528d65b7e66e6389d54e33` | Reduction to modular-function-field Frobenius |
+| `Theorems/Thm_ModularCurve_finite_fixedPoints_frobeniusPushforwardModL_comp_self.lean` | `58c9e8f3eb8c5b602f35c278cd0d3948cb530379` | Modular-function-field fixed-point contract |
+| `P2M/Sol/S_ModularCurve_finite_fixedPoints_frobeniusPushforwardModL_comp_self.lean` | `69230148e0e4c2e80974ba7d21800178d7740779` | Finite-field embedding and Pic0/resultant argument |
+| `Theorems/Thm_AlgebraicCurve_Pic0_exists_monic_natCard_fixedPoints_iterate_eq_resultant_of_pushforwardAlong_frobenius.lean` | `616bfdeee1eb2a6bb43ef7de5f4de36f84e570c5` | General function-field/Pic0 fixed-point contract |
+| `P2M/Sol/S_AlgebraicCurve_Pic0_exists_monic_natCard_fixedPoints_iterate_eq_resultant_of_pushforwardAlong_frobenius.lean` | `99c8ec3c71f64ad1ca8ec60cfe28d11026001b44` | Characteristic polynomial, resultant and fixed-point proof body |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_nsmul_mem_toricPts_of_mem_finPts.lean` | `bb71723d560d3a8f6f04cf0b350d8850eec91c51` | Kernel cosets, torus quotient and factorial scalar |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_finite_and_card_le_of_kernel_coset_representatives.lean` | `6ddab6d8d0743f6dfd1f400ba2f66c928d9da2a7` | Néron kernel finite/cardinality contract |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_and_card_le_of_kernel_coset_representatives.lean` | `772b63cbeeb924e743c5ce2aeb3dce95fb2d24cb` | Scheme-kernel and Henselian section count |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_isFinite_schemeKerStr_kerPairLaw_special_and_finrank_le.lean` | `d77b21e57fd1f5a10d131b3d1beb3472f3243581` | Special-fibre kernel finite/rank contract |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_isFinite_schemeKerStr_kerPairLaw_special_and_finrank_le.lean` | `100b7520bb7dbed659ba277bd269b8a4d86afb5e` | Torus open-and-closed immersion and rank bound |
+| `Theorems/Thm_AlgebraicGeometry_isFinite_schemeKerStr_and_finrank_le_of_isOpenImmersion_torus.lean` | `fd0e1d89cccbdfcc3edb085ce37d697f19974b58` | General torus/kernel scheme lemma |
+| `P2M/Sol/S_AlgebraicGeometry_isFinite_schemeKerStr_and_finrank_le_of_isOpenImmersion_torus.lean` | `c0591c35a94b4555732a8d40f8aff522fec1f820` | Laurent/additive-monoid algebra kernel calculation |
+| `Theorems/Thm_AlgebraicGeometry_finite_and_natCard_sections_le_of_finrank_specialFibre_le.lean` | `c1cd6a0da83a3aac584e631f26ead07bf9352f31` | Henselian section-count contract |
+| `P2M/Sol/S_AlgebraicGeometry_finite_and_natCard_sections_le_of_finrank_specialFibre_le.lean` | `aa91ea06f94d4c090186bc89b68b6d29b5e6a8a7` | Generic-to-special fibre injection and cardinality bound |
+
+
 ### Direct source set
 
 The ten direct files for this route are SHA-pinned in [PINNED_SOURCES.md §118](../references/PINNED_SOURCES.md). Their text scans found no `sorry`, `admit`, `axiom` or `unsafe` token. This is static source evidence only; the external Lean project was not rebuilt.

@@ -621,3 +621,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Inspected the exact Mathlib pin from the external FLT manifest: the trust boundary is the Dirichlet class-number formula, geometry-of-numbers ideal-count asymptotic, and the generic Abelian theorem for L-series. Exact blob hashes are in S5 matrix §10.6 and `references/PINNED_SOURCES.md` §119.
 - Reframed the remaining S5 analytic boundary as an explicit pinned-library trust boundary; the open source work remains the lower geometric Néron/DR/Čech/Igusa/Raynaud and component-group support.
 - Preserved all S3/S4/S5 stage statuses and the 47-module §6.144 deferred frontier.
+
+### Frobenius² and finite-to-toric cardinality chain — 28 December 2026
+
+- Inspected the exact FLT proof bodies for Frobenius² fixed-point finiteness, finite kernel-coset representatives, the special-fibre scheme-kernel/rank estimate, Henselian section counting and the factorial scalar step.
+- Traced the finite fixed-point result through the modular function field over the finite residue field to the generic Pic0 characteristic-polynomial/resultant theorem.
+- Traced the common degeneracy kernel into Frobenius² fixed points using `ribet_coords'`, then to a finite union of torus cosets via the abq-fibre equality criterion.
+- Recorded the torus open-and-closed subgroup, the `S.card * m^toricRank` special-fibre rank bound, the Henselian lift to characteristic-zero sections and the factorial annihilator.
+- Removed these already-implemented root mechanisms from the open-work list; retained the lower DR/relative-Picard/Igusa/Néron/Raynaud/component-group and supersingular-node/toric-rank boundary.

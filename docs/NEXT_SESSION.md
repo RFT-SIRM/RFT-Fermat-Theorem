@@ -31,15 +31,14 @@ Read, in this order:
 
 Use exact pinned upstream source files to verify declaration types and proof bodies before making mathematical claims.
 
-## 3. Immediate task — bounded S5 geometric lower-support audit
+## 3. Immediate task — bounded S5 lower geometric support audit
 
-The q ≡ 1 route, q' removal, finite-flat characteristic-p p-step, abq-to-lower-torsion bridge and both FrobeniusDensity prime selectors are already mapped. The q'≠p removal has a contract-level Ribet 6.1 comparison; the two-new helper is not equivalent to Ribet 5.3 as stated.
+The q ≡ 1 route, q' removal, finite-flat characteristic-p p-step, abq-to-lower-torsion bridge, both FrobeniusDensity prime selectors, and degree-one analytic wrappers are source-traced. The q'≠p removal has a contract-level Ribet 6.1 comparison; the two-new helper is not equivalent to Ribet 5.3 as stated.
 
-The degree-one analytic chain is also source-traced. `summable_degOne_term` and `degOneSum_add_log_isBigO` have proof bodies in the external FLT source. Their lower dependency is the exact pinned Mathlib trust boundary: Dirichlet class-number formula, geometry-of-numbers ideal-count asymptotic, and the generic L-series Abelian theorem. See [S5_ROOT_EVIDENCE_MATRIX.md §10.6](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md) and [PINNED_SOURCES.md §119](../references/PINNED_SOURCES.md). Do not reopen these FLT wrappers as missing.
+The Frobenius² fixed-point theorem, finite kernel-coset representatives, scheme-kernel/section estimate and factorial scalar step are also implemented and source-traced; see [S5_ROOT_EVIDENCE_MATRIX.md §10.7](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md). Do not reopen these root-level mechanisms as missing.
 
-The remaining S5 source work is geometric: relative-Picard/DR/Čech/Igusa/Néron/Raynaud and component-group construction; supersingular-node/toric-rank counts; Frobenius-square fixed-point finiteness; and finite kernel-coset/section-cardinality estimates. Only inspect a lower declaration where the root proof uses a material output or where the exact classical hypothesis needs comparison.
+The remaining S5 work is lower geometric support: relative-Picard/DR/Čech/Igusa and Néron/Raynaud/component-group construction, plus supersingular-node/toric-rank inputs. Audit a deeper declaration only where it justifies a named root inference or a precise classical-hypothesis comparison. S3/S4 primary-source comparisons and material-support gates remain open. Keep the §6.144 frontier deferred; do not start recursive import-pin batches.
 
-The S3/S4 primary-source comparisons and their material lower-support gates remain open. Keep all stage statuses unchanged and the 47 theorem-module §6.144 frontier deferred; do not launch recursive import-pin batches.
 ## 4. Dependency rule
 
 Only open a deeper dependency when it is necessary to justify a named inference or to resolve a real mismatch in a root theorem's hypotheses or output. Routine algebraic, sheaf, scheme and Mathlib infrastructure may remain at the pinned external trust boundary when its exact result is not itself a mathematical hinge in the FLT argument.
