@@ -557,3 +557,8 @@ The direct definition import required by `IsRegularLocalRing.depth_self_eq_ringK
 ## S5 associated-prime DVR radical-colon and determinant support (§6.103)
 
 The radical-to-exact colon conversion is a local lemma in the already-pinned associated-prime/DVR proof solution, derived from Noetherianity by choosing the least power of the maximal ideal contained in the colon ideal. The determinant-trick/integrality step is Mathlib `isIntegral_of_smul_mem_submodule` from `Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean`; the principal-maximal-ideal-to-DVR criterion is `IsDiscreteValuationRing.TFAE` from `Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean`. Both Mathlib files are pinned at the external FLT Mathlib revision. The selected DVR localization solution imports the already-pinned associated-prime DVR theorem wrapper; no additional direct custom theorem import was found. Broader DVR and Mathlib transitive closure remain open.
+
+
+## S5 polynomial Henselian regular-local criterion (§6.104)
+
+Section 6.104 adds six theorem/solution pairs (12 exact pins) for the selected polynomial regular-local criterion over a Henselian DVR and five direct helpers. Their source contracts retain formal smoothness, formal unramifiedness, essential finite type and residue-field compatibility. The three additional direct support wrappers—smooth-point Hensel lifting, regular-local domain and complete orthogonal idempotents—were already pinned. No unpinned direct custom theorem or definition import remains in the selected solution headers. Broader standard-smooth/Henselian lifting and Mathlib transitive dependencies remain open; no external Lean replay is claimed.

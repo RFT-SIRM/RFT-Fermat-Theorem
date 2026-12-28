@@ -225,3 +225,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Pinned the two exact external Mathlib source files for the finite-submodule integrality criterion used as the determinant trick and for `IsDiscreteValuationRing.TFAE`, at Mathlib revision `db584cd6d46c92f209a44c0f1c829460d327499d`.
 - Rechecked the associated-prime and DVR-localization theorem/solution pairs; the selected localization solution's direct custom theorem import is already pinned.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; broader DVR/Mathlib transitive closure and the remaining proof, literature and replay gates remain open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.104)
+
+- Added six theorem-wrapper/solution pairs (12 exact pins) for the selected polynomial regular-local criterion over a Henselian DVR and five direct proof dependencies.
+- Covered unique Henselian section/kernel-span, regular-local quotient under a split DVR map, dimension-at-most-one regular-local domain/normality, Henselianity of finite local extensions, and the regular-local quotient criterion outside the square of the maximal ideal and all minimal primes.
+- Verified that the selected solution headers import no unpinned direct custom theorem or definition; the additional Henselian smooth-point, regular-local domain and complete-idempotent wrappers were already pinned.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; general standard-smooth/Henselian lifting, deeper Mathlib, literature and external Lean replay remain open.
