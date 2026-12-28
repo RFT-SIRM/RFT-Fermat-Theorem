@@ -304,3 +304,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Closed the selected direct dependency graph through PrimeSpectrum fibre/idempotent correspondences, faithfully-flat equalizer/base-change, formally-unramified integer points and the NumberField rank-one support; reused the already pinned DescentCofaces definition.
 - Inspected all ten solution bodies at the exact upstream snapshot; no `sorry`, `admit` or local `axiom` declaration was found.
 - Kept the larger geometric faithfully-flat module/line-bundle/Picard descent consumers, general fppf descent, relative-group-law chart gluing, deeper Mathlib transitive foundations and external Lean 4.33.1 replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.114)
+
+- Added three theorem-wrapper/solution pairs (six exact pins) directly imported by the geometric faithfully-flat cocycle-descent solution.
+- Closed the selected tensor equalizer, descent-datum comparison and graded-algebra base-change lift support. The equalizer solution reuses the §6.113 faithfully-flat equalizer-locus base-change pin.
+- Inspected the three solution bodies and found no `sorry`, `admit` or local `axiom` declaration.
+- Kept the geometric root theorem, its twelve other theorem imports, three custom definitions, section-ring/Proj construction, invertible-module/Picard descent and external Lean replay open.

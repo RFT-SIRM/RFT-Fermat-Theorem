@@ -10,7 +10,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 1. Inspect live branch HEAD and latest Actions runs.
 2. Read README.md, CURRENT_STATUS.md, ROADMAP.md and this handoff.
 3. Open exact pinned external source files before making mathematical claims.
-4. §§6.110–6.113 close the selected fppf action/kernel-pair quotient, commutative relative-group-law section sheaf, Amitsur-triviality section-existence graph, and one faithfully-flat DescentCofaces cocycle/coboundary slice. The Amitsur theorem remains conditional on its stated triviality hypothesis; next address the larger geometric faithfully-flat module/line-bundle/Picard descent consumers, then full relative-group-law open-overlap/cocycle chart gluing, deeper Mathlib transitive foundations, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature comparison and external Lean replay.
+4. §§6.110–6.114 close selected fppf quotient/sheaf and two separate faithfully-flat descent source slices. §6.112 remains conditional on its stated Amitsur-triviality hypothesis; §§6.113–6.114 close only the algebraic coface/coboundary path and three tensor/graded-algebra dependencies of the larger geometric descent consumer. Continue its remaining section-ring/Proj/invertible-module/Picard imports, then the full relative-group-law open-overlap/cocycle chart proof, deeper Mathlib transitive foundations, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature comparison and external Lean replay.
 5. Inspect the exact diff before each source update.
 
 ## Verified foundation
@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.113: `fd99afdbef0261dea258a6828fe13471fe565102`, Actions run [52260738283](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52260738283) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
+- Last verified green baseline before §6.114: `f1bfcf4547224deb8f06b47d347b84ae0af90365`, Actions run [52261963351](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52261963351) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -242,3 +242,10 @@ Section 6.113 adds ten theorem/solution pairs (20 exact source pins) for `Algebr
 The selected direct import graph covers four PrimeSpectrum fibre/idempotent helpers, two faithfully-flat Module helpers, an equalizer-locus base-change theorem, a formally-unramified integer-point criterion and the NumberField rank-one support. All 20 blobs are pinned at the exact external snapshot; the pre-existing `Def_Algebra_DescentCofaces` pin is reused. No unsafe declaration tokens were found in the ten inspected solution bodies. This is source inspection, not an external Lean 4.33.1 replay.
 
 Next inspect the larger geometric `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle` consumer and its line-bundle/Picard dependencies. Do not mark the whole module/line-bundle descent branch closed based on this algebraic coface criterion. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## 40. Geometric faithfully-flat descent tensor and graded-algebra support (§6.114)
+
+Section 6.114 pins three direct theorem dependencies of `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle`: the faithfully-flat graded tensor equalizer; the tensor descent-datum comparison identity from pure tensors; and the graded-algebra tensor-product lift from componentwise base-change. Their three theorem wrappers and three solutions have exact blob-SHA matches at the upstream snapshot. The equalizer solution reuses the `Module.FaithfullyFlat.isBaseChange_eqLocus_of_descentDatum` theorem pinned in §6.113; the other two solution bodies contain no direct custom theorem/definition imports. No unsafe declaration tokens were found in the inspected solutions.
+
+This does not close the root geometric descent theorem. Its solution still has twelve other direct theorem imports and three custom definitions not yet pinned. The root's section-ring/Proj construction, invertible-module descent, and RelativePicard dependencies remain open. Next continue from the remaining direct imports, preserving the exact root hypotheses. S5 remains PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay is claimed.

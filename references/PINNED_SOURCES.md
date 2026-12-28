@@ -3759,3 +3759,17 @@ These 20 theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last-t
 | `P2M/Sol/S_Algebra_FormallyUnramified_nonempty_ringHom_int.lean` | `9e2fa5304fedaa651e57018f68b6c75eeb09eda4` | S5 §6.113 formally-unramified integer-point criterion (proof) |
 | `Theorems/Thm_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean` | `e9bb600495a747fb0af359804d6a8e9358ff6d12` | S5 §6.113 NumberField rank-one criterion under universal unramifiedness (theorem wrapper) |
 | `P2M/Sol/S_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean` | `f0ccf44dd302229daf818ec36755f059fe254c64` | S5 §6.113 NumberField rank-one criterion under universal unramifiedness (proof) |
+
+
+## 88. Geometric faithfully-flat descent tensor and graded-algebra support (§6.114)
+
+These six theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. Each theorem is a direct import of the solution for `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle`. The equalizer solution reuses the §6.113 pin for `Module.FaithfullyFlat.isBaseChange_eqLocus_of_descentDatum`; the other two solutions have no direct custom theorem/definition imports.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_Algebra_bijective_tensorProduct_equalizer_of_faithfullyFlat_of_cocycle.lean` | `c6a9cdea7e284b398ed9dab4bc26d0aff01eb7af` | S5 §6.114 geometric faithfully-flat descent support: graded tensor equalizer under a cocycle (theorem wrapper) |
+| `P2M/Sol/S_Algebra_bijective_tensorProduct_equalizer_of_faithfullyFlat_of_cocycle.lean` | `8fa137c28e2785663bf2310943e875740b563cf2` | S5 §6.114 geometric faithfully-flat descent support: graded tensor equalizer under a cocycle (proof; imports §6.113 equalizer-locus base change) |
+| `Theorems/Thm_Algebra_TensorProduct_descent_datum_trans_symm_of_apply_tmul.lean` | `98ed5590e6d0d8d7cf5ce544146eb4e83a3123e1` | S5 §6.114 tensor descent-datum comparison identity from pure tensors (theorem wrapper) |
+| `P2M/Sol/S_Algebra_TensorProduct_descent_datum_trans_symm_of_apply_tmul.lean` | `0dfae81be08cbdebbb2916f37e579fffd9073514` | S5 §6.114 tensor descent-datum comparison identity from pure tensors (proof) |
+| `Theorems/Thm_GradedAlgebra_bijective_tensorProduct_lift_of_forall_isBaseChange.lean` | `7ef27223bd0438d7b043c4a5ca8552ef8deede4f` | S5 §6.114 graded-algebra tensor-product lift from componentwise base-change (theorem wrapper) |
+| `P2M/Sol/S_GradedAlgebra_bijective_tensorProduct_lift_of_forall_isBaseChange.lean` | `907712d6983a68ad7f7bf068398f68e549048997` | S5 §6.114 graded-algebra tensor-product lift from componentwise base-change (proof) |
