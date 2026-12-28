@@ -587,3 +587,12 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Distinguished this q' != p unramified case from the residual-characteristic p finite-flat/Néron p-step.
 - Recorded that the two-new eigenform helper's `HasLowerLevelTorsion` output is not the dimension-two `J₀(N)[m]` conclusion of Ribet Theorem 5.3; no theorem equivalence is claimed, and the exact module/level bridge remains open.
 - Kept S5 `PARTIALLY_SOURCE_AUDITED`; no proof, replay, or stage-status claim was promoted.
+
+
+### S5 residual-characteristic finite-flat comparison — 28 December 2026
+
+- Inspected the exact `IsPeuRamifieeAt` definition and the Frey-specific lemma that supplies p-divisibility of the p-adic discriminant valuation.
+- Confirmed that the residual-characteristic p-step uses semistability and constructs a finite, flat, cocommutative Hopf model over `GaloisRep.ratLocalizedAt p` (the ring ℤ_(p)); its algebra-valued points are Galois-equivariantly and additively identified with E[p].
+- Traced that model into the finite-flat rank-two Hecke-torsion theorem, the lower-level JZero torsion witness and the Np→N residual-modularity transfer under p²∤M.
+- Distinguished the finite-at-p route from the q'≠p unramified route. The external declarations use ℤ_(p); base change to ℤ_p is the standard finite-flat base-change, not a literal restatement in the source declaration.
+- Bounded the Ribet 5.3 comparison as a contract mismatch: the two-new helper is not described as an equivalent theorem. S5 remains PARTIALLY_SOURCE_AUDITED; deeper Néron/Raynaud and abq-fibre/Chebotarev branches remain open.

@@ -159,7 +159,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "The q ≡ 1 (mod P.p) route is source-mapped through q' selection, level raising, the q-new/q-old split, JZero torsion/support transfer and final q' removal through MazurFamilies. Next, compare the two-new eigenform to HasLowerLevelTorsion contract with Ribet Theorem 5.3 and the MazurPrinciple/toric-dichotomy contract with Theorem 6.1. Then complete the finite-flat/Néron comparison for AtPNewLoweringAtUniform and classify the abq-fibre/Chebotarev branches. Do not process the 47-module §6.144 frontier as a batch.",
+      "next_action": "The q ≡ 1 auxiliary-prime route and q'-removal are source-mapped; the q'-removal has a contract-level comparison with Ribet 6.1. The two-new eigenform/HasLowerLevelTorsion helper has a documented contract mismatch with Ribet 5.3 and is not claimed equivalent. The residual-characteristic p-step is source-mapped through IsPeuRamifieeAt, the finite-flat E[p] Hopf model over ℤ_(p), and the JZero lower-level Hecke-torsion transfer; do not treat it as an unramified q≠p case. Next classify the abq-fibre/reduction-surjectivity and Chebotarev/Eisenstein branches as proof-critical or deferred, then finish S3/S4 primary-source comparisons. Keep S5 PARTIALLY_SOURCE_AUDITED and do not process the 47-module §6.144 frontier as a batch.",
       "source_paths": [
         "Definitions/Def_Algebra_DescentCofaces.lean",
         "Definitions/Def_AlgebraicCurve_AdelicIndex.lean",

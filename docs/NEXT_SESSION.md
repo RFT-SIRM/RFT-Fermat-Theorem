@@ -3,7 +3,8 @@
 **Snapshot:** 28 December 2026  
 **Repository:** https://github.com/RFT-SIRM/RFT-Fermat-Theorem  
 **Branch:** `main`  
-**Last fully green checkpoint before the q ≡ 1 route update:** `ee5fce6ae6a1cf489abbca8191446d43a153da78`  
+**Current verified main HEAD:** `d9b657bc8cde6c8b9c89deef4fc48a7b89973936`  
+**Latest integrity CI:** [run 52334370838 — success on the exact HEAD](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52334370838)  
 **External source:** `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`  
 **External Mathlib:** `db584cd6d46c92f209a44c0f1c829460d327499d`
 
@@ -11,11 +12,9 @@ This is the operational handoff. Historical section notes remain in [CHANGELOG.m
 
 ## 1. Verify the live state first
 
-At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA. Do not assume the checkpoint above is still HEAD. The last fully green baseline before the q ≡ 1 route update was `ee5fce6`; Actions run [52328762936](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52328762936) passed on that exact commit.
+At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA; the current documented checkpoint is `d9b657bc8cde6c8b9c89deef4fc48a7b89973936`, with run [52334370838](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52334370838) successful on that exact commit.
 
-That run passed the local Lean target/statement bridge and axiom audit, plus both Python 3.11 and 3.13 registry/source-pin/documentation/test jobs. It did not rebuild the external FLT Lean 4.33.1 project.
-
-The later q ≡ 1 route commit `f85e6ad` added ten exact pins and updated the S5 matrix. Its registry validator and Lean job passed, but the two Python jobs failed on one assertion requiring the literal anchor `S3 root-contract matrix` in `FLT-SOURCE-001.next_step`. The claim wording is corrected in the current change; do not weaken or delete the test. Verify the exact CI run on the new `main` head before proceeding.
+All three jobs passed: local Lean target/statement bridge and axiom audit, plus Python 3.11 and 3.13 registry/source-pin/documentation/test checks. The original Python regression on `f85e6ad` was fixed by restoring the required claim-record phrase; the test itself was not weakened. The subsequent S5 comparison and claims-ledger restoration commits also passed all three jobs. The workflow does not rebuild the external FLT Lean 4.33.1 project.
 
 ## 2. Read the current source of truth
 
@@ -31,18 +30,17 @@ Read, in this order:
 
 Use exact pinned upstream source files to verify declaration types and proof bodies before making mathematical claims.
 
-## 3. Immediate task — finish the S5 literature comparison
+## 3. Immediate task — classify the remaining S5 support branches
 
-The q ≡ 1 (mod P.p) formal route is now source-mapped in [S5_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md): choose q' with q' ≡ -1 (mod P.p), raise the level at q', split the q-new/q-old cases, use lower-level JZero torsion/support transfer in the q-new case, then remove q' through MazurFamilies.
+The q ≡ 1 (mod P.p) route is mapped in [S5_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md): choose q' ≡ -1 (mod P.p), raise the level at q', split the q-new/q-old cases, transfer lower-level JZero torsion/support, then remove q' through MazurFamilies.
 
-The direct contract comparison is now in [S5_ROOT_EVIDENCE_MATRIX.md §10](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md):
+The local comparisons now recorded are:
 
-1. The auxiliary q'-removal via `isResiduallyModularOfLevel_div_of_mazurFamilies` has a documented contract-level correspondence with Ribet Theorem 6.1. Do not reopen it as a broad search; reopen only to prove the exact identification of the constructed module V with the paper's `ρ_m` or resolve a concrete mismatch.
-2. The two-new helper `exists_hasLowerLevelTorsion_jZero_of_twoNewEigenformCongruence_sqf_five` is **not** identified with Ribet Theorem 5.3. Its `HasLowerLevelTorsion` output differs from Ribet's dimension-two `J₀(N)[m]` conclusion, and the formal input does not state the paper's non-modularity-at-level-N/ℓ hypothesis. The bounded next task is to establish a bridge for the exact module, maximal ideal and level, or record the precise reason they are not equivalent.
-3. Finish the separate finite-flat/Néron/Raynaud comparison for the residual-prime `AtPNewLoweringAtUniform` path; this is distinct from the q'≠p unramified case.
-4. Classify the remaining abq-fibre/reduction-surjectivity and Chebotarev/Eisenstein branches as proof-critical or deferred.
+1. **Auxiliary q'-removal:** contract-level correspondence with Ribet Theorem 6.1. The only optional follow-up is the explicit identification of the constructed two-dimensional module V with the paper's `ρ_m`; do not reopen the source branch broadly.
+2. **Two-new torsion helper:** its `HasLowerLevelTorsion` conclusion and hypotheses differ from Ribet Theorem 5.3's dimension-two `J₀(N)[m]` conclusion and non-lower-modularity hypothesis. The matrix records this as a non-equivalence boundary. Do not pursue an artificial theorem bridge unless a named root-transition inference requires it.
+3. **Residual-characteristic p-step:** `IsPeuRamifieeAt` plus semistability constructs a finite-flat Hopf model of E[p] over ℤ_(p), used in the JZero lower-torsion and Np→N transfer. This is the finite-at-p route, not the q'≠p unramified route. The direct theorem contracts and source blobs are listed in §10.3 of the S5 matrix. The deeper Néron/Raynaud support graph remains partial and should be reopened only for a proof-critical transition.
 
-The ten direct q ≡ 1 route files are SHA-pinned in the source registry and listed in PINNED_SOURCES.md §118. Do not recurse through all imports of those files. Open a further dependency only where one of the theorem-contract comparisons requires it.
+The next S5 task is to classify the both-degeneracy-pushforwards-zero abq-fibre/reduction-surjectivity branch and the Chebotarev/Eisenstein prime-selection branch as proof-critical or deferred. Keep the 47 theorem modules and one definition exposed by §6.144 deferred; do not turn them into a batch. The S3/S4 primary-source comparisons and their material lower support gates remain open.
 
 ## 4. Dependency rule
 

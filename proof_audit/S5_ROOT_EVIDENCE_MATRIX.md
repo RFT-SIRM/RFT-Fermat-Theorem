@@ -196,21 +196,27 @@ Ribet's paper states the relevant level-lowering conditions in two forms:
 
 ### 8.1 The formal residual-prime step
 
-In the Frey application the lowered prime and residual characteristic coincide: q=ℓ=P.p. Since P.p≥5, ℓ is odd, and q=0 in ZMod(P.p), hence q is not 1 modulo ℓ. The formal AtPNewLowering predicate carries irreducibility and the peu-ramifiée local datum; the existing S5 dependency map traces that datum into the finite-flat Hopf model and Néron-model construction. This is the intended characteristic-p/finite-at-p comparison with Ribet Theorem 6.1.
+In the Frey application the lowered prime and residual characteristic coincide: q=ℓ=P.p. Since P.p≥5, ℓ is odd, and q=0 in ZMod(P.p), hence q is not 1 modulo ℓ. The local condition is not an unramifiedness assertion.
 
-The exact finite-flat group-scheme realization is a material mathematical hinge. The dependency map records its construction; the full line-by-line comparison of every formal field and every cited Néron/Raynaud input with Ribet's hypotheses remains open.
+The formal definition is exact:
+`WeierstrassCurve.IsPeuRamifieeAt W p ℓ := (p : ℤ) ∣ padicValRat ℓ W.Δ`.
+In the p-step, ℓ=p=P.p. The Frey-specific theorem `FreyCurve.isPeuRamifieeAt_odd_of_integralForm` obtains it from divisibility of the p-adic valuation of the integral Frey discriminant. The p-step also supplies the semistable-model condition, nonzero discriminant, residual irreducibility and p≥5.
+
+The finite-flat object is now visible at the root-contract level, not merely in the dependency-map label. `WeierstrassCurve.exists_finiteFlat_prolongation_torsion_of_semistable_of_isPeuRamifieeAt` constructs a commutative Hopf algebra H over `GaloisRep.ratLocalizedAt p`, finite and flat over that base, cocommutative, whose algebra-valued points over the algebraic closure are identified with the geometric p-torsion of W, compatibly with addition and Galois action. The base `ratLocalizedAt p` is defined as the subring of ℚ whose denominators are coprime to p, i.e. ℤ_(p). Base change along ℤ_(p) → ℤ_p preserves the finite-flat Hopf structure and gives the corresponding finite-flat local group scheme over ℤ_p. This is the formal finite-at-p datum; it is not inferred from unramifiedness.
+
+The level-descent theorem then assumes p|M and p²∤M and concludes residual modularity at M/p. In the Frey p-step, p∤M₀ gives p²∤(M₀p), so the theorem applies to the p-new representation at level M₀p. Its proof obtains lower-level Hecke torsion on JZero(M₀) from the finite-flat/rank-two Hecke-torsion theorem and converts the resulting eigenvector into residual modularity at M₀.
+
+**Comparison result:** the formal p-step supplies the correct kind of finite-flat p-torsion model required for Ribet's finite-at-p hypothesis in Theorem 6.1, while the paper's q=ℓ=p congruence condition is automatic. The declaration itself is over ℤ_(p), not literally over ℤ_p; the comparison uses the standard finite-flat base-change to ℤ_p. The deeper Tate/Kummer and Néron/Raynaud proof graph beneath the JZero torsion transfer remains only partially audited.
 
 ### 8.2 The formal odd-prime q≠P.p step
 
-For q≠P.p, unramifiedness is the local finite condition at q in the usual residue-characteristic-distinct setting. When q is not 1 modulo P.p, Ribet's Theorem 6.1 supplies the directly corresponding lowering criterion. When q is 1 modulo P.p, that theorem's congruence condition does not apply; the formal source uses its separate CastEqOneDescent/toric-Hecke route. The exact identification of this branch with Ribet's Theorem 5.3 and the broader Theorem 1.1 hypotheses has not yet been established line by line.
-
-This is a concrete remaining comparison task, not a reason to flatten the two source branches into one generic statement.
+For q≠P.p, unramifiedness is the local finite condition at q in the usual residue-characteristic-distinct setting. When q is not 1 modulo P.p, Ribet's Theorem 6.1 supplies the directly corresponding lowering criterion. When q is 1 modulo P.p, that theorem's congruence condition does not apply; the formal source uses its separate CastEqOneDescent/toric-Hecke route. The two-new torsion helper's contract difference from Ribet Theorem 5.3 is recorded in §10.1; do not advertise it as an equivalent statement. The broader comparison with every hypothesis of Ribet Theorem 1.1 remains bounded by the explicit local conditions and branches recorded above.
 
 ## 9. Remaining acceptance boundary
 
 This matrix closes the root theorem contracts and the inspected transition logic. It does **not** close:
 
-- the full Tate/Kummer finite-flat and Néron-model proof graph beneath AtPNewLoweringAtUniform;
+- the deeper Tate/Kummer and Néron/Raynaud proof graph below the inspected finite-flat Hopf prolongation and JZero lower-torsion transfer;
 - the full proof arguments in the q≡1 and q≠1 residual-modularity division branches, including toric/Hecke and CastEqOneDescent support;
 - the both-degeneracy-pushforwards-zero abq-fibre/reduction-surjectivity branch;
 - the complete Chebotarev/Eisenstein prime-selection and Ribet/Néron-model hypothesis comparison;
@@ -248,7 +254,7 @@ The formal helper `exists_hasLowerLevelTorsion_jZero_of_twoNewEigenformCongruenc
 
 `HasLowerLevelTorsion` is not the dimension-two conclusion of Ribet 5.3: by definition it gives a nonzero element y of the lower-level Jacobian annihilated by m (in the encoded natural-cast and Hecke-difference sense) away from S. In the proof, nontrivial m-torsion for the two-new eigenform is obtained through `CerednikDrinfeld.mTorsionNeBot_of_isTwoNewEigenformIdeal`; the remaining argument uses the residual-representation decomposition, inertia/toric bounds and a cardinality contradiction. The formal helper does not assume Ribet's explicit “not modular at N/ℓ” hypothesis and does not conclude `dim_{T/m} J₀(N)[m] = 2`. Its q and q' are auxiliary primes in the q ≡ 1 detour, not the residual prime p in the separate AtPNewLowering step.
 
-**Comparison result:** the two statements have a related lower-level Hecke-torsion role, but they are not equivalent theorem contracts as currently encoded. A precise bridge would still have to identify the same Hecke algebra and maximal ideal, match the Jacobian level and residual module, and derive or replace Ribet's non-modularity-at-the-lowered-level hypothesis. Those identifications are not established by the inspected wrapper and proof body; Theorem 5.3 remains an open comparison item.
+**Comparison result:** this is a contract mismatch, not an unfinished equivalence proof. The formal helper is a specialised internal lemma for the auxiliary q ≡ 1 detour; its output type and hypotheses are not Ribet Theorem 5.3. The S5 route does not assert that this helper is a Lean restatement of Theorem 5.3. Reopen the comparison only if a named root-transition inference actually requires Ribet's dimension-two statement or a direct bridge to it.
 
 ### 10.2 Ribet Theorem 6.1: the auxiliary q' lowering contract
 
@@ -262,7 +268,33 @@ Its `htoric` package is also constructed in the route, not left as an unexplaine
 
 **Comparison result:** the auxiliary q'-removal has a substantive contract-level correspondence with Ribet 6.1: odd residual characteristic p, irreducibility of W's residual representation, q' ≠ p, finite-at-q' represented by unramifiedness/inertia-triviality, q' not congruent to 1 modulo p, and descent of the level. The Lean proof additionally exposes the rank-two module, Hecke compatibility, Frobenius determinant, toric dichotomy and support-transfer mechanisms as explicit data. This is a proof-level implementation of the relevant Mazur argument, not a claim that the formal wrapper is literally identical to Ribet's theorem statement; the identification of its constructed V with the paper's `ρ_m` should remain explicit in any final comparison.
 
-The q ≡ 1 branch is therefore now mapped through its auxiliary-prime construction and the q'-removal's Ribet 6.1 obligations. The open S5 literature items are the exact Ribet 5.3 bridge, the residual-characteristic p finite-flat/Néron/Raynaud comparison in AtPNewLowering, and the named remaining proof-critical branches; no transitive import closure is implied.
+The q ≡ 1 branch is mapped through its auxiliary-prime construction and the q'-removal's Ribet 6.1 obligations. The residual-characteristic p-step is also mapped through the explicit finite-flat Hopf prolongation and lower-level Hecke-torsion transfer. The two-new helper is not treated as a Ribet 5.3 equivalent. The remaining S5 work is to classify the abq-fibre/reduction-surjectivity and Chebotarev/Eisenstein branches as proof-critical or deferred, and to inspect deeper Néron/Raynaud support only if the root-transition matrix identifies a material inference. No transitive import closure is implied.
+
+### 10.3 The residual-characteristic p-step: finite-flat prolongation
+
+The local predicate `IsPeuRamifieeAt` is defined by divisibility of the p-adic discriminant valuation; it is not a claim of unramifiedness. The Frey lemma `isPeuRamifieeAt_odd_of_integralForm` derives this input from the integral Frey discriminant. The predicate `FreyPackage.MazurPrincipleAtPStep` states the p-step abstractly: for M>0 with p∤M, residual irreducibility and modularity at Mp imply modularity at M.
+
+The public level-descent theorem `WeierstrassCurve.isResiduallyModularOfLevel_div_of_isPeuRamifieeAt_of_five_le` has the exact hypotheses p prime, p≠2, 5≤p, semistability at p, residual irreducibility, `IsPeuRamifieeAt W p p`, 0<M, p|M, p²∤M, and residual modularity at level M. Its output is residual modularity at M/p. The Frey solution writes M=M₀p; p∤M₀ yields p²∤M, and the theorem removes p.
+
+The local finite-flat input is constructive. `exists_finiteFlat_prolongation_torsion_of_semistable_of_isPeuRamifieeAt` returns a commutative finite flat cocommutative Hopf algebra over `GaloisRep.ratLocalizedAt p`, with its algebra-valued points Galois-equivariantly and additively identified with E[p]. In the source, `ratLocalizedAt p` is the subring `{x : ℚ | x.den.Coprime p}`, namely ℤ_(p). Its finite-flat Hopf model can be base-changed to ℤ_p; the declaration itself should be quoted with its actual ℤ_(p) base. The lower-torsion theorem feeds this model, together with a two-dimensional Hecke module and its inertia/determinant data, into the finite-flat rank-two Hecke-torsion result, producing `HasLowerLevelTorsion` on JZero(M₀). The p-step proof then recovers residual modularity from the lower-level Hecke eigenvector.
+
+**Comparison boundary:** this constructs the finite-flat local p-torsion datum relevant to Ribet Theorem 6.1, rather than using the q≠p unramified criterion. The formal source-level route is inspected through the JZero lower-torsion output; deeper Tate/Kummer and Néron/Raynaud inputs underneath that output are not claimed as a complete transitive audit.
+
+| Direct p-step source | Upstream blob SHA |
+|---|---|
+| `Definitions/Def_WeierstrassCurve_PeuRamifiee.lean` | `f34f7580a3a22aa09cdc3a5ef869bb48ba7c44e4` |
+| `Definitions/Def_GaloisRep_Flat.lean` | `a72d8d467c48eedb603d4147e8cd8142817ee8cd` |
+| `Definitions/Def_FreyPackage_MazurPrincipleAtPStep.lean` | `16e84fdff4b7a5bf58fb2a37d10f4c29820d945a` |
+| `Theorems/Thm_FreyCurve_isPeuRamifieeAt_odd_of_integralForm.lean` | `4d299958be071bc62a9757a1bf57a8200558b8c5` |
+| `P2M/Sol/S_FreyPackage_mazurPrincipleAtPStep.lean` | `f55474b5c945e20b78b2eae123f7bd52b0f30d0e` |
+| `Theorems/Thm_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_semistable_of_isPeuRamifieeAt.lean` | `6f98e1835d0a4acdc047f952ac46292d5e601b7d` |
+| `P2M/Sol/S_WeierstrassCurve_exists_finiteFlat_prolongation_torsion_of_semistable_of_isPeuRamifieeAt.lean` | `fa4521e36c21ab065b9eb7758d0e61271a8dec88` |
+| `Theorems/Thm_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isPeuRamifieeAt_of_five_le.lean` | `0549f60a55fb291a9a0c807bf2a4b9c474b8cbc0` |
+| `P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_isPeuRamifieeAt_of_five_le.lean` | `17d83a76178b2dcc79cb17e43522725b4e1c1e8d` |
+| `Theorems/Thm_ModularCurve_hasLowerLevelTorsion_jZero_of_isPeuRamifieeAt_of_five_le.lean` | `630fd9e6b1d355eae17ab30c6469e4a54b34488e` |
+| `P2M/Sol/S_ModularCurve_hasLowerLevelTorsion_jZero_of_isPeuRamifieeAt_of_five_le.lean` | `80aae5c809f3fb81c16578a7ef7ebbf08d8e8d8b` |
+
+These blob values were fetched at the immutable external source revision shown at the top of this matrix. This is a static source comparison, not an external Lean 4.33.1 replay.
 
 ### Direct source set
 
