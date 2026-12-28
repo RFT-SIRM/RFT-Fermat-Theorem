@@ -233,3 +233,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Covered unique Henselian section/kernel-span, regular-local quotient under a split DVR map, dimension-at-most-one regular-local domain/normality, Henselianity of finite local extensions, and the regular-local quotient criterion outside the square of the maximal ideal and all minimal primes.
 - Verified that the selected solution headers import no unpinned direct custom theorem or definition; the additional Henselian smooth-point, regular-local domain and complete-idempotent wrappers were already pinned.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; general standard-smooth/Henselian lifting, deeper Mathlib, literature and external Lean replay remain open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.105)
+
+- Added six theorem-wrapper/solution pairs and one missing solution body for a previously pinned wrapper (13 exact source pins) beneath the Neron-glue chart/overlap proof path.
+- Covered the inertia-fixed DVR subring, valuation/inertia equivalences, the maximal ideal and inertia subgroup in finite Galois rings of integers, closed-range section lifting from generic-graph closure, smooth DVR stalks and normality of smooth/etale prime localizations.
+- The selected proof bodies introduce no new unpinned direct custom theorem or definition import; their remaining direct dependencies are in the existing registry or this section.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; deeper Mathlib scheme gluing, relative-group-law correction/overlap, original chart-model, literature and external Lean replay remain open.

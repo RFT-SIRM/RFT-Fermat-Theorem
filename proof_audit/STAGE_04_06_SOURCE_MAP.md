@@ -562,3 +562,8 @@ The radical-to-exact colon conversion is a local lemma in the already-pinned ass
 ## S5 polynomial Henselian regular-local criterion (§6.104)
 
 Section 6.104 adds six theorem/solution pairs (12 exact pins) for the selected polynomial regular-local criterion over a Henselian DVR and five direct helpers. Their source contracts retain formal smoothness, formal unramifiedness, essential finite type and residue-field compatibility. The three additional direct support wrappers—smooth-point Hensel lifting, regular-local domain and complete orthogonal idempotents—were already pinned. No unpinned direct custom theorem or definition import remains in the selected solution headers. Broader standard-smooth/Henselian lifting and Mathlib transitive dependencies remain open; no external Lean replay is claimed.
+
+
+## S5 Neron chart-overlap, inertia and smooth-stalk source dependencies (§6.105)
+
+Section 6.105 adds six complete theorem/solution pairs plus the missing solution body for one already-pinned wrapper (thirteen exact pins) beneath the existing Neron-glue chain. This covers the inertia-fixed DVR subring and valuation/inertia equivalences, the maximal ideal and inertia subgroup in a finite Galois ring of integers, prime-localized domain/normality of smooth and etale algebras, and section lifting from a local Spec-stalk. The selected proof headers have no unpinned direct custom theorem or definition imports. This closes the selected direct import frontier only; deeper Mathlib scheme-gluing/pullback and relative-group-law correction/overlap proof graphs remain open.

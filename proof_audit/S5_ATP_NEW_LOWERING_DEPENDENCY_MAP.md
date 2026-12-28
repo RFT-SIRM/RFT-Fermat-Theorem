@@ -1665,3 +1665,12 @@ The selected polynomial regular-local theorem assumes a Henselian DVR with a cho
 The source chain pins the root theorem and five recursive helpers: unique Henselian section/kernel-span; regular-local quotient by a split image of a DVR uniformizer; regular-local domain and normality in dimension at most one; Henselianity of a finite local extension; and the regular-local quotient criterion for an element in the maximal ideal but outside its square and every minimal prime. Smooth-point Hensel lifting, regular-local domain, and complete orthogonal idempotents are three further direct support wrappers already pinned.
 
 The six newly pinned solution headers have no unpinned direct custom theorem or definition imports. The twelve files comprise 1,259 lines and contain no sorry, admit or local axiom declaration. This is source-level direct-import closure, not a Lean build. General standard-smooth presentation, other Henselian polynomial consumers and the transitive Mathlib graph remain open.
+
+
+## 29. Recursive Neron chart-overlap, inertia and smooth-stalk support (§6.105)
+
+The selected Neron-glue path has been followed through relative-group-law chart multiplication, overlap closed immersion, unique chart-index lifting, generic-fibre restriction, closed-range sections, and the local extension from the closure of the generic graph. Section 6.105 adds six complete theorem/solution pairs plus the missing solution body for one previously pinned wrapper (thirteen exact pins).
+
+The new source layer comprises the inertia-fixed DVR subring and both valuation/inertia equivalences; the maximal ideal and inertia subgroup in the ring of integers of a finite Galois subextension; domain/normality of smooth algebra localizations and etale localizations; and the section-lifting solution for the already-pinned local-hom section wrapper. The selected proof headers now have no unpinned direct custom theorem/definition imports along this route.
+
+This closes the selected direct import frontier, not the full chart-gluing theorem graph. Deeper Mathlib scheme gluing/pullback and relative-group-law correction/overlap closed-immersion arguments remain open, as do the original Jacobian chart model, Hecke/monodromy construction, Hartogs/sheaf, fppf, generic-image/birational DVR, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature and full external Lean replay.

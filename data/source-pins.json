@@ -1193,6 +1193,11 @@
           "role": "S5 proof: identify equivariant maps by their geometric points"
         },
         {
+          "path": "P2M/Sol/S_Algebra_Etale_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean",
+          "blob_sha": "f9ef98209ed98f5cb7a3ea34e59c281f1bfa317f",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of etale algebras over integrally closed domains are domains and integrally closed (proof)"
+        },
+        {
           "path": "P2M/Sol/S_Algebra_Etale_natCard_algHom_eq_finrank_of_isAlgClosed.lean",
           "blob_sha": "9336e426143c0a0124911ee89115cafd432d5449",
           "role": "Geometric points/rank proof"
@@ -1241,6 +1246,11 @@
           "path": "P2M/Sol/S_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isIntegrallyClosed_of_isLocalization_atPrime.lean",
           "blob_sha": "5200f6a589e4354c4378f217026c73f617908f72",
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isIntegrallyClosed_of_isLocalization_atPrime (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean",
+          "blob_sha": "7ebfa163dd51cc50caaef0dc892258b4352bbe99",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of smooth algebras over a UFD are domains and integrally closed via an etale localization (proof)"
         },
         {
           "path": "P2M/Sol/S_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean",
@@ -3191,6 +3201,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_mem_closure_range.lean",
           "blob_sha": "fd0192b238e01b9bc7fda16177e7cc67fc27d02f",
           "role": "S5 proof of closure and section criterion"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_specMap_comp_eq_of_isLocalHom.lean",
+          "blob_sha": "1f0883839bfd11199b613ffeead139db57e88373",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): proof body for the previously pinned section-lifting wrapper, reducing to the closed-range section criterion (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_specMap_fixedField_comp_eq_of_forall_comp_eq.lean",
@@ -7418,6 +7433,16 @@
           "role": "Residue-field characteristic at a prime place (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ValuationSubring_exists_dvr_subring_mem_inertiaSubgroupIn_iff_forall_apply_eq.lean",
+          "blob_sha": "445d272fe22f87084bf934fe9f102853cb5bf443",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): constructs the DVR subring of the algebraic closure fixed by the inertia subgroup and characterizes its elements by inertia invariance (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_exists_ideal_ringOfIntegers_inertia_eq_map_restrictNormalHom.lean",
+          "blob_sha": "2c5489294ab41fc3c2dacc6af2efbe5924e138d4",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): constructs a maximal ideal in a finite Galois ring of integers and identifies the induced inertia subgroup (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ValuationSubring_exists_integral_mul_eq_of_liesOverPrime.lean",
           "blob_sha": "0e4b40373ee1732eb099a5a74be8c29f1433bb97",
           "role": "S5 Frobenius norm-pushforward dependency: Dedekind/DVR denominator-clearing argument (proof module)"
@@ -7478,6 +7503,11 @@
           "role": "First filtration layer p-group proof"
         },
         {
+          "path": "P2M/Sol/S_ValuationSubring_mem_inertiaSubgroupIn_of_valuation_sub_lt_one.lean",
+          "blob_sha": "08254d5986e5dc765fbaece40a03750fc002b91a",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): recovers inertia subgroup membership from preservation of the valuation ring and strict valuation bounds on residue differences (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ValuationSubring_nonempty_residueField_ringEquiv_algebraicClosure_zmod_of_liesOverPrime.lean",
           "blob_sha": "0e9c53e10500cd40ed5428a1fd442ea40f2330af",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_ValuationSubring_nonempty_residueField_ringEquiv_algebraicClosure_zmod_of_liesOverPrime (proof module)"
@@ -7486,6 +7516,11 @@
           "path": "P2M/Sol/S_ValuationSubring_residueField_charP_of_liesOverPrime.lean",
           "blob_sha": "b6a52bdf94662bdc06cf3627baba7dece5bdc017",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_ValuationSubring_residueField_charP_of_liesOverPrime (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_valuation_sub_lt_one_of_mem_inertiaSubgroupIn.lean",
+          "blob_sha": "9eff43f5685b910cb046208fd2437b7468d60808",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): shows an inertia automorphism changes an integral element by a difference of valuation strictly below one (proof)"
         },
         {
           "path": "P2M/Sol/S_WeierstrassCurve_Affine_evalEval_psi_sq.lean",
@@ -7708,6 +7743,11 @@
           "role": "S5 theorem wrapper: uniqueness of equivariant algebra maps for finite etale algebras"
         },
         {
+          "path": "Theorems/Thm_Algebra_Etale_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean",
+          "blob_sha": "2302f67fa92ac5da92650386ffa29c00dbf1fe23",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of etale algebras over integrally closed domains are domains and integrally closed (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_Algebra_Etale_natCard_algHom_eq_finrank_of_isAlgClosed.lean",
           "blob_sha": "732731bc8ac093bfa3f5e9817df678f3e9ebe785",
           "role": "Finite etale algebra map count wrapper"
@@ -7756,6 +7796,11 @@
           "path": "Theorems/Thm_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isIntegrallyClosed_of_isLocalization_atPrime.lean",
           "blob_sha": "8f5ee55ab0ff0ddf0220b436d25c788e45cf72ac",
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isIntegrallyClosed_of_isLocalization_atPrime (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean",
+          "blob_sha": "3bbfac41f8559324a83c639601ac9d144c1545ac",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): proves that prime localizations of smooth algebras over a UFD are domains and integrally closed via an etale localization (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Algebra_TensorProduct_eq_zero_of_forall_lift_apply_eq_zero.lean",
@@ -13873,6 +13918,16 @@
           "role": "Residue-field characteristic at a prime place (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ValuationSubring_exists_dvr_subring_mem_inertiaSubgroupIn_iff_forall_apply_eq.lean",
+          "blob_sha": "a7d20145eebc30a7836c671a2f67289c7b2a1750",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): constructs the DVR subring of the algebraic closure fixed by the inertia subgroup and characterizes its elements by inertia invariance (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_exists_ideal_ringOfIntegers_inertia_eq_map_restrictNormalHom.lean",
+          "blob_sha": "9bddf65fc5e17a3b454c8847654b8c37f00a2f67",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): constructs a maximal ideal in a finite Galois ring of integers and identifies the induced inertia subgroup (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ValuationSubring_exists_integral_mul_eq_of_liesOverPrime.lean",
           "blob_sha": "1e563aefd3a6f5fe4038771e3418195a6ece3088",
           "role": "S5 Frobenius norm-pushforward dependency: integral multiple criterion in a valuation ring over a prime (theorem wrapper)"
@@ -13933,6 +13988,11 @@
           "role": "p-group criterion wrapper"
         },
         {
+          "path": "Theorems/Thm_ValuationSubring_mem_inertiaSubgroupIn_of_valuation_sub_lt_one.lean",
+          "blob_sha": "494924ea9f089e7807fcd49cb383c758ac0613aa",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): recovers inertia subgroup membership from preservation of the valuation ring and strict valuation bounds on residue differences (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_ValuationSubring_nonempty_residueField_ringEquiv_algebraicClosure_zmod_of_liesOverPrime.lean",
           "blob_sha": "3075930a0e8b173d133766494f9ddf8181b2798b",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ValuationSubring_nonempty_residueField_ringEquiv_algebraicClosure_zmod_of_liesOverPrime (theorem wrapper)"
@@ -13941,6 +14001,11 @@
           "path": "Theorems/Thm_ValuationSubring_residueField_charP_of_liesOverPrime.lean",
           "blob_sha": "cff2a9cf5918c498d4695bde801a0605b7f0280a",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ValuationSubring_residueField_charP_of_liesOverPrime (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_valuation_sub_lt_one_of_mem_inertiaSubgroupIn.lean",
+          "blob_sha": "d9a66936c98b6b28098eb9c873a414447810b2fd",
+          "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): shows an inertia automorphism changes an integral element by a difference of valuation strictly below one (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_WeierstrassCurve_Affine_evalEval_psi_sq.lean",
