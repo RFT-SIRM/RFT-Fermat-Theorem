@@ -102,7 +102,7 @@
       "id": "FLT-SOURCE-001",
       "title": "The six-stage source crosswalk is recorded against immutable external source files.",
       "status": "SOURCE_AUDITED",
-      "scope": "S1, S2 and S6 are SOURCE_AUDITED; S3, S4 and S5 are PARTIALLY_SOURCE_AUDITED. All statuses describe static source inspection, not a local rebuild of the external project.",
+      "scope": "S1 and S2 are source-audited. S3 is partial: the p >= 17 dependency graph remains open, and the p = 2 valuation/critical-centre branch remains open. S4 and S5 are partially source-audited; restricted lifting and level-lowering dependencies and primary-paper comparisons remain open. S6 is source-audited at declaration/proof level. All statuses describe static source inspection, not a local rebuild of the external project.",
       "sources": [
         "anthropic-flt-lean",
         "mathlib-external-flt",
@@ -115,7 +115,7 @@
         "Classify deeper transitive dependencies explicitly; do not treat the §6.144 frontier as a mandatory batch.",
         "Write and verify the complete independent classical reconstruction in the separate R2 workstream."
       ],
-      "next_step": "Complete the bounded S3/S4/S5 theorem-to-evidence matrix and primary-source comparisons under docs/FINISH_CRITERIA.md; do not recursively pin imports by default."
+      "next_step": "Continue S3 by building the bounded proof-spine evidence matrix for the specialised Mazur/Eisenstein and p = 2 branches; then complete the S4/S5 root-hypothesis and primary-literature comparisons under docs/FINISH_CRITERIA.md. Do not recursively pin imports by default."
     }
   ]
 }
