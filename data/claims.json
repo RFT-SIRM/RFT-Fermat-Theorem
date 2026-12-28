@@ -54,10 +54,15 @@
       "remaining_obligations": [],
       "next_step": "Keep the statement bridge and its toolchain pins stable; rerun local CI after changes.",
       "verification": {
-        "workflow_run": 52065505171,
-        "commit": "6a5c252302f43c586bf27d3ae22b3af687befbdc",
+        "workflow_run": 52299496811,
+        "commit": "7dd00c4c2532c7bd55d6086dc80aac8ea37d7b2f",
         "lean_toolchain": "leanprover/lean4:v4.37.1",
         "mathlib_commit": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+        "jobs": [
+          "Lean target and statement bridge build; local axiom audit completed",
+          "Python 3.11 registry, source-pin, documentation and test checks passed",
+          "Python 3.13 registry, source-pin, documentation and test checks passed"
+        ],
         "axioms": [
           "propext"
         ]
@@ -79,7 +84,7 @@
         "The current proof map is an outline only.",
         "Every intermediate hypothesis and dependency must be checked."
       ],
-      "next_step": "Complete the declaration-level proof map."
+      "next_step": "Keep the full classical reconstruction separate from the bounded source-audit snapshot; begin it only as an explicitly scoped R2 workstream."
     },
     {
       "id": "FLT-RFT-001",
@@ -97,7 +102,7 @@
       "id": "FLT-SOURCE-001",
       "title": "The six-stage source crosswalk is recorded against immutable external source files.",
       "status": "SOURCE_AUDITED",
-      "scope": "S1 and S2 are source-audited. S3 is partial: the p >= 17 dependency graph remains open, and exceptional-prime dependencies remain open. S4 and S5 are partial: restricted lifting dependency graphs and primary-paper comparisons remain open. S6 is source-audited at declaration/proof level. All statuses describe static source inspection, not a local rebuild.",
+      "scope": "S1, S2 and S6 are SOURCE_AUDITED; S3, S4 and S5 are PARTIALLY_SOURCE_AUDITED. All statuses describe static source inspection, not a local rebuild of the external project.",
       "sources": [
         "anthropic-flt-lean",
         "mathlib-external-flt",
@@ -105,12 +110,12 @@
       ],
       "revision": "6e837e75355538c7f80bab5b956861e86c4eacc2",
       "remaining_obligations": [
-        "Finish the p >= 17 and exceptional-prime dependency audit in S3.",
-        "Complete the transitive modularity-lifting dependency audit and primary-paper comparison in S4.",
-        "Complete AtPNewLowering and newform bad-prime dependency audits and the Ribet comparison in S5.",
-        "Write and verify the complete independent classical reconstruction."
+        "Complete the bounded theorem-to-evidence crosswalk for S3, S4 and S5 and the S5/S6 interface.",
+        "Compare material restricted theorem hypotheses with the relevant primary sources.",
+        "Classify deeper transitive dependencies explicitly; do not treat the §6.144 frontier as a mandatory batch.",
+        "Write and verify the complete independent classical reconstruction in the separate R2 workstream."
       ],
-      "next_step": "Continue S3 large-prime and exceptional-prime dependency audit, then close the remaining S4/S5 dependencies and literature comparisons."
+      "next_step": "Complete the bounded S3/S4/S5 theorem-to-evidence matrix and primary-source comparisons under docs/FINISH_CRITERIA.md; do not recursively pin imports by default."
     }
   ]
 }

@@ -88,4 +88,4 @@ This checklist is not marked complete by the existence of the external source fi
 
 ## Source-audit coverage
 
-The exact source-level audit is in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md). S1 and S2 are source-audited; S3 is partial. S4–S6 remain proof-path maps pending declaration-level inspection. No external full-build or independent-kernel replay is claimed locally.
+The exact declaration-level evidence is recorded in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md) and [STAGE_04_06_AUDIT.md](STAGE_04_06_AUDIT.md). S1, S2 and S6 are SOURCE_AUDITED; S3, S4 and S5 are PARTIALLY_SOURCE_AUDITED. Selected S4/S5 root interfaces and proof branches have been inspected, but deeper mathematical dependencies, primary-literature comparisons and the external Lean replay remain open. This is static source inspection, not a local rebuild.

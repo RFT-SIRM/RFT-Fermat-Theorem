@@ -1,10 +1,10 @@
 # Roadmap
 
-Work proceeds through acceptance-gated stages. Do not promote a stage because a document or file exists; promote it only when its stated gate has passed.
+This roadmap separates a bounded source-audit deliverable from the larger goals of a complete transitive audit, a human-readable reconstruction and an independent external replay. No stage is promoted merely because its files or source pins exist.
 
 ## R0 — Research foundation
 
-**COMPLETE — LOCAL FOUNDATION AND BASELINE CI PASSED**
+**COMPLETE**
 
 | Deliverable | Status |
 |---|---|
@@ -12,62 +12,79 @@ Work proceeds through acceptance-gated stages. Do not promote a stage because a 
 | External Lean source and Mathlib revisions pinned | COMPLETE |
 | Primary bibliography and license boundary | COMPLETE |
 | Claims registry and integrity checks | COMPLETE |
-| Local Lean target bridge | COMPLETE; kernel checked |
-| Baseline Python and Lean CI | PASSED on the recorded baseline |
+| Local Lean target bridge and axiom record | COMPLETE |
+| Python and Lean CI baseline | PASSED |
 
-## R1 — External formalization audit
+## R1 — External formalization source audit
 
-**IN PROGRESS**
+**IN PROGRESS — selected root contracts are audited; substantial S3/S4/S5 dependencies remain open.**
 
-| Stage | Task | Current status | Remaining acceptance gate |
-|---|---|---|---|
-| S1 | Target and exponent reduction | SOURCE_AUDITED | Reopen only if source pins change. |
-| S2 | Frey package and semistable integral model | SOURCE_AUDITED | Keep conductor/modularity claims in their later stages. |
-| S3 | Residual irreducibility | PARTIALLY_SOURCE_AUDITED | Finish p≥17 Mazur/Eisenstein imports and the p=2 valuation/critical-centre chain; complete the literature/hypothesis comparison for p=5 and p=7/11/13. |
-| S4 | Semistable modularity | PARTIALLY_SOURCE_AUDITED | Trace restricted lifting proofs through patching/deformation imports; compare with primary-paper hypotheses. |
-| S5 | Level lowering | PARTIALLY_SOURCE_AUDITED | Finish AtPNewLowering and bad-prime newform dependencies; compare with Ribet's hypotheses. |
-| S6 | Level-two cusp-form contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation and weight-six norm argument inspected. |
-| S7 | Primary-literature comparison | NOT_STARTED | Compare restricted formal statements with Wiles/Taylor–Wiles, Ribet and residual modularity sources. |
+| Stage | Current status | Remaining acceptance gate |
+|---|---|---|
+| S1 — target and exponent reduction | SOURCE_AUDITED | Reopen only if the pinned source changes. |
+| S2 — Frey package and semistable model | SOURCE_AUDITED | Keep conductor and lifting claims in their later stages. |
+| S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Review the proof-critical contracts beneath the specialised Mazur/Eisenstein inputs and the p = 2 inertia branch; compare the stated hypotheses with the relevant literature. |
+| S4 — semistable modularity | PARTIALLY_SOURCE_AUDITED | Review the two restricted lifting proof contracts, identify the mathematical inputs they consume, and compare their hypotheses with Wiles/Taylor–Wiles and the residual-modularity sources. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Review the AtPNewLowering/newform bad-prime boundary and the actual path from the conductor-level representation to level two; compare the hypotheses with Ribet. |
+| S6 — level-two contradiction | SOURCE_AUDITED | Preserve the exact level/weight match with the S5 output. |
 
-The detailed stage evidence is in [STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md), [STAGE_04_06_AUDIT.md](proof_audit/STAGE_04_06_AUDIT.md), and [data/audit-status.json](data/audit-status.json).
+The exact evidence and the remaining machine-recorded obligations are in [the stage audits](proof_audit/STAGE_01_03_AUDIT.md), [the S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md), and [data/audit-status.json](data/audit-status.json).
 
-The full external build and checker run are not acceptance gates for ordinary CI. Their resource requirements exceed standard hosted runners and must be assessed separately.
+### R1-B — Bounded source-audit snapshot
+
+**NEXT FINITE DELIVERABLE**
+
+This is a bounded evidence report, not a declaration that S3, S4 or S5 is complete. Its acceptance criteria are:
+
+1. Record the exact root declarations that connect S3 → S4 → S5 → S6, with source path, statement, hypotheses and produced output.
+2. Identify which imported results carry material mathematical content for each transition. Do not recursively enumerate routine helper imports.
+3. Compare the restricted S3/S4/S5 theorem hypotheses with the relevant primary sources; list any mismatch or unverified assumption explicitly.
+4. Classify every remaining dependency as proof-critical and still open, a routine pinned-library foundation, or a separately deferred branch.
+5. Keep all six stage statuses unchanged unless their original acceptance gates are actually met.
+6. Run the repository integrity workflow and verify the exact resulting commit and CI run.
+
+The 47 theorem modules and one definition exposed by §6.144 remain a deferred S5 inventory. They are not a required batch for R1-B and must not be pinned merely because they are the next unresolved imports in that local branch.
+
+The stopping rule is in [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md). R1-B may be closed only when its finite evidence report and integrity checks pass; its conclusion must still state that S3/S4/S5 are partial where their deeper dependencies remain unaudited.
 
 ## R2 — Classical reconstruction
 
-**NOT STARTED**
+**NOT STARTED — separate workstream**
 
-1. Reconstruct exponent reduction with no omitted even or small-prime cases.
-2. Derive and normalize the Frey package from a hypothetical counterexample.
-3. Verify the discriminant, conductor and semistability conditions used.
-4. Reconstruct residual irreducibility for each prime range.
-5. State precisely the restricted modularity theorem used and its hypotheses.
-6. Reconstruct level lowering to level two and the final contradiction.
+1. Reconstruct exponent reduction, including even and small-prime cases.
+2. Derive the primitive normalization and Frey package from a hypothetical counterexample.
+3. Derive the invariants, discriminant, conductor and semistability conditions used.
+4. Reconstruct residual irreducibility in each prime range.
+5. State and justify the exact restricted modularity inputs.
+6. Reconstruct both level-lowering steps and the level-two contradiction.
 
-Acceptance requires a complete chain with exact hypotheses and references. A theorem name or informal summary is insufficient.
+Acceptance requires a complete proof with all hypotheses and references, not a theorem-name summary. See [proof_audit/CLASSICAL_RECONSTRUCTION.md](proof_audit/CLASSICAL_RECONSTRUCTION.md).
 
 ## R3 — Local Lean verification
 
-**LOCAL STATEMENT BRIDGE COMPLETE; FURTHER FORMAL WORK OPEN**
+**LOCAL STATEMENT BRIDGE COMPLETE; FULL FLT PROOF NOT IMPLEMENTED LOCALLY**
 
-- Build the exact target and positive/nonzero bridge — COMPLETE.
-- Record local axiom output — [propext].
-- Add independently authored lemmas only when their statements and assumptions are precise.
-- Keep every local result separate from the external FLT theorem.
+- The local target and positive/nonzero statement bridge build.
+- The local axiom report for the bridge is `[propext]`.
+- The local package does not contain an independently authored proof of FLT.
+
+Additional local formalization is separate from auditing the published external proof.
 
 ## R4 — Independent verification and release readiness
 
-**NOT STARTED**
+**NOT STARTED — separate acceptance gate**
 
-- Freeze source pins and generated evidence.
-- Re-run the local workflow from a clean checkout.
-- Audit all links, metadata, licensing and claims.
-- Publish a pre-release only when local checks pass and external/local boundaries are explicit.
+- Freeze the source and metadata snapshots.
+- Run all repository checks from a clean checkout.
+- Review links, claims, licensing, citations and release metadata.
+- Assess the external Lean 4.33.1 build/Comparator/independent-kernel replay separately, with suitable resources. It is not performed by ordinary project CI.
 
 ## R5 — Further research
 
-Any new number-theoretic contribution must begin with an exact proposition, literature comparison and dependency audit. No result is promoted from analogy or numerical evidence alone.
+Any new mathematical contribution must begin with a precise proposition, a comparison with the literature and an explicit dependency/evidence boundary. Numerical or structural analogy is not proof.
 
-## Verified local baseline — 27 December 2026
+## Verified source-audit checkpoint — 28 December 2026
 
-[GitHub Actions run 52072233845](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52072233845) passed on commit 833c237dd0a0c43cb1f8e80956cb2acf0b702d53. It is the latest confirmed green baseline before the current source-audit commits. New commits must be assessed against their own exact HEAD. The external full FLT proof was not rebuilt by this workflow.
+The source-pin checkpoint is commit `7dd00c4c2532c7bd55d6086dc80aac8ea37d7b2f`. GitHub Actions run [52299496811](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52299496811) passed on that exact SHA. Its jobs built the local statement bridge and passed the Python 3.11/3.13 registry, source-pin, documentation and test checks. This workflow did not rebuild the external FLT project.
+
+The source inventory at that checkpoint is 3,685 external FLT source pins, 3,403 unique S5 source paths and 115 Mathlib file pins.

@@ -114,7 +114,7 @@
         "The p=5 Z[φ] descent and p=7,11,13 regular-prime/PID proof bodies have been inspected, including the main descent and Minkowski certificates. Complete a hypothesis-by-hypothesis comparison against Ribenboim's quintic exposition and the published regular-prime formalization; do not treat source inspection as a completed classical reconstruction.",
         "Compare the restricted formal residual-irreducibility statement and all prime-range/local hypotheses with the relevant primary literature."
       ],
-      "next_action": "Continue below the four specialised Mazur/Eisenstein inputs and the p=2 valuation/critical-centre proofs. The p=5 descent and p=7,11,13 regular-prime/PID proof bodies have been source-audited; complete their hypothesis-by-hypothesis literature comparison after the large-prime and p=2 dependency graphs are closed.",
+      "next_action": "Build the S3 row of the finite proof-spine evidence matrix from the exact specialised Mazur/Eisenstein declarations and the separate p = 2 inertia/branch-swap proof. Record full hypotheses, mathematical outputs, proof-critical imported inputs and primary-source comparison. Do not recursively pin routine helpers; expand only dependencies needed to justify a named inference or resolve a concrete mismatch.",
       "dependency_map": "proof_audit/S3_MAZUR_EISENSTEIN_DEPENDENCY_MAP.md"
     },
     {
@@ -123,7 +123,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Continue the transitive modularity-lifting audit and literature comparison; do not promote S4 until both are complete.",
+      "next_action": "Build the S4 row of the finite proof-spine evidence matrix from the exact restricted p = 3 and p ∈ {3,5} modularity-lifting declarations and the 3–5 switch output. Record full hypotheses, theorem outputs and proof-critical deformation/Hecke/patching inputs; compare the restricted statements with primary sources. Do not recursively pin routine helpers.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_Modularity.lean",
         "Definitions/Def_FLTPrelim_ModularRep.lean",
@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "The §6.144 batch pins 27 theorem/solution pairs plus the rational-place centre helper definition. Its full registry-aware import union leaves 47 theorem modules and one definition unpinned. Fetch exact theorem wrappers with their matching solutions and the exact definition from immutable upstream snapshot 6e837e75355538c7f80bab5b956861e86c4eacc2; inspect proof bodies and imports, then recompute the combined union against the live registry before pinning. The remaining import identifiers are:\n- `AlgebraicCurve_mul_mem_lSpace_add`\n- `ValuationSubring_isPrincipalIdealRing_of_finiteDimensional_adjoin`\n- `AlgebraicCurve_RegularProlongation_finrank_span_residue_eq_finrank`\n- `AlgebraicCurve_Place_mem_toValuationSubring_of_isIntegral_adjoin`\n- `AlgebraicCurve_Divisor_degree_eq_finrank_adjoin_of_eq_max_neg_ord`\n- `AlgebraicCurve_RegularProlongation_mul_min_ord_residue_le_of_monic`\n- `AlgebraicCurve_RegularProlongation_coeff_mem_of_aeval_mem_integers`\n- `AlgebraicCurve_RegularProlongation_coe_minpoly_adjoin_coeff_mem_integers`\n- `Polynomial_natDegree_aeval_symm_minpoly_adjoin_coeff_le_of_transcendental`\n- `AlgebraicCurve_RegularProlongation_transcendental_of_residue_transcendental`\n- `ModularCurve_order_jqModC`\n- `ModularCurve_coeff_jqModC_pow_of_lt`\n- `ModularCurve_coeff_jqModC_pow_self`\n- `ModularCurve_qExpand_jqModC_eq_pow_unconditional`\n- `ModularCurve_exists_phiIrreducible`\n- `ModularCurve_isIntegral_jqNModC_of_modularPolynomialData`\n- `ModularCurve_jqNModC_prime_not_mem_adjoin_of_forall_aeval_ne`\n- `ModularCurve_package_of_socket`\n- `ModularCurve_StarBank_closure`\n- `ModularCurve_StarBank_count`\n- `ModularCurve_StarBank_deltaNorm`\n- `ModularCurve_StarBank_delta_pow_ne`\n- `ModularCurve_StarBank_eisInt_not_dvd_num`\n- `ModularCurve_StarBank_eisInt_series`\n- `ModularCurve_StarBank_hassePolyDescent`\n- `ModularCurve_StarBank_onePoint`\n- `ModularCurve_StarBank_press`\n- `ModularCurve_StarBank_starK`\n- `ModularCurve_ModularPolynomialData_evalSymm_of_prime`\n- `ModularCurve_CharPModel_exists_eq_const_mul_of_redHom_eq_zero`\n- `ModularCurve_CharPModel_ker_eq_map_of_hasGoingDown`\n- `ModularCurve_hasPrincipalDivisors_modularFunctionFieldBar_unconditional`\n- `PowerSeries_dvd_of_forall_taylorShift_order_le`\n- `AlgebraicGeometry_SmoothProperCurve_exists_genus_forall_geometricFibre_riemannRoch_imp_eq_of_twoAffineOpenCover`\n- `AlgebraicGeometry_SmoothProperCurve_surjective_unit_app_top_invModule_pow_ker`\n- `AlgebraicGeometry_SmoothProperCurve_exists_section_pullback_invModule_pow_ker_notMem_support_of_twoAffineOpenCover`\n- `AlgebraicGeometry_Scheme_Modules_IsInvertible_comap_zeroSchemeIdeal`\n- `AlgebraicGeometry_SmoothProperCurve_exists_twoChart_of_section_invModule`\n- `AlgebraicGeometry_SmoothProperCurve_free_and_finrank_quotient_span_of_generates_ker_pow`\n- `AlgebraicGeometry_SmoothProperCurve_transcendental_app_of_twoChart_of_section_mem`\n- `AlgebraicGeometry_Scheme_Opens_isAffineOpen_and_finite_aeval_of_twoChart_right`\n- `Module_Flat_of_finitePresentation_of_forall_flat_residueField_tensorProduct`\n- `AlgebraicGeometry_isDomain_tensorProduct_sections_of_geometricallyIntegral`\n- `AlgebraicGeometry_SmoothProperCurve_injective_aeval_tensor_of_twoChartPoleDatum`\n- `Algebra_finrank_quotient_span_sub_eq_of_isLocalization_away_of_mul_eq_one`\n- `AlgebraicGeometry_SmoothProperCurve_nontrivial_tensor_sections_of_twoChartPoleDatum`\n- `AlgebraicCurve_RegularProlongation_existsUnique_place_forall_residue_sub_mem_nonunits`\n- `Definitions/Def_Deformations_ContinuousSMulDiscrete.lean`\nS5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.",
+      "next_action": "Build the S5 row of the finite proof-spine evidence matrix from the conductor-level representation, odd-prime lowering, the separate residual-prime step and the exact AtPNewLowering/newform bad-prime interface. Compare its hypotheses with Ribet's result. The §6.144 frontier is deferred; do not start another recursive pin batch unless a named proof-critical transition requires a specific item.",
       "source_paths": [
         "Definitions/Def_Algebra_DescentCofaces.lean",
         "Definitions/Def_AlgebraicCurve_AdelicIndex.lean",
@@ -3601,7 +3601,59 @@
         "Section 6.121 adds 30 exact source pins (15 theorem/solution pairs) for two direct geometric-root imports: IsSectionRing.exists_isCanonicalToProj and IsCanonicalToProj.isIso. The graph includes six canonical-map construction helpers (closed immersion by sections/frame generation; section ring-hom smul/power identity; frame scalar unit criterion; global-sections Proj map formula; Proj basic-open hom ext; FrameOn over iSup) and seven isomorphism helpers (preimage of basic opens; section-map smul/power; vanishing power from zero map; vanishing power from empty preimage; local basic-open isomorphism; universally closed; dense range). Their direct custom dependencies resolve to the four Proj/section-ring definitions already pinned, the §6.118 basicOpen_mul helper, the §6.120 FrameOn_tensorSections helper, the §6.119 compatible-local-map equality helper, and selected pairs within this section. All 15 theorem/solution pairs were inspected at the exact pinned upstream snapshot; selected solution bodies contain no sorry/admit/local axiom tokens. Two direct theorem imports remain in the geometric root: invertible-module cocycle pullback and section-ring cocycle symmetry. The root theorem/solution and external Lean 4.33.1 replay remain open.",
         "Section 6.122 adds 30 exact source pins (15 theorem/solution pairs) closing the direct root dependency Scheme.Modules.IsInvertible.exists_isInvertible_pullback_iso_of_cocycle_of_isPullback. The dependency graph includes the affineHom descent-data isomorphism, CommRingCat tensor-product pushout, cocycle descent-data object equality, generic pseudofunctor stack descent, affine-module descent, open-cover stack condition, invertible-module descent-data map bijectivity, tilde pullback map compatibility, faithful-flat cocycle equalizer submodule, projective rank-one tilde invertibility, open-cover map bijectivity/essential surjectivity and the flat-surjective unit map criterion. Four lower helpers were already pinned and reused: isIso_fromTildeGamma_of_locallyTrivial; projective_sections_of_locallyTrivial; finite_sections_of_locallyTrivial; finrank_baseChange_sections_eq_one_of_locallyTrivial; plus the NeronModelPropertyBundleCarrier, RelativePicard, ModulesTildePullback and DescentCofaces definitions. All 15 new source pairs match exact upstream blob SHAs; no sorry/admit/local axiom token was found in the inspected solutions. The only unclosed direct theorem import of the geometric root is IsSectionRing.cocycle_trans_symm_of_cocycle; root wrapper/solution and external Lean 4.33.1 replay remain open."
       ],
-      "dependency_map": "proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md"
+      "dependency_map": "proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md",
+      "deferred_frontier": [
+        "AlgebraicCurve_mul_mem_lSpace_add",
+        "ValuationSubring_isPrincipalIdealRing_of_finiteDimensional_adjoin",
+        "AlgebraicCurve_RegularProlongation_finrank_span_residue_eq_finrank",
+        "AlgebraicCurve_Place_mem_toValuationSubring_of_isIntegral_adjoin",
+        "AlgebraicCurve_Divisor_degree_eq_finrank_adjoin_of_eq_max_neg_ord",
+        "AlgebraicCurve_RegularProlongation_mul_min_ord_residue_le_of_monic",
+        "AlgebraicCurve_RegularProlongation_coeff_mem_of_aeval_mem_integers",
+        "AlgebraicCurve_RegularProlongation_coe_minpoly_adjoin_coeff_mem_integers",
+        "Polynomial_natDegree_aeval_symm_minpoly_adjoin_coeff_le_of_transcendental",
+        "AlgebraicCurve_RegularProlongation_transcendental_of_residue_transcendental",
+        "ModularCurve_order_jqModC",
+        "ModularCurve_coeff_jqModC_pow_of_lt",
+        "ModularCurve_coeff_jqModC_pow_self",
+        "ModularCurve_qExpand_jqModC_eq_pow_unconditional",
+        "ModularCurve_exists_phiIrreducible",
+        "ModularCurve_isIntegral_jqNModC_of_modularPolynomialData",
+        "ModularCurve_jqNModC_prime_not_mem_adjoin_of_forall_aeval_ne",
+        "ModularCurve_package_of_socket",
+        "ModularCurve_StarBank_closure",
+        "ModularCurve_StarBank_count",
+        "ModularCurve_StarBank_deltaNorm",
+        "ModularCurve_StarBank_delta_pow_ne",
+        "ModularCurve_StarBank_eisInt_not_dvd_num",
+        "ModularCurve_StarBank_eisInt_series",
+        "ModularCurve_StarBank_hassePolyDescent",
+        "ModularCurve_StarBank_onePoint",
+        "ModularCurve_StarBank_press",
+        "ModularCurve_StarBank_starK",
+        "ModularCurve_ModularPolynomialData_evalSymm_of_prime",
+        "ModularCurve_CharPModel_exists_eq_const_mul_of_redHom_eq_zero",
+        "ModularCurve_CharPModel_ker_eq_map_of_hasGoingDown",
+        "ModularCurve_hasPrincipalDivisors_modularFunctionFieldBar_unconditional",
+        "PowerSeries_dvd_of_forall_taylorShift_order_le",
+        "AlgebraicGeometry_SmoothProperCurve_exists_genus_forall_geometricFibre_riemannRoch_imp_eq_of_twoAffineOpenCover",
+        "AlgebraicGeometry_SmoothProperCurve_surjective_unit_app_top_invModule_pow_ker",
+        "AlgebraicGeometry_SmoothProperCurve_exists_section_pullback_invModule_pow_ker_notMem_support_of_twoAffineOpenCover",
+        "AlgebraicGeometry_Scheme_Modules_IsInvertible_comap_zeroSchemeIdeal",
+        "AlgebraicGeometry_SmoothProperCurve_exists_twoChart_of_section_invModule",
+        "AlgebraicGeometry_SmoothProperCurve_free_and_finrank_quotient_span_of_generates_ker_pow",
+        "AlgebraicGeometry_SmoothProperCurve_transcendental_app_of_twoChart_of_section_mem",
+        "AlgebraicGeometry_Scheme_Opens_isAffineOpen_and_finite_aeval_of_twoChart_right",
+        "Module_Flat_of_finitePresentation_of_forall_flat_residueField_tensorProduct",
+        "AlgebraicGeometry_isDomain_tensorProduct_sections_of_geometricallyIntegral",
+        "AlgebraicGeometry_SmoothProperCurve_injective_aeval_tensor_of_twoChartPoleDatum",
+        "Algebra_finrank_quotient_span_sub_eq_of_isLocalization_away_of_mul_eq_one",
+        "AlgebraicGeometry_SmoothProperCurve_nontrivial_tensor_sections_of_twoChartPoleDatum",
+        "AlgebraicCurve_RegularProlongation_existsUnique_place_forall_residue_sub_mem_nonunits"
+      ],
+      "deferred_definition": "Definitions/Def_Deformations_ContinuousSMulDiscrete.lean",
+      "deferred_frontier_status": "DEFERRED_NOT_DEFAULT_NEXT_TASK",
+      "deferred_frontier_note": "These 47 theorem modules and one definition are the unresolved custom imports exposed by the §6.144 source package. They are retained as a candidate inventory. Do not pin them as a batch unless the bounded S3/S4/S5 proof-spine matrix identifies a particular item as necessary for a named mathematical transition."
     },
     {
       "id": "S6",
@@ -3628,6 +3680,7 @@
     "The local Lean package checks statement equivalence only.",
     "SOURCE_AUDITED describes static source inspection, not a local kernel build.",
     "S4 and S5 are partially source-audited; their deep imported theorem graphs and primary-paper comparisons remain open.",
-    "S6 is source-audited at the declaration/proof level, including the exact index-3 and weight-6 norm calculation; this is not an upstream rebuild."
+    "S6 is source-audited at the declaration/proof level, including the exact index-3 and weight-6 norm calculation; this is not an upstream rebuild.",
+    "Bounded continuation rule: do not add source pins solely to clear an import frontier. Expand a dependency only when its mathematical content is required for a named proof-spine inference or a concrete source/literature discrepancy."
   ]
 }

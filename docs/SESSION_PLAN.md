@@ -1,20 +1,25 @@
 # Research session plan
 
-Every session is acceptance-gated. A stage is complete only when the corresponding source, proof dependencies and output type have been inspected.
+Each session must produce one bounded evidence deliverable. The aim is to close the central proof-spine audit without turning every imported library lemma into another recursive project.
 
-| Stage | Focus | Current status | Remaining acceptance gate |
+| Stage | Focus | Current status | Next acceptance output |
 |---|---|---|---|
-| S0 | Research foundation and local target | COMPLETE | None. |
-| S1 | Target and exponent reduction | SOURCE_AUDITED | Reopen only if source pins change. |
-| S2 | Frey package | SOURCE_AUDITED | Do not extend this status to conductor/lifting claims. |
-| S3 | Residual irreducibility | PARTIALLY_SOURCE_AUDITED | Finish p≥17 imports, local inertia branch and exceptional-prime Kummer/cyclotomic dependencies. |
-| S4 | Semistable modularity | PARTIALLY_SOURCE_AUDITED | Finish transitive restricted lifting dependencies and primary-paper comparison. |
-| S5 | Level lowering | PARTIALLY_SOURCE_AUDITED | Finish AtPNewLowering/newform dependency chain and Ribet comparison. |
-| S6 | Level-two contradiction | SOURCE_AUDITED | Preserve exact level/weight match with S5. |
-| S7 | Primary-literature comparison | NOT_STARTED | Compare all restricted formal statements with corresponding papers. |
-| S8 | Classical reconstruction | NOT_STARTED | Write the complete proof with every hypothesis and citation. |
-| S9 | Pre-release review | NOT_STARTED | Clean checkout, CI, claims, license, metadata and citations. |
+| S0 | Research foundation and local target | COMPLETE | Reopen only if target or toolchain pins change. |
+| S1 | Target and exponent reduction | SOURCE_AUDITED | Preserve exact statement and divisor-exponent reduction. |
+| S2 | Frey package | SOURCE_AUDITED | Preserve normalization, integral model and semistability boundary. |
+| S3 | Residual irreducibility | PARTIALLY_SOURCE_AUDITED | Root-contract and p = 2 / specialised Mazur evidence matrix; primary-source comparison. |
+| S4 | Semistable modularity | PARTIALLY_SOURCE_AUDITED | Restricted lifting hypothesis/output matrix; primary-source comparison. |
+| S5 | Level lowering | PARTIALLY_SOURCE_AUDITED | AtPNewLowering/newform interface and conductor-to-level-two matrix; Ribet comparison. |
+| S6 | Level-two contradiction | SOURCE_AUDITED | Confirm exact S5 output type matches the level-two vanishing theorem. |
+| R1-B | Bounded source-audit snapshot | NEXT | Evidence matrix, deferred-dependency classification, consistent docs and green CI. |
+| R2 | Classical reconstruction | NOT_STARTED | Complete written proof with every hypothesis and citation. |
+| R3 | Local Lean verification | STATEMENT BRIDGE COMPLETE | Do not describe it as a local FLT proof. |
+| R4 | Independent replay/release readiness | NOT_STARTED | Separate provisioned external replay and clean-checkout release review. |
 
-## Working rule
+## Working rules
 
-Open the source before writing about it. Use exact theorem declarations rather than inference from names. Keep the external source read-only. Local formalization must never silently inherit the external proof's status.
+1. Read current files and live repository state before acting.
+2. Open exact pinned source declarations and proof bodies before describing them.
+3. Do not pin imports recursively by default. Expand only proof-critical dependencies.
+4. Preserve the exact status vocabulary and evidence boundaries.
+5. Inspect the complete diff and run checks on the exact resulting commit.

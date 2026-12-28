@@ -1,75 +1,65 @@
 # Claims and evidence ledger
 
-The machine-readable registry is data/claims.json. This page defines the status vocabulary and records the present boundary.
+The machine-readable claim registry is [data/claims.json](data/claims.json). The stage register is [data/audit-status.json](data/audit-status.json). Both must agree with the evidence in the source-audit documents.
 
 ## Status vocabulary
 
 | Status | Meaning |
 |---|---|
 | ESTABLISHED_DEFINITION | The exact target or convention is fixed. This is not a proof of the target. |
-| EXTERNAL_FORMALIZATION | A theorem is formally proved in a named external source; the result is not thereby a local RFT-SIRM theorem. |
+| EXTERNAL_FORMALIZATION | A theorem is formally proved in a named external source; it is not thereby a local RFT-SIRM theorem. |
 | EXTERNAL_VERIFICATION | A separate verification record reports checking the pinned external artifact. |
 | LEAN_CHECKED_LOCAL | The theorem is built by the Lean kernel in this repository at the recorded revision. |
 | LEAN_CHECKED_IMPORTED | A local theorem uses an upstream theorem at an exact pinned revision. |
 | HUMAN_RECONSTRUCTED | A complete classical proof has been written and checked against all stated dependencies. |
-| WRITTEN_PROOF | A complete written proof is present, but has not met the independent verification requirements. |
+| WRITTEN_PROOF | A complete written proof is present but has not met the independent verification requirements. |
 | EXACT_CERTIFICATE | An exact finite computation establishes the stated finite claim only. |
 | NUMERICALLY_REPRODUCED | A finite numerical experiment is repeatable under its stated settings. |
 | PROPOSED | A precisely described candidate has not been proved. |
 | OPEN | A proof or decisive verification remains incomplete. |
 | NOT_ESTABLISHED | The available evidence does not establish the stronger claim. |
 | REFUTED | A verified counterexample or contradiction refutes the stated claim. |
+| SOURCE_AUDITED | Exact pinned declarations and selected proof files were statically inspected and cross-referenced. |
+| PARTIALLY_SOURCE_AUDITED | Some declarations or proof branches were inspected, but material dependencies remain open. |
 
-## Current ledger
+## Current claim ledger
 
 | ID | Claim | Status | Scope |
 |---|---|---|---|
 | FLT-DEF-001 | The classical FLT target and conventions are fixed. | ESTABLISHED_DEFINITION | Statement and domain conventions only. |
 | FLT-EXT-001 | A complete Lean 4 FLT formalization is published at the pinned external commit. | EXTERNAL_FORMALIZATION | External source only; not a locally reproduced build. |
-| FLT-EXT-002 | An MIT verification record reports successful independent checks of the pinned formalization in three equivalent statement forms. | EXTERNAL_VERIFICATION | External verification report dated 14 December 2026. |
-| FLT-LOCAL-001 | The positive-natural target is equivalent to Mathlib's nonzero-natural FLT statement. | LEAN_CHECKED_LOCAL | Lean 4.37.1 / Mathlib v4.37.1; CI run 52065505171 passed; axiom audit reports [propext]. |
+| FLT-EXT-002 | A separate MIT verification record reports successful independent checks of the pinned formalization in three equivalent statement forms. | EXTERNAL_VERIFICATION | External report only; its sequence has not been rerun here. |
+| FLT-LOCAL-001 | The positive-natural target is equivalent to Mathlib's nonzero-natural FLT statement. | LEAN_CHECKED_LOCAL | Local Lean 4.37.1 / Mathlib v4.37.1 statement bridge; current verified CI is run 52299496811. |
 | FLT-RECON-001 | A complete independent classical reconstruction is present. | OPEN | The current proof map is an outline, not a complete reconstruction. |
 | FLT-RFT-001 | This repository has independently proved Fermat's Last Theorem. | NOT_ESTABLISHED | No such claim is made. |
+| FLT-SOURCE-001 | The six-stage source crosswalk is recorded against immutable external source files. | SOURCE_AUDITED | S1/S2/S6 source-audited; S3/S4/S5 partial. All statuses describe static source inspection, not a local external rebuild. |
 
-## Required fields for each claim
+## Latest local verification record
 
-Every entry in data/claims.json must include:
-- a unique identifier;
-- an exact statement;
-- a permitted status;
-- scope and assumptions;
-- at least one pinned source or an explicit reason that no external source applies;
-- a source revision where the source is versioned;
-- remaining obligations;
-- the next verification step.
+GitHub Actions run [52299496811](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52299496811) passed on commit [`7dd00c4c2532c7bd55d6086dc80aac8ea37d7b2f`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/7dd00c4c2532c7bd55d6086dc80aac8ea37d7b2f). It completed three jobs:
 
-A test of this registry validates the bookkeeping only. It is not evidence for the mathematical theorem.
+- Lean 4.37.1 / Mathlib v4.37.1 built the local target and completed the local statement-bridge axiom audit.
+- Python 3.11 validated the registry, source pins, documentation and tests.
+- Python 3.13 validated the same project-integrity checks.
 
+The bridge axiom report is `[propext]`. This does not replay the external Lean 4.33.1 development.
 
-## Recorded local verification
+## Source-audit status
 
-The local statement bridge was checked on commit `6a5c252302f43c586bf27d3ae22b3af687befbdc` by [GitHub Actions run 52065505171](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52065505171). Python 3.11 and 3.13 integrity jobs passed; Lean 4.37.1 / Mathlib v4.37.1 built the local target; the local axiom audit reported `[propext]`. This verifies the local formulation bridge only.
+| Stage | Status | Evidence boundary |
+|---|---|---|
+| S1 — target and exponent reduction | SOURCE_AUDITED | Exact target and reduction chain inspected. |
+| S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant and semistability criterion inspected. |
+| S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Selected p = 5 and p = 7/11/13 proof bodies, specialised large-prime inputs and local branch inspected; deeper dependencies and literature comparison remain open. |
+| S4 — modularity | PARTIALLY_SOURCE_AUDITED | Exact predicates and restricted lifting interfaces inspected; transitive patching/deformation graph and literature comparison remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Exact lowering interfaces and selected source slices through §6.144 inspected; AtPNewLowering/newform chain, other branches and Ribet comparison remain open. |
+| S6 — final contradiction | SOURCE_AUDITED | Exact level-two vanishing proof and output type inspected. |
 
+## Evidence boundary
 
-### Source-audit status
-
-| Status | Meaning |
-|---|---|
-| SOURCE_AUDITED | Exact pinned source declarations and selected proof files were opened and cross-referenced. This is not a local build or an independent proof. |
-
-| Claim ID | Claim | Status | Evidence boundary |
-|---|---|---|---|
-| FLT-SOURCE-001 | The exponent reduction and Frey-package construction are documented against immutable external source files. | SOURCE_AUDITED | S1 and S2 source-audited; S3 partially audited. The p ≥ 17 dependency graph and S4–S6 remain open. |
-
-The detailed record is [proof_audit/STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md).
-
-### Machine-readable stage boundary
-
-The six-stage status is maintained in [data/audit-status.json](data/audit-status.json). It deliberately separates local kernel verification from external source inspection and proof-path navigation.
-
-
-## S4–S6 audit evidence
-
-The declaration-level record is [proof_audit/STAGE_04_06_AUDIT.md](proof_audit/STAGE_04_06_AUDIT.md). It records the exact trace-based modularity predicate, the restricted 3–5 lifting conditions, both level-removal paths, the valuation identity used for odd-prime local reduction, and the level-two cusp-form contradiction.
-
-S4 and S5 remain partial because the transitive lifting dependencies and primary-paper comparisons are not complete. S6 is source-audited at the static declaration/proof level. None of these statuses represents a local rebuild of the external FLT project.
+- Static source inspection is not a local Lean build.
+- The local Lean package checks statement equivalence only.
+- The external build, Comparator and independent-kernel sequence have not been replayed by this repository.
+- Source-pin counts are provenance inventory, not proof-completion metrics.
+- The bounded audit snapshot described in [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md) does not promote S3/S4/S5 or the human reconstruction to complete.
+- A bookkeeping test validates the registry only; it is not evidence for FLT.

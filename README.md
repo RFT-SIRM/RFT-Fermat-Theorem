@@ -3,75 +3,85 @@
 <p align="center"><sub>EXACT STATEMENT / SOURCE-PINNED AUDIT / CLASSICAL RECONSTRUCTION / LEAN VERIFICATION</sub></p>
 
 <p align="center">
-  <a href="FLT_STATEMENT.md"><img src="docs/badges/flt-target.svg?v=20261227-light" width="151" height="31" alt="FLT target: statement and conventions fixed"></a>&nbsp;&nbsp;
-  <a href="proof_audit/PROOF_SPINE.md"><img src="docs/badges/frey-route.svg?v=20261227-light" width="151" height="31" alt="Frey route: six stages mapped"></a>&nbsp;&nbsp;
-  <a href="proof_audit/DECLARATION_MAP.md"><img src="docs/badges/galois-audit.svg?v=20261227-light" width="151" height="31" alt="Galois representation: source map"></a>&nbsp;&nbsp;
-  <a href="proof_audit/STAGE_04_06_SOURCE_MAP.md"><img src="docs/badges/modularity.svg?v=20261227-light" width="151" height="31" alt="Modularity: source map"></a>&nbsp;&nbsp;
-  <a href="proof_audit/STAGE_04_06_SOURCE_MAP.md"><img src="docs/badges/level-lowering.svg?v=20261227-light" width="151" height="31" alt="Level lowering: source map"></a>
+  <a href="FLT_STATEMENT.md"><img src="docs/badges/flt-target.svg?v=20261228-light" width="151" height="31" alt="FLT target: statement and conventions fixed"></a>&nbsp;&nbsp;
+  <a href="proof_audit/PROOF_SPINE.md"><img src="docs/badges/frey-route.svg?v=20261228-light" width="151" height="31" alt="Frey route: six stages mapped"></a>&nbsp;&nbsp;
+  <a href="proof_audit/DECLARATION_MAP.md"><img src="docs/badges/galois-audit.svg?v=20261228-light" width="151" height="31" alt="Galois representation: source map"></a>&nbsp;&nbsp;
+  <a href="proof_audit/STAGE_04_06_SOURCE_MAP.md"><img src="docs/badges/modularity.svg?v=20261228-light" width="151" height="31" alt="Modularity: source map"></a>&nbsp;&nbsp;
+  <a href="proof_audit/STAGE_04_06_SOURCE_MAP.md"><img src="docs/badges/level-lowering.svg?v=20261228-light" width="151" height="31" alt="Level lowering: source map"></a>
 </p>
 
 <p align="center">
-  <a href="RFTFermat/Target.lean"><img src="docs/badges/lean-bridge.svg?v=20261227-light" width="151" height="31" alt="Lean 4: local statement bridge checked"></a>&nbsp;&nbsp;
-  <a href="references/PINNED_SOURCES.md"><img src="docs/badges/pinned-source.svg?v=20261227-light" width="151" height="31" alt="Upstream FLT source: immutable commit pinned"></a>&nbsp;&nbsp;
-  <a href="proof_audit/CLASSICAL_RECONSTRUCTION.md"><img src="docs/badges/classical-audit.svg?v=20261227-light" width="151" height="31" alt="Classical proof reconstruction: audit in progress"></a>&nbsp;&nbsp;
-  <a href="CLAIMS_AND_EVIDENCE.md"><img src="docs/badges/evidence-ledger.svg?v=20261227-light" width="151" height="31" alt="Evidence: claims and status register"></a>&nbsp;&nbsp;
-  <a href="https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/workflows/ci.yml"><img src="docs/badges/ci-workflow.svg?v=20261227-light" width="151" height="31" alt="Project integrity: open workflow and checks"></a>
+  <a href="RFTFermat/Target.lean"><img src="docs/badges/lean-bridge.svg?v=20261228-light" width="151" height="31" alt="Lean 4: local statement bridge checked"></a>&nbsp;&nbsp;
+  <a href="references/PINNED_SOURCES.md"><img src="docs/badges/pinned-source.svg?v=20261228-light" width="151" height="31" alt="Upstream FLT source: immutable commit pinned"></a>&nbsp;&nbsp;
+  <a href="proof_audit/CLASSICAL_RECONSTRUCTION.md"><img src="docs/badges/classical-audit.svg?v=20261228-light" width="151" height="31" alt="Classical proof reconstruction: outline only"></a>&nbsp;&nbsp;
+  <a href="CLAIMS_AND_EVIDENCE.md"><img src="docs/badges/evidence-ledger.svg?v=20261228-light" width="151" height="31" alt="Evidence: claims and status register"></a>&nbsp;&nbsp;
+  <a href="https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/workflows/ci.yml"><img src="docs/badges/ci-workflow.svg?v=20261228-light" width="151" height="31" alt="Project integrity: open workflow and checks"></a>
 </p>
 
-<p align="center"><sub>RESEARCH SNAPSHOT · 27 DECEMBER 2026 · LOCAL STATEMENT BRIDGE CHECKED · CLASSICAL RECONSTRUCTION IN PROGRESS</sub></p>
+<p align="center"><sub>RESEARCH SNAPSHOT · 28 DECEMBER 2026 · SOURCE AUDIT THROUGH §6.144 · LOCAL STATEMENT BRIDGE CHECKED</sub></p>
 
-**Research snapshot: 27 December 2026** · **Status: local statement bridge checked; external proof audit in progress**
+**Research snapshot: 28 December 2026** · **Status: S1/S2/S6 source-audited; S3/S4/S5 partially source-audited; classical reconstruction not started.**
 
-RFT-Fermat-Theorem is a mathematical research and verification project devoted to Fermat's Last Theorem (FLT). Its starting point is the published proof architecture of Frey, Serre, Ribet, Wiles and Taylor–Wiles, together with the public Lean 4 formalization pinned in [references/PINNED_SOURCES.md](references/PINNED_SOURCES.md).
+RFT-Fermat-Theorem is a mathematical research and verification project devoted to Fermat's Last Theorem (FLT). It examines the published proof architecture of Frey, Serre, Ribet, Wiles and Taylor–Wiles, together with the public Lean 4 formalization pinned in [references/PINNED_SOURCES.md](references/PINNED_SOURCES.md).
 
-A complete machine-checked Lean formalization of FLT is already publicly available. This repository therefore **does not claim a new proof of FLT** and does not present the external formalization as an RFT-SIRM result. Its purpose is to inspect the exact source, reconstruct the proof route in a readable mathematical form, audit the strength and dependencies of each step, and build a separate, reproducible local verification record.
+A complete machine-checked Lean formalization of FLT is already publicly available. This repository **does not claim a new proof of FLT** and does not present the external formalization as an RFT-SIRM result. Its purpose is to inspect the exact source, map the proof dependencies, compare formal hypotheses with the mathematical literature, reconstruct the proof in readable form, and maintain a separate local verification record.
 
 ## The theorem
 
-For every natural-number exponent n > 2 (equivalently, n ≥ 3), there are no positive integers a, b, c satisfying
+For every natural-number exponent n greater than 2, there are no positive integers a, b, c satisfying
 
 `a^n + b^n = c^n`.
 
-The local Lean target is aligned with Mathlib's `FermatLastTheorem` formulation over the natural numbers. The positive-natural and nonzero-natural presentations are connected by a small local Lean theorem. The exact quantifiers and conventions are fixed in [FLT_STATEMENT.md](FLT_STATEMENT.md).
+The local Lean target is aligned with Mathlib's `FermatLastTheorem` formulation over the natural numbers. The positive-natural and nonzero-natural presentations are connected by a small local Lean theorem. Exact quantifiers and conventions are fixed in [FLT_STATEMENT.md](FLT_STATEMENT.md).
+
+## Current evidence
+
+| Stage | Status | Current boundary |
+|---|---|---|
+| S1 — exponent reduction | SOURCE_AUDITED | Exact target and exponent 3/4/odd-prime reduction inspected. |
+| S2 — Frey package | SOURCE_AUDITED | Normalization, integral model, discriminant, c₄ and semistability criterion inspected. |
+| S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Small-prime routes and selected large-prime inputs inspected; the remaining p ≥ 17 and p = 2 dependency branches and literature comparison are open. |
+| S4 — modularity | PARTIALLY_SOURCE_AUDITED | Exact modularity predicates and restricted lifting interfaces inspected; deeper patching/deformation dependencies and literature comparison are open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Level-lowering interfaces, selected proof branches and §6.144 imports inspected; the AtPNewLowering/newform chain, other S5 branches and Ribet comparison remain open. |
+| S6 — final contradiction | SOURCE_AUDITED | The level-two weight-two vanishing argument and its exact output type inspected. |
+
+The machine-readable stage register is [data/audit-status.json](data/audit-status.json). A status of `SOURCE_AUDITED` means static inspection of pinned declarations and proof files; it does not mean a local rebuild of the external project.
+
+## Verified checkpoint and source inventory
+
+The last source-audit checkpoint before this documentation synchronization is commit [`7dd00c4`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/7dd00c4c2532c7bd55d6086dc80aac8ea37d7b2f). Its GitHub Actions run [52299496811](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52299496811) succeeded on that exact commit:
+
+- Lean target and local statement bridge built; the local axiom audit completed.
+- Python 3.11 registry, source-pin and documentation checks passed.
+- Python 3.13 registry, source-pin and documentation checks passed.
+
+The immutable source registry contains **3,685 external FLT source pins**, **3,403 unique S5 source paths**, and **115 Mathlib file pins**. These counts describe source provenance and inventory; they are not a measure of mathematical completion or a claim that every transitive dependency has been audited.
+
+## Project finish policy
+
+The work must not continue as an unbounded sequence of import-pin batches. The next task is to establish a finite theorem-to-evidence crosswalk for the S3, S4 and S5 transitions, starting from the exact root declarations and their hypotheses. An imported helper is expanded only when its mathematical content is necessary to justify a named inference or resolve a concrete discrepancy.
+
+The 47 theorem modules and one definition exposed by §6.144 are preserved as a **deferred dependency frontier**, not as the automatic next task. See [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md), [ROADMAP.md](ROADMAP.md), and [docs/NEXT_SESSION.md](docs/NEXT_SESSION.md).
+
+A bounded source-audit snapshot can be completed with S3/S4/S5 still honestly marked partial, provided that the six-stage proof spine, root theorem contracts, material assumptions, literature comparisons, and remaining trust boundaries are explicit. Such a snapshot is **not** a complete transitive audit, a human-readable proof, or an independent replay of the external Lean project. Those are separate workstreams.
 
 ## Research architecture
 
-| Workstream | Purpose |
+| Document | Purpose |
 |---|---|
-| [External proof audit](proof_audit/EXTERNAL_FORMALIZATION.md) | Pin the published Lean source, record its theorem statement, proof route, axiom boundary and reported verification. |
-| [Proof spine](proof_audit/PROOF_SPINE.md) | Explain the six main mathematical stages from exponent reduction to the level-two cusp-form contradiction. |
-| [Declaration map](proof_audit/DECLARATION_MAP.md) | Index exact upstream theorem entry points and their audit status. |
-| [S4–S6 source map](proof_audit/STAGE_04_06_SOURCE_MAP.md) | Navigation index for modularity, level lowering and the final contradiction. |
-| [S4–S6 declaration audit](proof_audit/STAGE_04_06_AUDIT.md) | Exact modularity predicates, restricted 3–5 lifting, level-lowering interfaces, valuation identity and level-two vanishing proof; S4/S5 partial, S6 source-audited. |
-| [Session plan](docs/SESSION_PLAN.md) | Define acceptance-gated research sessions and required outputs. |
-| [Current status](CURRENT_STATUS.md) | Record the evidence boundary and latest verified local CI state. |
-| [Classical reconstruction](proof_audit/CLASSICAL_RECONSTRUCTION.md) | Rewrite each implication with its hypotheses, definitions, source references and unresolved reader obligations. |
-| [Statement comparison](proof_audit/STATEMENT_COMPARISON.md) | Compare the integer, positive-natural and Mathlib formulations without hiding domain changes. |
-| [Claims and evidence](CLAIMS_AND_EVIDENCE.md) | Track what is externally formalized, locally checked, reconstructed, merely proposed or still open. |
-| [Methodology](METHODOLOGY.md) | Define the source-first research and verification protocol. |
-| [Roadmap](ROADMAP.md) | Organize the work into acceptance-gated stages. |
-| [Open problems](OPEN_PROBLEMS.md) | Preserve incomplete proof obligations and verification tasks. |
-
-## The proof route under examination
-
-The published formalization follows the classical contradiction strategy:
-
-1. Reduce a hypothetical counterexample to a suitable prime exponent.
-2. Normalize the counterexample and construct its Frey elliptic curve.
-3. Establish the required irreducibility of the residual Galois representation.
-4. Establish modularity in the precise semistable setting required by the argument.
-5. Apply level lowering to force a weight-two cusp form at level two.
-6. Use the vanishing of the relevant weight-two cusp-form space to obtain the contradiction.
-
-These are not six labels standing in for a proof. Each stage has hypotheses, definitions and dependencies that must be inspected. The source's own account also distinguishes the restricted forms of named classical results that are actually proved from their broader textbook formulations. See [PROOF_SPINE.md](proof_audit/PROOF_SPINE.md).
-
-## Evidence boundary
-
-- The external formalization is pinned to an immutable commit and its reported verification is documented with source links.
-- The external build and its independent checker sequence have **not** been rerun by this repository.
-- The local Lean project checks the target formulation and small statement bridges. It does **not** prove Fermat's Last Theorem.
-- A successful local CI run certifies only the checks executed by this repository's workflows.
-- No result from ARITHION, SIRM-Core, SIRM-Security or SIRM-Studio is treated as a substitute for the number-theoretic proof. Those systems are not runtime dependencies of the FLT argument.
+| [Proof spine](proof_audit/PROOF_SPINE.md) | Six-stage mathematical route and current audit coverage. |
+| [Declaration map](proof_audit/DECLARATION_MAP.md) | Exact external theorem entry points and their audit status. |
+| [S1–S3 audit](proof_audit/STAGE_01_03_AUDIT.md) | Target, Frey package and residual irreducibility evidence. |
+| [S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md) | Modularity, level lowering and final contradiction evidence. |
+| [S4–S6 source map](proof_audit/STAGE_04_06_SOURCE_MAP.md) | Navigation through the selected source dependencies. |
+| [S5 dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) | Detailed S5 branches and deferred dependency work. |
+| [Pinned sources](references/PINNED_SOURCES.md) | Immutable external source and Mathlib blob registry. |
+| [Claims and evidence](CLAIMS_AND_EVIDENCE.md) | Public claims, statuses and their limits. |
+| [Current status](CURRENT_STATUS.md) | Latest verified repository and audit state. |
+| [Roadmap](ROADMAP.md) | Acceptance gates and the bounded finish boundary. |
+| [Open problems](OPEN_PROBLEMS.md) | Unresolved mathematical-audit and verification obligations. |
+| [Finish criteria](docs/FINISH_CRITERIA.md) | Explicit stop rules and bounded deliverable. |
+| [Next-session handoff](docs/NEXT_SESSION.md) | Exact starting instructions for the next work session. |
 
 ## Reproduce the local checks
 
@@ -82,7 +92,7 @@ python scripts/check_project.py
 python -m unittest discover -s tests -v
 ```
 
-Lean statement check (Lean and Mathlib revisions are pinned):
+Lean statement check:
 
 ```bash
 lake exe cache get
@@ -90,7 +100,7 @@ lake build RFTFermat
 lake env lean RFTFermat/AxiomAudit.lean
 ```
 
-The resource-intensive replay of the external proof is deliberately kept separate from ordinary CI. The upstream verification record reports requirements far beyond a standard hosted runner; see [the audit and source pins](proof_audit/EXTERNAL_FORMALIZATION.md).
+The local Lean project checks the statement bridge only. It does not rebuild the external FLT development. The external source uses Lean 4.33.1 and its pinned Mathlib revision; this repository's local statement bridge uses Lean 4.37.1 / Mathlib v4.37.1.
 
 ## Research authorship
 
@@ -101,23 +111,4 @@ Original repository material is licensed under Apache-2.0. External papers, form
 
 ---
 
-**Exact statements. Explicit dependencies. No promotion of an unchecked step.**
-
-## S1–S3 source audit
-
-The first three stages now have a source-level audit record: [STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md). S1 and S2 are source-audited; S3 is partial, with the large-prime p ≥ 17 dependency graph still open. Exact external source blob hashes are recorded in the pinned-source registry.
-
-## Evidence-status registry
-
-The six-stage source-inspection state is machine-readable in [data/audit-status.json](data/audit-status.json). S1/S2 and S6 are source-audited; S3/S4/S5 remain partial. The exact S4–S6 record is [STAGE_04_06_AUDIT.md](proof_audit/STAGE_04_06_AUDIT.md). Static source inspection is not a local Lean build, and neither is a new proof of Fermat's Last Theorem.
-
-
-## S4–S6 declaration audit
-
-The pinned-source audit has moved beyond a proof-path map:
-
-- **S4 — modularity:** the trace-based modularity and residual-modularity predicates, restricted p=3 and p=3-or-5 lifting interfaces, and 3–5 switch route have been inspected. The transitive patching/deformation graph and primary-paper comparison remain open.
-- **S5 — level lowering:** the conductor-level representation, odd-prime lowering, separate residual-characteristic p-step, valuation identity, and strong-induction reduction to levels 1 or 2 have been inspected. The complete AtPNewLowering and newform bad-prime dependency chain and Ribet comparison remain open.
-- **S6 — contradiction:** the index-three computation for Gamma0(2), norm weight change 2 to 6, level-one rank-zero input, and zero-norm argument have been source-audited.
-
-This is not a local rebuild of the external Lean project. See [the detailed S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md).
+**Exact statements. Explicit dependencies. Evidence-bound conclusions.**

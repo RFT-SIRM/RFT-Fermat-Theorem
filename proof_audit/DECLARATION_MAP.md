@@ -2,7 +2,7 @@
 
 **Source:** anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2  
 **Navigation source:** upstream PROOF-PATH.md  
-**Status:** S1/S2 source-audited; S3 partial; S4/S5 partial; S6 source-audited. See [STAGE_04_06_AUDIT.md](STAGE_04_06_AUDIT.md). Detailed record: [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
+**Status:** S1/S2/S6 SOURCE_AUDITED; S3/S4/S5 PARTIALLY_SOURCE_AUDITED. Exact declaration interfaces and selected proof bodies for S4–S6 are recorded in [STAGE_04_06_AUDIT.md](STAGE_04_06_AUDIT.md); S1–S3 evidence is in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
 
 This index records pinned upstream declaration names and the current source-audit depth. A name in this file is not an audit of its full type. Completed and partial source checks are distinguished in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
 
@@ -122,14 +122,16 @@ The regular-prime source is not just incidental bibliography. The upstream metad
 - **S1 — target and exponent reduction:** exact target types, Mathlib exponent-divisor split, exponent 3/4 branches and p >= 5 hand-off are source-audited.
 - **S2 — Frey package:** package fields, constructor normalization, two Weierstrass models, discriminant, c4 and semistability criterion are source-audited.
 - **S3 — residual irreducibility:** exact representation predicate, cofixed-line reduction, mod-8 branch and small-prime exceptions are inspected; the p >= 17 proof is only partially inspected.
-- **S4–S6:** proof-path entry points are mapped but their detailed declaration-level dependency audits remain open.
+- **S4:** modularity predicates, restricted lifting interfaces and the 3–5 switch are source-inspected; deeper patching/deformation dependencies and primary-paper comparison remain open.
+- **S5:** conductor-level representation, odd-prime and residual-prime lowering interfaces are source-inspected; the AtPNewLowering/newform dependency chain, other S5 branches and Ribet comparison remain open.
+- **S6:** the level-two vanishing proof, index-three calculation and weight-six norm argument are source-audited at declaration/proof level.
 
 The external formalization has not been rebuilt by this repository. The declaration map records static source inspection and does not promote that evidence to local kernel verification.
 
 
 ## S4–S6 source inspection update — 27 December 2026
 
-The exact modularity predicates, restricted lifting interfaces, residual modularity conditions, 3–5 switch route, conductor-level representation, separate odd-prime and residual-characteristic level-removal steps, and level-two vanishing proof have been opened and cross-referenced. The detailed record is [STAGE_04_06_AUDIT.md](STAGE_04_06_AUDIT.md).
+The exact modularity predicates, restricted lifting interfaces, residual modularity conditions, 3–5 switch route, conductor-level representation, separate odd-prime and residual-characteristic level-removal steps, and level-two vanishing proof have been opened and cross-referenced. The audit remains partial for S4 and S5 because proof-critical imported dependencies and primary-literature comparisons are incomplete. The detailed record is [STAGE_04_06_AUDIT.md](STAGE_04_06_AUDIT.md).
 
 - S4: partial; transitive patching/deformation dependencies and primary-paper comparison remain open.
 - S5: partial; AtPNewLowering and newform bad-prime coefficient dependencies plus Ribet comparison remain open.

@@ -537,3 +537,12 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added 55 exact source pins: 27 theorem/solution pairs and the rational-place centre helper definition.
 - All wrappers, solutions and the definition match blob SHAs from the immutable FLT snapshot; scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens in the selected sources.
 - Their combined registry-aware import union exposes 47 further theorem modules and one definition. These remain the next frontier; S5 is not complete and external Lean 4.33.1 replay remains outstanding.
+
+
+### Documentation and bounded closeout policy — 28 December 2026
+
+- Synchronized the README, roadmap, current status, open obligations, claims ledger and session plan with the verified source-audit checkpoint at commit `7dd00c4c2532c7bd55d6086dc80aac8ea37d7b2f`.
+- Replaced the stale continuation queue with an operational handoff for the S3 → S4 → S5 → S6 theorem-to-evidence crosswalk.
+- Added explicit bounded-audit finish criteria. The 47 theorem modules and one definition exposed by §6.144 are retained as a deferred frontier, not an automatic next pin batch.
+- Preserved the S1/S2/S6 SOURCE_AUDITED and S3/S4/S5 PARTIALLY_SOURCE_AUDITED status map.
+- Recorded the successful local CI checkpoint (run 52299496811) without presenting it as a replay of the external Lean 4.33.1 proof.

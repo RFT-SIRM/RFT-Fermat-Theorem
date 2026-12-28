@@ -3,7 +3,8 @@
 **External source:** anthropics/fermats-last-theorem  
 **Immutable commit:** 6e837e75355538c7f80bab5b956861e86c4eacc2  
 **External Mathlib commit:** db584cd6d46c92f209a44c0f1c829460d327499d  
-**Snapshot:** 27 December 2026
+**Initial declaration audit:** 27 December 2026  
+**Latest S5 source update:** §6.144, 28 December 2026
 
 ## Status
 
