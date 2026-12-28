@@ -577,3 +577,8 @@ The selected Hartogs root and rational-map specialization theorem/solution pairs
 ## S5 generic-graph image, birational DVR-stalk and fromSpecStalk chart extension (§6.107)
 
 Ten theorem/solution pairs and one supporting definition (21 exact source pins) now cover the selected direct-import path from the scheme-theoretic image and generic-point stalk isomorphism through birational DVR-stalk, local index-one extension, fromSpecStalk spreading and chart-neighbourhood extension. Their observed custom imports resolve to these entries or previously pinned generic-fibre, smooth-stalk, irreducible-component and Neron endomorphism-extension sources. The topology constructible-image helper is proved by self-contained Boolean-sublattice induction. This closes the selected direct source-import boundary only; the broader relative-group-law correction and open-overlap chart proof graph, fppf and deeper Mathlib scheme-theoretic transitive foundations remain open.
+
+
+## S5 relative-group-law closed range/image/closed immersion support (§6.108)
+
+Four theorem/solution pairs (8 exact pins) now cover closed range of a relative-group-law homomorphism, a closed-immersion criterion for mono maps with reduced source, the induced relative group law on the scheme-theoretic image of a flat quasi-compact map, and the nonempty flat open-preimage helper. Their selected direct custom theorem imports resolve to this set or prior pins. The generic-flatness helper's only custom import is the already-pinned `Module.Flat.exists_ne_zero_flat_localization_tensorProduct`. No unpinned direct theorem/definition imports or unsafe declaration tokens were found. The broader correction/cocycle and open-overlap chart-gluing proof remains open.

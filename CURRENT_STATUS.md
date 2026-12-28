@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.107: `300700f9a4db87056823b5399dabf5e0b6ec4cf9`, Actions run [52243707288](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52243707288) completed successfully on that exact SHA. This validates the registry, repository tests and local statement bridge; it does not replay the external Lean 4.33.1 proof.
+- Last verified green baseline before §6.108: `eff00b4aa77dbd1cfba47304bd70b785b422ed1f`, Actions run [52244448984](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52244448984) completed successfully on that exact SHA. This validates the registry, repository tests and local statement bridge; it does not replay the external Lean 4.33.1 proof.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates
@@ -44,7 +44,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 The external source reports resource requirements well beyond an ordinary hosted runner. Those are upstream-reported observations, not measurements made here. No independent RFT-SIRM proof of FLT is claimed.
 
-- Current source inventory after §6.107: 2,861 external FLT source pins, 2,752 S5 paths and 108 Mathlib file pins.
+- Current source inventory after §6.108: 2,869 external FLT source pins, 2,760 S5 paths and 108 Mathlib file pins.
 - Historical CI records before earlier audit slices:
 - Last verified green baseline before §6.77: `5c1b146ba2d5d04fdb158be87e405b1303515911`, Actions run [52133708982](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52133708982) succeeded on that exact HEAD. The immediately preceding §6.76 HEAD `eea1dc56e5afb6bb181b755acb94dcea9284ad4a` had run [52134112995](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52134112995) still in progress at the latest check; neither run replays the external upstream Lean 4.33.1 project.
 

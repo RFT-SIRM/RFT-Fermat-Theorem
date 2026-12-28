@@ -3574,3 +3574,19 @@ All twenty theorem/solution entries and the WeakNeronModel definition below are 
 | P2M/Sol/S_NeronModelInfra_not_mem_closure_image_fst_closure_range_of_forall_not_exists_extension.lean | 6f597e98a36a8645af81ab75ed840758a0e780bc | proof of the general closed-range obstruction from the integral case and smooth-stalk properties |
 | Theorems/Thm_Topology_IsConstructible_mem_of_mem_closure_of_forall_specializes.lean | 698ba20cf6051b34385eee96de71ddded2baee81 | constructible subsets contain specialization-stable points lying in their closure |
 | P2M/Sol/S_Topology_IsConstructible_mem_of_mem_closure_of_forall_specializes.lean | 5396e279fd36459076e3fde56e7f3479f321dc91 | proof by Boolean-sublattice induction over constructible sets |
+
+
+## 83. Relative-group-law image and closed-immersion support (§6.108)
+
+All eight theorem/solution source blobs below are from anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_isClosed_range_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean | d95b12ef850e04ed11ced6cc2a2bb2e3ac551b96 | closed range of a locally finite type quasi-compact homomorphism of relative group laws over an algebraically closed field |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isClosed_range_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean | c078855ccd2e1a3e108c6d6afff885eece078e0b | proof of closedness of the range using the relative-group-law correction isomorphism |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_of_mono_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean | 5b69966bc03c77741e7d0f5611c06c2888cb6850 | closed immersion for a monomorphism of relative group laws with reduced source |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_of_mono_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean | 0dea18c12775d33ba20128174bfe21976b880244 | proof reducing closed immersion to closed range, the induced image relative group law and a flat open preimage |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_image_of_homomorphism_of_flat.lean | 9177499d52f10293e7f463e198c28a83e7346439 | induced relative group law on the scheme-theoretic image of a flat quasi-compact homomorphism |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_image_of_homomorphism_of_flat.lean | 422478e6024b664c9bf290d641815dfe646f953d | construction of the relative group law on the scheme-theoretic image, preserving commutativity |
+| Theorems/Thm_AlgebraicGeometry_exists_nonempty_flat_preimage_iota_comp_of_isReduced_of_locallyOfFiniteType.lean | 802b3608df26b3d13a724df8bd2930ac3d0591eb | nonempty open subset of the base over which the preimage morphism is flat |
+| P2M/Sol/S_AlgebraicGeometry_exists_nonempty_flat_preimage_iota_comp_of_isReduced_of_locallyOfFiniteType.lean | 22bb47447cdf1aea199724e7cf5070bdd2ed4f7a | proof of a nonempty flat open preimage by generic flatness |

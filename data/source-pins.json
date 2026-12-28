@@ -2773,6 +2773,11 @@
           "role": "S5 proper-flat dependency: glue pullback squares across an open immersion (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_nonempty_flat_preimage_iota_comp_of_isReduced_of_locallyOfFiniteType.lean",
+          "blob_sha": "22bb47447cdf1aea199724e7cf5070bdd2ed4f7a",
+          "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): proof of a nonempty flat open preimage by generic flatness"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_opens_flat_morphismRestrict_and_finrank_eq_and_mem_of_ringKrullDim_le_one_of_isFinite.lean",
           "blob_sha": "f84f6ba590ce5ead8d1fe29bc8cf98bc847e8f42",
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_exists_opens_flat_morphismRestrict_and_finrank_eq_and_mem_of_ringKrullDim_le_one_of_isFinite (proof module)"
@@ -4158,6 +4163,11 @@
           "role": "S5 construction and verification of glued relative group law"
         },
         {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_image_of_homomorphism_of_flat.lean",
+          "blob_sha": "422478e6024b664c9bf290d641815dfe646f953d",
+          "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): construction of the relative group law on the scheme-theoretic image, preserving commutativity"
+        },
+        {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_schemeKer_forall_mem_torsionSubset_iff.lean",
           "blob_sha": "bdef7aa243b6656593545d3a35f07a0606dfca12",
           "role": "S5 proof: construct the kernel scheme as a pullback and prove its functor-of-points equivalence with torsionSubset"
@@ -4168,9 +4178,19 @@
           "role": "S5 proof of component map, kernel and additivity"
         },
         {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isClosed_range_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean",
+          "blob_sha": "c078855ccd2e1a3e108c6d6afff885eece078e0b",
+          "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): proof of closedness of the range using the relative-group-law correction isomorphism"
+        },
+        {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_lift_fst_mul_of_not_exists_section.lean",
           "blob_sha": "e89721f699a6a6e1ccc062fea7862fdaefac815d",
           "role": "S5 proof of overlap closed immersion criterion"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_of_mono_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean",
+          "blob_sha": "0dea18c12775d33ba20128174bfe21976b880244",
+          "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): proof reducing closed immersion to closed range, the induced image relative group law and a flat open preimage"
         },
         {
           "path": "P2M/Sol/S_HahnSeries_isAlgClosed_rat.lean",
@@ -9373,6 +9393,11 @@
           "role": "S5 proper-flat dependency: glue pullback squares across an open immersion (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_nonempty_flat_preimage_iota_comp_of_isReduced_of_locallyOfFiniteType.lean",
+          "blob_sha": "802b3608df26b3d13a724df8bd2930ac3d0591eb",
+          "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): nonempty open subset of the base over which the preimage morphism is flat"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_opens_flat_morphismRestrict_and_finrank_eq_and_mem_of_ringKrullDim_le_one_of_isFinite.lean",
           "blob_sha": "6a64046d1d2e0fbab3a4b84215cd0ba5e061804c",
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_exists_opens_flat_morphismRestrict_and_finrank_eq_and_mem_of_ringKrullDim_le_one_of_isFinite (theorem wrapper)"
@@ -10708,6 +10733,11 @@
           "role": "S5 group law glued from chart multiplication"
         },
         {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_image_of_homomorphism_of_flat.lean",
+          "blob_sha": "9177499d52f10293e7f463e198c28a83e7346439",
+          "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): induced relative group law on the scheme-theoretic image of a flat quasi-compact homomorphism"
+        },
+        {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_schemeKer_forall_mem_torsionSubset_iff.lean",
           "blob_sha": "7f36f70f64ac1197c0c3c19950288b1a38ab97b7",
           "role": "S5 theorem wrapper: kernel scheme represents the relative n-torsion subset"
@@ -10718,9 +10748,19 @@
           "role": "S5 component-group map from glued chart indices"
         },
         {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_isClosed_range_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean",
+          "blob_sha": "d95b12ef850e04ed11ced6cc2a2bb2e3ac551b96",
+          "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): closed range of a locally finite type quasi-compact homomorphism of relative group laws over an algebraically closed field"
+        },
+        {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_lift_fst_mul_of_not_exists_section.lean",
           "blob_sha": "6a9e6bc11fadbd2855b2e519726aac569beb9ee1",
           "role": "S5 non-extension criterion for overlap closed immersion"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_of_mono_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean",
+          "blob_sha": "5b69966bc03c77741e7d0f5611c06c2888cb6850",
+          "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): closed immersion for a monomorphism of relative group laws with reduced source"
         },
         {
           "path": "Theorems/Thm_HahnSeries_isAlgClosed_rat.lean",

@@ -257,3 +257,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Recursively covered the generic-point stalk-image isomorphism, local chart extension, equality from `fromSpecStalk`, closed-range obstruction, generic-fibre open-immersion/range formula, constructible-image specialization and the constructible topology lemma.
 - Verified the selected solution headers' direct custom theorem/definition imports resolve to these new pins or previously pinned sources; no `sorry`, `admit` or local `axiom` declarations were found in the checked files.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; broader relative-group-law chart correction/overlap, Mathlib scheme foundations, fppf, literature and external Lean replay remain open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.108)
+
+- Added four theorem-wrapper/solution pairs (8 exact pins) for closed range of relative-group-law homomorphisms, closed immersion under monicity/reducedness, the induced relative group law on a scheme-theoretic image, and a nonempty flat open preimage.
+- Verified all solution headers' direct theorem/definition imports resolve to the new pairs or existing pins; generic-flatness support uses the already-pinned `Module.Flat.exists_ne_zero_flat_localization_tensorProduct` theorem.
+- Kept the broader correction/cocycle, open-overlap chart comparison and Neron glue proof trees open; S5 remains PARTIALLY_SOURCE_AUDITED.
