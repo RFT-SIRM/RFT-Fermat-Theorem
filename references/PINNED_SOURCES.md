@@ -4726,3 +4726,16 @@ The following ten files form the direct proof path used by CastEqOneDescent.road
 | P2M/Sol/S_ModularCurve_isResiduallyModularOfLevel_div_of_mazurFamilies.lean | 706daf1df25423ebb8c1fd7b21fcce1393116b4d | Mazur-principle/toric-dichotomy proof body |
 
 The detailed proof path and q-new/q-old split are recorded in [S5_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md). The exact comparison with Ribet Theorems 1.1, 5.3 and 6.1 remains open.
+
+## 119. Mathlib analytic trust boundary for the S5 Frobenius-density chain
+
+The external FLT source at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2` pins `leanprover-community/mathlib4 @ db584cd6d46c92f209a44c0f1c829460d327499d` in its `lake-manifest.json`. The following Mathlib files were inspected at that exact commit because their declarations form the lower trust boundary of the already-present FLT `summable_degOne_term` and `degOneSum_add_log_isBigO` proof bodies. This is a selective proof-critical source record, not a recursive Mathlib import closure or an independent replay.
+
+| Mathlib source file | Blob SHA | Role |
+|---|---|---|
+| `Mathlib/NumberTheory/NumberField/DedekindZeta.lean` | `21e3ce4065fab4d988590783bff7c43a0b8cc968` | Dedekind zeta function and Dirichlet class-number formula; its docstring cites Marcus, *Number Fields*, Chapter 7 |
+| `Mathlib/NumberTheory/NumberField/Ideal/Asymptotics.lean` | `ae19ab8ba5f47e77df8f2aeaf31d248960f13bc8` | Ideal-count-by-norm asymptotic, summed over ideal classes using Minkowski embeddings and lattice covolumes |
+| `Mathlib/NumberTheory/LSeries/SumCoeff.lean` | `7a380fec0c884850fe133966d253cf9f1b89a369` | General Abelian theorem converting linear partial-sum asymptotics and nonnegative coefficients into an L-series residue limit |
+| `Mathlib/Algebra/Module/ZLattice/Covolume.lean` | `dcdd7b8ea7fba5b14a100d8c77d7110b1e3cc65e` | Geometry-of-numbers lattice-point counting limit used in the ideal-count asymptotic |
+
+The FLT proof-body hashes for the two degree-one wrappers and the intermediate reduction are recorded in [S5_ROOT_EVIDENCE_MATRIX.md §10.6](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md).

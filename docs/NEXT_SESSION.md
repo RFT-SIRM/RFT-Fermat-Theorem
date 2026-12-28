@@ -5,7 +5,7 @@
 **Branch:** `main`  
 **Current verified main HEAD:** `ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`  
 **Latest integrity CI:** [run 52338187854 — success on the exact HEAD](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52338187854)
-**Latest fully verified checkpoint:** `51cc1883d983a44eb65786515197b4b6d71f8dac`; [run 52336450508 passed on that exact SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52336450508). The next session must still inspect live `main` and its own CI run.
+**Previous green checkpoint (superseded by current `main`):** `51cc1883d983a44eb65786515197b4b6d71f8dac`; [run 52336450508 passed on that SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52336450508).
 **External source:** `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`  
 **External Mathlib:** `db584cd6d46c92f209a44c0f1c829460d327499d`
 
@@ -13,9 +13,9 @@ This is the operational handoff. Historical section notes remain in [CHANGELOG.m
 
 ## 1. Verify the live state first
 
-At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA; the current documented checkpoint is `d9b657bc8cde6c8b9c89deef4fc48a7b89973936`, with run [52334370838](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52334370838) successful on that exact commit.
+At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA. At this snapshot, `main` is `ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`, and run [52338187854](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52338187854) passed on that exact commit. The newer PR branch has its own separate CI run; do not treat it as the `main` baseline.
 
-All three jobs passed: local Lean target/statement bridge and axiom audit, plus Python 3.11 and 3.13 registry/source-pin/documentation/test checks. The original Python regression on `f85e6ad` was fixed by restoring the required claim-record phrase; the test itself was not weakened. The subsequent S5 comparison and claims-ledger restoration commits also passed all three jobs. The workflow does not rebuild the external FLT Lean 4.33.1 project.
+All three main-branch jobs passed: local Lean target/statement bridge and axiom audit, plus Python 3.11 and 3.13 registry/source-pin/documentation/test checks. The PR red run was traced to one stale `data/claims.json` wording assertion; the test was not weakened, and the exact required phrase was restored. The PR-head run [52340662154](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52340662154) then passed all three jobs. Neither workflow replays the external FLT Lean 4.33.1 development.
 
 ## 2. Read the current source of truth
 
@@ -31,20 +31,15 @@ Read, in this order:
 
 Use exact pinned upstream source files to verify declaration types and proof bodies before making mathematical claims.
 
-## 3. Immediate task — bounded S5 lower-support audit
+## 3. Immediate task — bounded S5 geometric lower-support audit
 
-The q ≡ 1 (mod P.p) route uses an auxiliary q' to raise the level, split q-new/q-old, transfer lower-level JZero torsion/support, then remove q' through MazurFamilies. The q'≠p unramified step has a contract-level comparison with Ribet Theorem 6.1. The two-new helper is explicitly not equivalent to Ribet 5.3 as stated.
+The q ≡ 1 route, q' removal, finite-flat characteristic-p p-step, abq-to-lower-torsion bridge and both FrobeniusDensity prime selectors are already mapped. The q'≠p removal has a contract-level Ribet 6.1 comparison; the two-new helper is not equivalent to Ribet 5.3 as stated.
 
-The residual-characteristic p-step separately constructs a finite-flat Hopf model of E[p] over ℤ_(p), feeds it to the finite-flat/rank-two Hecke-torsion result and removes p. The abq hS1 bridge to `fin_heckeTorsion_detectsLowerLevel` is traced through both degeneracy cases in §10.4 of the matrix.
+The degree-one analytic chain is also source-traced. `summable_degOne_term` and `degOneSum_add_log_isBigO` have proof bodies in the external FLT source. Their lower dependency is the exact pinned Mathlib trust boundary: Dirichlet class-number formula, geometry-of-numbers ideal-count asymptotic, and the generic L-series Abelian theorem. See [S5_ROOT_EVIDENCE_MATRIX.md §10.6](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md) and [PINNED_SOURCES.md §119](../references/PINNED_SOURCES.md). Do not reopen these FLT wrappers as missing.
 
-**Both prime selectors are implemented; do not reopen them as missing branches.**
+The remaining S5 source work is geometric: relative-Picard/DR/Čech/Igusa/Néron/Raynaud and component-group construction; supersingular-node/toric-rank counts; Frobenius-square fixed-point finiteness; and finite kernel-coset/section-cardinality estimates. Only inspect a lower declaration where the root proof uses a material output or where the exact classical hypothesis needs comparison.
 
-- The q' selector uses `FrobeniusDensity` with complex conjugation (trace 0, determinant −1) to obtain a good q' outside the excluded finite set with `p | a_q'` and `p | q'+1`.
-- The p-step good-prime selector uses residual irreducibility and an open Galois kernel with the same Frobenius-density chain to obtain ℓ outside the level with `p ∤ (a_ℓ−(ℓ+1))`. The Néron data constructor supplies `Φ_eisenstein` for the component-group step.
-
-The remaining bounded S5 work is below those mechanisms: inspect the degree-one Frobenius-density analytic proof and its material imports; audit the relative-Picard/DR/Čech/Igusa/Néron/Raynaud and component-group construction; and check the supersingular-node/toric-rank, Frobenius-square fixed-point, finite kernel-coset and section-cardinality foundations where they support an exact root inference. Preserve the partial-source boundary and the 47-module §6.144 deferred frontier.
-
-The S3/S4 primary-source comparisons and material lower-support gates also remain open. Do not start a recursive import-pin batch.
+The S3/S4 primary-source comparisons and their material lower-support gates remain open. Keep all stage statuses unchanged and the 47 theorem-module §6.144 frontier deferred; do not launch recursive import-pin batches.
 ## 4. Dependency rule
 
 Only open a deeper dependency when it is necessary to justify a named inference or to resolve a real mismatch in a root theorem's hypotheses or output. Routine algebraic, sheaf, scheme and Mathlib infrastructure may remain at the pinned external trust boundary when its exact result is not itself a mathematical hinge in the FLT argument.

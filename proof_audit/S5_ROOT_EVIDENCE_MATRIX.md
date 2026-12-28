@@ -338,7 +338,7 @@ The two prime selectors used on the S5 root route are implemented, not open theo
 
 **Use on the component group.** The constructed Néron data include `Φ_eisenstein`, which says the relevant Hecke operators `T_ℓ−(ℓ+1)` annihilate the component group Φ. The selected ℓ makes this operator nonzero modulo the maximal Hecke ideal, so Φ has no corresponding maximal-ideal torsion. Combined with the Raynaud finite-part inclusion and the toric/inertia exclusion, this feeds the `fin_heckeTorsion_detectsLowerLevel` step. Thus the good-prime/Eisenstein mechanism is implemented in the proof spine; the lower construction and analytic foundations still require bounded audit.
 
-**Remaining lower-source boundary.** This inspection does not claim a new proof of the degree-one Frobenius-density asymptotic or complete closure of its number-field/analytic imports. The direct wrapper composes `summable_degOne_term` and `degOneSum_add_log_isBigO`; those support bodies and the literature boundary for the exact degree-one density statement remain the relevant analytic audit. The Néron `Φ_eisenstein`, specialization, Raynaud and finite-part fields are outputs of a constructed data package, whose relative-Picard/DR/Čech/Igusa/Néron support graph remains partial.
+**Remaining lower-source boundary.** The two FLT-side analytic wrappers are present and their proof bodies have been inspected; they are not missing source obligations. The external trust boundary sits below them in the pinned Mathlib revision: the Dirichlet class-number formula, geometry-of-numbers asymptotics for ideal counts, and the general Abelian theorem for L-series. The exact proof chain is detailed in §10.6. The Néron `Φ_eisenstein`, specialization, Raynaud and finite-part fields are outputs of a constructed data package, whose relative-Picard/DR/Čech/Igusa/Néron support graph remains partial.
 
 | Inspected external source | Upstream blob SHA |
 |---|---|
@@ -350,6 +350,35 @@ The two prime selectors used on the S5 root route are implemented, not open theo
 | `P2M/Sol/S_Subgroup_exists_prime_isFrobeniusAt_conj_pow_mem_of_isOpen.lean` | `59315ced5ac728e4656a3ebf50b6b4cf91c1633b` |
 | `P2M/Sol/S_WeierstrassCurve_exists_prime_isGoodPrimeFor_dvd_apOfModel_dvd_add_one.lean` | `9f7757afb750a7fa2d3ca4c8775ef6233387fc9e` |
 | `P2M/Sol/S_WeierstrassCurve_exists_isGoodPrimeFor_not_dvd_apOfModel_sub_of_galoisRepIsIrreducible.lean` | `bd6731ecd53093beb25bab5b956861e86c4eacc2` |
+
+
+### 10.6 Degree-one Frobenius density: FLT proof bodies and pinned Mathlib trust boundary
+
+**The FLT-side statements are implemented.** `FrobeniusDensity.DegOneAsymptotic L` is a conjunction, for every subgroup `H ≤ Gal(L/ℚ)` and finite excluded set `S₀`, of (i) summability of the degree-one prime-counting Dirichlet series for every `s > 1`, and (ii) boundedness of that series plus `log(s−1)` as `s → 1⁺`. The proof of `FrobeniusDensity.degOneAsymptotic` supplies these two components from `summable_degOne_term` and `degOneSum_add_log_isBigO` applied to the fixed field `Lᴴ`.
+
+**Summability route.** `summable_degOne_term` proves `degOneSum_ne_top` and converts the nonnegative `ℝ≥0∞` series to an `ℝ` summable series. `idealSum` is reindexed by ideal norm into the series with coefficients `idealCount(K,n)` and terms `n^(−s)`. The ideal-norm series is finite for `s > 1` via the L-series summability argument from the linear growth bound on partial ideal counts. This is a source proof, not an axiom or an absent FLT dependency.
+
+**Logarithmic asymptotic route.** `degOneSum_add_log_isBigO` starts from the full prime-ideal sum and uses the exact decomposition `primeSum = degOneSum + cutSum + tailSum`: the finite `cutSum` accounts for excluded primes and `tailSum` for prime ideals of residue degree at least two. The full `primeSum + log(s−1)` is bounded by comparing `primeSum` with `log(idealSum)` using the Euler-factor inequalities and bounding `log(idealSum)+log(s−1)` from the finite nonzero limit of `(s−1)·idealSum(s)`. The latter is obtained by reindexing the ideal sum as the Dedekind zeta L-series.
+
+**Pinned Mathlib trust boundary.** The external FLT `lake-manifest.json` pins Mathlib to `db584cd6d46c92f209a44c0f1c829460d327499d`. At that exact revision:
+
+- `NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT` is documented in Mathlib as the **Dirichlet class-number formula**. Its proof uses the generic `LSeries_tendsto_sub_mul_nhds_one_of_tendsto_sum_div_and_nonneg` together with `Ideal.tendsto_norm_le_div_atTop₀` and the ideal-counting identity. The Mathlib docstring cites D. Marcus, *Number Fields*, Chapter 7.
+- `Ideal.tendsto_norm_le_div_atTop₀` sums the per-class asymptotics for ideals with bounded norm. Each class asymptotic is reduced to a lattice-point count for the ideal lattice under the Minkowski embedding, with the fundamental cone, covolume, regulator, discriminant and torsion factors.
+- `ZLattice.covolume.tendsto_card_le_div'` supplies the relevant geometry-of-numbers lattice-counting limit; `LSeries_tendsto_sub_mul_nhds_one_of_tendsto_sum_div_and_nonneg` supplies the general Abelian passage from linear partial-sum asymptotics to the L-series residue.
+
+**Boundary.** The FLT proof bodies for both degree-one analytic inputs are source-traced; this does not independently replay Mathlib or re-prove the geometry-of-numbers and analytic-number-theory library theorems. For this audit, those results are an explicit, commit-pinned Mathlib trust boundary. S5 remains `PARTIALLY_SOURCE_AUDITED` because its geometric Néron/DR/Čech/Igusa/Raynaud/component-group and finite-point support remains partial.
+
+| Source at its pinned revision | Blob SHA | Role in the chain |
+|---|---|---|
+| FLT `Theorems/Thm_FrobeniusDensity_summable_degOne_term.lean` | `20a2416157fe0e40f4b80378bf55e7f0578397df` | Summability wrapper |
+| FLT `P2M/Sol/S_FrobeniusDensity_summable_degOne_term.lean` | `76b55e6372d32c8f51873c5ec47c8aba8d859bcd` | Summability proof |
+| FLT `Theorems/Thm_FrobeniusDensity_degOneSum_add_log_isBigO.lean` | `c35f346ba923755d7eb3f33e773de8de926d30bb` | Logarithmic asymptotic wrapper |
+| FLT `P2M/Sol/S_FrobeniusDensity_degOneSum_add_log_isBigO.lean` | `dc1d172fc51b3a77391e82d2f963c0a77053edc3` | Prime-sum decomposition and asymptotic proof |
+| FLT `P2M/Sol/S_FrobeniusDensity_tendsto_sub_one_mul_idealSum_test.lean` | `697e2e9b6ca7d868609e7740b05c28890c9b7adc` | Reindexes ideal sum to Dedekind zeta and transfers its pole residue |
+| Mathlib `Mathlib/NumberTheory/NumberField/DedekindZeta.lean` | `21e3ce4065fab4d988590783bff7c43a0b8cc968` | Dirichlet class-number formula |
+| Mathlib `Mathlib/NumberTheory/NumberField/Ideal/Asymptotics.lean` | `ae19ab8ba5f47e77df8f2aeaf31d248960f13bc8` | Ideal-count asymptotic by norm and ideal class |
+| Mathlib `Mathlib/NumberTheory/LSeries/SumCoeff.lean` | `7a380fec0c884850fe133966d253cf9f1b89a369` | Abelian theorem for L-series |
+| Mathlib `Mathlib/Algebra/Module/ZLattice/Covolume.lean` | `dcdd7b8ea7fba5b14a100d8c77d7110b1e3cc65e` | Geometry-of-numbers lattice-counting limit |
 
 
 ### Direct source set
