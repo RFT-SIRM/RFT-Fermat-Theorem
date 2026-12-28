@@ -13,6 +13,11 @@
       "local_replay": "NOT_RUN",
       "files": [
         {
+          "path": "Definitions/Def_Algebra_DescentCofaces.lean",
+          "blob_sha": "256dbbb8431f3723542ab7d2776876a63be30441",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): tensor-square/cube coface maps and their Amitsur identities"
+        },
+        {
           "path": "Definitions/Def_AlgebraicCurve_AdelicIndex.lean",
           "blob_sha": "c216cd77911a02f27069e29a4fb2ab7a02e5d651",
           "role": "Adelic index data used in divisor/genus calculations"
@@ -186,6 +191,26 @@
           "path": "Definitions/Def_AlgebraicGeometry_DoubleComplex.lean",
           "blob_sha": "4c4ddbdc52687c1d986c4f50cf24b3ae070fa7fc",
           "role": "S5 bounded double-complex structure with horizontal/vertical differentials, square-zero and commutation laws"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_FppfAmitsurTrivial.lean",
+          "blob_sha": "243a0e00e638608362f8566c20edeee70b2c85bd",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): Amitsur cocycle-triviality predicate for a sheaf over faithfully-flat tensor squares"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_FppfCohomologyLES.lean",
+          "blob_sha": "b304f16a0ab61dc7f2db76c92725d21f9ac02648",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): fppf cohomology long-exact-sequence and restriction-map infrastructure"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_FppfGmRepresentable.lean",
+          "blob_sha": "6952b0dd5c0a1512cb3a1121812d36a018b4a8b3",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): representability and sheaf infrastructure for the fppf multiplicative group"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_FppfKummerProp17.lean",
+          "blob_sha": "a8d7c3ee457867b684834001b746d06a4fe629ba",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): Fppf Kummer/Prop. 17 construction from fppf cohomology and Gm representability"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_FppfSiteCohomology.lean",
@@ -2823,6 +2848,11 @@
           "role": "S5 proof of valuative criterion"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_section_of_fppfAmitsurTrivial.lean",
+          "blob_sha": "c4529e0e6f03b54179a8b31ab341c2bfa41830d6",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): proof of section existence using the fppf covering and sheaf descent helpers"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_smoothProperCurve_opens_hom_comp_eq_of_ringKrullDim_eq_one.lean",
           "blob_sha": "c846c8ea9b5489354ebcc68934bbe9581ccb7d0d",
           "role": "S5 smooth proper curve dependency: produce an open smooth-proper curve from a one-dimensional ring (proof)"
@@ -2876,6 +2906,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Flat_of_comp_of_isAffineHom_of_flat_of_surjective.lean",
           "blob_sha": "f12e74b723329b29ba30d9737656dc1642792625",
           "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Flat_of_comp_of_isAffineHom_of_flat_of_surjective (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_fppf_exists_section_of_map_eq_unit.lean",
+          "blob_sha": "c528fbf7c65f7959a4f6c20392bf6f39939404bb",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): proof extending a generator section to a morphism from the constant Z sheaf"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_GeometricallyConnected_descendsAlong_surjective.lean",
@@ -3258,6 +3293,11 @@
           "role": "S5 solution module: AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_bijective_pi_map_of_fppf_sheaf.lean",
+          "blob_sha": "52b8222e4ca2180eb2028befd27901d4ce97aeb0",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): proof of the fppf sheaf finite-product bijectivity criterion"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_affine_quotient_of_finiteLocallyFree_equivalenceRelation.lean",
           "blob_sha": "076986cf9f7feb8a48764aad0dd3d1155a568232",
           "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Scheme_exists_affine_quotient_of_finiteLocallyFree_equivalenceRelation (proof)"
@@ -3286,6 +3326,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_normSections_mul_map_eq_norm_of_isFinite_of_isIntegrallyClosed.lean",
           "blob_sha": "4111165e275f4cdf5b0ce2ddfb30f85c4f791052",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_exists_normSections_mul_map_eq_norm_of_isFinite_of_isIntegrallyClosed (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_ofArrows_mem_fppfPrecoverage_of_mem_fppfTopology.lean",
+          "blob_sha": "166556bf6347e133ac573184ee53c8081a9e28f5",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): proof extracting a finite affine fppf precoverage family from an fppf covering sieve"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_opens_extension_of_fromSpecStalk.lean",
@@ -3326,6 +3371,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq.lean",
           "blob_sha": "ad32c6853d0cea9adb5889a1d1d8001209d8dc33",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_existsUnique_section_of_map_i1_eq_map_i2.lean",
+          "blob_sha": "c92e72fba85457ccd1ac1eaa964f62d6227532b3",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): proof of unique section descent from equality along the two faithfully-flat Amitsur cofaces"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_eq_of_fromSpecStalk_genericPoint_comp_eq.lean",
@@ -3746,6 +3796,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_RationalMap_exists_specializes_ringKrullDim_le_one_of_not_mem_domain.lean",
           "blob_sha": "1e640fdabcfd54f48294737290d88e25b2004b56",
           "role": "S5 proof of the dimension-one specialization lemma"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_singleton_sigma_mem_fppfPrecoverage.lean",
+          "blob_sha": "f9fc63a91eb8312f101c888f421e34a5592db644",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): proof combining a finite fppf family into the finite-product Spec cover"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_cech_sectionsOf_baseChange_equiv_of_locallyTrivial.lean",
@@ -9668,6 +9723,11 @@
           "role": "S5 valuative lifting through universally closed finite morphisms"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_section_of_fppfAmitsurTrivial.lean",
+          "blob_sha": "22568d24457b4e547f729cee4ca4e6b223597101",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): root section-existence theorem from an exact fppf sheaf sequence and the Amitsur-triviality hypothesis"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_smoothProperCurve_opens_hom_comp_eq_of_ringKrullDim_eq_one.lean",
           "blob_sha": "c971284db4f9ef993ec1044414c726f0b87f16d0",
           "role": "S5 smooth proper curve dependency: produce an open smooth-proper curve from a one-dimensional ring (wrapper)"
@@ -9721,6 +9781,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Flat_of_comp_of_isAffineHom_of_flat_of_surjective.lean",
           "blob_sha": "bd9de53f55d45539b8a822c5267d8785fc159b83",
           "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Flat_of_comp_of_isAffineHom_of_flat_of_surjective (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_fppf_exists_section_of_map_eq_unit.lean",
+          "blob_sha": "1e347e75721fc316e7746b0f29d110a43e742c52",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): constructs a section of a sheaf morphism from a unit-valued local section over Spec Z"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_GeometricallyConnected_descendsAlong_surjective.lean",
@@ -10103,6 +10168,11 @@
           "role": "S5 theorem wrapper: AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_bijective_pi_map_of_fppf_sheaf.lean",
+          "blob_sha": "3e55fa1874d468c555157e9678ea0dea97437cf0",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): finite-product decomposition is detected bijectively by an fppf sheaf"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_affine_quotient_of_finiteLocallyFree_equivalenceRelation.lean",
           "blob_sha": "4aad967e839605ae336744e628071b1ae1a4d7f8",
           "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Scheme_exists_affine_quotient_of_finiteLocallyFree_equivalenceRelation (theorem wrapper)"
@@ -10131,6 +10201,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_normSections_mul_map_eq_norm_of_isFinite_of_isIntegrallyClosed.lean",
           "blob_sha": "cfec627f23d42c6d8ce50b6718d6bee4cc9118ae",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_exists_normSections_mul_map_eq_norm_of_isFinite_of_isIntegrallyClosed (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_ofArrows_mem_fppfPrecoverage_of_mem_fppfTopology.lean",
+          "blob_sha": "cbf34eb41396c9c18a13a67b140f3c18d0869086",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): refines an fppf-topology sieve to a finite fppf precoverage family of affine Spec maps"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_opens_extension_of_fromSpecStalk.lean",
@@ -10171,6 +10246,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq.lean",
           "blob_sha": "1acc360b8883845f8b78c3e0f8e7ccd2b8085429",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_existsUnique_germToFunctionField_eq_of_iSup_eq (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_existsUnique_section_of_map_i1_eq_map_i2.lean",
+          "blob_sha": "07ca95d429cb93bed3e911b6a5f3e56d7686b7f3",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): faithfully-flat Amitsur equalizer: a section agreeing on the two tensor-product maps descends uniquely"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_eq_of_fromSpecStalk_genericPoint_comp_eq.lean",
@@ -10591,6 +10671,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_RationalMap_exists_specializes_ringKrullDim_le_one_of_not_mem_domain.lean",
           "blob_sha": "f4ae625b11f65166a00755fc95d2d8753f1013d5",
           "role": "S5 rational-map indeterminacy gives a specialization with dimension at most one"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_singleton_sigma_mem_fppfPrecoverage.lean",
+          "blob_sha": "3cdbef639cc5b4cf1095ac14ad3f9c50735224c9",
+          "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): combines a finite affine fppf precoverage family into one product-Spec covering map"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_cech_sectionsOf_baseChange_equiv_of_locallyTrivial.lean",

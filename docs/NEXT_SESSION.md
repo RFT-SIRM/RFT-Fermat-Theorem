@@ -10,7 +10,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 1. Inspect live branch HEAD and latest Actions runs.
 2. Read README.md, CURRENT_STATUS.md, ROADMAP.md and this handoff.
 3. Open exact pinned external source files before making mathematical claims.
-4. §§6.110–6.111 close the selected fppf action/kernel-pair quotient and commutative relative-group-law section-sheaf direct-import paths. Continue broader fppf descent for other sheaves/actions, including Amitsur trivialization and faithfully-flat cocycle/module descent, then full relative-group-law open-overlap/cocycle chart gluing, deeper Mathlib transitive foundations, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature comparison and external Lean replay.
+4. §§6.110–6.112 close the selected fppf action/kernel-pair quotient, commutative relative-group-law section sheaf, and the Amitsur-triviality section-existence direct-import graph. The Amitsur theorem remains conditional on its stated triviality hypothesis; next address other faithfully-flat cocycle/module/Picard descent consumers, then full relative-group-law open-overlap/cocycle chart gluing, deeper Mathlib transitive foundations, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature comparison and external Lean replay.
 5. Inspect the exact diff before each source update.
 
 ## Verified foundation
@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.111: `ea754948e2e3e3454799f08a6c4acab81fc73e47`, Actions run [52257774494](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52257774494) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
+- Last verified green baseline before §6.112: `f4f95cb199a9a5f943d8050760cb50ba83553ef8`, Actions run [52259584324](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52259584324) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -31,7 +31,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 | S2 | SOURCE_AUDITED | Do not extend to conductor or lifting claims. |
 | S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs and the p=2 valuation/critical-centre graph. The p=5 and p=7,11,13 proof bodies and their main descent/PID certificates are mapped; finish the literature/hypothesis comparison. See the S3 dependency map. |
 | S4 | PARTIALLY_SOURCE_AUDITED | Trace both restricted modularity-lifting proofs through deformation, Hecke/Galois and patching dependencies; compare primary hypotheses. |
-| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.111 cover Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field genus/Riemann–Roch, period-lattice torsion, Henselian finite-part decomposition, regular-local/Cohen–Macaulay depth and height, Neron chart-overlap, affine Hartogs, generic-graph/stalk/fromSpecStalk, relative-group-law image/closed-immersion, the selected fppf action quotient and the commutative relative-group-law section sheaf. §§6.103–6.105 add two Mathlib pins and nineteen exact source pins; §6.106 closes Hartogs/rational-map direct imports; §6.107 adds 21 generic-image/stalk pins; §6.108 adds eight group-image pins; §6.109 adds ten Cohen–Macaulay/depth/height pins; §6.110 adds 77 action-quotient pins; §6.111 adds five small-fppf site/sheaf pins. General fppf sheaf descent and Amitsur/cocycle branches, full group-law open-overlap gluing, deeper Mathlib foundations, Henselian lifting, special-fibre, reduction/Frobenius/abq, literature and external Lean replay remain open. |
+| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.112 cover Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field genus/Riemann–Roch, period-lattice torsion, Henselian finite-part decomposition, regular-local/Cohen–Macaulay depth and height, Neron chart-overlap, affine Hartogs, generic-graph/stalk/fromSpecStalk, relative-group-law image/closed-immersion, the selected fppf action quotient, commutative relative-group-law section sheaf and Amitsur-triviality section-existence chain. §§6.103–6.105 add two Mathlib pins and nineteen exact source pins; §6.106 closes Hartogs/rational-map imports; §6.107 adds 21 generic-image/stalk pins; §6.108 adds eight group-image pins; §6.109 adds ten Cohen–Macaulay/depth/height pins; §6.110 adds 77 action-quotient pins; §6.111 adds five small-fppf site/sheaf pins; §6.112 adds 17 Amitsur section-descent pins. General fppf descent beyond the stated Amitsur hypothesis, other faithfully-flat cocycle/module descent, full group-law open-overlap gluing, deeper Mathlib foundations, special-fibre, reduction/Frobenius/abq, literature and external Lean replay remain open. |
 | S6 | SOURCE_AUDITED | Keep the exact level-two weight-two type aligned with S5 output. |
 
 Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call inventory](../proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md), [S4–S6 audit](../proof_audit/STAGE_04_06_AUDIT.md), [source pins](../references/PINNED_SOURCES.md).
@@ -222,3 +222,14 @@ The recursively inspected support includes flatness under affine/faithfully-flat
 ## 37. Small-fppf representable and commutative relative-group-law section sheaf (§6.111)
 
 Section 6.111 pins the fppf site/cohomology definition, the representable-Yoneda sheaf theorem/solution on the small fppf site and the commutative relative-group-law sections-as-a-sheaf theorem/solution. The group law operations, restrictions and integer multiples are preserved by the section equivalence. The selected imports now close; general fppf sheaf descent and Amitsur/cocycle module descent remain open.
+
+
+## 38. Fppf Amitsur-triviality and section descent (§6.112)
+
+Section 6.112 pins the root section-existence theorem, five theorem/solution helpers and five support definitions (17 entries). The theorem assumes a short-exact sequence of fppf abelian sheaves and Amitsur triviality over every faithfully-flat finite-presentation ℤ-algebra; under this assumption it constructs a splitting section. The selected direct imports are closed. This does not prove Amitsur triviality for arbitrary sheaves or close the separate faithfully-flat module/line-bundle cocycle descent branch.
+
+
+
+## S5 fppf Amitsur-triviality section-existence source chain (§6.112)
+
+Seventeen exact source pins now close the selected `exists_section_of_fppfAmitsurTrivial` direct import chain: the root theorem/solution; the finite-cover refinement, finite-product fppf sheaf bijectivity, singleton product-Spec precoverage, faithfully-flat Amitsur equalizer/unique-section and Spec ℤ unit-section helper theorem/solution pairs; and the FppfKummerProp17, FppfAmitsurTrivial, DescentCofaces, FppfCohomologyLES and FppfGmRepresentable definitions. The root result assumes a short-exact sequence of fppf abelian sheaves ending in the constant ℤ sheaf and Amitsur triviality on all faithfully-flat finite-presentation ℤ-algebras; under that hypothesis it constructs a splitting section. The selected direct custom theorem/definition imports are closed. This does not prove the Amitsur-triviality hypothesis in general or close other faithfully-flat cocycle/module/Picard descent consumers.

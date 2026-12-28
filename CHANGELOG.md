@@ -288,3 +288,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Closed the representable-Yoneda small-fppf sheaf interface and constructed the sheaf of sections of a commutative RelativeGroupLaw, compatible with multiplication, restriction and integer multiples.
 - Confirmed the selected direct custom imports resolve to the new site/sheaf pins or the previously pinned RelativeGroupLawKernel definition.
 - Kept general fppf sheaf descent, noncommutative cases, Amitsur/cocycle module descent, broader quotient actions and external Lean replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.112)
+
+- Added five theorem-wrapper/solution pairs (10 pins) and five support definitions (5 pins) for the selected fppf Amitsur section-existence chain.
+- Covered finite fppf-cover refinement, finite-product sheaf bijectivity, singleton product-Spec precoverage, faithfully-flat Amitsur equalizer/unique section and the Spec ℤ unit-section helper.
+- Recorded the exact hypothesis boundary: the section-existence result assumes Amitsur triviality for the kernel sheaf over all faithfully-flat finite-presentation ℤ-algebras; the proof source closure does not establish that hypothesis in general.
+- Kept other faithfully-flat cocycle/module/Picard descent, general fppf sheaf descent, relative-group-law chart gluing and external Lean replay open.

@@ -1718,3 +1718,10 @@ The recursively inspected helper graph also pins the finite-locally-free equaliz
 The five new source entries cover the FppfSiteCohomology definition, the theorem/solution for the representable Yoneda presheaf on the small fppf site to be a sheaf, and the theorem/solution constructing the sheaf of sections of a commutative RelativeGroupLaw. The section equivalence is compatible with the relative group multiplication, restriction along fppf morphisms and multiplication by natural numbers.
 
 The relative-group-law proof uses the already-pinned kernel definition and the newly pinned representable sheaf theorem; the latter's solution imports the site definition only. This closes this selected direct import path. It is restricted to the commutative case and does not close general fppf sheaf descent, arbitrary group actions or the separate Amitsur/cocycle module descent branches.
+
+
+## 38. Fppf Amitsur-triviality and section descent (§6.112)
+
+The selected Amitsur section-existence chain now has exact source pins for the root theorem/solution, five helper theorem/solution pairs and five supporting definitions (17 entries). It assumes a short-exact sequence of fppf abelian sheaves terminating in the constant ℤ sheaf, plus the explicit Amitsur-triviality condition over all faithfully-flat finite-presentation ℤ-algebras. Under those hypotheses the proof produces a global splitting section.
+
+The helper chain covers finite fppf-cover refinement, finite-product sheaf bijectivity, singleton product-Spec precoverage, unique section descent from the two Amitsur cofaces, and the Spec Z unit-section extension. The supporting definitions cover tensor cofaces, Amitsur triviality, Fppf Kummer Prop. 17, fppf cohomology LES and Gm representability. The selected direct custom imports are closed. This does not establish Amitsur triviality in general or close the separate cocycle/module/Picard descent branch.

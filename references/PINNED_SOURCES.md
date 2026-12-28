@@ -3706,3 +3706,28 @@ All five source entries below are from anthropics/fermats-last-theorem @ 6e837e7
 | P2M/Sol/S_AlgebraicGeometry_Scheme_isSheaf_smallFppfTopology_forget_op_comp_yoneda_obj.lean | 544f666d31de29afd260d21bfcbaf247c4e608c9 | proof of the small fppf sheaf condition for the forgetful Yoneda presheaf |
 | Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_sheaf_smallFppfTopology_sectionsEquiv_of_isCommutative.lean | 4c5a6cd2e01c921febd350c7335979442c5ad4df | sheaf of sections of a commutative relative group law on the small fppf site |
 | P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_sheaf_smallFppfTopology_sectionsEquiv_of_isCommutative.lean | be091132c0ed82147ec29cab211ce7ead345de53 | proof of the section-sheaf construction, compatible with multiplication, restriction and integer multiples |
+
+
+## 87. Fppf Amitsur-triviality and section descent dependencies (§6.112)
+
+All seventeen source entries below are from anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicGeometry_exists_section_of_fppfAmitsurTrivial.lean | 22568d24457b4e547f729cee4ca4e6b223597101 | root section-existence theorem from an exact fppf sheaf sequence and the Amitsur-triviality hypothesis |
+| P2M/Sol/S_AlgebraicGeometry_exists_section_of_fppfAmitsurTrivial.lean | c4529e0e6f03b54179a8b31ab341c2bfa41830d6 | proof of section existence using the fppf covering and sheaf descent helpers |
+| Theorems/Thm_AlgebraicGeometry_Scheme_bijective_pi_map_of_fppf_sheaf.lean | 3e55fa1874d468c555157e9678ea0dea97437cf0 | finite-product decomposition is detected bijectively by an fppf sheaf |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_bijective_pi_map_of_fppf_sheaf.lean | 52b8222e4ca2180eb2028befd27901d4ce97aeb0 | proof of the fppf sheaf finite-product bijectivity criterion |
+| Theorems/Thm_AlgebraicGeometry_Scheme_exists_ofArrows_mem_fppfPrecoverage_of_mem_fppfTopology.lean | cbf34eb41396c9c18a13a67b140f3c18d0869086 | refines an fppf-topology sieve to a finite fppf precoverage family of affine Spec maps |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_exists_ofArrows_mem_fppfPrecoverage_of_mem_fppfTopology.lean | 166556bf6347e133ac573184ee53c8081a9e28f5 | proof extracting a finite affine fppf precoverage family from an fppf covering sieve |
+| Theorems/Thm_AlgebraicGeometry_Scheme_singleton_sigma_mem_fppfPrecoverage.lean | 3cdbef639cc5b4cf1095ac14ad3f9c50735224c9 | combines a finite affine fppf precoverage family into one product-Spec covering map |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_singleton_sigma_mem_fppfPrecoverage.lean | f9fc63a91eb8312f101c888f421e34a5592db644 | proof combining a finite fppf family into the finite-product Spec cover |
+| Theorems/Thm_AlgebraicGeometry_Scheme_existsUnique_section_of_map_i1_eq_map_i2.lean | 07ca95d429cb93bed3e911b6a5f3e56d7686b7f3 | faithfully-flat Amitsur equalizer: a section agreeing on the two tensor-product maps descends uniquely |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_existsUnique_section_of_map_i1_eq_map_i2.lean | c92e72fba85457ccd1ac1eaa964f62d6227532b3 | proof of unique section descent from equality along the two faithfully-flat Amitsur cofaces |
+| Theorems/Thm_AlgebraicGeometry_fppf_exists_section_of_map_eq_unit.lean | 1e347e75721fc316e7746b0f29d110a43e742c52 | constructs a section of a sheaf morphism from a unit-valued local section over Spec Z |
+| P2M/Sol/S_AlgebraicGeometry_fppf_exists_section_of_map_eq_unit.lean | c528fbf7c65f7959a4f6c20392bf6f39939404bb | proof extending a generator section to a morphism from the constant Z sheaf |
+| Definitions/Def_AlgebraicGeometry_FppfKummerProp17.lean | a8d7c3ee457867b684834001b746d06a4fe629ba | Fppf Kummer/Prop. 17 construction from fppf cohomology and Gm representability |
+| Definitions/Def_AlgebraicGeometry_FppfAmitsurTrivial.lean | 243a0e00e638608362f8566c20edeee70b2c85bd | Amitsur cocycle-triviality predicate for a sheaf over faithfully-flat tensor squares |
+| Definitions/Def_Algebra_DescentCofaces.lean | 256dbbb8431f3723542ab7d2776876a63be30441 | tensor-square/cube coface maps and their Amitsur identities |
+| Definitions/Def_AlgebraicGeometry_FppfCohomologyLES.lean | b304f16a0ab61dc7f2db76c92725d21f9ac02648 | fppf cohomology long-exact-sequence and restriction-map infrastructure |
+| Definitions/Def_AlgebraicGeometry_FppfGmRepresentable.lean | 6952b0dd5c0a1512cb3a1121812d36a018b4a8b3 | representability and sheaf infrastructure for the fppf multiplicative group |
