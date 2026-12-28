@@ -280,3 +280,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Covered action-shear and equivalence relation, finite-locally-free étale slices, saturated quotient opens, affine and finite-equivalence-relation quotients, local-to-global fppf quotient gluing, and the global quotient map with pullback kernel pair/coequalizer property.
 - Recursively pinned flatness and finite-presentation transfer, affine/étale slice and stalk criteria, finite restrictions of locally quasi-finite maps, Kähler-differential bases, maximal-ideal pullback comparisons and the relative-group-law germ correction.
 - Kept general fppf sheaf descent for other actions, deeper Mathlib foundations, full group-law open-overlap/cocycle gluing and external Lean replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.111)
+
+- Added the small-fppf site/cohomology definition and two theorem-wrapper/solution pairs (5 exact pins).
+- Closed the representable-Yoneda small-fppf sheaf interface and constructed the sheaf of sections of a commutative RelativeGroupLaw, compatible with multiplication, restriction and integer multiples.
+- Confirmed the selected direct custom imports resolve to the new site/sheaf pins or the previously pinned RelativeGroupLawKernel definition.
+- Kept general fppf sheaf descent, noncommutative cases, Amitsur/cocycle module descent, broader quotient actions and external Lean replay open.

@@ -3693,3 +3693,16 @@ The 77 source entries below are from anthropics/fermats-last-theorem @ 6e837e753
 | Theorems/Thm_AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections_of_isAffine.lean | 28793c57604f48a659b9fc9d88f1e7678ab3c2ea | S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections_of_isAffine (theorem wrapper) |
 | P2M/Sol/S_AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections_of_isAffine.lean | a9ed70e9b3c22502798ce0580551205641ad0953 | S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections_of_isAffine (proof) |
 | Definitions/Def_GoodReductionJacobian_RelativeGroupLawAction.lean | 9ae71227fcb3db0e839b3b658c6cd7c87ec415cd | S5 fppf kernel-pair quotient/action dependency (§6.110): relative group-law action structure used to form the action relation and quotient |
+
+
+## 86. Small-fppf site, representable sheaf and commutative relative-group-law sections (§6.111)
+
+All five source entries below are from anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Definitions/Def_AlgebraicGeometry_FppfSiteCohomology.lean | bdb53bed0799166505eac7335ba256e49ce77242 | small fppf site, topology and sheaf-cohomology support definition |
+| Theorems/Thm_AlgebraicGeometry_Scheme_isSheaf_smallFppfTopology_forget_op_comp_yoneda_obj.lean | 99ef2b88e36a5fb6401c6c23849fe54d79e62ddf | representable presheaves on a scheme's small fppf site satisfy the sheaf condition |
+| P2M/Sol/S_AlgebraicGeometry_Scheme_isSheaf_smallFppfTopology_forget_op_comp_yoneda_obj.lean | 544f666d31de29afd260d21bfcbaf247c4e608c9 | proof of the small fppf sheaf condition for the forgetful Yoneda presheaf |
+| Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_sheaf_smallFppfTopology_sectionsEquiv_of_isCommutative.lean | 4c5a6cd2e01c921febd350c7335979442c5ad4df | sheaf of sections of a commutative relative group law on the small fppf site |
+| P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_sheaf_smallFppfTopology_sectionsEquiv_of_isCommutative.lean | be091132c0ed82147ec29cab211ce7ead345de53 | proof of the section-sheaf construction, compatible with multiplication, restriction and integer multiples |

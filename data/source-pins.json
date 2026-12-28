@@ -188,6 +188,11 @@
           "role": "S5 bounded double-complex structure with horizontal/vertical differentials, square-zero and commutation laws"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_FppfSiteCohomology.lean",
+          "blob_sha": "bdb53bed0799166505eac7335ba256e49ce77242",
+          "role": "S5 small-fppf representable and commutative relative-group-law section sheaf (§6.111): small fppf site, topology and sheaf-cohomology support definition"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_IdealSheafModule.lean",
           "blob_sha": "28d072facdcc1c46fac48fca9b477ccba4f849f1",
           "role": "Ideal sheaf module structure"
@@ -3433,6 +3438,11 @@
           "role": "S5 proof that irreducible closed support has an integral vanishing-ideal subscheme"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_isSheaf_smallFppfTopology_forget_op_comp_yoneda_obj.lean",
+          "blob_sha": "544f666d31de29afd260d21bfcbaf247c4e608c9",
+          "role": "S5 small-fppf representable and commutative relative-group-law section sheaf (§6.111): proof of the small fppf sheaf condition for the forgetful Yoneda presheaf"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage.lean",
           "blob_sha": "fc138458868f2a383aa58412f08dcb04bb1277c0",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage (proof module)"
@@ -4326,6 +4336,11 @@
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_schemeKer_forall_mem_torsionSubset_iff.lean",
           "blob_sha": "bdef7aa243b6656593545d3a35f07a0606dfca12",
           "role": "S5 proof: construct the kernel scheme as a pullback and prove its functor-of-points equivalence with torsionSubset"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_sheaf_smallFppfTopology_sectionsEquiv_of_isCommutative.lean",
+          "blob_sha": "be091132c0ed82147ec29cab211ce7ead345de53",
+          "role": "S5 small-fppf representable and commutative relative-group-law section sheaf (§6.111): proof of the section-sheaf construction, compatible with multiplication, restriction and integer multiples"
         },
         {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_spec_glued_charts.lean",
@@ -10268,6 +10283,11 @@
           "role": "S5 integrality of the vanishing-ideal subscheme of an irreducible closed subset"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_isSheaf_smallFppfTopology_forget_op_comp_yoneda_obj.lean",
+          "blob_sha": "99ef2b88e36a5fb6401c6c23849fe54d79e62ddf",
+          "role": "S5 small-fppf representable and commutative relative-group-law section sheaf (§6.111): representable presheaves on a scheme's small fppf site satisfy the sheaf condition"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage.lean",
           "blob_sha": "1692b09ce66d9f6b48f9fbf648fa623f7b4f3659",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_normModule_forall_map_eq_norm_smul_of_isFrameOn_preimage (theorem wrapper)"
@@ -11111,6 +11131,11 @@
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_schemeKer_forall_mem_torsionSubset_iff.lean",
           "blob_sha": "7f36f70f64ac1197c0c3c19950288b1a38ab97b7",
           "role": "S5 theorem wrapper: kernel scheme represents the relative n-torsion subset"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_sheaf_smallFppfTopology_sectionsEquiv_of_isCommutative.lean",
+          "blob_sha": "4c5a6cd2e01c921febd350c7335979442c5ad4df",
+          "role": "S5 small-fppf representable and commutative relative-group-law section sheaf (§6.111): sheaf of sections of a commutative relative group law on the small fppf site"
         },
         {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_spec_glued_charts.lean",

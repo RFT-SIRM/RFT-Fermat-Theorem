@@ -22,7 +22,7 @@ An external MIT verification record reports successful checks of three equivalen
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected source slices 6.22–6.110 cover Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field genus/Riemann–Roch, period-lattice torsion, Henselian finite-part decomposition, regular-local/Cohen–Macaulay depth and height, Neron chart-overlap, affine Hartogs, generic-graph/stalk/fromSpecStalk, relative-group-law image/closed-immersion and selected fppf action/kernel-pair quotient support. §6.103 adds two Mathlib pins; §§6.104–6.105 add nineteen exact source pins; §6.106 closes Hartogs/rational-map imports; §6.107 adds 21 generic-image/stalk pins; §6.108 adds eight group-image pins; §6.109 adds ten Cohen–Macaulay/depth/height pins; §6.110 adds 38 theorem/solution pairs plus the RelativeGroupLawAction definition (77 pins). Broader fppf sheaf descent, full group-law cocycle/open-overlap gluing, deeper Mathlib foundations, general Henselian lifting, special-fibre, reduction/Frobenius/abq, literature and external Lean replay remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.111 cover Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field genus/Riemann–Roch, period-lattice torsion, Henselian finite-part decomposition, regular-local/Cohen–Macaulay depth and height, Neron chart-overlap, affine Hartogs, generic-graph/stalk/fromSpecStalk, relative-group-law image/closed-immersion, selected fppf action/kernel-pair quotient and commutative section-sheaf support. §6.103 adds two Mathlib pins; §§6.104–6.105 add nineteen exact pins; §6.106 closes Hartogs/rational-map imports; §6.107 adds 21 generic-image/stalk pins; §6.108 adds eight group-image pins; §6.109 adds ten Cohen–Macaulay/depth/height pins; §6.110 adds 77 action-quotient pins; §6.111 adds five small-fppf sheaf/site pins. General fppf sheaf descent and Amitsur/cocycle, full group-law open-overlap gluing, deeper Mathlib foundations, Henselian lifting, special-fibre, reduction/Frobenius/abq, literature and external Lean replay remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
 Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.110: `bba13b510935949aea144513df03c18c6cdfeacc`, Actions run [52255382040](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52255382040) completed successfully on that exact SHA. This validates the registry, repository tests and local statement bridge; it does not replay the external Lean 4.33.1 proof.
+- Last verified green baseline before §6.111: `ea754948e2e3e3454799f08a6c4acab81fc73e47`, Actions run [52257774494](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52257774494) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates
@@ -44,7 +44,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 The external source reports resource requirements well beyond an ordinary hosted runner. Those are upstream-reported observations, not measurements made here. No independent RFT-SIRM proof of FLT is claimed.
 
-- Current source inventory after §6.110: 2,956 external FLT source pins, 2,847 S5 paths and 108 Mathlib file pins.
+- Current source inventory after §6.111: 2,961 external FLT source pins, 2,852 S5 paths and 108 Mathlib file pins.
 - Historical CI records before earlier audit slices:
 - Last verified green baseline before §6.77: `5c1b146ba2d5d04fdb158be87e405b1303515911`, Actions run [52133708982](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52133708982) succeeded on that exact HEAD. The immediately preceding §6.76 HEAD `eea1dc56e5afb6bb181b755acb94dcea9284ad4a` had run [52134112995](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52134112995) still in progress at the latest check; neither run replays the external upstream Lean 4.33.1 project.
 
