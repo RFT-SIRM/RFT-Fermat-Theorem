@@ -4533,3 +4533,27 @@ Twenty-six exact source files (thirteen theorem/solution pairs) are pinned at `a
 | `P2M/Sol/S_AlgebraicCurve_Place_exists_forall_adicValuation_sub_le.lean` | `c6b9e71952d12d7df0a8d0b21e03dbd1a0ad388b` | §6.141 AlgebraicCurve_Place_exists_forall_adicValuation_sub_le solution |
 | `Theorems/Thm_AlgebraicCurve_Place_exists_forall_ord_eq_finset.lean` | `da8480d74103de5e4e9f50d082d5d45d2d531913` | §6.141 AlgebraicCurve_Place_exists_forall_ord_eq_finset theorem wrapper |
 | `P2M/Sol/S_AlgebraicCurve_Place_exists_forall_ord_eq_finset.lean` | `2b98312f0d34cd227a163da4f194e9c6decb1544` | §6.141 AlgebraicCurve_Place_exists_forall_ord_eq_finset solution |
+
+## 113. J-zero Igusa and characteristic-p model dependencies (§6.142)
+
+Seventeen exact source files (eight theorem/solution pairs and one definition) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. These close the direct theorem/definition imports of the J-zero model roots. Every wrapper/solution/definition SHA was fetched from the immutable upstream snapshot; selected theorem proof scans found no placeholder or axiom tokens.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_ModularCurve_IgusaScheme_exists_algEquiv_rat_tensor_chartAlg_chartRing.lean` | `ca6c58f11ead12e6b051db7b98993e5bb451261c` | theorem wrapper |
+| `P2M/Sol/S_ModularCurve_IgusaScheme_exists_algEquiv_rat_tensor_chartAlg_chartRing.lean` | `2c9d0eca5c1ff33f47e8af16eb2b5eb52fa714eb` | solution |
+| `Theorems/Thm_ModularCurve_IgusaScheme_exists_genericFibreIso_chartPin_galoisCompat_and_ratPlaceCompat.lean` | `bd98d7cf5d7e0157c4415b6fa5c06517228d64b7` | theorem wrapper |
+| `P2M/Sol/S_ModularCurve_IgusaScheme_exists_genericFibreIso_chartPin_galoisCompat_and_ratPlaceCompat.lean` | `b0b7d594ba8eb44fd8b94a32b52100c84733205d` | solution |
+| `Theorems/Thm_ModularCurve_CharPModel_finiteDimensional_adjoin_jBar.lean` | `6ac986a35815a682f0024c7150411c983909727a` | theorem wrapper |
+| `P2M/Sol/S_ModularCurve_CharPModel_finiteDimensional_adjoin_jBar.lean` | `38388e2f8a92977a5eeb0ed8c3bca9c45149f856` | solution |
+| `Theorems/Thm_ModularCurve_IgusaScheme_exists_spBase_and_cuspChart_centrePin_of_genericFibre_iso_ofGenerator.lean` | `9c68ad2d56b6fd6bf5a4735cc55c73e19d0d0e1f` | theorem wrapper |
+| `P2M/Sol/S_ModularCurve_IgusaScheme_exists_spBase_and_cuspChart_centrePin_of_genericFibre_iso_ofGenerator.lean` | `482f5a0379146f0610260f7a50abb02b2bcb032f` | solution |
+| `Theorems/Thm_ModularCurve_IgusaScheme_coeffEmb_sub_mem_nonunits_pointEquivPlace_ofGenerator_of_chartPin.lean` | `493b3e28364593ea158e4ffd1ceb116198711948` | theorem wrapper |
+| `P2M/Sol/S_ModularCurve_IgusaScheme_coeffEmb_sub_mem_nonunits_pointEquivPlace_ofGenerator_of_chartPin.lean` | `11565817a1a8d7435fa00692fcc674ad2fe64f8d` | solution |
+| `Theorems/Thm_ModularCurve_IgusaScheme_pointReduction_eq_congr_spPlace_of_cuspChart_centrePin.lean` | `6ca1a372db0f57c306c3d5a8d2e1c80e0946ea6c` | theorem wrapper |
+| `P2M/Sol/S_ModularCurve_IgusaScheme_pointReduction_eq_congr_spPlace_of_cuspChart_centrePin.lean` | `919dfef771461a1d92da71174f659173bfc2671b` | solution |
+| `Theorems/Thm_ModularCurve_IgusaScheme_exists_schemeHomOver_finiteMapData_levelSetsGenericallyEtale.lean` | `121b84d04388f4186c3521854fe8d1c61f96b481` | theorem wrapper |
+| `P2M/Sol/S_ModularCurve_IgusaScheme_exists_schemeHomOver_finiteMapData_levelSetsGenericallyEtale.lean` | `4594dc4ac2d7783f03450677e2b225afeef68edb` | solution |
+| `Theorems/Thm_ModularCurve_CharPModel_FibreModel_isPlaceReductionModL_congr_spPlace.lean` | `a1e0abd3c0cd33dca242c97112fa788e39ff7b85` | theorem wrapper |
+| `P2M/Sol/S_ModularCurve_CharPModel_FibreModel_isPlaceReductionModL_congr_spPlace.lean` | `ab7cd94184ca18ca8b984378b14d727543cc2062` | solution |
+| `Definitions/Def_JacJ1_ChartAlgebra.lean` | `21630cb986f4754c4f7f78e32958b41fd2332692` | chart-algebra definition |

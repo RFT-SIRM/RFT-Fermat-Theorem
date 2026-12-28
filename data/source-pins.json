@@ -17821,6 +17821,91 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_forall_ord_eq_finset.lean",
           "blob_sha": "2b98312f0d34cd227a163da4f194e9c6decb1544",
           "role": "§6.141 AlgebraicCurve_Place_exists_forall_ord_eq_finset solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_algEquiv_rat_tensor_chartAlg_chartRing.lean",
+          "blob_sha": "ca6c58f11ead12e6b051db7b98993e5bb451261c",
+          "role": "§6.142 ModularCurve_IgusaScheme_exists_algEquiv_rat_tensor_chartAlg_chartRing theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_algEquiv_rat_tensor_chartAlg_chartRing.lean",
+          "blob_sha": "2c9d0eca5c1ff33f47e8af16eb2b5eb52fa714eb",
+          "role": "§6.142 ModularCurve_IgusaScheme_exists_algEquiv_rat_tensor_chartAlg_chartRing solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_genericFibreIso_chartPin_galoisCompat_and_ratPlaceCompat.lean",
+          "blob_sha": "bd98d7cf5d7e0157c4415b6fa5c06517228d64b7",
+          "role": "§6.142 ModularCurve_IgusaScheme_exists_genericFibreIso_chartPin_galoisCompat_and_ratPlaceCompat theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_genericFibreIso_chartPin_galoisCompat_and_ratPlaceCompat.lean",
+          "blob_sha": "b0b7d594ba8eb44fd8b94a32b52100c84733205d",
+          "role": "§6.142 ModularCurve_IgusaScheme_exists_genericFibreIso_chartPin_galoisCompat_and_ratPlaceCompat solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_CharPModel_finiteDimensional_adjoin_jBar.lean",
+          "blob_sha": "6ac986a35815a682f0024c7150411c983909727a",
+          "role": "§6.142 ModularCurve_CharPModel_finiteDimensional_adjoin_jBar theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_CharPModel_finiteDimensional_adjoin_jBar.lean",
+          "blob_sha": "38388e2f8a92977a5eeb0ed8c3bca9c45149f856",
+          "role": "§6.142 ModularCurve_CharPModel_finiteDimensional_adjoin_jBar solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_spBase_and_cuspChart_centrePin_of_genericFibre_iso_ofGenerator.lean",
+          "blob_sha": "9c68ad2d56b6fd6bf5a4735cc55c73e19d0d0e1f",
+          "role": "§6.142 ModularCurve_IgusaScheme_exists_spBase_and_cuspChart_centrePin_of_genericFibre_iso_ofGenerator theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_spBase_and_cuspChart_centrePin_of_genericFibre_iso_ofGenerator.lean",
+          "blob_sha": "482f5a0379146f0610260f7a50abb02b2bcb032f",
+          "role": "§6.142 ModularCurve_IgusaScheme_exists_spBase_and_cuspChart_centrePin_of_genericFibre_iso_ofGenerator solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_coeffEmb_sub_mem_nonunits_pointEquivPlace_ofGenerator_of_chartPin.lean",
+          "blob_sha": "493b3e28364593ea158e4ffd1ceb116198711948",
+          "role": "§6.142 ModularCurve_IgusaScheme_coeffEmb_sub_mem_nonunits_pointEquivPlace_ofGenerator_of_chartPin theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_coeffEmb_sub_mem_nonunits_pointEquivPlace_ofGenerator_of_chartPin.lean",
+          "blob_sha": "11565817a1a8d7435fa00692fcc674ad2fe64f8d",
+          "role": "§6.142 ModularCurve_IgusaScheme_coeffEmb_sub_mem_nonunits_pointEquivPlace_ofGenerator_of_chartPin solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_pointReduction_eq_congr_spPlace_of_cuspChart_centrePin.lean",
+          "blob_sha": "6ca1a372db0f57c306c3d5a8d2e1c80e0946ea6c",
+          "role": "§6.142 ModularCurve_IgusaScheme_pointReduction_eq_congr_spPlace_of_cuspChart_centrePin theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_pointReduction_eq_congr_spPlace_of_cuspChart_centrePin.lean",
+          "blob_sha": "919dfef771461a1d92da71174f659173bfc2671b",
+          "role": "§6.142 ModularCurve_IgusaScheme_pointReduction_eq_congr_spPlace_of_cuspChart_centrePin solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_schemeHomOver_finiteMapData_levelSetsGenericallyEtale.lean",
+          "blob_sha": "121b84d04388f4186c3521854fe8d1c61f96b481",
+          "role": "§6.142 ModularCurve_IgusaScheme_exists_schemeHomOver_finiteMapData_levelSetsGenericallyEtale theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_schemeHomOver_finiteMapData_levelSetsGenericallyEtale.lean",
+          "blob_sha": "4594dc4ac2d7783f03450677e2b225afeef68edb",
+          "role": "§6.142 ModularCurve_IgusaScheme_exists_schemeHomOver_finiteMapData_levelSetsGenericallyEtale solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_CharPModel_FibreModel_isPlaceReductionModL_congr_spPlace.lean",
+          "blob_sha": "a1e0abd3c0cd33dca242c97112fa788e39ff7b85",
+          "role": "§6.142 ModularCurve_CharPModel_FibreModel_isPlaceReductionModL_congr_spPlace theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_CharPModel_FibreModel_isPlaceReductionModL_congr_spPlace.lean",
+          "blob_sha": "ab7cd94184ca18ca8b984378b14d727543cc2062",
+          "role": "§6.142 ModularCurve_CharPModel_FibreModel_isPlaceReductionModL_congr_spPlace solution"
+        },
+        {
+          "path": "Definitions/Def_JacJ1_ChartAlgebra.lean",
+          "blob_sha": "21630cb986f4754c4f7f78e32958b41fd2332692",
+          "role": "§6.142 Jacobian J1 chart-algebra definition"
         }
       ]
     },

@@ -518,3 +518,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added 26 exact source pins for 13 theorem/solution pairs: the eight direct imports exposed by §6.140 and five recursively exposed support pairs.
 - Re-fetched all 26 wrapper and solution blobs at the immutable FLT snapshot and matched their Git blob SHAs; selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 - The combined registry-aware custom-import union for the 13 pairs resolves to existing pins or this batch. This closes the selected source-import branch only; broader S5 obligations and external Lean 4.33.1 replay remain open.
+
+### J-zero Igusa and characteristic-p model dependencies — 28 December 2026 (§6.142)
+
+- Added eight exact theorem/solution pairs and the JacJ1_ChartAlgebra definition (17 source paths) imported directly by the J-zero model roots.
+- Re-fetched all seventeen upstream blobs at the immutable FLT snapshot and matched their SHA values; selected theorem proof scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+- The combined import scan exposes 25 lower dependencies (22 theorem modules and three definitions), plus two recursively exposed PlaceOfPoint pairs. The J-zero/Igusa model branch is not transitively closed.

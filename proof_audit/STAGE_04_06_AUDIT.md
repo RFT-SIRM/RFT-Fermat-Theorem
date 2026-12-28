@@ -1317,3 +1317,9 @@ The current registry-aware import union leaves eight lower theorem modules open.
 Section 6.141 pins thirteen theorem/solution pairs (26 exact FLT source blobs): the eight open theorem imports identified after §6.140 and five recursively exposed supporting pairs. Every selected wrapper and solution SHA matches the immutable source snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`; source-text scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 
 The combined custom-import union of all thirteen selected solution bodies resolves to the existing source registry or this package. This closes only the selected curve-model/adelic/Cech/Place/invertible-module source-import branch, not all S5 obligations. The broader model, Hecke, Frobenius/abq, prime-selection and primary-literature dependencies remain open, and external Lean 4.33.1 replay remains NOT_RUN. S5 stays PARTIALLY_SOURCE_AUDITED.
+
+## S5 J-zero Igusa and characteristic-p model imports (§6.142)
+
+Section 6.142 pins eight theorem/solution pairs and the JacJ1_ChartAlgebra definition (17 source blobs) at the immutable snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. All selected SHA values match the upstream source tree; theorem source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+
+Their combined import union exposes 25 direct lower dependencies (22 theorem modules and three definitions); the generic-fibre rat-place helper exposes two additional unpinned PlaceOfPoint pairs. These are the next source frontier. This closes only the direct root import layer, not the full J-zero/Igusa model construction. S5 remains PARTIALLY_SOURCE_AUDITED and external Lean 4.33.1 replay remains NOT_RUN.

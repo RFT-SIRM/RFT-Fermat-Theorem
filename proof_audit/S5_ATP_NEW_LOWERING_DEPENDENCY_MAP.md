@@ -1962,3 +1962,9 @@ The combined registry-aware import scan leaves eight lower theorem modules open:
 Section 6.141 pins thirteen theorem/solution pairs (26 exact source blobs) at the immutable FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. The package contains the eight theorem imports identified below §6.140 plus five recursively exposed support pairs for the adelic space/repartition equivalences, genus-reached Riemann–Roch, tensor-inverse identities, and Place valuation estimates. All wrapper and solution blob SHAs match the upstream tree; selected source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 
 The combined registry-aware custom-import union of these thirteen solution bodies resolves to existing pins or files in this package. This closes the selected curve-model/adelic/Cech/valuation/invertible-module source-import branch at its direct-import boundary only; it does not close S5 or constitute a local Lean 4.33.1 replay.
+
+## 70. J-zero Igusa and characteristic-p model source imports (§6.142)
+
+Section 6.142 pins eight theorem/solution pairs and the JacJ1_ChartAlgebra definition (17 exact paths) at the immutable FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. They are direct imports beneath the already-pinned J-zero model roots. The selected theorem sources contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+
+The combined source-import scan exposes 25 direct unpinned paths (22 theorem modules and three definitions). The generic-fibre rat-place helper exposes two additional unpinned PlaceOfPoint theorem pairs. No transitive closure of the J-zero/Igusa model construction is claimed.

@@ -452,3 +452,38 @@ The §6.141 package modules are:
 - `AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensor_inverse`
 - `AlgebraicCurve_Place_exists_forall_adicValuation_sub_le`
 - `AlgebraicCurve_Place_exists_forall_ord_eq_finset`
+
+## §6.142 — J-zero Igusa and characteristic-p model imports
+
+Pinned eight theorem/solution pairs and the JacJ1_ChartAlgebra definition (17 exact blobs) at the immutable FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. These are the direct missing theorem/definition imports of the J-zero model roots. Every upstream SHA matches the snapshot; selected theorem proof scans found no `sorry`, `admit`, `axiom` or `unsafe` token.
+
+Their combined import union exposes 25 direct missing paths, comprising 22 theorem modules and three definitions. The generic-fibre rat-place helper additionally imports two unpinned PlaceOfPoint theorem pairs. The complete next source frontier is:
+- `ModularCurve_IgusaScheme_exists_genericFibreIso_chartPin_and_galoisCompat`
+- `ModularCurve_IgusaScheme_exists_genericFibreIso_rat_chartPin`
+- `ModularCurve_IgusaScheme_ratPlaceCompat_of_chartPins`
+- `ModularCurve_SpecializationMap`
+- `ModularCurve_FibreModelCuspChart`
+- `ModularCurve_CharPReduction`
+- `ModularCurve_IgusaScheme_exists_iso_glued_pullback_igusaTo_of_algEquiv_chartAlg_chartRing`
+- `ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing_apply_tmul`
+- `ModularCurve_IgusaScheme_exists_fibreModel_cuspChart_of_chartAlg_of_lift`
+- `ModularCurve_CharPModel_FibreModel_coe_piFin_eq_coeffRed`
+- `ModularCurve_CharPModel_FibreModel_coe_piInf_eq_coeffRed_of_cuspChart`
+- `ModularCurve_mem_integralCoeffs_of_integral_affineBaseFin`
+- `ModularCurve_mem_integralCoeffs_of_integral_affineBaseInf`
+- `AlgebraicCurve_CurveModel_coe_mem_and_sub_algebraMap_mem_nonunits_of_range_stalk_eq_iota0`
+- `AlgebraicCurve_CurveModel_coe_mem_and_sub_algebraMap_mem_nonunits_of_range_stalk_eq_iotaInf`
+- `ModularCurve_jqModC_ne_zero`
+- `ModularCurve_finiteDimensional_adjoin_jqModC`
+- `ModularCurve_isSeparable_adjoin_jqModC_of_isAlgebraic`
+- `ValuationSubring_exists_ratLocalizedAt_ringHom_of_liesOverPrime`
+- `ModularCurve_CharPModel_FibreModel_placeFullC_eq_congr_spPlace_of_finChart_centrePin`
+- `ModularCurve_CharPModel_FibreModel_placeFullC_eq_congr_spPlace_of_infChart_centrePin_of_mem_maximalIdeal`
+- `ModularCurve_IgusaScheme_exists_eq_spec_map_comp_iotaFin_or_iotaInf_of_mem_maximalIdeal`
+- `AlgebraicGeometry_SmoothProperCurve_exists_finiteMapData_le_isUnit_of_twoAffineOpenCover`
+- `AlgebraicGeometry_SmoothProperCurve_exists_polynomial_isUnit_aeval_imp_etale_levelSet`
+- `ModularCurve_CharPModel_FibreModel_mapDomain_spPlace_eq_ord_coeffMap`
+- `AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iota0_comap`
+- `AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap`
+
+Process theorem wrappers with their matching solutions and definition modules at the exact snapshot. Recompute the combined custom-import union against the full live registry before pinning. This is a direct-source dependency audit; it is not a completed Igusa/J-zero model proof or external Lean replay. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
