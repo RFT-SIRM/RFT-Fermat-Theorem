@@ -83,7 +83,7 @@ It concludes that Q is not in the identity component at A.
 
 ### Internal mathematical inputs of the specialised argument
 
-The inspected solution's core takes four substantive inputs:
+The inspected solution's core consumes five distinct theorem-level inputs:
 
 | Input | Mathematical role |
 |---|---|
@@ -91,10 +91,11 @@ The inspected solution's core takes four substantive inputs:
 | CuspidalClassSurvives | Nonvanishing of the cuspidal divisor class in the Eisenstein quotient. |
 | MazurQuotientSpecialization | Prime-dependent specialization maps and the injectivity/killing properties used in the Eisenstein-quotient argument. |
 | TateCuspCriterion | Converts local j-invariant and Vêlu-quotient valuations into cusp / non-identity-component alternatives. |
+| ModuliPoint / moduliPointExists_jQuotVelu_of_mult_two | Supplies a degree-one place fixed by arithmetic Galois with the required positive orders of the two j-differences. |
 
-It also uses Hecke-operator commutativity, degree-one cusp-place identities, and a degree-one place fixed by arithmetic Galois with the required positive orders of the two j-differences. The proof obtains powers of 2 and 3 that annihilate the image of one divisor class in the Eisenstein quotient. Their coprimality forces that class to vanish. The auxiliary ell then forces the image of the cuspidal class to vanish, contradicting CuspidalClassSurvives.
+Hecke-operator commutativity and degree-one cusp-place identities support these five contracts; they are not additional members of the five-input interface. The proof obtains powers of 2 and 3 that annihilate the image of one divisor class in the Eisenstein quotient. Their coprimality forces that class to vanish. The auxiliary ell then forces the image of the cuspidal class to vanish, contradicting CuspidalClassSurvives.
 
-The four input wrappers and their deeper implementation graphs are not fully audited. In particular, the finite-generation/torsion foundation, cuspidal-class disjointness, door-v2 specialization construction, and Vêlu valuation arguments remain open below this bounded root contract.
+The five input wrappers and their deeper implementation graphs are not fully audited. In particular, the finite-generation/torsion foundation, cuspidal-class disjointness, door-v2 specialization construction, and Vêlu valuation arguments remain open below this bounded root contract.
 
 ## 5. The separate local branch at 2
 

@@ -10,8 +10,8 @@
 
 | Stage | Status | Evidence and boundary |
 |---|---|---|
-| S4 — semistable modularity | PARTIALLY_SOURCE_AUDITED | Exact modularity predicates, residual modularity output, restricted lifting hypotheses, and the 3–5 switch route inspected. Transitive patching/deformation dependencies and primary-paper comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Trace-congruence representation, conductor support, odd-prime removal, separate p-step, and reduction to levels 1 or 2 inspected. Full AtPNewLowering dependency chain and primary-paper comparison remain open. |
+| S4 — semistable modularity | PARTIALLY_SOURCE_AUDITED | Direct weight-one/weight-two, Hecke–Galois, ordinary/flat, deformation/patching/R→T and conductor proof-body crosswalk is pinned. The exact Wiles/Taylor–Wiles local-hypothesis comparison and deeper transitive dependencies remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Conductor-level induction, q′ and residual-p lowering routes, finite-flat p-step, abq lower-torsion bridge, prime selectors and S5/S6 output interface are mapped. Lower geometric support and exact material Ribet comparisons remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact level-two vanishing proof, index calculation, weight-6 norm argument, and Mathlib rank/zero-detection inputs inspected. |
 
 These are static source-audit statuses. The external project has not been rebuilt or replayed by this repository. The local Lean package checks statement equivalence only.
@@ -89,7 +89,7 @@ The exact trace-congruence meaning is preserved; it is not promoted to a represe
 
 ### Why S5 remains partial
 
-The induction and both prime-removal interfaces have been inspected. The p-step depends on the substantial AtPNewLowering package, finite-flat/newform and level-raising machinery. The full imported dependency chain and comparison with Ribet's 1990 hypotheses remain open.
+The induction, q′-removal and residual-characteristic p-step interfaces are mapped in the S5 root matrix. The p-step uses a finite-flat E[p] Hopf model and lower-level Hecke-torsion transfer; the q ≡ 1 detour has a distinct two-new torsion helper. The remaining boundary is the lower DR/relative-Picard/Čech/Igusa/Néron/Raynaud/component-group and supersingular-node/toric-rank support, together with exact material comparison against Ribet 1990. The two-new helper is not a restatement of Ribet Theorem 5.3.
 
 ## S6 — vanishing at level two
 
@@ -108,11 +108,11 @@ S6 is source-audited at declaration/proof level for the final contradiction. Thi
 
 ## Remaining work
 
-- S3: finish the full p≥17 dependency audit, including stable-submodule/inertia and specialized Mazur/Eisenstein inputs.
-- S4: trace imported modularity-lifting, deformation-ring and patching dependencies; compare exact restrictions with Wiles/Taylor–Wiles and the relevant residual modularity source.
-- S5: audit complete AtPNewLowering and newform bad-prime coefficient proofs; compare formal hypotheses with Ribet's level-lowering statement.
-- S7: write the self-contained classical reconstruction with every hypothesis and cited source page.
-- Rerun local CI after each source update. The external full proof build remains outside ordinary CI.
+- S3: finish only the named lower Néron/Fppf/Kummer, characteristic-ℓ fibre-model/Raynaud/PlaceSpecialization and p=2 inertia-field/NodeChord dependencies; complete the Mazur/Ribenboim/regular-prime hypothesis comparison.
+- S4: complete the clause-level Wiles 0.2/Taylor–Wiles comparison. The direct 16-pair/three-definition proof-body crosswalk is already pinned; do not repeat it.
+- S5: finish the named lower DR/relative-Picard/Čech/Igusa/Néron/Raynaud/component-group and supersingular-node/toric-rank support; preserve the explicit Ribet 5.3 contract mismatch.
+- R2: write the self-contained classical reconstruction with every hypothesis and cited source page.
+- R4: independently replay the pinned external Lean 4.33.1 project only as a separately provisioned verification task. Ordinary project CI does not perform this replay.
 
 
 ## S5 second-pass dependency audit

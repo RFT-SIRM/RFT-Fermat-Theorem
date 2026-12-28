@@ -34,9 +34,9 @@ The machine-readable claim registry is [data/claims.json](data/claims.json). The
 | FLT-RFT-001 | This repository has independently proved Fermat's Last Theorem. | NOT_ESTABLISHED | No such claim is made. |
 | FLT-SOURCE-001 | The six-stage source crosswalk is recorded against immutable external source files. | SOURCE_AUDITED | S1/S2/S6 source-audited; S3/S4/S5 partial. All statuses describe static source inspection, not a local external rebuild. |
 
-## Latest fully green integrity baseline
+## Last verified main baseline before the bounded snapshot commit
 
-GitHub Actions run [52338187854](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52338187854) passed on commit [`ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb). It completed three jobs:
+The pre-closeout main commit [`e16bcb142822e61b1b783c4b013aded583c3ffb6`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/e16bcb142822e61b1b783c4b013aded583c3ffb6) passed [GitHub Actions run 52359014132](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132) with all three jobs successful:
 
 - Lean 4.37.1 / Mathlib v4.37.1 built the local target and completed the local statement-bridge axiom audit.
 - Python 3.11 validated the registry, source pins, documentation and tests.
@@ -67,10 +67,10 @@ The bridge axiom report is `[propext]`. This does not replay the external Lean 4
 
 ## S4 root contract record
 
-The exact modularity predicates, p = 3 and p ∈ {3,5} restricted lifting contracts, public 3–5 switch theorem, both root-proof branches and the S4-to-S5 conductor-level output are documented in [proof_audit/S4_ROOT_EVIDENCE_MATRIX.md](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). The matrix explicitly lists direct support wrappers not yet included in the source-pin registry. S4 remains PARTIALLY_SOURCE_AUDITED pending their content audit and the primary-literature comparison.
+The exact modularity predicates, p = 3 and p ∈ {3,5} restricted lifting contracts, public 3–5 switch theorem, both root-proof branches and the S4-to-S5 conductor-level output are documented in [proof_audit/S4_ROOT_EVIDENCE_MATRIX.md](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). The 16 direct theorem/solution pairs and three supporting definitions are now content-audited and pinned in matrix §6 / PINNED_SOURCES §121. S4 remains PARTIALLY_SOURCE_AUDITED because the Wiles/Taylor–Wiles local-hypothesis comparison and deeper dependencies remain open.
 
 
 
 ## S3 root contract record
 
-The S3 root theorem contracts are documented in [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). The matrix records the irreducibility case split, the specialised p ≥ 17 input and the separate p = 2 route. It does not close the lower S3 dependency graphs or the primary-literature comparison; S3 remains PARTIALLY_SOURCE_AUDITED.
+The S3 root theorem contracts and direct support crosswalk are documented in [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). The specialized Mazur/Eisenstein step consumes five distinct theorem-level inputs; Hecke commutativity and degree-one cusp-place identities are supporting lemmas, not a sixth input. The lower Néron/Fppf/Kummer, fibre-model and p = 2 inertia-field/NodeChord support and the primary-literature comparison remain open; S3 remains PARTIALLY_SOURCE_AUDITED. The consolidated disposition is in [the bounded snapshot](proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md).

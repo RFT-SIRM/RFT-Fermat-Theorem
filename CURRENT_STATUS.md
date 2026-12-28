@@ -6,13 +6,13 @@
 
 Fermat's Last Theorem is established in the literature. This repository audits the published proof and maintains a separate local statement-verification record; it does not claim a new proof.
 
-## Latest verified main-branch checkpoint
+## Last verified main baseline before the bounded snapshot commit
 
-- Exact `main` HEAD: [`b83c00a48416038f89ad91508bba0a36e8a44f7d`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/b83c00a48416038f89ad91508bba0a36e8a44f7d).
-- GitHub Actions: [run 52349150364](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52349150364), completed `success` on that exact SHA.
+- Exact baseline SHA: [`e16bcb142822e61b1b783c4b013aded583c3ffb6`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/e16bcb142822e61b1b783c4b013aded583c3ffb6).
+- GitHub Actions: [run 52359014132](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132), completed `success` on that exact SHA.
 - All three jobs passed: local Lean statement bridge/axiom audit, Python 3.11 and Python 3.13 project-integrity checks.
 
-The CI validates this repository's statement bridge and integrity checks; it does not rebuild or replay the external FLT Lean 4.33.1 project.
+This is the pre-closeout baseline only. The commit containing [the bounded snapshot](proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md) must be checked against the workflow run attached to that exact commit; the baseline above is not used as a substitute. Project CI does not rebuild or replay the external FLT Lean 4.33.1 project.
 
 ## Source inventory
 
@@ -60,10 +60,10 @@ The S3 root matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_RO
 - No independent RFT-SIRM proof of FLT is claimed.
 - The pinnings and source scans do not establish a complete transitive proof audit or a human-readable reconstruction.
 
-## Next bounded action
+## Bounded snapshot and residual work
 
-The direct S4 proof-body gate is closed and pinned in S4 matrix §6 / PINNED_SOURCES §121. Do not reopen those source bodies or expand their routine import graph. The only S4 residual is the precisely recorded Wiles/Taylor–Wiles local-hypothesis comparison.
+The R1-B evidence-report scope is consolidated in [proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md](proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md). The S5/S6 interface is now recorded explicitly: the public S5 existential is obtained by contradiction with the level-one/level-two weight-two vanishing results, not by constructing a nonzero level-two form. S3's specialized Mazur step now lists five distinct theorem-level inputs, with support lemmas kept separate.
 
-Finish remaining R1-B proof-spine gates: (i) S3's p ≥ 17 specialised Mazur/Eisenstein support and p=2 valuation/critical-centre chain, with exact primary-source comparisons; (ii) S5's lower LevelModel/DR/relative-Picard construction, Igusa/place-specialization/ProlongationTuple, toric-monodromy/child assembly, supersingular count/genus and Raynaud/component-group fields; and (iii) exact S5/S6 output-interface comparison. Reopen a lower source only for a named theorem hypothesis, output or classical mismatch. Keep §6.144 deferred.
+The remaining items are stage-level work, not reasons to reopen the bounded report by default: S3 lower Néron/Fppf/Kummer and p=2 inertia-field/NodeChord support plus exact Mazur/Ribenboim/regular-prime comparison; S4 Wiles/Taylor–Wiles clause comparison; and S5 lower DR/relative-Picard/Čech/Igusa/Néron/Raynaud/component-group and supersingular-node/toric-rank support plus material Ribet comparison. Keep S3/S4/S5 `PARTIALLY_SOURCE_AUDITED`, preserve the §6.144 frontier as deferred, and do not start recursive import-pin batches.
 
 Historical section-by-section changes remain in [CHANGELOG.md](CHANGELOG.md); this file is the concise current snapshot.

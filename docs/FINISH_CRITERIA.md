@@ -66,3 +66,10 @@ The following are not silently included in this bounded deliverable:
 - a new independent proof of FLT.
 
 These require their own explicit scope and acceptance gates.
+
+
+## Bounded snapshot record — 28 December 2026
+
+The consolidated result is [proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md](../proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md). It records the central S3–S6 root contracts, the five S3 Mazur-step inputs, the direct S4 support crosswalk and Wiles/Taylor–Wiles boundary, the S5/S6 contradiction-producing interface, the Ribet 5.3 contract mismatch, and the named proof-critical versus deferred dependencies.
+
+The snapshot does not promote S3, S4 or S5. The §6.144 frontier remains deferred. The commit containing this record must pass Project integrity CI on its own exact SHA; the successful pre-closeout baseline is not a substitute for that check.

@@ -338,6 +338,27 @@ class ProjectIntegrityTests(unittest.TestCase):
             self.assertEqual(blob, registry_pin)
             self.assertEqual(registered.get(path), blob)
 
+    def test_bounded_source_audit_snapshot_records_interfaces_and_boundaries(self) -> None:
+        snapshot = (ROOT / "proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md").read_text(encoding="utf-8")
+        for required in (
+            "FreyPackage.Mazur_Frey",
+            "EisensteinQuotientInvariantsFiniteAt",
+            "CuspidalClassSurvives",
+            "MazurQuotientSpecialization",
+            "TateCuspCriterion",
+            "moduliPointExists_jQuotVelu_of_mult_two",
+            "Wiles 0.2",
+            "Ribet Theorem 5.3",
+            "S2_Gamma0_2_eq_zero",
+            "47 theorem modules",
+            "DEFERRED_NOT_DEFAULT_NEXT_TASK",
+        ):
+            self.assertIn(required, snapshot)
+        audit = json.loads((ROOT / "data/audit-status.json").read_text(encoding="utf-8"))
+        statuses = {stage["id"]: stage["status"] for stage in audit["stages"]}
+        self.assertEqual(statuses["S3"], "PARTIALLY_SOURCE_AUDITED")
+        self.assertEqual(statuses["S4"], "PARTIALLY_SOURCE_AUDITED")
+        self.assertEqual(statuses["S5"], "PARTIALLY_SOURCE_AUDITED")
 
 if __name__ == "__main__":
     unittest.main()

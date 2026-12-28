@@ -2,6 +2,8 @@
 
 The theorem is established in the literature. The open items below concern this repository's source audit, classical reconstruction and local/independent verification. They do not imply that the classical theorem is open.
 
+The bounded R1-B evidence report is consolidated in [proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md](proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md). The list below records the remaining stage-level proof-critical and verification obligations; their presence does not invalidate the bounded report and does not promote S3, S4 or S5.
+
 ## S3 — residual irreducibility
 
 - **Direct crosswalk complete:** finite Eisenstein invariants; Kummer–Néron/Fppf rational torsion and admissible q-primary chains; cuspidal Hecke divisor/Pic⁰ identities; characteristic-ℓ specialization interface and constructor; degree-one modular-polynomial place selector; Vélu/Tate cusp criterion; p=2 critical-centre, discriminant, torsion-power and chord-addition layer. Exact SHAs: [S3 matrix §8](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md) and [PINNED_SOURCES §122](references/PINNED_SOURCES.md).

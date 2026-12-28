@@ -646,3 +646,13 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Recorded the good-reduction specialization fields and door-v2 composition, degree-one modular-polynomial place, and Vélu discriminant/c₄/product-valuation identities used by Tate's cusp criterion.
 - Mapped the p=2 critical-centre/discriminant/torsion-power/chord layer; lower inertia-field automorphism lift and NodeChord slope/residue implementation remain open.
 - Kept S3 PARTIALLY_SOURCE_AUDITED and narrowed remaining work to named lower constructors and exact classical hypothesis comparison.
+
+
+### Bounded source-audit snapshot — 28 December 2026
+
+- Consolidated the S3–S6 root transitions and their exact evidence boundaries in `proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md`.
+- Corrected the S3 specialized Mazur-step interface to list five material theorem-level inputs, keeping Hecke commutativity and cusp-place identities as supporting lemmas.
+- Recorded the S5/S6 contract precisely: the public nonzero-form existential follows by contradiction with the level-one/level-two weight-two vanishing result; it is not constructed.
+- Synchronized the README, current status, roadmap, claims ledger, open obligations, session handoff and machine-readable stage register with the merged S3/S4 crosswalk and current source inventory.
+- Classified the 47 theorem-module §6.144 frontier plus one definition as deferred, not as an automatic import batch. Preserved S3/S4/S5 as PARTIALLY_SOURCE_AUDITED.
+- The prior main baseline `e16bcb142822e61b1b783c4b013aded583c3ffb6` passed run `52359014132`; the commit containing this snapshot still requires its own exact-SHA Project integrity run.

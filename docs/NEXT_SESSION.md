@@ -3,9 +3,10 @@
 **Snapshot:** 28 December 2026  
 **Repository:** https://github.com/RFT-SIRM/RFT-Fermat-Theorem  
 **Branch:** `main`  
-**Current verified main HEAD:** `b83c00a48416038f89ad91508bba0a36e8a44f7d`  
-**Latest integrity CI:** [run 52349150364 — success on the exact HEAD](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52349150364)
-**Previous main checkpoint before PR #1 merge:** `ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`; [run 52338187854 passed on that SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52338187854).
+**Last verified main baseline before the bounded snapshot commit:** `e16bcb142822e61b1b783c4b013aded583c3ffb6`  
+**Baseline integrity CI:** [run 52359014132 — success on the exact baseline SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132)
+**Snapshot report:** [BOUNDED_SOURCE_AUDIT_SNAPSHOT.md](../proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md)  
+The commit containing the snapshot must be validated by its own exact-SHA Project integrity run.
 **External source:** `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`  
 **External Mathlib:** `db584cd6d46c92f209a44c0f1c829460d327499d`
 
@@ -13,9 +14,9 @@ This is the operational handoff. Historical section notes remain in [CHANGELOG.m
 
 ## 1. Verify the live state first
 
-At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA. At this snapshot, `main` is `b83c00a48416038f89ad91508bba0a36e8a44f7d`, and run [52349150364](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52349150364) passed on that exact commit. The newer PR branch has its own separate CI run; do not treat it as the `main` baseline.
+At session entry, inspect the live `main` HEAD and the Project integrity run attached to that exact SHA. The last verified baseline before the snapshot was `e16bcb142822e61b1b783c4b013aded583c3ffb6`; run [52359014132](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132) passed all three jobs on that commit. Do not reuse that baseline result as evidence for a later commit.
 
-All three main-branch jobs passed: local Lean target/statement bridge and axiom audit, plus Python 3.11 and 3.13 registry/source-pin/documentation/test checks. The PR red run was traced to one stale `data/claims.json` wording assertion; the test was not weakened, and the exact required phrase was restored. The PR-head run [52340662154](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52340662154) then passed all three jobs. Neither workflow replays the external FLT Lean 4.33.1 development.
+The workflow checks the local Lean statement bridge and runs Python 3.11/3.13 registry, source-pin, documentation and test checks. It does not replay the external FLT Lean 4.33.1 development.
 
 ## 2. Read the current source of truth
 
@@ -31,15 +32,11 @@ Read, in this order:
 
 Use exact pinned upstream source files to verify declaration types and proof bodies before making mathematical claims.
 
-## 3. Immediate task — finish the remaining R1-B proof-spine gates
+## 3. Bounded snapshot recorded; residual stage work remains separate
 
-The direct S3 and S4 proof-support crosswalks are recorded and pinned. S3 §8 covers finite Eisenstein invariants, the Kummer–Néron/Fppf torsion mechanism, cuspidal Hecke/Pic⁰ action, characteristic-ℓ specialization, the Vélu/Tate cusp criterion and the p=2 critical-centre/valuation/chord layer. Do not repeat these direct-body audits or recursively pin routine imports.
+The finite R1-B evidence report is consolidated in [BOUNDED_SOURCE_AUDIT_SNAPSHOT.md](../proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md). It records the S3 five-input Mazur/Eisenstein interface, the direct S4 proof-body crosswalk and unresolved Wiles/Taylor–Wiles clauses, the S5 conductor descent and Ribet comparison boundary, the exact contradiction-producing S5/S6 interface, and the §6.144 disposition.
 
-1. **S3 residual:** finish only lower Néron/Fppf/Kummer sheaf constructors and H⁰/H¹ growth; characteristic-ℓ fibre-model/Raynaud/PlaceSpecialization constructors; and local p=2 inertia-field/NodeChord support. Then finish exact Mazur/Ribenboim/regular-prime hypothesis comparison.
-2. **S4 residual:** complete clause-level Wiles 0.2/Taylor–Wiles comparison, preserving distinction between global and quadratic-restriction absolute irreducibility and between formal p-local predicates and Wiles's ramified-prime alternative.
-3. **S5/S6:** finish lower LevelModel/DR/relative-Picard/Igusa/place-specialization/toric-monodromy/Raynaud/component-group support and compare exact lower-level residual-torsion output with the level-two vanishing hypothesis.
-
-Keep the 47 theorem-module §6.144 frontier deferred. R2 classical reconstruction and R4 independent external Lean replay remain separate workstreams.
+Do not repeat the direct S3/S4 crosswalks or reopen the bounded report by default. The remaining stage-level work is explicit: S3 lower Néron/Fppf/Kummer, fibre-model/Raynaud/PlaceSpecialization and p=2 inertia-field/NodeChord support plus classical comparison; S4 clause-level Wiles/Taylor–Wiles comparison; S5 lower DR/relative-Picard/Čech/Igusa/Néron/Raynaud/component-group and supersingular-node/toric-rank support plus material Ribet comparison. Keep S3/S4/S5 partial and the 47-module §6.144 frontier deferred. R2 classical reconstruction and R4 independent external Lean replay remain separate workstreams.
 
 ## 4. Dependency rule
 
@@ -59,15 +56,9 @@ Compare the restricted S3/S4/S5 statements with the relevant primary sources alr
 
 ## 6. Closeout conditions
 
-The next deliverable is the bounded source-audit snapshot defined in [FINISH_CRITERIA.md](FINISH_CRITERIA.md). It is complete only when:
-- the root-transition matrix covers S3/S4/S5 and the S5/S6 interface;
-- material hypotheses have a primary-source comparison or an explicit unresolved label;
-- the §6.144 frontier is classified, not blindly processed;
-- stage statuses and claim boundaries remain truthful;
-- documentation and machine-readable registers agree;
-- the exact final commit has a successful integrity workflow.
+The bounded snapshot is now recorded in [BOUNDED_SOURCE_AUDIT_SNAPSHOT.md](../proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md), using the stopping rules in [FINISH_CRITERIA.md](FINISH_CRITERIA.md). Its evidence scope is complete only as a bounded report; the commit containing it must pass the Project integrity workflow on its exact SHA. The report explicitly labels unresolved literature clauses, lower proof-critical support and the §6.144 deferred frontier.
 
-At that point, close the bounded snapshot. Keep deeper transitive closure, full classical reconstruction and external Lean replay as separate open workstreams. Do not label them complete.
+After that exact-SHA CI gate passes, do not reopen R1-B by default. Keep deeper transitive closure, full classical reconstruction and external Lean replay as separate open workstreams. Do not label them complete.
 
 ## 7. Fixed evidence boundaries
 
@@ -76,5 +67,5 @@ At that point, close the bounded snapshot. Keep deeper transitive closure, full 
 - The local Lean package checks the statement bridge only; its axiom report is `[propext]`.
 - `SOURCE_AUDITED` means static source inspection, not a local kernel build.
 - S3, S4 and S5 remain `PARTIALLY_SOURCE_AUDITED`; S1, S2 and S6 remain `SOURCE_AUDITED`.
-- The source registry now contains 3,706 external FLT source pins, 3,418 unique S5 paths and 115 Mathlib file pins in the S5 matrix/auxiliary-prime commit; the last fully green baseline before the ten-pin q ≡ 1 route update contained 3,696 and 3,408 respectively.
+- The source registry contains 3,786 external FLT source pins, 3,418 unique S5 source paths and 115 Mathlib file pins. These are provenance counts only.
 - Never claim a new proof of FLT or an external replay that has not been performed.
