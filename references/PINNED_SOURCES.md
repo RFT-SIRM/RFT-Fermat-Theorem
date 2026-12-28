@@ -3888,3 +3888,27 @@ The following 46 paths form the selected dependency graph at `anthropics/fermats
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_of_pullback_iso_unit.lean` | `2595127844421eafd474b7bc1a53542a34d59c4a` | reused pre-existing source pin |
 | `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_locallyTrivial.lean` | `f376f197ba62576eba9fba91f7d0b03528680e9c` | reused pre-existing source pin |
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_locallyTrivial.lean` | `67d919dc8623745baa93ad6ae17db8119fd76c62` | reused pre-existing source pin |
+
+
+## 94. Section-ring construction and tensor-section monoidal support (§6.120)
+
+These 16 theorem/solution blobs (eight exact pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. They close the direct root dependency `AlgebraicGeometry.GradedOAlgebra.exists_isSectionRing` and its FrameOn/tensor-section proof graph. The seven helper pairs establish invertible-module FrameOn monoidality, FrameOn preservation for tensor powers/sections, tensor-power addition compatibility, and right-unitor/associator/sheafify multiplication on tensor sections. Their other custom imports are lower module/sheaf definitions and helper pairs already present in the registry.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean` | `45e5035fa591f1b8fcad9e479b60287fb5af2bb3` | §6.120 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean` | `0bd187e5159a8851c688aba5117b1b20c1742313` | §6.120 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean` | `2ad04fa03f08e0a54476b93d46d14e90b124c6a8` | §6.120 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean` | `c7135f2a214d8ecda5dc427578b8b3a50421a084` | §6.120 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean` | `e6814af32b3e08ddf5c0d7656d1cb8d5ac10b897` | §6.120 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean` | `8cd5f47c02f6fc84babb235c7631a28138d93ef2` | §6.120 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean` | `b930138122ab92c233eab54d61aa4a3f9b494c42` | §6.120 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean` | `f8455e3ce1e2143e1c553607fadcdfb6f89640ab` | §6.120 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean` | `5f775cb549a2b9783334ae46f66f7cfde2173cfd` | §6.120 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean` | `1a9504f7cd70e4fad06e1b76443200ef5afaf7f0` | §6.120 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean` | `fff5f39f29f50b048659a008a99bf3615e80bc04` | §6.120 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean` | `bda622622c082d67e1680dea7f0cad47ed8a850c` | §6.120 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean` | `5c0c18546c73ff02f8a119670a85ffe8c0319435` | §6.120 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean` | `0fb0c1a008cbe54f233d0f597bac506a23bf8648` | §6.120 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean` | `a2b9d0c4729e5c94f865f29069bd6f168a50290e` | §6.120 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean` | `c4f1a684c1afe33e3c6b0316583492f15580a00d` | §6.120 source pin |

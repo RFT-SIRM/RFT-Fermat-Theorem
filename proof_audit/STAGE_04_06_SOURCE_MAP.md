@@ -639,3 +639,8 @@ Six theorem/solution pairs and four definition blobs (16 total pins) close the s
 ## S5 section-ring pullback and invertible-module support (§6.119)
 
 Forty-two new pins (20 theorem/solution pairs and two definitions) close both `includeLeft/includeRight` section-ring pullback branches and their tensor-power, section-linear-equivalence, affine-open, locally-trivial quasi-coherent O-module and invertible-module monoidal support. The previously pinned pullback frame-on and local-triviality localization theorem/solution pairs are reused, along with the existing Cech/module/Proj/RelativePicard/ExteriorPower/ModulesDet definitions. Five direct theorem imports remain in the geometric faithfully-flat root proof.
+
+
+## S5 section-ring construction and FrameOn/tensor-section support (§6.120)
+
+Sixteen exact pins close the direct section-ring construction dependency and its FrameOn/tensor-section graph: eight theorem/solution pairs for invertible-module monoidality, tensor-power/section FrameOn, tensor-power addition, right-unitor, associator and sheafify multiplication. The graph reuses lower module/sheaf definitions and the already pinned tensorHom/inverse-image monoidal support. Four direct theorem imports remain in the geometric faithful-flat root.

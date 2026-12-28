@@ -353,3 +353,12 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Reused two pre-existing theorem/solution pairs: the pullback frame-on helper and locally-trivial basic-open localization; lower Cech/module/Proj/RelativePicard/ExteriorPower/ModulesDet dependencies also remain reused.
 - Inspected the custom imports of all 20 new solution files; all resolve to the new paths or the existing source registry. No `sorry`, `admit` or local `axiom` token was found in the selected proof bodies.
 - Kept five direct theorem imports in the geometric root, the root wrapper/solution itself and the external Lean 4.33.1 replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.120)
+
+- Added 16 exact source pins (eight theorem/solution pairs) for the direct `GradedOAlgebra.exists_isSectionRing` root dependency and its FrameOn/tensor-section helper graph.
+- Pinned the invertible-module FrameOn monoidal construction, tensor-power and tensor-section FrameOn criteria, tensor-power addition compatibility, right-unitor and associator on sections, and sheafify multiplication on sections.
+- Reused lower module/sheaf/monoidal definitions and the already pinned tensorHom/inverse-image support; no lower dependencies were duplicated.
+- Inspected all eight solution bodies; no `sorry`, `admit` or local `axiom` declaration was found.
+- Kept four direct theorem imports of the geometric root, the root wrapper/solution itself and external Lean 4.33.1 replay open.

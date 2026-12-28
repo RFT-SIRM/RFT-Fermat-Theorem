@@ -15386,6 +15386,86 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean",
           "blob_sha": "fe99cc1493ed6f25606be46a11b287462c57e1fb",
           "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean",
+          "blob_sha": "45e5035fa591f1b8fcad9e479b60287fb5af2bb3",
+          "role": "§6.120 Thm_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean",
+          "blob_sha": "0bd187e5159a8851c688aba5117b1b20c1742313",
+          "role": "§6.120 S_AlgebraicGeometry_GradedOAlgebra_exists_isSectionRing.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean",
+          "blob_sha": "2ad04fa03f08e0a54476b93d46d14e90b124c6a8",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean",
+          "blob_sha": "c7135f2a214d8ecda5dc427578b8b3a50421a084",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean",
+          "blob_sha": "e6814af32b3e08ddf5c0d7656d1cb8d5ac10b897",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean",
+          "blob_sha": "8cd5f47c02f6fc84babb235c7631a28138d93ef2",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorPowSection_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean",
+          "blob_sha": "b930138122ab92c233eab54d61aa4a3f9b494c42",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean",
+          "blob_sha": "f8455e3ce1e2143e1c553607fadcdfb6f89640ab",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean",
+          "blob_sha": "5f775cb549a2b9783334ae46f66f7cfde2173cfd",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean",
+          "blob_sha": "1a9504f7cd70e4fad06e1b76443200ef5afaf7f0",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_tensorPowAdd_hom_app_tensorSections_tensorPowSection.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "fff5f39f29f50b048659a008a99bf3615e80bc04",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "bda622622c082d67e1680dea7f0cad47ed8a850c",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_rightUnitor_hom_app_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "5c0c18546c73ff02f8a119670a85ffe8c0319435",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "0fb0c1a008cbe54f233d0f597bac506a23bf8648",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "a2b9d0c4729e5c94f865f29069bd6f168a50290e",
+          "role": "§6.120 Thm_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "c4f1a684c1afe33e3c6b0316583492f15580a00d",
+          "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean"
         }
       ]
     },
