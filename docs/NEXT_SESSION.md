@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.117: `8eedf44f8db02e88c8d37c8220ebcc56e0bdc236`, Actions run [52263017896](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52263017896) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
+- Last verified green baseline before §6.118: `f62bb19a76ed74c2d5673eef860364356f4a2ecb`, Actions run [52263715233](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52263715233) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state

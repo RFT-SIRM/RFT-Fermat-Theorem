@@ -1077,3 +1077,10 @@ The root geometric descent solution remains open with nine other direct theorem 
 Section 6.117 pins five exact source blobs: the ProjPresentation definition, its base-change theorem/solution, and the section-action pullback theorem/solution. The definition's only custom definition import is the already pinned ProjSpace definition. The ProjPresentation solution reuses the two already pinned ProjSpace map/pullback theorem pairs and the selected section-action helper. The helper proof has no direct custom theorem/definition imports; no unsafe declaration tokens were found in the inspected selected proof.
 
 This closes one direct root theorem dependency only. Eight other direct theorem imports and two custom definitions remain in the geometric faithfully-flat root solution; its broader section-ring/Proj and invertible-module/RelativePicard graph and external Lean 4.33.1 replay remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 GradedOAlgebra canonical-map Proj composition support (§6.118)
+
+Section 6.118 pins 16 exact source blobs closing the complete selected dependency graph for `AlgebraicGeometry.GradedOAlgebra.IsCanonicalToProj_comp_map_eq_comp`: four intermediate theorem/solution pairs, the `Proj.basicOpen_mul_eq_basicOpen_awayToSection` pair, and four GradedOAlgebra/module V2 definitions. The lower module/sheaf definitions imported by the V2 definitions were already pinned. The selected Proj composition solutions were inspected at the exact upstream snapshot and contain no `sorry`, `admit` or local `axiom` declarations.
+
+This closes one direct import of the geometric faithfully-flat root theorem, not the root theorem itself. Seven other root theorem imports remain; all four custom definitions used by that root are now pinned. Its remaining section-ring/Proj and invertible-module/RelativePicard dependencies and external Lean 4.33.1 replay remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.

@@ -336,3 +336,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Reused the previously pinned ProjSpace definition and ProjSpace map/pullback theorem pairs; the newly pinned section-action helper has no further custom imports.
 - Inspected the relevant wrappers and helper solution; no `sorry`, `admit` or local `axiom` declaration was found in the selected helper body.
 - Kept the geometric root's eight other direct theorem imports, two custom definitions, remaining section-ring/Proj and invertible-module/RelativePicard descent and external replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.118)
+
+- Added 16 exact source pins closing the selected canonical-map-to-Proj composition dependency graph used by the geometric faithfully-flat descent consumer.
+- Pinned four intermediate Proj composition theorem/solution pairs, the Proj basic-open product identity pair and four GradedOAlgebra/module V2 definitions; reused all lower module/sheaf dependencies already in the registry.
+- Closed the selected direct custom theorem/definition imports for `IsCanonicalToProj_comp_map_eq_comp`; no unsafe declaration tokens were found in the inspected solution bodies.
+- Kept the geometric root's seven other direct theorem imports, remaining section-ring/Proj and invertible-module/RelativePicard descent, and external replay open.

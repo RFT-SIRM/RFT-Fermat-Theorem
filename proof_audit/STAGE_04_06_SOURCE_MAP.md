@@ -629,3 +629,8 @@ Four exact source pins close one direct Proj pullback dependency of the geometri
 ## S5 module ProjPresentation base-change support (§6.117)
 
 Five exact pins add the ProjPresentation definition, the module ProjPresentation base-change theorem/solution and the section-action pullback helper theorem/solution. The definition and base-change proof's ProjSpace dependencies are closed by earlier pins; the helper solution is direct-import self-contained. Eight theorem imports and two custom definitions remain in the geometric faithfully-flat root proof.
+
+
+## S5 GradedOAlgebra canonical-map Proj composition support (§6.118)
+
+Six theorem/solution pairs and four definition blobs (16 total pins) close the selected `IsCanonicalToProj_comp_map_eq_comp` dependency graph: four intermediate Proj map/preimage/composition helpers, the Proj basic-open product identity, and the module V2/section-ring/ToProj definition chain. All lower module/sheaf dependencies are already pinned; the selected direct custom imports are closed. Seven other direct theorem imports of the geometric faithfully-flat root remain open.

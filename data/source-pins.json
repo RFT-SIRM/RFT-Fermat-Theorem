@@ -15096,6 +15096,86 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_bijective_smul_unit_app_of_bijective_smul.lean",
           "blob_sha": "8e5111f6b44f381d3f00ae95b53d6d223ec3f337",
           "role": "S5 §6.117 module Proj presentation support: pullback preserves a bijective section action (proof)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesSectionsTensorV2.lean",
+          "blob_sha": "73118b4df073415ba379bef7d95df438a567eab4",
+          "role": "S5 §6.118 GradedOAlgebra Proj composition: module sections tensor V2 definition (reuses already pinned lower module/sheaf definitions)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_ModulesPullbackMonoidalV2.lean",
+          "blob_sha": "074b6526a9ef95f4ab7400f97e75d6827b628e77",
+          "role": "S5 §6.118 GradedOAlgebra Proj composition: pullback monoidal V2 definition (reuses already pinned lower module/sheaf definitions)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_GradedOAlgebraSectionRing.lean",
+          "blob_sha": "b2f18ca6b5d765a1442ebc4bad4951f2e0f4f83c",
+          "role": "S5 §6.118 GradedOAlgebra Proj composition: section-ring definition (depends on the two pinned V2 module definitions)"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_GradedOAlgebraToProj.lean",
+          "blob_sha": "c7fd624cf8b026ab055ff424675422df29fb3a24",
+          "role": "S5 §6.118 GradedOAlgebra Proj composition: canonical morphism to Proj definition (depends on the pinned section-ring definition)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_map_eq_comp.lean",
+          "blob_sha": "7444344e3c85e4a7d9523d04358505a7a356f4d4",
+          "role": "S5 §6.118 direct geometric-root dependency: composition identity for the canonical map to Proj (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_map_eq_comp.lean",
+          "blob_sha": "8c866057912c23c3154866336fa851378c884962",
+          "role": "S5 §6.118 direct geometric-root dependency: composition identity for the canonical map to Proj (proof; imports four support pairs below)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_eq_of_preimage_basicOpen_eq.lean",
+          "blob_sha": "807733cc0ff775cb5974c3d4cce69bc2b3cf0438",
+          "role": "S5 §6.118 Proj composition support: equality of canonical maps from basic-open preimages (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_eq_of_preimage_basicOpen_eq.lean",
+          "blob_sha": "7443ac1ca82ae8607ec3888c1454e082cce67fbb",
+          "role": "S5 §6.118 Proj composition support: equality of canonical maps from basic-open preimages (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_of_commSq.lean",
+          "blob_sha": "a420cc80b950c21dc1e09ecaaf0765ccd99d417d",
+          "role": "S5 §6.118 Proj composition support: canonical-map composition over a commutative square (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_of_commSq.lean",
+          "blob_sha": "c8578be2e390c545ddf9dcf67e846c00d9cab3ca",
+          "role": "S5 §6.118 Proj composition support: canonical-map composition over a commutative square (proof; reuses §6.117 scalar-action helper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_projMap.lean",
+          "blob_sha": "ff3ecdd0f3c8154c4aa9f1b918f78b482e847f85",
+          "role": "S5 §6.118 Proj composition support: canonical map composed with a Proj map (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_comp_projMap.lean",
+          "blob_sha": "a440c044691971cde95af15e2975fa4e7b2f2f3d",
+          "role": "S5 §6.118 Proj composition support: canonical map composed with a Proj map (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_comp_projMap_eq.lean",
+          "blob_sha": "61943381237b4d38b55708aafe4cdfc459d8163b",
+          "role": "S5 §6.118 Proj composition support: preimage of a basic open under canonical-map/Proj-map composition (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_comp_projMap_eq.lean",
+          "blob_sha": "44e5d56636375e504066614ce15aea31b54d50ff",
+          "role": "S5 §6.118 Proj composition support: preimage of a basic open under canonical-map/Proj-map composition (proof; uses the Proj basic-open product identity below)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Proj_basicOpen_mul_eq_basicOpen_awayToSection.lean",
+          "blob_sha": "4f94af417dd379b6d3dae4c9f88fd2413d54701a",
+          "role": "S5 §6.118 Proj basic-open support: basic-open product identity for away-to-section localization (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Proj_basicOpen_mul_eq_basicOpen_awayToSection.lean",
+          "blob_sha": "1f28bbd345e0cb56b5970869bcea802e439b3704",
+          "role": "S5 §6.118 Proj basic-open support: basic-open product identity for away-to-section localization (proof)"
         }
       ]
     },
