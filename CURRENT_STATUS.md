@@ -127,3 +127,7 @@ The joint-zero abq-fibre/toric-kernel argument and both lower-level torsion rout
 ## Current S5 state after §6.143 — 28 December 2026
 
 §6.143 adds **24 theorem/solution pairs and three definitions (51 exact source files)** beneath the J-zero Igusa model roots. Registry counts are now **3,630** external FLT source pins, **3,348** unique S5 paths and **115** Mathlib file pins. All selected upstream blob SHAs match the immutable snapshot; source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens. The full combined import union resolves to the registry or this package except for **27 new theorem modules and one supporting definition**. The J-zero/Igusa model branch remains open. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.
+
+## Current S5 state after §6.144 — 28 December 2026
+
+§6.144 adds **27 theorem/solution pairs and one definition (55 exact source files)** beneath the modular-curve/J-zero frontier. Registry counts are now **3,685** external FLT source pins, **3,403** unique S5 source paths and **115** Mathlib file pins. All 55 selected upstream blob SHAs match the immutable snapshot; source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens. The complete import union resolves to the live registry or this package except for **47 theorem modules and one definition**. The J-zero/Igusa branch remains open. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.

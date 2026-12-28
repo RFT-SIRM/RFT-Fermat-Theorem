@@ -1974,3 +1974,9 @@ The combined source-import scan exposes 25 direct unpinned paths (22 theorem mod
 Section 6.143 pins 24 theorem/solution pairs and three definitions (51 exact source blobs) at immutable FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. The selected files cover the direct generic-fibre, chart-algebra, cusp-chart, coefficient-reduction, integral-coefficient, finite-map and PlaceOfPoint dependencies of the J-zero Igusa model roots. Every SHA matches the pinned upstream tree, and source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 
 A follow-up source inspection of the 34 theorem/solution pairs leaves 27 genuinely unpinned theorem modules and one definition (`Definitions/Def_ValuationSubring_RatPlaceCenterHelpers.lean`). Six similarly named definition paths were false candidates caused by a path-prefix transcription error; the correct actual definition paths were already pinned. The exact 28-path frontier is recorded in `data/audit-status.json`. The J-zero/Igusa model branch is not transitively closed, and no external Lean 4.33.1 replay is claimed.
+
+## 72. Regular-prolongation, modular-polynomial and two-chart support (§6.144)
+
+Section 6.144 pins 27 theorem/solution pairs and one rational-place centre helper definition (55 exact source paths) at immutable FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. All source SHAs match the upstream blobs; selected proof sources contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+
+The registry-aware union of their complete import headers resolves to current pins or the §6.144 batch except for 47 theorem imports and one supporting definition. Their exact identifiers are recorded in `data/audit-status.json`. The source boundary is partial; no external Lean kernel replay is claimed.

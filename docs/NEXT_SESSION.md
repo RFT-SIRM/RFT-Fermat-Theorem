@@ -522,3 +522,59 @@ Pinned 24 theorem/solution pairs and three definitions (51 exact source blobs) a
 - `Definitions/Def_ValuationSubring_RatPlaceCenterHelpers.lean`
 
 Fetch every theorem wrapper with its matching solution and the single definition from the same immutable snapshot; compare every blob SHA, inspect proof bodies and recompute the import union against the live registry before pinning. The J-zero/Igusa construction remains open. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
+
+## §6.144 — Regular-prolongation, modular-polynomial and two-chart support
+
+Pinned 27 theorem/solution pairs plus `Definitions/Def_ValuationSubring_RatPlaceCenterHelpers.lean` (55 exact blobs) at immutable upstream snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. All wrapper, solution and definition SHAs match the upstream snapshot; selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+
+The full import union of these 55 files resolves to existing pins or this package except for 47 further theorem modules and one definition. The exact import frontier is:
+- `AlgebraicCurve_mul_mem_lSpace_add`
+- `ValuationSubring_isPrincipalIdealRing_of_finiteDimensional_adjoin`
+- `AlgebraicCurve_RegularProlongation_finrank_span_residue_eq_finrank`
+- `AlgebraicCurve_Place_mem_toValuationSubring_of_isIntegral_adjoin`
+- `AlgebraicCurve_Divisor_degree_eq_finrank_adjoin_of_eq_max_neg_ord`
+- `AlgebraicCurve_RegularProlongation_mul_min_ord_residue_le_of_monic`
+- `AlgebraicCurve_RegularProlongation_coeff_mem_of_aeval_mem_integers`
+- `AlgebraicCurve_RegularProlongation_coe_minpoly_adjoin_coeff_mem_integers`
+- `Polynomial_natDegree_aeval_symm_minpoly_adjoin_coeff_le_of_transcendental`
+- `AlgebraicCurve_RegularProlongation_transcendental_of_residue_transcendental`
+- `ModularCurve_order_jqModC`
+- `ModularCurve_coeff_jqModC_pow_of_lt`
+- `ModularCurve_coeff_jqModC_pow_self`
+- `ModularCurve_qExpand_jqModC_eq_pow_unconditional`
+- `ModularCurve_exists_phiIrreducible`
+- `ModularCurve_isIntegral_jqNModC_of_modularPolynomialData`
+- `ModularCurve_jqNModC_prime_not_mem_adjoin_of_forall_aeval_ne`
+- `ModularCurve_package_of_socket`
+- `ModularCurve_StarBank_closure`
+- `ModularCurve_StarBank_count`
+- `ModularCurve_StarBank_deltaNorm`
+- `ModularCurve_StarBank_delta_pow_ne`
+- `ModularCurve_StarBank_eisInt_not_dvd_num`
+- `ModularCurve_StarBank_eisInt_series`
+- `ModularCurve_StarBank_hassePolyDescent`
+- `ModularCurve_StarBank_onePoint`
+- `ModularCurve_StarBank_press`
+- `ModularCurve_StarBank_starK`
+- `ModularCurve_ModularPolynomialData_evalSymm_of_prime`
+- `ModularCurve_CharPModel_exists_eq_const_mul_of_redHom_eq_zero`
+- `ModularCurve_CharPModel_ker_eq_map_of_hasGoingDown`
+- `ModularCurve_hasPrincipalDivisors_modularFunctionFieldBar_unconditional`
+- `PowerSeries_dvd_of_forall_taylorShift_order_le`
+- `AlgebraicGeometry_SmoothProperCurve_exists_genus_forall_geometricFibre_riemannRoch_imp_eq_of_twoAffineOpenCover`
+- `AlgebraicGeometry_SmoothProperCurve_surjective_unit_app_top_invModule_pow_ker`
+- `AlgebraicGeometry_SmoothProperCurve_exists_section_pullback_invModule_pow_ker_notMem_support_of_twoAffineOpenCover`
+- `AlgebraicGeometry_Scheme_Modules_IsInvertible_comap_zeroSchemeIdeal`
+- `AlgebraicGeometry_SmoothProperCurve_exists_twoChart_of_section_invModule`
+- `AlgebraicGeometry_SmoothProperCurve_free_and_finrank_quotient_span_of_generates_ker_pow`
+- `AlgebraicGeometry_SmoothProperCurve_transcendental_app_of_twoChart_of_section_mem`
+- `AlgebraicGeometry_Scheme_Opens_isAffineOpen_and_finite_aeval_of_twoChart_right`
+- `Module_Flat_of_finitePresentation_of_forall_flat_residueField_tensorProduct`
+- `AlgebraicGeometry_isDomain_tensorProduct_sections_of_geometricallyIntegral`
+- `AlgebraicGeometry_SmoothProperCurve_injective_aeval_tensor_of_twoChartPoleDatum`
+- `Algebra_finrank_quotient_span_sub_eq_of_isLocalization_away_of_mul_eq_one`
+- `AlgebraicGeometry_SmoothProperCurve_nontrivial_tensor_sections_of_twoChartPoleDatum`
+- `AlgebraicCurve_RegularProlongation_existsUnique_place_forall_residue_sub_mem_nonunits`
+- `Definitions/Def_Deformations_ContinuousSMulDiscrete.lean`
+
+Fetch each theorem wrapper with its matching solution and the exact definition file, verify blob SHAs against the same snapshot, inspect proof bodies, and recompute the combined import union against the live registry before pinning. The J-zero/Igusa and related modular-function-field work remains open. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.

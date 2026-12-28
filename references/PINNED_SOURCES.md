@@ -4615,3 +4615,65 @@ Fifty-one exact source files (24 theorem/solution pairs and three definitions) a
 | `Definitions/Def_ModularCurve_SpecializationMap.lean` | `9350722e8a304f48b91bb4bcc8b642a093c44720` | §6.143 modular-curve specialization map definition |
 | `Definitions/Def_ModularCurve_FibreModelCuspChart.lean` | `18b2fb30cdab532953878e5a4f127600b203e8a8` | §6.143 fibre-model cusp-chart definition |
 | `Definitions/Def_ModularCurve_CharPReduction.lean` | `0f2b6e623e89a4a2dae0308de17dc21c96249acb` | §6.143 characteristic-p reduction definition |
+
+## 115. Regular-prolongation, modular-polynomial and two-chart dependencies (§6.144)
+
+Fifty-five exact source files (27 theorem/solution pairs and one definition) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. Every wrapper, solution and definition SHA matches the immutable upstream snapshot; selected source scans found no placeholder or axiom tokens.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicCurve_RegularProlongation_residue_integralClosure_surjective_of_genusFF_eq.lean` | `b0ae04c7075cff58d1adbfbc9aec2d8da153ef8a` | §6.144 AlgebraicCurve_RegularProlongation_residue_integralClosure_surjective_of_genusFF_eq theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_RegularProlongation_residue_integralClosure_surjective_of_genusFF_eq.lean` | `cbdd3976f1564828e9a00a0e7b6bee79b23f236a` | §6.144 AlgebraicCurve_RegularProlongation_residue_integralClosure_surjective_of_genusFF_eq solution |
+| `Theorems/Thm_AlgebraicCurve_RegularProlongation_exists_monic_coeff_natDegree_le_of_forall_valuationSubring.lean` | `141d878b94bb444ca0e749ea21dd9a6176d90adc` | §6.144 AlgebraicCurve_RegularProlongation_exists_monic_coeff_natDegree_le_of_forall_valuationSubring theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_RegularProlongation_exists_monic_coeff_natDegree_le_of_forall_valuationSubring.lean` | `58941bbf538c3c9573504e4d2997fe812bd087cd` | §6.144 AlgebraicCurve_RegularProlongation_exists_monic_coeff_natDegree_le_of_forall_valuationSubring solution |
+| `Theorems/Thm_AlgebraicCurve_RegularProlongation_eq_integers_of_forall_mem_adjoin_iff.lean` | `a8bf91e62e530bdf97841dea4f8ce448a9423a6e` | §6.144 AlgebraicCurve_RegularProlongation_eq_integers_of_forall_mem_adjoin_iff theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_RegularProlongation_eq_integers_of_forall_mem_adjoin_iff.lean` | `c4da995b6c509add5e1843c7fc0b24947f066d8a` | §6.144 AlgebraicCurve_RegularProlongation_eq_integers_of_forall_mem_adjoin_iff solution |
+| `Theorems/Thm_ModularCurve_modularFunctionFieldC_eq_modularFunctionFieldFullC_of_charZero.lean` | `1c809cb1a8117d3a6fd97ad7ccd0c2d0f063dba8` | §6.144 ModularCurve_modularFunctionFieldC_eq_modularFunctionFieldFullC_of_charZero theorem wrapper |
+| `P2M/Sol/S_ModularCurve_modularFunctionFieldC_eq_modularFunctionFieldFullC_of_charZero.lean` | `f71fa751c9939d7578eee0cf0e05419a501697c0` | §6.144 ModularCurve_modularFunctionFieldC_eq_modularFunctionFieldFullC_of_charZero solution |
+| `Theorems/Thm_ModularCurve_CharPReduction_mem_modularLocalized_of_eval2_monic.lean` | `ea189650c9cec07f16ec4351e77269a58fed1fbc` | §6.144 ModularCurve_CharPReduction_mem_modularLocalized_of_eval2_monic theorem wrapper |
+| `P2M/Sol/S_ModularCurve_CharPReduction_mem_modularLocalized_of_eval2_monic.lean` | `f33847d0f0ec76641bad44326c88b0fc95277f2d` | §6.144 ModularCurve_CharPReduction_mem_modularLocalized_of_eval2_monic solution |
+| `Theorems/Thm_ModularCurve_finrank_adjoin_jqNModC_eq_dedekindPsi_of_socket.lean` | `62a5f086bbc3d678bd58d3795e3f019a1aefb720` | §6.144 ModularCurve_finrank_adjoin_jqNModC_eq_dedekindPsi_of_socket theorem wrapper |
+| `P2M/Sol/S_ModularCurve_finrank_adjoin_jqNModC_eq_dedekindPsi_of_socket.lean` | `d4fcd25e06b8423b8a4898c293433f52edd1d1c4` | §6.144 ModularCurve_finrank_adjoin_jqNModC_eq_dedekindPsi_of_socket solution |
+| `Theorems/Thm_ModularCurve_StarBank_starBank.lean` | `08da4e6bf949fe5fc791b280d117201df983fa33` | §6.144 ModularCurve_StarBank_starBank theorem wrapper |
+| `P2M/Sol/S_ModularCurve_StarBank_starBank.lean` | `550c735673a56b7147fddf7202484a4b9d14de78` | §6.144 ModularCurve_StarBank_starBank solution |
+| `Theorems/Thm_Polynomial_natDegree_le_of_aeval_mul_inv_pow_mem_adjoin_inv.lean` | `efcd7515d6021689c9ade234cea5ebc3a84abb1d` | §6.144 Polynomial_natDegree_le_of_aeval_mul_inv_pow_mem_adjoin_inv theorem wrapper |
+| `P2M/Sol/S_Polynomial_natDegree_le_of_aeval_mul_inv_pow_mem_adjoin_inv.lean` | `8d45eb617828d3ff702d9b95225dba34ddd65a3d` | §6.144 Polynomial_natDegree_le_of_aeval_mul_inv_pow_mem_adjoin_inv solution |
+| `Theorems/Thm_ModularCurve_ModularPolynomialData_natDegree_coeff_le.lean` | `986862bab4b7619c34fdaf52c7359d19b23a5c0d` | §6.144 ModularCurve_ModularPolynomialData_natDegree_coeff_le theorem wrapper |
+| `P2M/Sol/S_ModularCurve_ModularPolynomialData_natDegree_coeff_le.lean` | `3c6e2e26a2aa181089ea5772b49b42e4cf9ecd1e` | §6.144 ModularCurve_ModularPolynomialData_natDegree_coeff_le solution |
+| `Theorems/Thm_ModularCurve_swapBivar_eq_of_evalSymm.lean` | `b863827cbe66bd9159fc4830ba996b0137be2380` | §6.144 ModularCurve_swapBivar_eq_of_evalSymm theorem wrapper |
+| `P2M/Sol/S_ModularCurve_swapBivar_eq_of_evalSymm.lean` | `b8b48290f238c198bc82ec0b783b765365b9b3b0` | §6.144 ModularCurve_swapBivar_eq_of_evalSymm solution |
+| `Theorems/Thm_ModularCurve_coeff_coeff_swapBivar.lean` | `8d5fab3f053b4bedec0bd5bf73fb81ac9c9dc7a1` | §6.144 ModularCurve_coeff_coeff_swapBivar theorem wrapper |
+| `P2M/Sol/S_ModularCurve_coeff_coeff_swapBivar.lean` | `16ef426476bbc66dc360bde1a6e81cdb378b1baa` | §6.144 ModularCurve_coeff_coeff_swapBivar solution |
+| `Theorems/Thm_ModularCurve_CharPReduction_modularRedLocHom_mem.lean` | `628ed10ea0d5d59d7c6e7298dc74e3dc86201985` | §6.144 ModularCurve_CharPReduction_modularRedLocHom_mem theorem wrapper |
+| `P2M/Sol/S_ModularCurve_CharPReduction_modularRedLocHom_mem.lean` | `ca2e46eabe7c4bfa8333bc5381998abd9bdb0caf` | §6.144 ModularCurve_CharPReduction_modularRedLocHom_mem solution |
+| `Theorems/Thm_ModularCurve_CharPModel_exists_monic_eval2_inv_mul_inv_pow_eq_zero.lean` | `0c03d8f49e36e218108e53840a629def3f740a86` | §6.144 ModularCurve_CharPModel_exists_monic_eval2_inv_mul_inv_pow_eq_zero theorem wrapper |
+| `P2M/Sol/S_ModularCurve_CharPModel_exists_monic_eval2_inv_mul_inv_pow_eq_zero.lean` | `9f46f1522b2b93f3bb083a865bc095f3d3d26044` | §6.144 ModularCurve_CharPModel_exists_monic_eval2_inv_mul_inv_pow_eq_zero solution |
+| `Theorems/Thm_ModularCurve_CharPModel_exists_eq_const_mul_of_modularRedLocHom_eq_zero.lean` | `c67ac757c5bf2b4db7bf72b874f759d26c9e0d8d` | §6.144 ModularCurve_CharPModel_exists_eq_const_mul_of_modularRedLocHom_eq_zero theorem wrapper |
+| `P2M/Sol/S_ModularCurve_CharPModel_exists_eq_const_mul_of_modularRedLocHom_eq_zero.lean` | `ddefdca8c92512ffae49f5e82463171ff3ef64f0` | §6.144 ModularCurve_CharPModel_exists_eq_const_mul_of_modularRedLocHom_eq_zero solution |
+| `Theorems/Thm_ModularCurve_CharPModel_exists_eq_const_mul_of_modularRedLocHom_eq_zero_inv.lean` | `c211ee5288a6fe2adb66c3532ea7e1b8bd99b1ef` | §6.144 ModularCurve_CharPModel_exists_eq_const_mul_of_modularRedLocHom_eq_zero_inv theorem wrapper |
+| `P2M/Sol/S_ModularCurve_CharPModel_exists_eq_const_mul_of_modularRedLocHom_eq_zero_inv.lean` | `ce6becbe37e68f56def26aaf2f3203f36bac6a9c` | §6.144 ModularCurve_CharPModel_exists_eq_const_mul_of_modularRedLocHom_eq_zero_inv solution |
+| `Theorems/Thm_ModularCurve_exists_forall_coeff_smul_mem_of_forall_ord_neg.lean` | `2d80f4f279dbbe8ffdab747992c040dda95be3c0` | §6.144 ModularCurve_exists_forall_coeff_smul_mem_of_forall_ord_neg theorem wrapper |
+| `P2M/Sol/S_ModularCurve_exists_forall_coeff_smul_mem_of_forall_ord_neg.lean` | `8b4310cebfd5fe5c015cb79a6d44ec87b53a2f8b` | §6.144 ModularCurve_exists_forall_coeff_smul_mem_of_forall_ord_neg solution |
+| `Theorems/Thm_ModularCurve_isSeparable_jqNModC_of_separable_phi_map.lean` | `e5bf71191706302188aa96dfdcece162b3870959` | §6.144 ModularCurve_isSeparable_jqNModC_of_separable_phi_map theorem wrapper |
+| `P2M/Sol/S_ModularCurve_isSeparable_jqNModC_of_separable_phi_map.lean` | `4c28ffccde63a726ba4fd8a86cf295aae537ac7a` | §6.144 ModularCurve_isSeparable_jqNModC_of_separable_phi_map solution |
+| `Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_exists_forall_le_exists_section_invModule_disjoint_of_twoAffineOpenCover.lean` | `c62e69f8b9418ee52f0fbaa3edc7ba5fdc4c2d52` | §6.144 AlgebraicGeometry_SmoothProperCurve_exists_forall_le_exists_section_invModule_disjoint_of_twoAffineOpenCover theorem wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_exists_forall_le_exists_section_invModule_disjoint_of_twoAffineOpenCover.lean` | `8129c527aef14774a8d586304d8c9298d4c050e9` | §6.144 AlgebraicGeometry_SmoothProperCurve_exists_forall_le_exists_section_invModule_disjoint_of_twoAffineOpenCover solution |
+| `Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_exists_twoChartPoleDatum_of_section_invModule.lean` | `5ca622dc06b57fd8385e5ba0649fe8c14889a5a7` | §6.144 AlgebraicGeometry_SmoothProperCurve_exists_twoChartPoleDatum_of_section_invModule theorem wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_exists_twoChartPoleDatum_of_section_invModule.lean` | `66bc3d4596af82048a7a0b046583a103de7556b5` | §6.144 AlgebraicGeometry_SmoothProperCurve_exists_twoChartPoleDatum_of_section_invModule solution |
+| `Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_flat_aeval_of_twoChartPoleDatum.lean` | `c5c9c91186cb1fe2ec877e4c4463995ce9455576` | §6.144 AlgebraicGeometry_SmoothProperCurve_flat_aeval_of_twoChartPoleDatum theorem wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_flat_aeval_of_twoChartPoleDatum.lean` | `3b4e1efc8541911110d70faf6b102a8c62bc7725` | §6.144 AlgebraicGeometry_SmoothProperCurve_flat_aeval_of_twoChartPoleDatum solution |
+| `Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_finrank_levelSet_field_of_twoChartPoleDatum.lean` | `b8167e191b98686979b60d822d86074382f621ee` | §6.144 AlgebraicGeometry_SmoothProperCurve_finrank_levelSet_field_of_twoChartPoleDatum theorem wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_finrank_levelSet_field_of_twoChartPoleDatum.lean` | `85795f8ce00a3a3b4cc145f5d6d5e51aea76388c` | §6.144 AlgebraicGeometry_SmoothProperCurve_finrank_levelSet_field_of_twoChartPoleDatum solution |
+| `Theorems/Thm_Algebra_levelSet_finite_free_finrank_of_flat_polynomial.lean` | `1f502ce63ee7c2bb36801aa2285adf7205b2d653` | §6.144 Algebra_levelSet_finite_free_finrank_of_flat_polynomial theorem wrapper |
+| `P2M/Sol/S_Algebra_levelSet_finite_free_finrank_of_flat_polynomial.lean` | `2e3a07e099db999f0505ec00ce981d390cd0dabd` | §6.144 Algebra_levelSet_finite_free_finrank_of_flat_polynomial solution |
+| `Theorems/Thm_AlgebraicCurve_RegularProlongation_ord_residue_le_sum_ord_of_isIntegral_adjoin.lean` | `58acff1b90b495199b7c4f425f44aadcd0c8bedb` | §6.144 AlgebraicCurve_RegularProlongation_ord_residue_le_sum_ord_of_isIntegral_adjoin theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_RegularProlongation_ord_residue_le_sum_ord_of_isIntegral_adjoin.lean` | `3387ed844af2ba55ef55808eb1d0acd8aca1a039` | §6.144 AlgebraicCurve_RegularProlongation_ord_residue_le_sum_ord_of_isIntegral_adjoin solution |
+| `Theorems/Thm_AlgebraicCurve_RegularProlongation_sum_ord_eq_sum_ord_residue_of_isIntegral_adjoin.lean` | `9282237019eec5ab1607d8cb328beed5291891c9` | §6.144 AlgebraicCurve_RegularProlongation_sum_ord_eq_sum_ord_residue_of_isIntegral_adjoin theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_RegularProlongation_sum_ord_eq_sum_ord_residue_of_isIntegral_adjoin.lean` | `030c76fa5ff91c5cd5d2c8ecc8d6acf36799f3b4` | §6.144 AlgebraicCurve_RegularProlongation_sum_ord_eq_sum_ord_residue_of_isIntegral_adjoin solution |
+| `Theorems/Thm_ValuationSubring_exists_le_forall_mem_iff_apply_mem.lean` | `8e2095dedc06dcbefae6c856886178da55d86f9f` | §6.144 ValuationSubring_exists_le_forall_mem_iff_apply_mem theorem wrapper |
+| `P2M/Sol/S_ValuationSubring_exists_le_forall_mem_iff_apply_mem.lean` | `7bb1cc6388a4c4163983388cf79f552c5397824e` | §6.144 ValuationSubring_exists_le_forall_mem_iff_apply_mem solution |
+| `Theorems/Thm_ModularCurve_jqNModC_prime_not_mem_adjoin_of_charZero.lean` | `d76f441b1a4943305fd12cef0f28f7d1a434df33` | §6.144 ModularCurve_jqNModC_prime_not_mem_adjoin_of_charZero theorem wrapper |
+| `P2M/Sol/S_ModularCurve_jqNModC_prime_not_mem_adjoin_of_charZero.lean` | `225633c42ac95f98de5916f8c5026b0d67ec606f` | §6.144 ModularCurve_jqNModC_prime_not_mem_adjoin_of_charZero solution |
+| `Theorems/Thm_ModularCurve_CharPModel_chart_dichotomy_jBar.lean` | `0edb967f4a5358f0218cfea1862baf2dd03c75b9` | §6.144 ModularCurve_CharPModel_chart_dichotomy_jBar theorem wrapper |
+| `P2M/Sol/S_ModularCurve_CharPModel_chart_dichotomy_jBar.lean` | `6bac9d22688729edfbce985ee89c6ee14ec39046` | §6.144 ModularCurve_CharPModel_chart_dichotomy_jBar solution |
+| `Definitions/Def_ValuationSubring_RatPlaceCenterHelpers.lean` | `2656a5ac90386d3ab5aca95e7ae11b9ccea1fcec` | §6.144 rational-place centre helper definition |

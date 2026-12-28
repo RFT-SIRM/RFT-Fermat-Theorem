@@ -1329,3 +1329,9 @@ Their combined import union exposes 25 direct lower dependencies (22 theorem mod
 Section 6.143 pins 24 theorem/solution pairs and three definitions (51 exact FLT source blobs) at snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. The selected source SHAs match the immutable upstream snapshot, and source scans found no placeholder or axiom tokens.
 
 The complete import union of the 34 inspected theorem/solution pairs resolves to current pins or that batch except for 27 theorem modules and one definition. Six incorrectly prefixed definition-path candidates were excluded after checking their exact import names; the single missing definition is `Definitions/Def_ValuationSubring_RatPlaceCenterHelpers.lean`. This closes only this direct import layer, not the J-zero/Igusa construction; S5 remains PARTIALLY_SOURCE_AUDITED and external Lean 4.33.1 replay remains NOT_RUN.
+
+## S5 regular-prolongation and modular-curve support (§6.144)
+
+Section 6.144 pins 27 theorem/solution pairs and one definition (55 exact FLT blobs) at snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. Every selected SHA matches the upstream source snapshot and the source scans found no placeholder or axiom tokens.
+
+The complete import union resolves to the live registry or this package except for 47 theorem modules and one definition. This is a source-import layer only: broader J-zero/Igusa, Hecke, Frobenius/abq and primary-literature obligations remain open. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
