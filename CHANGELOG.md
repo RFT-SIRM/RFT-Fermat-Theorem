@@ -417,3 +417,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Audited the finite-Galois subextension and ring-of-integers bridge, the residue/inertia characterization, fixed-field factorization, valuation-step lemma, ramification-index comparison, and the resulting irreducible/uniformizer factorization criterion.
 - Verified all selected custom theorem/definition blobs against the immutable upstream FLT snapshot. Added seven proof-critical Mathlib file pins at `db584cd6d46c92f209a44c0f1c829460d327499d`; general transitive Mathlib closure remains outside the file-level source-pin graph.
 - The reviewed selected custom proof bodies contain no `sorry`, `admit`, `axiom` or `unsafe` token. This is source-level audit, not external Lean 4.33.1 replay. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+### S5 Frobenius/dual-number direct import audit — 28 December 2026 (§6.128)
+
+- Added 26 exact external source pins: four direct theorem/solution dependencies of `schemeHomOverComp_frob_eq_of_dualNumber`, seven theorem/solution helpers in the Picard norm-module dual-number criterion, and four supporting definitions.
+- Reviewed the relevant proof statements and key proof bodies: closed-point injectivity through the placeOfPoint bijection, affine special-fibre cover by pullback of the two Igusa charts, smooth relative-dimension to Krull-dimension bound, trace-zero argument and Picard norm-module assembly.
+- Verified selected source blobs against the immutable FLT snapshot; no selected file contains `sorry`, `admit`, `axiom` or `unsafe` tokens.
+- The next lower Picard support layer still has eleven unpinned theorem imports. Those remain explicit open obligations; §6.128 is not a transitive proof closure or an external Lean replay.

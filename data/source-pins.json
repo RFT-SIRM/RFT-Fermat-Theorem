@@ -408,6 +408,11 @@
           "role": "S5 finite ordered affine cover of an open subscheme and its Cech cochain structures"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_PicDualNumberDeformationClassSpec.lean",
+          "blob_sha": "65d1a8b72d43ca92217220b761202148cecb5042",
+          "role": "§6.128: Picard dual-number deformation-class specification"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_ProjSpace.lean",
           "blob_sha": "61587d9d7e498e5ca026f0531ca368b4d3c5cc6b",
           "role": "S5 proper-map dependency: Proj-space scheme and morphism interface (definition)"
@@ -483,6 +488,11 @@
           "role": "Relative Picard pullback construction"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_RelPicardStageHom.lean",
+          "blob_sha": "c4e61b157055ae7ab3d2883544036dcf1b3afd9a",
+          "role": "§6.128: Relative Picard stage morphism infrastructure"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_RelSubPicBaseChange.lean",
           "blob_sha": "dd1a13a833b47a9860afc3ccc062a2318f343915",
           "role": "Base-change data for the relative sub-Picard functor"
@@ -503,6 +513,11 @@
           "role": "S5 recursive Picard/norm-module supporting definition: Def_AlgebraicGeometry_RigidifiedLineBundleOfInvertible"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_RigKerDualNumber.lean",
+          "blob_sha": "e013ca809c21cf34c834d01ebc463418c7d62c64",
+          "role": "§6.128: Rigidified kernel on dual-number thickenings definition"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_SmoothProperCurveBase.lean",
           "blob_sha": "a474a30e6774c128d0bf7c3cafe5abbba19cdb9a",
           "role": "Smooth proper curve base data"
@@ -521,6 +536,11 @@
           "path": "Definitions/Def_AlgebraicGeometry_TwoAffineOpenCover.lean",
           "blob_sha": "eed3e0fcdf559d018636b42ff5edd1ed0da1ebe7",
           "role": "Two-affine-open-cover infrastructure for the finite-point cardinality proof"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_TwoAffineOpenCoverH1BaseChange.lean",
+          "blob_sha": "66eb2c29d6fbb8fb76559c5ed8d73d8ce45a8323",
+          "role": "§6.128: Two-chart H1 base-change transition infrastructure definition"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_TwoChartCech.lean",
@@ -3483,6 +3503,21 @@
           "role": "S5 proof: descend the Picard morphism identity through base-change projections"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_forall_basis_pushforward_dualNumberThickening_of_forall_basis.lean",
+          "blob_sha": "c8f0d8ec003376b92112ea8cb97bf11b01a5d216",
+          "role": "§6.128: Basis transport through the dual-number thickening proof"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_isFrameOn_and_map_eq_oneAddEpsMul_smul_of_nonempty_pullback_iso_unit.lean",
+          "blob_sha": "5cff68874f24455f9c5427e313a7020819bac18d",
+          "role": "§6.128: Rigidified line-bundle frame construction on the dual-number thickening"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_isFrameOn_normModule_and_map_eq_oneAddEpsMul_trace_smul.lean",
+          "blob_sha": "9d7ed0d7703df4db774b9095acfcab53420ded5a",
+          "role": "§6.128: Norm-module frame identity from trace and transition data"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_FibrewiseAlgEquivZero_ofInvertible_normModule_curveChange.lean",
           "blob_sha": "00cb1ed2168c717db24cd3a0a9cccd21b26883a9",
           "role": "S5 recursive Picard/norm-module dependency: S_AlgebraicGeometry_RelPicard_FibrewiseAlgEquivZero_ofInvertible_normModule_curveChange (proof module)"
@@ -3526,6 +3561,16 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso.lean",
           "blob_sha": "fbca45d3b8b07b5603670d979376d30bb765ea52",
           "role": "S5 solution module: AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_one_iso.lean",
+          "blob_sha": "24b79b6ba506a6742c53d66188e4ab2f4ca8bc78",
+          "role": "§6.128: Relative Picard identity-class proof"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_schemeHomOverComp_eq_one_of_dualNumber_of_classifies_rigidify_normModule_of_finrank_eq_char.lean",
+          "blob_sha": "4c832e0c914a8e66e917005abee10d8a704bd15b",
+          "role": "§6.128: Picard norm-module dual-number kernel proof"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_bijective_pi_map_of_fppf_sheaf.lean",
@@ -3836,6 +3881,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean",
           "blob_sha": "6ee01eb20b7f6dc69b8584f76b5a0003d2d9f182",
           "role": "§6.121 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_iso_tensorUnit_of_map_eq_mul.lean",
+          "blob_sha": "b75b87877ec670ef7690639ff86271b62b6d69b7",
+          "role": "§6.128: Two-chart section and transition cocycle trivialization proof"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit.lean",
@@ -4258,6 +4308,11 @@
           "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): proof combining a finite fppf family into the finite-product Spec cover"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_basicOpen_refinement_basis_pushforward.lean",
+          "blob_sha": "77abd26b5188e855f4556421a921f22d9a8cb407",
+          "role": "§6.128: Finite-flat pushforward basis refinement proof"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_cech_sectionsOf_baseChange_equiv_of_locallyTrivial.lean",
           "blob_sha": "c8728c77f298689c7bf195e96a9f88ca384484fd",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_cech_sectionsOf_baseChange_equiv_of_locallyTrivial (proof module)"
@@ -4348,6 +4403,11 @@
           "role": "S5 Igusa local-geometry dependency: standard-smooth localization and dimension argument (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothOfRelativeDimension_topologicalKrullDim_le.lean",
+          "blob_sha": "b18282f3dec500477f08d53be0c1bdb865cba37b",
+          "role": "§6.128: Krull-dimension bound from standard smoothness and Kähler differentials"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_SubalgebraStages_nonempty_isLimit_cone.lean",
           "blob_sha": "47dacb88dbd5d0eca621743124254e263698c1b4",
           "role": "S5 proper-flat dependency: nonempty inverse-limit cone of subalgebra stages (proof)"
@@ -4361,6 +4421,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_tilde_pullbackSpecIso_unit.lean",
           "blob_sha": "430fb1226e975ab767d019738fa72a5a649e34e7",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_tilde_pullbackSpecIso_unit (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_trace_eq_zero_of_finrank_eq_char_of_forall_isClosed_eq.lean",
+          "blob_sha": "382a3df79667237dac830e4218959590b7d01328",
+          "role": "§6.128: Trace-zero proof via local Artinian fibres and Jacobson arguments"
         },
         {
           "path": "P2M/Sol/S_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean",
@@ -5993,6 +6058,11 @@
           "role": "S5 proof: combine the Picard base-change law with Igusa geometric integrality"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_eq_of_isClosed_of_comp_one_fibreMap0_pi_apply_eq.lean",
+          "blob_sha": "0b5505dc6d7803f2f935803dd5bcd98223666ecf",
+          "role": "§6.128: Closed-point injectivity via placeOfPoint bijection proof"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_exists_frobHom_classifies_normModule_baseChange.lean",
           "blob_sha": "b1eb0083970184d10d0c82799b87e53b66bce5c1",
           "role": "S5 proof: construct the Frobenius norm-module homomorphism using rigidified Picard functors"
@@ -6056,6 +6126,11 @@
           "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_mem_smoothLocus_and_mem_connectedComponentIn_of_mem_range_comp_zero.lean",
           "blob_sha": "a46f8d47676e343f7eba4d4a39d818e72d8da9f8",
           "role": "S5 proof: use Picard smooth-locus, Igusa integrality and finite-crossing conditions"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_nonempty_twoAffineOpenCover_fibre0.lean",
+          "blob_sha": "ae36aaa9f8051c2095baefc1610b6f20d1c3998a",
+          "role": "§6.128: Pullback of finite/infinite Igusa charts gives affine cover"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_DRModelPackageLevel_ptsSp_symm_abq_reduction_eq_toPic0Pair_of_isGluedSpecialization.lean",
@@ -10848,6 +10923,21 @@
           "role": "S5 wrapper: compatibility of the second base-change projection with restriction of Picard homomorphisms"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_forall_basis_pushforward_dualNumberThickening_of_forall_basis.lean",
+          "blob_sha": "ec2afb462ac9a1682da5cc14427c81ea67faaba6",
+          "role": "§6.128: Basis transport to the dual-number thickening wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_isFrameOn_and_map_eq_oneAddEpsMul_smul_of_nonempty_pullback_iso_unit.lean",
+          "blob_sha": "8836c18221187fd6f6a625068bb8c0ce7749a204",
+          "role": "§6.128: Dual-number frame and one-plus-epsilon scalar comparison wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_exists_isFrameOn_normModule_and_map_eq_oneAddEpsMul_trace_smul.lean",
+          "blob_sha": "8d8c43a098c9b74e0cffbb3193eab10081305ea2",
+          "role": "§6.128: Norm-module frame/trace comparison wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_FibrewiseAlgEquivZero_ofInvertible_normModule_curveChange.lean",
           "blob_sha": "0bf41bba65c8d782b2fed3a7abe2f0f010015d15",
           "role": "S5 recursive Picard/norm-module dependency: Thm_AlgebraicGeometry_RelPicard_FibrewiseAlgEquivZero_ofInvertible_normModule_curveChange (theorem wrapper)"
@@ -10891,6 +10981,16 @@
           "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso.lean",
           "blob_sha": "45508bbb38eac281a2ac787b37751f5169813f5d",
           "role": "S5 theorem wrapper: AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_one_iso.lean",
+          "blob_sha": "66f141b4458c205cacd29a2a46ba6bc0b0fead1a",
+          "role": "§6.128: Identity section trivializes the represented relative Picard class wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_schemeHomOverComp_eq_one_of_dualNumber_of_classifies_rigidify_normModule_of_finrank_eq_char.lean",
+          "blob_sha": "fe0d7676475a894eff0b40885958e105652091c6",
+          "role": "§6.128: Picard dual-number norm-module kernel criterion wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_bijective_pi_map_of_fppf_sheaf.lean",
@@ -11201,6 +11301,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean",
           "blob_sha": "052a368130eb763592834b27392763a8b83e641b",
           "role": "§6.121 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_iso_tensorUnit_of_map_eq_mul.lean",
+          "blob_sha": "5a5543fec73000ec42a3cc214e957c0941340409",
+          "role": "§6.128: Two-chart frame cocycle criterion for tensor-unit triviality wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_pullback_iso_unit.lean",
@@ -11623,6 +11728,11 @@
           "role": "S5 fppf Amitsur-triviality and section-descent source dependency (§6.112): combines a finite affine fppf precoverage family into one product-Spec covering map"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_basicOpen_refinement_basis_pushforward.lean",
+          "blob_sha": "3945feba2aab02e842afa1e8b6f21e4f17cafe14",
+          "role": "§6.128: Basic-open refinement and pushforward-basis wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_cech_sectionsOf_baseChange_equiv_of_locallyTrivial.lean",
           "blob_sha": "bbd38e9386a33054491e4ed17a5d8a66af6a2008",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_cech_sectionsOf_baseChange_equiv_of_locallyTrivial (theorem wrapper)"
@@ -11713,6 +11823,11 @@
           "role": "S5 Igusa local-geometry dependency: relative-dimension theorem for a smooth morphism over an irreducible space (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothOfRelativeDimension_topologicalKrullDim_le.lean",
+          "blob_sha": "0db39c07107f2cd7e0221c49679d7745ce487cf7",
+          "role": "§6.128: Smooth relative-dimension to topological Krull-dimension wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_SubalgebraStages_nonempty_isLimit_cone.lean",
           "blob_sha": "0194d19e1ec6105c2870fed60a32e9095c199710",
           "role": "S5 proper-flat dependency: nonempty inverse-limit cone of subalgebra stages (theorem wrapper)"
@@ -11726,6 +11841,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_tilde_pullbackSpecIso_unit.lean",
           "blob_sha": "e8edec7fcf9027e913b6a4a1725decc10462aca9",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_tilde_pullbackSpecIso_unit (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_trace_eq_zero_of_finrank_eq_char_of_forall_isClosed_eq.lean",
+          "blob_sha": "a4aa93d414a29f8023cc781259cedf01fca375db",
+          "role": "§6.128: Trace-zero criterion for finite flat rank equal to characteristic wrapper"
         },
         {
           "path": "Theorems/Thm_AlgHom_eq_of_forall_comp_eq_of_injective_lift_pi.lean",
@@ -13308,6 +13428,11 @@
           "role": "S5 wrapper: composition law for the level-model second base-change projection"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_eq_of_isClosed_of_comp_one_fibreMap0_pi_apply_eq.lean",
+          "blob_sha": "a14a9ec7a607d344f11ced006e529ba692f7c756",
+          "role": "§6.128: Closed-point injectivity from Frobenius place equality wrapper"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_exists_frobHom_classifies_normModule_baseChange.lean",
           "blob_sha": "fbfea9d33ba068916b967fd924a6f1bbddbccc74",
           "role": "S5 wrapper: classify the norm module after Frobenius base change"
@@ -13371,6 +13496,11 @@
           "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_mem_smoothLocus_and_mem_connectedComponentIn_of_mem_range_comp_zero.lean",
           "blob_sha": "b8ec5522e24c740c8aa67ddd7e9ee719dc18250b",
           "role": "S5 wrapper: smooth-locus and connected-component membership for the level model"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_nonempty_twoAffineOpenCover_fibre0.lean",
+          "blob_sha": "8f635572cc2cb499da4839a4efdc0e137ba2005a",
+          "role": "§6.128: Affine two-chart cover of the special fibre wrapper"
         },
         {
           "path": "Theorems/Thm_ModularCurve_DRModelPackageLevel_ptsSp_symm_abq_reduction_eq_toPic0Pair_of_isGluedSpecialization.lean",

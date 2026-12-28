@@ -4051,3 +4051,37 @@ Seven proof-critical Mathlib modules are pinned at `leanprover-community/mathlib
 | `Mathlib/RingTheory/Valuation/RamificationGroup.lean` | `526324963c84efb3d60a279fb7e868d0aa351178` | Valuation decomposition/inertia groups and ramification-group structures |
 | `Mathlib/RingTheory/LocalRing/ResidueField/Basic.lean` | `f0629b389ce617a1fd9766ccd8c2655d493d842a` | Residue-field action and kernel criterion for inertia |
 | `Mathlib/RingTheory/Valuation/ValuationSubring.lean` | `b65b444cac3bbd25df81094b3b330a1709d3f009` | Valuation-subring membership, units, maximal ideal and valuation inequalities |
+
+
+## 100. Frobenius/dual-number Picard kernel and support layer (§6.128)
+
+Twenty-six exact source blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`: eleven theorem/solution pairs and four supporting definitions. This closes the selected target theorem's direct custom imports and the direct custom imports of its norm-module dual-number criterion helper. The selected files were checked for `sorry`, `admit`, `axiom` and `unsafe` tokens; none were found. The seven support proof bodies still have eleven unpinned direct theorem imports, listed in the current S5 handoff/dependency map; §6.128 does not claim recursive closure of those lower layers.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_schemeHomOverComp_eq_one_of_dualNumber_of_classifies_rigidify_normModule_of_finrank_eq_char.lean` | `fe0d7676475a894eff0b40885958e105652091c6` | Picard dual-number norm-module kernel criterion wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_schemeHomOverComp_eq_one_of_dualNumber_of_classifies_rigidify_normModule_of_finrank_eq_char.lean` | `4c832e0c914a8e66e917005abee10d8a704bd15b` | Picard norm-module dual-number kernel proof |
+| `Theorems/Thm_ModularCurve_DRModelPackageLevel_eq_of_isClosed_of_comp_one_fibreMap0_pi_apply_eq.lean` | `a14a9ec7a607d344f11ced006e529ba692f7c756` | Closed-point injectivity from Frobenius place equality wrapper |
+| `P2M/Sol/S_ModularCurve_DRModelPackageLevel_eq_of_isClosed_of_comp_one_fibreMap0_pi_apply_eq.lean` | `0b5505dc6d7803f2f935803dd5bcd98223666ecf` | Closed-point injectivity via placeOfPoint bijection proof |
+| `Theorems/Thm_ModularCurve_DRModelPackageLevel_nonempty_twoAffineOpenCover_fibre0.lean` | `8f635572cc2cb499da4839a4efdc0e137ba2005a` | Affine two-chart cover of the special fibre wrapper |
+| `P2M/Sol/S_ModularCurve_DRModelPackageLevel_nonempty_twoAffineOpenCover_fibre0.lean` | `ae36aaa9f8051c2095baefc1610b6f20d1c3998a` | Pullback of finite/infinite Igusa charts gives affine cover |
+| `Theorems/Thm_AlgebraicGeometry_SmoothOfRelativeDimension_topologicalKrullDim_le.lean` | `0db39c07107f2cd7e0221c49679d7745ce487cf7` | Smooth relative-dimension to topological Krull-dimension wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_SmoothOfRelativeDimension_topologicalKrullDim_le.lean` | `b18282f3dec500477f08d53be0c1bdb865cba37b` | Krull-dimension bound from standard smoothness and Kähler differentials |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_basicOpen_refinement_basis_pushforward.lean` | `3945feba2aab02e842afa1e8b6f21e4f17cafe14` | Basic-open refinement and pushforward-basis wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_exists_basicOpen_refinement_basis_pushforward.lean` | `77abd26b5188e855f4556421a921f22d9a8cb407` | Finite-flat pushforward basis refinement proof |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_exists_isFrameOn_and_map_eq_oneAddEpsMul_smul_of_nonempty_pullback_iso_unit.lean` | `8836c18221187fd6f6a625068bb8c0ce7749a204` | Dual-number frame and one-plus-epsilon scalar comparison wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_isFrameOn_and_map_eq_oneAddEpsMul_smul_of_nonempty_pullback_iso_unit.lean` | `5cff68874f24455f9c5427e313a7020819bac18d` | Rigidified line-bundle frame construction on the dual-number thickening |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_exists_forall_basis_pushforward_dualNumberThickening_of_forall_basis.lean` | `ec2afb462ac9a1682da5cc14427c81ea67faaba6` | Basis transport to the dual-number thickening wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_forall_basis_pushforward_dualNumberThickening_of_forall_basis.lean` | `c8f0d8ec003376b92112ea8cb97bf11b01a5d216` | Basis transport through the dual-number thickening proof |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_exists_isFrameOn_normModule_and_map_eq_oneAddEpsMul_trace_smul.lean` | `8d8c43a098c9b74e0cffbb3193eab10081305ea2` | Norm-module frame/trace comparison wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_isFrameOn_normModule_and_map_eq_oneAddEpsMul_trace_smul.lean` | `9d7ed0d7703df4db774b9095acfcab53420ded5a` | Norm-module frame identity from trace and transition data |
+| `Theorems/Thm_AlgebraicGeometry_trace_eq_zero_of_finrank_eq_char_of_forall_isClosed_eq.lean` | `a4aa93d414a29f8023cc781259cedf01fca375db` | Trace-zero criterion for finite flat rank equal to characteristic wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_trace_eq_zero_of_finrank_eq_char_of_forall_isClosed_eq.lean` | `382a3df79667237dac830e4218959590b7d01328` | Trace-zero proof via local Artinian fibres and Jacobson arguments |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_iso_tensorUnit_of_map_eq_mul.lean` | `5a5543fec73000ec42a3cc214e957c0941340409` | Two-chart frame cocycle criterion for tensor-unit triviality wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_nonempty_iso_tensorUnit_of_map_eq_mul.lean` | `b75b87877ec670ef7690639ff86271b62b6d69b7` | Two-chart section and transition cocycle trivialization proof |
+| `Theorems/Thm_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_one_iso.lean` | `66f141b4458c205cacd29a2a46ba6bc0b0fead1a` | Identity section trivializes the represented relative Picard class wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_one_iso.lean` | `24b79b6ba506a6742c53d66188e4ab2f4ca8bc78` | Relative Picard identity-class proof |
+| `Definitions/Def_AlgebraicGeometry_RigKerDualNumber.lean` | `e013ca809c21cf34c834d01ebc463418c7d62c64` | Rigidified kernel on dual-number thickenings definition |
+| `Definitions/Def_AlgebraicGeometry_TwoAffineOpenCoverH1BaseChange.lean` | `66eb2c29d6fbb8fb76559c5ed8d73d8ce45a8323` | Two-chart H1 base-change transition infrastructure definition |
+| `Definitions/Def_AlgebraicGeometry_PicDualNumberDeformationClassSpec.lean` | `65d1a8b72d43ca92217220b761202148cecb5042` | Picard dual-number deformation-class specification |
+| `Definitions/Def_AlgebraicGeometry_RelPicardStageHom.lean` | `c4e61b157055ae7ab3d2883544036dcf1b3afd9a` | Relative Picard stage morphism infrastructure |
