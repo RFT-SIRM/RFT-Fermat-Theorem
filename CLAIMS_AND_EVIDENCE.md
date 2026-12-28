@@ -51,7 +51,7 @@ The bridge axiom report is `[propext]`. This does not replay the external Lean 4
 | S1 — target and exponent reduction | SOURCE_AUDITED | Exact target and reduction chain inspected. |
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant and semistability criterion inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Selected p = 5 and p = 7/11/13 proof bodies, specialised large-prime inputs and local branch inspected; deeper dependencies and literature comparison remain open. |
-| S4 — modularity | PARTIALLY_SOURCE_AUDITED | Exact predicates and restricted lifting interfaces inspected; transitive patching/deformation graph and literature comparison remain open. |
+| S4 — modularity | PARTIALLY_SOURCE_AUDITED | Root contracts, both restricted lifting inputs, the public 3–5 switch and S4-to-S5 output are recorded in S4_ROOT_EVIDENCE_MATRIX.md. Direct deformation/Hecke/patching support bodies and primary-literature comparison remain open. |
 | S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Exact lowering interfaces and selected source slices through §6.144 inspected; AtPNewLowering/newform chain, other branches and Ribet comparison remain open. |
 | S6 — final contradiction | SOURCE_AUDITED | Exact level-two vanishing proof and output type inspected. |
 
@@ -63,6 +63,12 @@ The bridge axiom report is `[propext]`. This does not replay the external Lean 4
 - Source-pin counts are provenance inventory, not proof-completion metrics.
 - The bounded audit snapshot described in [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md) does not promote S3/S4/S5 or the human reconstruction to complete.
 - A bookkeeping test validates the registry only; it is not evidence for FLT.
+
+
+## S4 root contract record
+
+The exact modularity predicates, p = 3 and p ∈ {3,5} restricted lifting contracts, public 3–5 switch theorem, both root-proof branches and the S4-to-S5 conductor-level output are documented in [proof_audit/S4_ROOT_EVIDENCE_MATRIX.md](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). The matrix explicitly lists direct support wrappers not yet included in the source-pin registry. S4 remains PARTIALLY_SOURCE_AUDITED pending their content audit and the primary-literature comparison.
+
 
 
 ## S3 root contract record

@@ -13,12 +13,11 @@ Root theorem contracts: [S3 root evidence matrix](proof_audit/S3_ROOT_EVIDENCE_M
 
 ## S4 — semistable modularity
 
-- Review the exact assumptions and outputs of both restricted modularity-lifting proofs.
-- Identify only the deformation-ring, Hecke/Galois and patching inputs that materially support those assumptions.
-- Compare the restricted formal statements with the corresponding Wiles/Taylor–Wiles and residual-modularity sources.
-- Keep the abstract `ThreeFiveSwitchCurve` predicate distinct from the public auxiliary-curve theorem.
+- Audit the direct weight-one-to-weight-two conversion and the deformation-ring, Hecke/Galois and patching support wrappers listed in the S4 matrix. Expand deeper imports only where they carry a necessary mathematical hinge.
+- Compare the two restricted lifting contracts and the p = 3 residual-modularity hypotheses clause by clause with Wiles and Taylor–Wiles; record any unresolved difference.
+- Keep S4 PARTIALLY_SOURCE_AUDITED until these content and literature gates pass.
 
-Detailed evidence: [S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md).
+Root theorem contracts and the 3–5 switch type distinctions are recorded in [S4 root evidence matrix](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). Broader proof evidence: [S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md).
 
 ## S5 — level lowering
 

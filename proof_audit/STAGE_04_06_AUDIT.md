@@ -1336,3 +1336,8 @@ The complete import union of the 34 inspected theorem/solution pairs resolves to
 Section 6.144 pins 27 theorem/solution pairs and one definition (55 exact FLT blobs) at snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. Every selected SHA matches the upstream source snapshot and the source scans found no placeholder or axiom tokens.
 
 The complete import union resolves to the live registry or this package except for 47 theorem modules and one definition. This is a source-import layer only: broader J-zero/Igusa, Hecke, Frobenius/abq and primary-literature obligations remain open. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
+
+
+## S4 root-contract matrix — 28 December 2026
+
+The exact modularity predicates, residual mod-3 construction, both restricted lifting contracts, the two-case root composition and the public 3–5 switch interface are now consolidated in [S4_ROOT_EVIDENCE_MATRIX.md](S4_ROOT_EVIDENCE_MATRIX.md). That matrix also records the direct deformation/Hecke/patching support wrappers whose source bodies are not yet in the local pin registry, and the Wiles/Taylor–Wiles comparison boundary. S4 remains PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay is claimed.

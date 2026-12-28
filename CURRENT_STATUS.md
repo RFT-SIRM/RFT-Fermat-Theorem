@@ -8,12 +8,11 @@ Fermat's Last Theorem is established in the literature. This repository audits t
 
 ## Verified repository checkpoint
 
-The last fully verified checkpoint before the S3 root-matrix update is:
+The last fully verified checkpoint before the S4 root-matrix update is:
 
-- Commit: `3e827102394be182ac287b12b853e10868bfba7f`
-- Commit message: `Pin regular-prolongation and modular-curve dependencies`
-- Parent: `5af0a3e1d3ad0e1c655277ca7c4d5d26c7a23991`
-- GitHub Actions: [run 52306423755](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52306423755), completed successfully on that exact SHA.
+- Commit: `3601030aea20f5916dcae5e77874959da9baea51`
+- Commit message: `Record the S3 root evidence matrix`
+- GitHub Actions: [run 52309629363](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52309629363), completed successfully on that exact SHA.
 
 All three jobs passed. The Lean job installed the pinned local toolchain, restored the Lake cache, built the local FLT statement library and completed the axiom audit. Python 3.11 and 3.13 jobs both passed registry/source-pin/documentation validation and project tests.
 
@@ -50,11 +49,11 @@ The external build, Comparator and independent-kernel sequence have not been rer
 | S1 — target and exponent reduction | SOURCE_AUDITED | Exact statement, exponent 3/4 branches and prime-exponent hand-off. | Reopen only if source pins change. |
 | S2 — Frey package | SOURCE_AUDITED | Normalization, integral model, discriminant, c₄ and semistability predicate. | Do not extend this to conductor or modularity-lifting claims. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Root-contract matrix records the Mazur_Frey case split, reducible-to-cofixed bridge, p ≥ 17 wrapper, specialised Mazur/Eisenstein contract, and local p = 2 inertia/branch-swap composition. | Still partial: deeper specialised Mazur/Eisenstein inputs, p = 2 valuation/critical-centre chain, and hypothesis-by-hypothesis literature comparison remain open. |
-| S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace-based modularity predicates, restricted lifting interfaces and 3–5 switch. | Three recorded obligations: deeper deformation/Hecke/patching inputs, primary-paper comparison, and exact ThreeFiveSwitch predicate boundary. |
+| S4 — modularity | PARTIALLY_SOURCE_AUDITED | Root matrix records the exact trace-based predicates, mod-3/mod-5 split, both restricted lifting contracts, public switch theorem and conductor-level output. | Direct weight-one/weight-two and deformation/Hecke/patching support bodies still need content audit; primary-paper comparison remains open. The abstract switch-predicate naming boundary is mapped. |
 | S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Conductor representation, odd-prime lowering, separate p-step and selected Hecke/Cech/Proj/Néron/Frobenius/J-zero source slices through §6.144. | Forty-one machine-recorded obligations remain. AtPNewLowering/newform dependencies, other S5 branches and literature comparison remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact weight-two vanishing result, index-three calculation and weight-six norm argument. | Preserve the exact output type at the S5/S6 interface. |
 
-The S3 root matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). The six-stage status and obligations are maintained in [data/audit-status.json](data/audit-status.json). Source-audit detail is in [STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md) and [STAGE_04_06_AUDIT.md](proof_audit/STAGE_04_06_AUDIT.md).
+The S3 root matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md); the S4 root matrix is [proof_audit/S4_ROOT_EVIDENCE_MATRIX.md](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). The six-stage status and obligations are maintained in [data/audit-status.json](data/audit-status.json). Source-audit detail is in [STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md) and [STAGE_04_06_AUDIT.md](proof_audit/STAGE_04_06_AUDIT.md).
 
 ## What the evidence does and does not establish
 
@@ -67,7 +66,7 @@ The S3 root matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_RO
 
 ## Next bounded action
 
-Do **not** start another recursive import-pin batch. Continue with the S4 theorem-to-evidence matrix under [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md). S3 root contracts are now recorded, but its lower dependencies and full literature comparison remain explicitly open.
+Do **not** start another recursive import-pin batch. Continue with the S5 theorem-to-evidence matrix under [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md). S3 and S4 root contracts are recorded, but their lower dependencies and full literature comparisons remain explicitly open.
 
 The 47 theorem modules and one definition exposed by §6.144 are retained as a deferred inventory in [data/audit-status.json](data/audit-status.json). They are not the default next operation.
 

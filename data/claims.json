@@ -102,7 +102,7 @@
       "id": "FLT-SOURCE-001",
       "title": "The six-stage source crosswalk is recorded against immutable external source files.",
       "status": "SOURCE_AUDITED",
-      "scope": "S1 and S2 are source-audited. S3 is partial: the p >= 17 dependency graph remains open, and the p = 2 valuation/critical-centre branch remains open. S4 and S5 are partially source-audited; restricted lifting and level-lowering dependencies and primary-paper comparisons remain open. S6 is source-audited at declaration/proof level. All statuses describe static source inspection, not a local rebuild of the external project.",
+      "scope": "S1 and S2 are source-audited. S3 is partial: the p >= 17 dependency graph remains open, and the p = 2 valuation/critical-centre branch remains open. S4 and S5 are partially source-audited; the S4 root/switch contracts are now recorded, but its direct deformation/Hecke/patching support bodies and primary-paper comparison remain open, as do the S5 lowering dependencies and Ribet comparison. S6 is source-audited at declaration/proof level. All statuses describe static source inspection, not a local rebuild of the external project.",
       "sources": [
         "anthropic-flt-lean",
         "mathlib-external-flt",
@@ -110,12 +110,13 @@
       ],
       "revision": "6e837e75355538c7f80bab5b956861e86c4eacc2",
       "remaining_obligations": [
-        "Complete the bounded theorem-to-evidence crosswalk for S3, S4 and S5 and the S5/S6 interface.",
-        "Compare material restricted theorem hypotheses with the relevant primary sources.",
+        "Complete the bounded S5 theorem-to-evidence crosswalk and the S5/S6 output-interface comparison.",
+        "Audit only proof-critical direct support bodies identified in the S3 and S4 root matrices; do not recursively pin routine imports.",
+        "Compare material restricted S3/S4/S5 hypotheses with the relevant primary sources and explicitly record any difference.",
         "Classify deeper transitive dependencies explicitly; do not treat the §6.144 frontier as a mandatory batch.",
         "Write and verify the complete independent classical reconstruction in the separate R2 workstream."
       ],
-      "next_step": "The S3 root-contract matrix is recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md. Continue with the S4 theorem-to-evidence matrix under docs/FINISH_CRITERIA.md; keep S3's lower dependencies and primary-source comparisons open, and do not recursively pin imports by default."
+      "next_step": "The S3 and S4 root-contract matrices are recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md and proof_audit/S4_ROOT_EVIDENCE_MATRIX.md. Continue with the S5 theorem-to-evidence matrix under docs/FINISH_CRITERIA.md; do not recursively pin imports by default."
     }
   ]
 }

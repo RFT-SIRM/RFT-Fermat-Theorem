@@ -130,7 +130,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Build the S4 row of the finite proof-spine evidence matrix from the exact restricted p = 3 and p ∈ {3,5} modularity-lifting declarations and the 3–5 switch output. Record full hypotheses, theorem outputs and proof-critical deformation/Hecke/patching inputs; compare the restricted statements with primary sources. Do not recursively pin routine helpers.",
+      "next_action": "The S4 root-contract matrix is recorded in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md. Proceed to the S5 root-contract matrix and S5/S6 output interface. Keep S4 PARTIALLY_SOURCE_AUDITED: the direct weight-one/weight-two and deformation/Hecke/patching support bodies and the primary-literature hypothesis comparison remain open.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_Modularity.lean",
         "Definitions/Def_FLTPrelim_ModularRep.lean",
@@ -148,10 +148,10 @@
         "P2M/Sol/S_WeierstrassCurve_modularityLiftingAtConductor_threeFive_of_level_of_not_sq_dvd_of_not_cube_dvd.lean"
       ],
       "remaining_obligations": [
-        "Trace the complete imported deformation-ring, Hecke/Galois representation and patching dependency graph beneath both restricted modularity-lifting proofs.",
-        "Compare the exact restricted modularity and residual-modularity hypotheses with the corresponding primary-paper statements.",
-        "Confirm the boundary between the separate ThreeFiveSwitchCurve predicate and the public threeFiveSwitchCurve theorem wherever later declarations consume either one."
-      ]
+        "Audit the direct support bodies for the weight-one-to-weight-two conversion and deformation/Hecke/patching chain identified in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md. Expand deeper inputs only where they carry necessary mathematical content.",
+        "Compare each restricted local and level hypothesis with the exact Wiles/Taylor–Wiles statements and record any non-equivalence or additional formal assumption."
+      ],
+      "root_evidence_matrix": "proof_audit/S4_ROOT_EVIDENCE_MATRIX.md"
     },
     {
       "id": "S5",
@@ -3689,6 +3689,7 @@
     "S4 and S5 are partially source-audited; their deep imported theorem graphs and primary-paper comparisons remain open.",
     "S6 is source-audited at the declaration/proof level, including the exact index-3 and weight-6 norm calculation; this is not an upstream rebuild.",
     "Bounded continuation rule: do not add source pins solely to clear an import frontier. Expand a dependency only when its mathematical content is required for a named proof-spine inference or a concrete source/literature discrepancy.",
-    "The S3 root proof-spine contract is recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md. Its status remains partial because selected lower source dependencies and primary-literature comparisons remain open."
+    "The S3 root proof-spine contract is recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md. Its status remains partial because selected lower source dependencies and primary-literature comparisons remain open.",
+    "The S4 root contracts, two-case proof composition and public 3–5 switch interface are recorded in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md. S4 remains partial because direct deformation/Hecke/patching support bodies and primary-literature comparison remain open."
   ]
 }

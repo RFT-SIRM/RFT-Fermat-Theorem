@@ -10,6 +10,15 @@ These sources establish the classical proof architecture and provide reference p
 2. Richard Taylor and Andrew Wiles, “Ring-theoretic properties of certain Hecke algebras,” Annals of Mathematics, Second Series, 141 (1995), no. 3, 553–572.  
    Stable record: https://www.jstor.org/stable/2118560
 
+### S4 page-level comparison references
+
+- **Wiles, Theorem 0.2, pp. 447–448:** modularity lifting for an irreducible residual representation, under its stated residual modularity, quadratic-field absolute-irreducibility and ramified-prime local hypotheses. This is the principal general lifting comparator; the restricted p = 3 and p ∈ {3,5} Lean contracts must be checked against these hypotheses clause by clause.
+- **Wiles, Theorem 0.4, p. 448:** every semistable elliptic curve over ℚ is modular. This is the classical global output corresponding to the S4 route, not an assertion that the Lean predicate is textually identical to every classical definition.
+- **Wiles, Chapter 5, Theorem 5.1, p. 541:** the weight-one modularity result used in the Langlands–Tunnell portion of the route. The formal level-3 eigensystem and its local conditions are a specialized construction; exact hypothesis equivalence remains open.
+- **Taylor–Wiles (1995), pp. 553–572:** establishes complete-intersection properties for the relevant Hecke algebras, the ring-theoretic ingredient in Wiles's patching argument. The formal S4 sources expose deformation-ring data, Hecke–Galois data, patching data and a surjective deformation-ring-to-Hecke-algebra map. This is a structural comparison, not a completed theorem-level equivalence.
+
+The S4 contract-by-contract comparison is tracked in [S4_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S4_ROOT_EVIDENCE_MATRIX.md); bibliographic identification alone does not discharge that obligation.
+
 ## Ribet
 
 3. Kenneth A. Ribet, “On modular representations of Gal(Qbar/Q) arising from modular forms,” Inventiones Mathematicae 100 (1990), no. 2, 431–476.  

@@ -4,7 +4,7 @@
 **Navigation source:** upstream PROOF-PATH.md  
 **Status:** S1/S2/S6 SOURCE_AUDITED; S3/S4/S5 PARTIALLY_SOURCE_AUDITED. Exact declaration interfaces and selected proof bodies for S4–S6 are recorded in [STAGE_04_06_AUDIT.md](STAGE_04_06_AUDIT.md); S1–S3 evidence is in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
 
-This index records pinned upstream declaration names and the current source-audit depth. The S3 root theorem contracts and exact case composition are set out in [S3_ROOT_EVIDENCE_MATRIX.md](S3_ROOT_EVIDENCE_MATRIX.md). A name in this file is not an audit of its full type. Completed and partial source checks are distinguished in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
+This index records pinned upstream declaration names and the current source-audit depth. The S3 root theorem contracts and exact case composition are set out in [S3_ROOT_EVIDENCE_MATRIX.md](S3_ROOT_EVIDENCE_MATRIX.md). A name in this file is not an audit of its full type. The S4 root theorem contracts, two lifting branches and 3–5 switch output are set out in [S4_ROOT_EVIDENCE_MATRIX.md](S4_ROOT_EVIDENCE_MATRIX.md). Completed and partial source checks are distinguished in [STAGE_01_03_AUDIT.md](STAGE_01_03_AUDIT.md).
 
 ## Final theorem and target bridge
 
@@ -122,7 +122,7 @@ The regular-prime source is not just incidental bibliography. The upstream metad
 - **S1 — target and exponent reduction:** exact target types, Mathlib exponent-divisor split, exponent 3/4 branches and p >= 5 hand-off are source-audited.
 - **S2 — Frey package:** package fields, constructor normalization, two Weierstrass models, discriminant, c4 and semistability criterion are source-audited.
 - **S3 — residual irreducibility:** exact representation predicate, cofixed-line reduction, mod-8 branch and small-prime exceptions are inspected; the p >= 17 proof is only partially inspected.
-- **S4:** modularity predicates, restricted lifting interfaces and the 3–5 switch are source-inspected; deeper patching/deformation dependencies and primary-paper comparison remain open.
+- **S4:** exact trace-based modularity/residual-modularity predicates, both restricted lifting contracts and the public 3–5 switch composition are recorded in [S4_ROOT_EVIDENCE_MATRIX.md](S4_ROOT_EVIDENCE_MATRIX.md); direct deformation/Hecke/patching support and primary-paper comparison remain open.
 - **S5:** conductor-level representation, odd-prime and residual-prime lowering interfaces are source-inspected; the AtPNewLowering/newform dependency chain, other S5 branches and Ribet comparison remain open.
 - **S6:** the level-two vanishing proof, index-three calculation and weight-six norm argument are source-audited at declaration/proof level.
 

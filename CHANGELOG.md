@@ -554,3 +554,13 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added six theorem-wrapper blob pins fetched and SHA-checked at the immutable external FLT snapshot; their matching solution files were already pinned.
 - Added the official bibliographic record for Mazur's 1977 Modular curves and the Eisenstein ideal as a structural comparator only. No exact theorem equivalence is claimed.
 - Kept S3 PARTIALLY_SOURCE_AUDITED; lower proof dependencies and hypothesis-level primary-source comparisons remain open. The next bounded matrix task is S4.
+
+
+### S4 root-contract matrix — 28 December 2026
+
+- Added [S4_ROOT_EVIDENCE_MATRIX.md](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md), recording the exact modularity and residual-modularity predicates, the mod-3/mod-5 irreducibility split, both restricted modularity-lifting contracts, the public 3–5 switch and the two root-proof consumers.
+- Recorded the exact squarefree conductor-level output and its conversion into the S5 modular-representation input.
+- Distinguished the abstract ThreeFiveSwitchCurve predicate, the public threeFiveSwitchCurve theorem and the separate ThreeFiveSwitchCurveAtThreeConditioned definition. The audited root consumers call the public theorem.
+- Listed the direct weight-one/weight-two and deformation/Hecke/patching support wrappers that are not yet represented in the local source-pin registry; no recursive pin batch was added.
+- Added page-level Wiles and Taylor–Wiles comparison references. S4 remains PARTIALLY_SOURCE_AUDITED pending content audit of those support bodies and hypothesis-by-hypothesis literature comparison.
+- Updated the operational handoff to proceed to the S5 root matrix and S5/S6 output interface.

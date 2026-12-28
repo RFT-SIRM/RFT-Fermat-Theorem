@@ -3,7 +3,7 @@
 **Snapshot:** 28 December 2026  
 **Repository:** https://github.com/RFT-SIRM/RFT-Fermat-Theorem  
 **Branch:** `main`  
-**Last verified checkpoint:** `3e827102394be182ac287b12b853e10868bfba7f`  
+**Last verified checkpoint:** `3601030aea20f5916dcae5e77874959da9baea51`  
 **External source:** `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`  
 **External Mathlib:** `db584cd6d46c92f209a44c0f1c829460d327499d`
 
@@ -11,7 +11,7 @@ This is the operational handoff. Historical section notes remain in [CHANGELOG.m
 
 ## 1. Verify the live state first
 
-At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA. Do not assume the checkpoint above is still HEAD. The last verified checkpoint was `3e827102`; Actions run [52306423755](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52306423755) succeeded on that exact commit.
+At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA. Do not assume the checkpoint above is still HEAD. The last verified checkpoint was `3601030`; Actions run [52309629363](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52309629363) succeeded on that exact commit.
 
 That run passed:
 - local Lean target and statement bridge build plus the local axiom audit;
@@ -34,20 +34,21 @@ Read, in this order:
 
 Use exact pinned upstream source files to verify declaration types and proof bodies before making mathematical claims.
 
-## 3. Immediate task — build the S4 root evidence matrix
+## 3. Immediate task — build the S5 root evidence matrix
 
-**Do not start §6.145 by pinning the 47 unresolved imports from §6.144.** That list is a deferred dependency frontier, not the next mandatory batch.
+**Do not repeat the S3 or S4 root matrices.** They are now recorded at [S3_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S3_ROOT_EVIDENCE_MATRIX.md) and [S4_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). Their lower dependency and literature gates remain open as stated in those files.
 
-The S3 root-contract matrix is complete at [S3_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). Do not repeat it. Build the S4 row next, then S5 and the S5/S6 interface. Recover exact wrappers and solution paths from the existing S4–S6 source audit and pinned registry; fetch and compare the complete source before editing. The S4 entry points already identified in the source audit are:
+Build the S5 row and the S5/S6 output interface. Start from the exact pinned declarations already named in the S4–S6 audit:
 
-- **S3:** already recorded in [S3_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S3_ROOT_EVIDENCE_MATRIX.md). Keep its lower-dependency and literature obligations open.
-- **S4:** `WeierstrassCurve.modularity_of_semistableModel`, the restricted p = 3 and p ∈ {3,5} modularity-lifting theorems, and the public 3–5 switch output. Preserve the exact distinction between the `ThreeFiveSwitchCurve` predicate and the public auxiliary-curve theorem.
-- **S5:** `FreyPackage.level_lowering_to_two`, `FreyPackage.level_lowering_odd_prime_of_conductorLevel`, `FreyPackage.level_lowering_at_p_of_conductorLevel`, and the exact `AtPNewLowering`/newform bad-prime interface consumed by the p-step.
-- **S6:** `ModularForm.S2_Gamma0_2_eq_zero` and the exact weight-two cusp-form output produced by S5.
+- **S5 conductor-level input:** `FreyPackage.modularRepOfConductorLevel` and the exact `FreyPackage.ModularRepOfLevel` contract passed into level lowering.
+- **Odd-prime lowering:** `FreyPackage.level_lowering_odd_prime_of_conductorLevel`; record its prime hypotheses, residual unramifiedness condition and divisor-level output.
+- **Residual-prime lowering:** `FreyPackage.level_lowering_at_p_of_conductorLevel` and the exact `AtPNewLowering` / newform bad-prime interface. Preserve the finite-flat or peu-ramifiée local condition exactly as stated.
+- **S5 root:** `FreyPackage.level_lowering_to_two`; record the complete output type.
+- **S6 interface:** compare that output to `ModularForm.S2_Gamma0_2_eq_zero`, including the exact level and weight.
 
-For S4, record the full statement and hypotheses, exact output used by the next stage, proof body, proof-critical imported results, primary-literature comparison and any unresolved difference. Preserve the distinction between restricted formal statements and general textbook theorems.
+For each transition record the full statement, hypotheses, produced output, proof body, direct content-bearing support inputs, and Ribet's corresponding theorem/page. Keep any hypothesis mismatch explicit. Do not claim that trace congruence is an isomorphism of representations.
 
-Do not invent paths or theorem names. Recover exact wrapper and solution paths from the declaration map, source audit and pinned registry, then fetch those exact upstream files.
+The §6.144 list of 47 theorem modules and one definition remains deferred. It is not the next batch. Only reopen an individual item if the S5 matrix establishes that it supplies a necessary assertion for a named level-lowering transition.
 
 ## 4. Dependency rule
 

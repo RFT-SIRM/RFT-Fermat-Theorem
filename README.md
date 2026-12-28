@@ -49,13 +49,13 @@ The machine-readable stage register is [data/audit-status.json](data/audit-statu
 
 ## Verified checkpoint and source inventory
 
-The last source-audit checkpoint before this documentation synchronization is commit [`7dd00c4`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/7dd00c4c2532c7bd55d6086dc80aac8ea37d7b2f). Its GitHub Actions run [52299496811](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52299496811) succeeded on that exact commit:
+The last verified source-audit checkpoint before the S4 matrix update is commit [`3601030`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/3601030aea20f5916dcae5e77874959da9baea51). Its GitHub Actions run [52309629363](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52309629363) succeeded on that exact commit:
 
 - Lean target and local statement bridge built; the local axiom audit completed.
 - Python 3.11 registry, source-pin and documentation checks passed.
 - Python 3.13 registry, source-pin and documentation checks passed.
 
-The immutable source registry contains **3,691 external FLT source pins**, **3,403 unique S5 source paths**, and **115 Mathlib file pins**. These counts describe source provenance and inventory; they are not a measure of mathematical completion or a claim that every transitive dependency has been audited.
+The immutable source registry at that checkpoint contains **3,691 external FLT source pins**, **3,403 unique S5 source paths**, and **115 Mathlib file pins**. These counts describe source provenance and inventory; they are not a measure of mathematical completion or a claim that every transitive dependency has been audited.
 
 ## Project finish policy
 
@@ -63,7 +63,7 @@ The work must not continue as an unbounded sequence of import-pin batches. The n
 
 The 47 theorem modules and one definition exposed by §6.144 are preserved as a **deferred dependency frontier**, not as the automatic next task. See [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md), [ROADMAP.md](ROADMAP.md), and [docs/NEXT_SESSION.md](docs/NEXT_SESSION.md).
 
-The S3 root-contract matrix is now recorded. The next finite task is the S4 root-contract matrix, followed by S5. S3 remains partial because lower proof-critical dependencies and complete literature comparisons remain open. A bounded source-audit snapshot can be completed with S3/S4/S5 still honestly marked partial, provided that the six-stage proof spine, root theorem contracts, material assumptions, literature comparisons, and remaining trust boundaries are explicit. Such a snapshot is **not** a complete transitive audit, a human-readable proof, or an independent replay of the external Lean project. Those are separate workstreams.
+The S3 and S4 root-contract matrices are now recorded. The next finite task is the S5 root-contract matrix and the S5/S6 output interface. S3 and S4 remain partial because lower proof-critical dependencies and complete literature comparisons remain open. A bounded source-audit snapshot can be completed with S3/S4/S5 still honestly marked partial, provided that the six-stage proof spine, root theorem contracts, material assumptions, literature comparisons, and remaining trust boundaries are explicit. Such a snapshot is **not** a complete transitive audit, a human-readable proof, or an independent replay of the external Lean project. Those are separate workstreams.
 
 ## Research architecture
 
@@ -73,6 +73,7 @@ The S3 root-contract matrix is now recorded. The next finite task is the S4 root
 | [Declaration map](proof_audit/DECLARATION_MAP.md) | Exact external theorem entry points and their audit status. |
 | [S1–S3 audit](proof_audit/STAGE_01_03_AUDIT.md) | Target, Frey package and residual irreducibility evidence. |
 | [S3 root evidence matrix](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md) | Exact S3 root contracts, case split, local p = 2 route and Mazur/Eisenstein input. |
+| [S4 root evidence matrix](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md) | Exact modularity predicates, both restricted lifts, 3–5 switch contracts, proof branches and open R=T/patching inputs. |
 | [S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md) | Modularity, level lowering and final contradiction evidence. |
 | [S4–S6 source map](proof_audit/STAGE_04_06_SOURCE_MAP.md) | Navigation through the selected source dependencies. |
 | [S5 dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) | Detailed S5 branches and deferred dependency work. |
