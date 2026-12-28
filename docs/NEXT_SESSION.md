@@ -3,7 +3,8 @@
 **Snapshot:** 28 December 2026  
 **Repository:** https://github.com/RFT-SIRM/RFT-Fermat-Theorem  
 **Branch:** `main`  
-**Current verified main HEAD:** `d9b657bc8cde6c8b9c89deef4fc48a7b89973936`  
+**Current verified main HEAD:** `ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`  
+**Latest integrity CI:** [run 52338187854 — success on the exact HEAD](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52338187854)
 **Latest fully verified checkpoint:** `51cc1883d983a44eb65786515197b4b6d71f8dac`; [run 52336450508 passed on that exact SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52336450508). The next session must still inspect live `main` and its own CI run.
 **External source:** `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`  
 **External Mathlib:** `db584cd6d46c92f209a44c0f1c829460d327499d`
@@ -30,18 +31,20 @@ Read, in this order:
 
 Use exact pinned upstream source files to verify declaration types and proof bodies before making mathematical claims.
 
-## 3. Immediate task — classify the remaining S5 support branches
+## 3. Immediate task — bounded S5 lower-support audit
 
-The q ≡ 1 (mod P.p) route is mapped in [S5_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md): choose q' ≡ -1 (mod P.p), raise the level at q', split the q-new/q-old cases, transfer lower-level JZero torsion/support, then remove q' through MazurFamilies.
+The q ≡ 1 (mod P.p) route uses an auxiliary q' to raise the level, split q-new/q-old, transfer lower-level JZero torsion/support, then remove q' through MazurFamilies. The q'≠p unramified step has a contract-level comparison with Ribet Theorem 6.1. The two-new helper is explicitly not equivalent to Ribet 5.3 as stated.
 
-The local comparisons now recorded are:
+The residual-characteristic p-step separately constructs a finite-flat Hopf model of E[p] over ℤ_(p), feeds it to the finite-flat/rank-two Hecke-torsion result and removes p. The abq hS1 bridge to `fin_heckeTorsion_detectsLowerLevel` is traced through both degeneracy cases in §10.4 of the matrix.
 
-1. **Auxiliary q'-removal:** contract-level correspondence with Ribet Theorem 6.1. The only optional follow-up is the explicit identification of the constructed two-dimensional module V with the paper's `ρ_m`; do not reopen the source branch broadly.
-2. **Two-new torsion helper:** its `HasLowerLevelTorsion` conclusion and hypotheses differ from Ribet Theorem 5.3's dimension-two `J₀(N)[m]` conclusion and non-lower-modularity hypothesis. The matrix records this as a non-equivalence boundary. Do not pursue an artificial theorem bridge unless a named root-transition inference requires it.
-3. **Residual-characteristic p-step:** `IsPeuRamifieeAt` plus semistability constructs a finite-flat Hopf model of E[p] over ℤ_(p), used in the JZero lower-torsion and Np→N transfer. This is the finite-at-p route, not the q'≠p unramified route. The direct theorem contracts and source blobs are listed in §10.3 of the S5 matrix. The deeper Néron/Raynaud support graph remains partial and should be reopened only for a proof-critical transition.
+**Both prime selectors are implemented; do not reopen them as missing branches.**
 
-The abq-fibre branch is no longer an unclassified handoff item. Its two degeneracy cases, zero-case cardinality argument, nonzero abq map, lower-level Hecke-torsion output, and use by `fin_heckeTorsion_detectsLowerLevel` are traced in [S5_ROOT_EVIDENCE_MATRIX.md §10.4](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md). The bounded next S5 task is the Chebotarev/Eisenstein prime-selection branch; reopen deeper DR-model/Néron/Čech/Igusa support only where a named transition requires it. Keep the 47 theorem modules and one definition exposed by §6.144 deferred. The S3/S4 primary-source comparisons and material lower support gates remain open.
+- The q' selector uses `FrobeniusDensity` with complex conjugation (trace 0, determinant −1) to obtain a good q' outside the excluded finite set with `p | a_q'` and `p | q'+1`.
+- The p-step good-prime selector uses residual irreducibility and an open Galois kernel with the same Frobenius-density chain to obtain ℓ outside the level with `p ∤ (a_ℓ−(ℓ+1))`. The Néron data constructor supplies `Φ_eisenstein` for the component-group step.
 
+The remaining bounded S5 work is below those mechanisms: inspect the degree-one Frobenius-density analytic proof and its material imports; audit the relative-Picard/DR/Čech/Igusa/Néron/Raynaud and component-group construction; and check the supersingular-node/toric-rank, Frobenius-square fixed-point, finite kernel-coset and section-cardinality foundations where they support an exact root inference. Preserve the partial-source boundary and the 47-module §6.144 deferred frontier.
+
+The S3/S4 primary-source comparisons and material lower-support gates also remain open. Do not start a recursive import-pin batch.
 ## 4. Dependency rule
 
 Only open a deeper dependency when it is necessary to justify a named inference or to resolve a real mismatch in a root theorem's hypotheses or output. Routine algebraic, sheaf, scheme and Mathlib infrastructure may remain at the pinned external trust boundary when its exact result is not itself a mathematical hinge in the FLT argument.
