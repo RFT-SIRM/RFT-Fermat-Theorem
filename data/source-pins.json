@@ -1428,6 +1428,11 @@
           "role": "vanishing of Riemann–Roch section dimension for negative-degree divisors (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_ell_mapDomain_eq_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "977aabb8cf5a6f30b6ec94317b6dfd16fbf663f0",
+          "role": "S5 proof of Riemann–Roch dimension invariance by trace-dual span and adele-bounded quotient comparison"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_ell_sub_ell_le_degree_sub_degree.lean",
           "blob_sha": "4fba50415e5e5ec19cd779ce742b17bc6608ed70",
           "role": "Riemann–Roch dimension difference bounded by divisor degree difference (proof)"
@@ -1488,6 +1493,11 @@
           "role": "existence of the genus/Riemann index package for a function-field curve (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_indexOfSpecialty_mapDomain_eq_zero_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "f6570ee65a985746f014ad551de8dbe53c1fa62b",
+          "role": "S5 proof constructing an index-zero divisor through the Stichtenoth genus and degree-one-place inputs"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_exists_isPrimitiveAlong_of_forall_ordDifferential_nonneg.lean",
           "blob_sha": "70e962376946330b3b8a5c958478ef47c1f6c5c5",
           "role": "path primitive existence from nonnegative differential order at every place (proof)"
@@ -1538,6 +1548,11 @@
           "role": "regular differential with prescribed path-integral difference from Abel–Jacobi period-lattice membership (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean",
+          "blob_sha": "ab845c51c88e1083889b451dd27953c697dc5464",
+          "role": "S5 short proof reducing the Stichtenoth genus witness to a multiple of a single place"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_exists_separating_transcendental_of_perfectField.lean",
           "blob_sha": "45443a962a2e86ead8dd7062ac15c7d7c9dbf8d3",
           "role": "S5 Abel–Jacobi converse recursive dependency: Separating transcendence over a perfect field (proof)"
@@ -1551,6 +1566,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_finiteDimensional_adjoin_of_transcendental.lean",
           "blob_sha": "aada242d6582806405e5b7a17b94839cdd915cb9",
           "role": "S5 Igusa generic-fibre field input: proves the finite-dimensional adjoin statement using transcendence-basis and algebraic-closure arguments (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_finiteDimensional_lSpace.lean",
+          "blob_sha": "7394318da82786bf2388bc7303eda4c25a4f45c8",
+          "role": "S5 proof of finite-dimensional Riemann–Roch spaces via bounded adeles and the global function subspace"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_finsum_ramificationIndexAlong_sub_one_eq.lean",
@@ -1661,6 +1681,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_indexOfSpecialty_eq_of_genusReached.lean",
           "blob_sha": "5d639f78d055e2ec0d9e394c79ac6afe67597396",
           "role": "adelic index-of-specialty formula once genus is reached (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_indexOfSpecialty_eq_zero_of_genusReached.lean",
+          "blob_sha": "35a12b6c3c420d7eedef34f1af5f2e3cc673bc86",
+          "role": "S5 proof of zero index of speciality from genus reached and finite-dimensional zero-divisor L-space"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_infinite_setOf_isClosed_singleton.lean",
@@ -1833,6 +1858,11 @@
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve Place D ne zero of ord ne zero (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed_of_finite.lean",
+          "blob_sha": "0ed67b566e5008a4a9c932655e92a8b29f5ca228",
+          "role": "S5 short proof of degree one from algebraic closedness and finite residue degree"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed.lean",
           "blob_sha": "1cecd4c222dc38a88d94816f1308070df751ef37",
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed (proof module)"
@@ -1911,6 +1941,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_chartedSpace_meromorphicOrderAt_evalAt_eq_ord_complex.lean",
           "blob_sha": "5f82023356866b6d6ec577e571668f96873fb06d",
           "role": "complex charted-space meromorphic order agrees with place order (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "30f1d4c95cb07e396670bfa2b86daa1965f98b1d",
+          "role": "S5 proof of unique place extension under algebraically closed constants, using separable transcendental coordinates and valuation extension"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension.lean",
@@ -7753,6 +7788,11 @@
           "role": "vanishing of Riemann–Roch section dimension for negative-degree divisors (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_ell_mapDomain_eq_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "060ac62c844a18df06b4cecc0f997f490e5ac4bc",
+          "role": "S5 constant-field genus dependency: Riemann–Roch dimension invariance for divisor mapDomain under the lifted places"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_ell_sub_ell_le_degree_sub_degree.lean",
           "blob_sha": "e005be858a43870d29369a4c26eabf3f1ec6bf9b",
           "role": "Riemann–Roch dimension difference bounded by divisor degree difference (theorem wrapper)"
@@ -7813,6 +7853,11 @@
           "role": "existence of the genus/Riemann index package for a function-field curve (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_indexOfSpecialty_mapDomain_eq_zero_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "04c590e15c7119eb737918c4f2bc3c8a5628e629",
+          "role": "S5 constant-field genus dependency: existence of a divisor whose lifted mapDomain has zero index of speciality"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_exists_isPrimitiveAlong_of_forall_ordDifferential_nonneg.lean",
           "blob_sha": "7b7043728e403833550f32caba5c1a9a0fffde6a",
           "role": "path primitive existence from nonnegative differential order at every place (theorem wrapper)"
@@ -7863,6 +7908,11 @@
           "role": "regular differential with prescribed path-integral difference from Abel–Jacobi period-lattice membership (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean",
+          "blob_sha": "01fcb03b56b1e07e62445205b10051f384559c10",
+          "role": "S5 auxiliary theorem producing a genus-reached multiple of a single place from Stichtenoth genus existence"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_exists_separating_transcendental_of_perfectField.lean",
           "blob_sha": "6701ae21d521b806b81af8784042f8a1975ca0ff",
           "role": "S5 Abel–Jacobi converse recursive dependency: Separating transcendence over a perfect field (theorem wrapper)"
@@ -7876,6 +7926,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_finiteDimensional_adjoin_of_transcendental.lean",
           "blob_sha": "ef244d8a2107b6ecb930fdf4111aa099007aaf97",
           "role": "S5 Igusa generic-fibre field input: finite-dimensionality of the field extension generated by a transcendental element's algebraic context (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_finiteDimensional_lSpace.lean",
+          "blob_sha": "ac1d65646ef4048bc38dee9d2f9dff211a9adeb9",
+          "role": "S5 theorem propagating finite dimensionality from the zero-divisor L-space to every divisor L-space"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_finsum_ramificationIndexAlong_sub_one_eq.lean",
@@ -7986,6 +8041,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_indexOfSpecialty_eq_of_genusReached.lean",
           "blob_sha": "d5b0e167fa9ff34b521cb0e1b95a19070d785c1b",
           "role": "adelic index-of-specialty formula once genus is reached (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_indexOfSpecialty_eq_zero_of_genusReached.lean",
+          "blob_sha": "817a68cf44354c63e5172e7b272d47057d47a81c",
+          "role": "S5 theorem reducing a Riemann-genus-reached divisor to zero index of speciality"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_infinite_setOf_isClosed_singleton.lean",
@@ -8158,6 +8218,11 @@
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve Place D ne zero of ord ne zero (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed_of_finite.lean",
+          "blob_sha": "c670d924e5ef5e3ddecf76c3cd08d87501088ab6",
+          "role": "S5 theorem that finite residue places over algebraically closed constants have degree one"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed.lean",
           "blob_sha": "ee6ac8b62a686fcd8e3ec2140ea9c63bd5d92339",
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed (theorem wrapper)"
@@ -8236,6 +8301,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_Place_exists_chartedSpace_meromorphicOrderAt_evalAt_eq_ord_complex.lean",
           "blob_sha": "4a1040f938ca084eace1c92f3e5b406c1171efcf",
           "role": "complex charted-space meromorphic order agrees with place order (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "3b260290746ca8a6f28d2ffee45fb9c6b396b75d",
+          "role": "S5 constant-field genus dependency: unique place lift across the constant-field extension with valuation-order preservation"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension.lean",

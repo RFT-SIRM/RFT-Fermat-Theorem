@@ -3378,3 +3378,25 @@ All four entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75
 | P2M/Sol/S_AlgebraicCurve_genusFF_le_of_constantFieldExtension_of_isAlgClosed.lean | 229cede8b8bd4f0da746c775a0eb39e1fe381344 | S5 constant-field genus comparison proof via constant-field place lifting, divisor mapDomain, index-of-specialty and Riemann–Roch dimension equality |
 | Theorems/Thm_AlgebraicCurve_le_genusFF_of_constantFieldExtension_of_isAlgClosed.lean | 940465d32d8a8355aa9bc094a6d0cd41089530cd | S5 constant-field genus comparison: lower function-field genus is no greater than the upper extension genus |
 | P2M/Sol/S_AlgebraicCurve_le_genusFF_of_constantFieldExtension_of_isAlgClosed.lean | deedf87ec2f94ef7b36c5b7e493345d163aa23fa | S5 constant-field genus comparison proof via Stichtenoth genus divisor transport and Riemann–Roch index bounds |
+
+
+## 72. File-level pins for S5 constant-field genus comparison and Stichtenoth support (§6.97)
+
+All fourteen entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension_of_isAlgClosed.lean | 3b260290746ca8a6f28d2ffee45fb9c6b396b75d | S5 constant-field genus dependency: unique place lift across the constant-field extension with valuation-order preservation |
+| P2M/Sol/S_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension_of_isAlgClosed.lean | 30f1d4c95cb07e396670bfa2b86daa1965f98b1d | S5 proof of unique place extension under algebraically closed constants, using separable transcendental coordinates and valuation extension |
+| Theorems/Thm_AlgebraicCurve_ell_mapDomain_eq_of_constantFieldExtension_of_isAlgClosed.lean | 060ac62c844a18df06b4cecc0f997f490e5ac4bc | S5 constant-field genus dependency: Riemann–Roch dimension invariance for divisor mapDomain under the lifted places |
+| P2M/Sol/S_AlgebraicCurve_ell_mapDomain_eq_of_constantFieldExtension_of_isAlgClosed.lean | 977aabb8cf5a6f30b6ec94317b6dfd16fbf663f0 | S5 proof of Riemann–Roch dimension invariance by trace-dual span and adele-bounded quotient comparison |
+| Theorems/Thm_AlgebraicCurve_exists_indexOfSpecialty_mapDomain_eq_zero_of_constantFieldExtension_of_isAlgClosed.lean | 04c590e15c7119eb737918c4f2bc3c8a5628e629 | S5 constant-field genus dependency: existence of a divisor whose lifted mapDomain has zero index of speciality |
+| P2M/Sol/S_AlgebraicCurve_exists_indexOfSpecialty_mapDomain_eq_zero_of_constantFieldExtension_of_isAlgClosed.lean | f6570ee65a985746f014ad551de8dbe53c1fa62b | S5 proof constructing an index-zero divisor through the Stichtenoth genus and degree-one-place inputs |
+| Theorems/Thm_AlgebraicCurve_indexOfSpecialty_eq_zero_of_genusReached.lean | 817a68cf44354c63e5172e7b272d47057d47a81c | S5 theorem reducing a Riemann-genus-reached divisor to zero index of speciality |
+| P2M/Sol/S_AlgebraicCurve_indexOfSpecialty_eq_zero_of_genusReached.lean | 35a12b6c3c420d7eedef34f1af5f2e3cc673bc86 | S5 proof of zero index of speciality from genus reached and finite-dimensional zero-divisor L-space |
+| Theorems/Thm_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed_of_finite.lean | c670d924e5ef5e3ddecf76c3cd08d87501088ab6 | S5 theorem that finite residue places over algebraically closed constants have degree one |
+| P2M/Sol/S_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed_of_finite.lean | 0ed67b566e5008a4a9c932655e92a8b29f5ca228 | S5 short proof of degree one from algebraic closedness and finite residue degree |
+| Theorems/Thm_AlgebraicCurve_finiteDimensional_lSpace.lean | ac1d65646ef4048bc38dee9d2f9dff211a9adeb9 | S5 theorem propagating finite dimensionality from the zero-divisor L-space to every divisor L-space |
+| P2M/Sol/S_AlgebraicCurve_finiteDimensional_lSpace.lean | 7394318da82786bf2388bc7303eda4c25a4f45c8 | S5 proof of finite-dimensional Riemann–Roch spaces via bounded adeles and the global function subspace |
+| Theorems/Thm_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean | 01fcb03b56b1e07e62445205b10051f384559c10 | S5 auxiliary theorem producing a genus-reached multiple of a single place from Stichtenoth genus existence |
+| P2M/Sol/S_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean | ab845c51c88e1083889b451dd27953c697dc5464 | S5 short proof reducing the Stichtenoth genus witness to a multiple of a single place |

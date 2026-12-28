@@ -169,3 +169,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Audited both directions: transport of an index-of-speciality-zero divisor, preservation of degree/Riemann–Roch dimension and the Stichtenoth genus-divisor bound.
 - Recorded six further unpinned theorem imports from the two solution headers as the next recursive source-audit frontier.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or literature comparison is claimed.
+
+
+### S5 source-audit update — 28 December 2026
+
+- Added seven theorem-wrapper/solution pairs (14 exact pins) for the two constant-field genus inequalities and their place-lifting, Riemann–Roch, index-of-speciality, finite-residue and Stichtenoth support (§6.97).
+- Closed the six direct theorem imports exposed by the §6.96 genus comparison solution headers, plus the transitive Stichtenoth single-place helper.
+- Recorded six further unpinned theorem wrappers exposed by the new solution headers as the next recursive source-audit frontier.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or literature comparison is claimed.

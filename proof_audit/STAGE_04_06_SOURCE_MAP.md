@@ -522,3 +522,8 @@ Section 6.95 adds a span criterion for elements of an upper function field that 
 ## S5 constant-field genus comparison (§6.96)
 
 Section 6.96 adds the two genus comparison inequalities (two theorem/solution pairs, four exact pins) under algebraically closed constants, finite-type function-field generators, compatible scalar towers and curve assumptions. The first direction transports a divisor with zero index of speciality and preserves its degree and Riemann–Roch dimension; the reverse direction transports a Stichtenoth genus divisor and applies the nonnegative index bound. The two solution headers expose six further theorem imports, listed in `docs/NEXT_SESSION.md`; their recursive dependencies remain open. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 constant-field genus comparison and Stichtenoth divisor support (§6.97)
+
+Section 6.97 adds seven theorem/solution pairs (14 exact pins), proving the two genus inequalities and recording their Place, divisor, Riemann–Roch, finite-residue and Stichtenoth support. This closes the six direct imports from the §6.96 genus-comparison solutions plus the transitive single-place genus-reached helper. The seven solutions expose six further wrappers for constant-field linear independence, separable valuation lifting, finite-dimensional adjunction, constant-field span, L-space mapDomain inclusion and index-zero single-place construction. Those are the next recursive boundary. S5 remains PARTIALLY_SOURCE_AUDITED.

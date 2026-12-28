@@ -38,6 +38,8 @@ Section 6.95 adds the constant-field span criterion and its principal-divisor de
 
 Section 6.96 pins the two genus inequalities comparing a function field with its constant-field extension (4 exact pins). The solutions transport degree-zero-index divisors and preserve Riemann–Roch dimensions. Their six direct theorem imports remain open, together with further constant-field place/ramification/residue, genus/Riemann–Roch, constant-reduction, Frobenius/decomposition, abq-fibre/reduction-surjectivity/degeneracy, Hartogs/fppf, deeper Mathlib and literature/replay obligations.
 
+Section 6.97 adds seven theorem/solution pairs for constant-field genus comparison and its Place/Riemann–Roch/Stichtenoth support. Six theorem wrappers remain unpinned for recursive review: constant-field linear independence, separable valuation lifting, finite-dimensional separable adjunction, constant-field span, L-space mapDomain span inclusion and the index-zero single-place criterion. Their proof bodies and descendants remain open, together with constant reduction, Frobenius/decomposition, abq-fibre, Hartogs/fppf, deeper Mathlib foundations and literature/replay acceptance.
+
 The detailed source route and remaining boundary are recorded in [S5 p-step dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). S5 remains partially source-audited.
 
 ## S5 §6.92 — Hecke divisor-map support

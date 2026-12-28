@@ -99,3 +99,18 @@ The two solutions expose six next imports (wrapper and solution still unpinned):
 - Theorems/Thm_AlgebraicCurve_finiteDimensional_lSpace.lean — upstream blob ac1d65646ef4048bc38dee9d2f9dff211a9adeb9
 
 These six are direct imports only; recurse through their paired solutions and preserve their exact place, degree, divisor and Riemann–Roch hypotheses.
+
+
+## S5 genus comparison and Stichtenoth divisor support (§6.97)
+
+Section 6.97 adds seven theorem/solution pairs (14 exact pins): both inequalities comparing `genusFF` under constant-field extension; unique place lifting; Riemann–Roch `ell`/mapDomain invariance; existence of a divisor with zero transported index of speciality; the genus-reached index-zero criterion; degree-one finite residue places; finite-dimensionality of divisor L-spaces; and a Stichtenoth single-place genus-reached helper.
+
+The newly pinned solutions leave six unpinned direct theorem wrappers:
+- Theorems/Thm_AlgebraicCurve_linearIndependent_of_constantFieldExtension_of_isAlgClosed.lean — upstream blob 2cf995f8d67dee4d317a39941e5aac49162ec81d
+- Theorems/Thm_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom_of_isSeparable.lean — upstream blob 3fcae882f984edc3cc5ba17be2d35722cbe29e9a
+- Theorems/Thm_AlgebraicCurve_exists_finiteDimensional_isSeparable_adjoin_of_constantFieldExtension_of_isAlgClosed.lean — upstream blob 8c8d33f4a5a9b5f720c0680971b4bbcf3c440e4e
+- Theorems/Thm_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension_of_isAlgClosed.lean — upstream blob bea194d79386ab62b4c7a8ffe354352b9755ad42
+- Theorems/Thm_AlgebraicCurve_lSpace_mapDomain_subset_span_image_lSpace_of_constantFieldExtension_of_isAlgClosed.lean — upstream blob 7eb066c97dbc8c629e9acd19af1bfe3f427170ea
+- Theorems/Thm_AlgebraicCurve_exists_indexOfSpecialty_nsmul_single_eq_zero_of_genusReached.lean — upstream blob 2dd71c3563a25b79b072c56cd0ef6c739c7a1687
+
+The six represent constant-field linear independence, separable valuation-subring extension, finite-dimensional separable adjunction, the algebraically closed constant-field span criterion, L-space mapDomain span inclusion, and the index-zero multiple-of-a-single-place criterion. Inspect the wrapper contracts and paired solutions before extending the registry. These are direct imports only; recursive descendants may add further work.

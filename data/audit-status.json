@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.96 adds the two genus comparison theorem/solution pairs (4 pins): genusFF(K' , F') ≤ genusFF(K , F) and the reverse inequality for algebraically closed constant fields under the finite-type function-field and generation hypotheses. The first transports an index-of-specialty-zero divisor from F to F' and compares degree and Riemann–Roch dimension; the second transports a Stichtenoth genus divisor and uses the index bound to compare the same invariant. The two solution headers expose six further unpinned theorem imports: constant-field place lifting, ell/mapDomain invariance, existence of a divisor with zero transported index, the genus-reached index-zero criterion, degree-one residue places over algebraically closed constants, and finite dimensionality of Riemann–Roch spaces. Audit those six wrapper/solution pairs and their proof bodies next. S5 remains PARTIALLY_SOURCE_AUDITED; this source audit is not the external Lean 4.33.1 replay.",
+      "next_action": "Section 6.97 adds seven theorem/solution pairs (14 pins): the two constant-field genus inequalities, unique place lifting, Riemann–Roch ell/mapDomain invariance, existence of an index-zero transported divisor, the genus-reached index-zero criterion, degree-one finite residue places, finite-dimensional L-spaces, and the Stichtenoth single-place genus-reached helper. These cover the six direct custom theorem imports from the §6.96 genus comparison solutions plus the transitive single-place helper. The remaining six unpinned direct theorem wrappers are: constant-field linear independence; separable valuation-subring extension; finite-dimensional separable adjunction; the algebraically closed constant-field span criterion; L-space mapDomain span inclusion; and the index-zero multiple-of-a-single-place criterion. Their exact upstream blob SHAs are recorded in docs/NEXT_SESSION.md. Audit these six wrappers and paired solutions next. S5 remains PARTIALLY_SOURCE_AUDITED; the full external Lean 4.33.1 replay remains separate.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2793,7 +2793,21 @@
         "Theorems/Thm_AlgebraicCurve_genusFF_le_of_constantFieldExtension_of_isAlgClosed.lean",
         "P2M/Sol/S_AlgebraicCurve_genusFF_le_of_constantFieldExtension_of_isAlgClosed.lean",
         "Theorems/Thm_AlgebraicCurve_le_genusFF_of_constantFieldExtension_of_isAlgClosed.lean",
-        "P2M/Sol/S_AlgebraicCurve_le_genusFF_of_constantFieldExtension_of_isAlgClosed.lean"
+        "P2M/Sol/S_AlgebraicCurve_le_genusFF_of_constantFieldExtension_of_isAlgClosed.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension_of_isAlgClosed.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension_of_isAlgClosed.lean",
+        "Theorems/Thm_AlgebraicCurve_ell_mapDomain_eq_of_constantFieldExtension_of_isAlgClosed.lean",
+        "P2M/Sol/S_AlgebraicCurve_ell_mapDomain_eq_of_constantFieldExtension_of_isAlgClosed.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_indexOfSpecialty_mapDomain_eq_zero_of_constantFieldExtension_of_isAlgClosed.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_indexOfSpecialty_mapDomain_eq_zero_of_constantFieldExtension_of_isAlgClosed.lean",
+        "Theorems/Thm_AlgebraicCurve_indexOfSpecialty_eq_zero_of_genusReached.lean",
+        "P2M/Sol/S_AlgebraicCurve_indexOfSpecialty_eq_zero_of_genusReached.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed_of_finite.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_deg_eq_one_of_isAlgClosed_of_finite.lean",
+        "Theorems/Thm_AlgebraicCurve_finiteDimensional_lSpace.lean",
+        "P2M/Sol/S_AlgebraicCurve_finiteDimensional_lSpace.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean"
       ],
       "remaining_obligations": [
         "Run the full upstream Lean 4.33.1 replay for the character-lattice/Gram-map/component-group/Kirchhoff-count chain; the source-level Mathlib PID/free-module/dual-basis/determinant/quotient-cardinality layer is now mapped and pinned but has not been independently compiled here.",
@@ -2806,7 +2820,8 @@
         "Complex-place dictionary construction and point identification are covered by §§6.35–6.36: the dictionary definition, the exists_pt_eq_of_mem wrapper/solution and its six theorem inputs are pinned and source-inspected. This closes the selected source/import slice, not the full upstream Lean replay. Sections 6.93–6.94 also source-review the Hecke map-domain divisor relation, its prime-level input package and the Abel–Jacobi converse; these source-body audits do not replace independent compilation or primary-literature comparison. Continue the constant-field divisor/place/genus/Riemann–Roch/valuation branch, Frobenius/decomposition and both-pushforwards-zero abq-fibre/reduction-surjectivity/degeneracy branches. Hartogs/fppf descent, remaining Mathlib transitive closure, Chebotarev/Eisenstein/Ribet comparison and external Lean replay remain open.",
         "The direct q-expansion/Hecke/PhiGen and squarefree function-field-generation layer is source-pinned in section 6.22: analytic discriminant/Eisenstein q-expansions, Hecke transforms and coefficient uniqueness, cyclotomic descent and integer coefficients, prime-level splitting and q-twist irreducibility, jqN minimal-polynomial/relative-rank proofs, modular-polynomial uniqueness, and squarefree field generation. Its selected direct custom theorem imports are represented by 63 theorem-wrapper/solution pairs plus two definitions, reusing two previously pinned pairs. Standard Mathlib transitive foundations have not been replayed locally.",
         "Finish prime-selection/Chebotarev and Eisenstein-component support; compare local hypotheses against Ribet Theorem 6.1 and Neron-model lemmas.",
-        "Trace S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism."
+        "Trace S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism.",
+        "The §6.97 genus-comparison support is pinned (seven theorem/solution pairs). Six direct theorem wrappers remain unpinned: constant-field linear independence, separable valuation-subring extension, finite-dimensional separable adjunction, constant-field span, L-space mapDomain span inclusion, and index-zero multiple-of-a-single-place. Recurse through their paired solutions, then continue constant reduction, Frobenius/decomposition and abq-fibre obligations."
       ],
       "dependency_map": "proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md"
     },
