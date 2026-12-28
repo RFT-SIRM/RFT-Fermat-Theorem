@@ -15616,6 +15616,156 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean",
           "blob_sha": "5f54faecfcc22863b1437a9e4ce68d799bc0070f",
           "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isInvertible_pullback_iso_of_cocycle_of_isPullback.lean",
+          "blob_sha": "9bcfb67c88db00a57d0e5fcb9cdccf7eea920347",
+          "role": "§6.122 invertible-module cocycle pullback (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isInvertible_pullback_iso_of_cocycle_of_isPullback.lean",
+          "blob_sha": "1fdfef554a44d74f6809e40ff8f0499deb64cac3",
+          "role": "§6.122 invertible-module cocycle pullback (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "dcf5f0ff20f9135c86db53f4f66fa64205940ee7",
+          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "6199096a10d04858e306ec7f0d7dca7da5e5d9eb",
+          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (proof)"
+        },
+        {
+          "path": "Theorems/Thm_CommRingCat_isPushout_tensorProduct_tensorProduct.lean",
+          "blob_sha": "683a39169d1e9bcc159869b605a78dadc8e60952",
+          "role": "§6.122 tensor-product pushout in CommRingCat (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_CommRingCat_isPushout_tensorProduct_tensorProduct.lean",
+          "blob_sha": "3c22b748b38913700b57871c41cb8e9c992ff405",
+          "role": "§6.122 tensor-product pushout in CommRingCat (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_descentData_obj_eq_of_cocycle_of_isPullback.lean",
+          "blob_sha": "c43063b7bc62eb0b8d3c28e97dd2ed803f434a35",
+          "role": "§6.122 descent datum object equality under cocycle and pullback (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_descentData_obj_eq_of_cocycle_of_isPullback.lean",
+          "blob_sha": "49bc8616e8514f8ccb196871f2b03956bd59abb9",
+          "role": "§6.122 descent datum object equality under cocycle and pullback (proof)"
+        },
+        {
+          "path": "Theorems/Thm_CategoryTheory_Pseudofunctor_DescentData_exists_iso_toDescentData_obj_of_isStackFor_of_forall_exists_iso_pullFunctor_obj.lean",
+          "blob_sha": "43db8dca94410638ba1d71b9831e3a9b0e324851",
+          "role": "§6.122 stack descent datum object isomorphism (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_CategoryTheory_Pseudofunctor_DescentData_exists_iso_toDescentData_obj_of_isStackFor_of_forall_exists_iso_pullFunctor_obj.lean",
+          "blob_sha": "d7ca1c8fa1832b0ee374f99d723cbe508503750d",
+          "role": "§6.122 stack descent datum object isomorphism (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffine_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "3e4bb8755a13922bbcb57da883367dc77dd914ff",
+          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_iso_toDescentData_of_isAffine_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "48306bc21609971e82eda5fcd0f2fd2517c3c2df",
+          "role": "§6.122 affine faithfully-flat descent-data isomorphism for invertible modules (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isStackFor_openCover.lean",
+          "blob_sha": "a5d6b345f6679b7c33081230e632a33996b7ddfb",
+          "role": "§6.122 module stack condition for open covers (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isStackFor_openCover.lean",
+          "blob_sha": "09e8ca0d5d3101545408c3d3ac47000a427bae13",
+          "role": "§6.122 module stack condition for open covers (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_toDescentData_map_bijective_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "d08083270413e2eb95e225fd65ade86ead4de4ae",
+          "role": "§6.122 invertible-module descent-data map bijectivity (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_toDescentData_map_bijective_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "2d01a70e7dc6143774b551a8e6ec2a4249a3050e",
+          "role": "§6.122 invertible-module descent-data map bijectivity (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_tilde_pullback_map_pullbackSpecIso_hom_comp_pullbackSpecIso_hom.lean",
+          "blob_sha": "8523d43282f1f4987d8becca5a5bdc87ed11a07d",
+          "role": "§6.122 tilde pullback map compatibility with pullbackSpecIso (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_tilde_pullback_map_pullbackSpecIso_hom_comp_pullbackSpecIso_hom.lean",
+          "blob_sha": "8e633fa342a38f7c886b31652537608d10a9a0b4",
+          "role": "§6.122 tilde pullback map compatibility with pullbackSpecIso (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Module_FaithfullyFlat_exists_submodule_isBaseChange_of_cocycle.lean",
+          "blob_sha": "ff6d97818884715b07dc7d59f2e8055c74b51f1e",
+          "role": "§6.122 faithfully-flat cocycle equalizer submodule base change (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_FaithfullyFlat_exists_submodule_isBaseChange_of_cocycle.lean",
+          "blob_sha": "4cb3a0f110bc72532983dbc6ae65a072fbac7b6a",
+          "role": "§6.122 faithfully-flat cocycle equalizer submodule base change (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isInvertible_tilde_of_projective_rankOne.lean",
+          "blob_sha": "fdd264f44da8d3300e5508581acdcd7671b804c6",
+          "role": "§6.122 locally free rank-one projective module is invertible after tilde (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isInvertible_tilde_of_projective_rankOne.lean",
+          "blob_sha": "b6ad218259249e92930dc222943ed1db7322b276",
+          "role": "§6.122 locally free rank-one projective module is invertible after tilde (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_of_openCover.lean",
+          "blob_sha": "c2f9085a6c3dbc03890176e42616c1978e1dd31a",
+          "role": "§6.122 descent-data map bijective for open covers (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_of_openCover.lean",
+          "blob_sha": "6fd608858b7822c70f8561914fb6936bcba9c844",
+          "role": "§6.122 descent-data map bijective for open covers (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_toDescentData_essSurj_of_openCover.lean",
+          "blob_sha": "3a1705b32f009b60e508788f435854e3b47813cd",
+          "role": "§6.122 descent-data essential surjectivity for open covers (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_toDescentData_essSurj_of_openCover.lean",
+          "blob_sha": "a9f8724bd640306355e7b4f30574741282978b6b",
+          "role": "§6.122 descent-data essential surjectivity for open covers (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_unit_of_flat_of_surjective.lean",
+          "blob_sha": "c48b297d4606b512a704bf503c2be0b51a22fbd2",
+          "role": "§6.122 descent-data map bijective for flat surjective unit (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_toDescentData_map_bijective_unit_of_flat_of_surjective.lean",
+          "blob_sha": "75ebfbb7b0d9a8a08dc69b39133624e073422d5c",
+          "role": "§6.122 descent-data map bijective for flat surjective unit (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Module_Invertible_of_invertible_tensorProduct_of_faithfullyFlat.lean",
+          "blob_sha": "e3f230cb0b0b37a39396da33c09ce155356e0e43",
+          "role": "§6.122 invertibility from faithfully-flat tensor product (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_Invertible_of_invertible_tensorProduct_of_faithfullyFlat.lean",
+          "blob_sha": "9200ddf8ce0f1aac3aad84289df3e95cf33f6dfb",
+          "role": "§6.122 invertibility from faithfully-flat tensor product (proof)"
         }
       ]
     },

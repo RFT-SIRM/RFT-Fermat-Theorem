@@ -1105,3 +1105,10 @@ Four direct theorem imports remain in the geometric root; the root wrapper/solut
 Section 6.121 pins fifteen theorem/solution pairs (30 exact blobs) for the canonical-to-Proj construction and isomorphism branches. The selected support proves the section-ring closed-immersion/frame-generation bridge, scalar-power identities, frame/unit criteria, global-section Proj map behaviour, basic-open hom ext/preimage, local restriction isomorphism, universal closedness and dense range. The transitive source imports reuse the previously pinned GradedOAlgebra/Proj definitions, §6.118 basic-open multiplication, §6.120 FrameOn tensor-sections and §6.119 compatible module-map equality. All selected solution bodies were checked; no `sorry`, `admit` or local `axiom` token was found.
 
 Two direct theorem imports remain in the geometric root: invertible-module cocycle pullback and section-ring cocycle symmetry. The root wrapper/solution and external Lean 4.33.1 replay are not yet closed. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 invertible-module cocycle pullback support (§6.122)
+
+Section 6.122 pins fifteen theorem/solution pairs (30 exact blobs) for invertible-module cocycle pullback under a pullback square. The supporting graph closes the affine faithfully-flat descent-data isomorphism, tensor-product pushout, cocycle descent-data object equality, generic pseudofunctor stack descent, open-cover stack and descent-data map criteria, tilde pullback/Spec compatibility, faithful-flat cocycle equalizer, projective rank-one tilde invertibility and the flat-surjective unit map. Already pinned Neron carrier, RelativePicard, TildePullback, DescentCofaces and rank-one/section helpers are reused. All selected proof bodies were inspected; no `sorry`, `admit` or local `axiom` declaration was found.
+
+This closes one direct theorem import of the geometric root. Only section-ring cocycle symmetry remains among its direct theorem imports; the root wrapper/solution and external Lean replay are still open. S5 remains **PARTIALLY_SOURCE_AUDITED**.

@@ -371,3 +371,12 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Reused the existing GradedOAlgebra/Proj definitions, §6.118 basic-open product identity, §6.120 FrameOn tensor-section support and §6.119 compatible-local-map equality.
 - Inspected all fifteen solution bodies; no `sorry`, `admit` or local `axiom` declaration was found.
 - Kept the invertible-module cocycle pullback and section-ring cocycle symmetry imports, root wrapper/solution and external Lean replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.122)
+
+- Added 30 exact source pins (15 theorem/solution pairs) for invertible-module cocycle pullback and its faithful-flat descent graph.
+- Pinned the affine descent-data isomorphism, tensor-product pushout, cocycle object equality, generic stack descent, open-cover stack and map criteria, tilde pullback, faithful-flat cocycle equalizer, projective rank-one tilde invertibility and flat-surjective unit map.
+- Reused pre-existing rank-one/section theorem pairs and Neron/RelativePicard/TildePullback/DescentCofaces definitions.
+- Inspected all fifteen solution bodies; no `sorry`, `admit` or local `axiom` declaration was found.
+- Kept only the section-ring cocycle symmetry import, geometric root wrapper/solution and external Lean 4.33.1 replay open.

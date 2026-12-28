@@ -649,3 +649,8 @@ Sixteen exact pins close the direct section-ring construction dependency and its
 ## S5 canonical-to-Proj construction and isomorphism support (§6.121)
 
 Thirty new pins (fifteen theorem/solution pairs) close the canonical-to-Proj construction and isomorphism imports, together with their frame-generation, scalar-power, basic-open, local restriction, universally-closed and dense-range support. The lower GradedOAlgebra/Proj definitions and earlier §6.118/§6.119/§6.120 helpers are reused. Two direct theorem imports remain in the geometric faithful-flat root proof.
+
+
+## S5 invertible-module cocycle pullback support (§6.122)
+
+Thirty exact pins (fifteen theorem/solution pairs) close invertible-module cocycle pullback and its affine faithful-flat descent, generic stack, open-cover, tilde pullback, cocycle equalizer and rank-one projective support. Existing Neron/RelativePicard/TildePullback/DescentCofaces definitions and rank-one/section helpers are reused. One direct theorem import remains in the geometric faithful-flat root: section-ring cocycle symmetry.
