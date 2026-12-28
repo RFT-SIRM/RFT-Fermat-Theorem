@@ -1305,3 +1305,9 @@ The selected solution imports still expose twenty unpinned theorem modules aroun
 Section 6.139 adds nineteen theorem/solution pairs and two definitions (40 exact blobs) to the curve-model/divisor-class graph. The group includes genus and function-field compatibility, curve-over conditions, constants and place maps, Cech section-rank estimates, invertible-module tensor/comap identities, stalk/valuation arguments, affine-open complements and principal-divisor sums. All selected source blobs match the immutable upstream snapshot and proof scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 
 A registry-aware union scan leaves seventeen direct theorem imports open below this layer; these are explicit in the S5 machine audit. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+## S5 recursive curve-model, Cech and invertible-module support (§6.140)
+
+Section 6.140 pins 25 theorem/solution pairs (50 exact FLT source blobs): the seventeen direct imports beneath §6.139 and eight additional theorem pairs exposed by those solutions. The SHA values match the immutable upstream snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`; no `sorry`, `admit`, `axiom` or `unsafe` tokens were found in the selected files.
+
+The current registry-aware import union leaves eight lower theorem modules open. Their exact identifiers are recorded in `data/audit-status.json`. This is static source auditing, not a local build or kernel replay of the external Lean 4.33.1 project. S5 remains PARTIALLY_SOURCE_AUDITED.

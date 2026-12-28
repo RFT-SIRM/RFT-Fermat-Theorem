@@ -506,3 +506,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added 40 exact source pins: nineteen theorem/solution pairs and two definitions in the curve-model, valuation, Cech, invertible-module and principal-divisor support graph.
 - Re-fetched source blobs at the immutable upstream snapshot; all SHA values matched and no `sorry`, `admit`, `axiom` or `unsafe` markers were found in the selected proof/definition files.
 - Seventeen lower theorem imports remain open; external Lean 4.33.1 replay remains NOT_RUN.
+
+### S5 recursive curve-model, Cech and invertible-module support — 28 December 2026 (§6.140)
+
+- Added 50 exact source pins for 25 theorem/solution pairs: the 17 direct imports beneath §6.139 and eight recursively exposed support pairs.
+- Re-fetched all 50 upstream blobs at the immutable FLT snapshot and matched their Git blob SHAs; the selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+- A registry-aware import scan leaves eight lower theorem modules open. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.

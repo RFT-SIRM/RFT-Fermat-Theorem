@@ -111,3 +111,7 @@ The joint-zero abq-fibre/toric-kernel argument and both lower-level torsion rout
 ## Current S5 state after §6.139 — 28 December 2026
 
 §6.139 adds **19 theorem/solution pairs plus two definitions (40 files)** in the curve-model, valuation, Cech, invertible-module and principal-divisor support graph. Registry counts are now **3,486** external FLT source pins, **3,204** unique S5 paths and **115** Mathlib pins. A registry-aware import scan leaves **17** theorem modules open beneath this tranche. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.
+
+## Current S5 state after §6.140 — 28 December 2026
+
+§6.140 adds **25 theorem/solution pairs (50 exact source files)**: the seventeen direct theorem imports beneath §6.139 and eight recursively exposed Cech/Riemann–Roch, valuation and invertible-module support pairs. Registry counts are now **3,536** external FLT source pins, **3,254** unique S5 source paths and **115** Mathlib file pins. All selected upstream blob SHAs match the immutable snapshot; source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens. The combined registry-aware import scan leaves **eight** lower theorem modules open; their exact names are in `data/audit-status.json`. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.

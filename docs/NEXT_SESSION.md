@@ -413,3 +413,19 @@ Twenty direct theorem imports remain below this layer. They cover genus and func
 Pinned nineteen theorem/solution pairs and two supporting definitions (40 exact blobs) at the immutable upstream snapshot. The group covers genus/function-field compatibility, curve-over criteria, constants/place maps, Cech section ranks, invertible-module tensor identities, valuation/stalk lemmas, affine-open complements and principal divisor sums. All SHA checks passed and no placeholder/axiom tokens were found in selected proof bodies.
 
 Seventeen theorem imports remain open below this group. They are listed in the S5 machine status and comprise the separability/Kähler differential bridge, function-field range iInf, Cech Riemann-Roch, places-of union, valuation-ring stalk, invertible ideal divisor-range identities and polynomial-spectrum affine-open results. Continue with exact wrapper/solution pairs, re-check the live registry and inspect imports before pinning.
+
+## §6.140 — Recursive curve-model, Cech and invertible-module support
+
+Pinned 25 theorem/solution pairs (50 exact blobs) at the immutable upstream FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. This package closes the seventeen direct theorem imports beneath §6.139 and eight additional support pairs exposed by those solutions. All 50 upstream Git blob SHAs match the pinned snapshot; the selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+
+A combined registry-aware import scan leaves eight lower theorem imports open:
+- `AlgebraicCurve_mem_adeleSpace_iff_mem_repartitions`
+- `AlgebraicCurve_mem_repartitionsOf_iff_coe_mem_adeleBdd`
+- `AlgebraicCurve_exists_forall_adicValuation_sub_le_of_riemannGenusReachedAt`
+- `AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_ev_app_and_isIso_curry_braiding_ev`
+- `AlgebraicGeometry_Scheme_Modules_ofUnitSection_sectionDual_app`
+- `AlgebraicGeometry_Scheme_IdealSheafData_exists_comap_eq_of_openCover`
+- `AlgebraicGeometry_Scheme_IdealSheafData_ideal_comap_of_le`
+- `AlgebraicCurve_Place_exists_forall_adicValuation_sub_eq`
+
+Fetch and inspect their exact wrapper/solution pairs, then recompute the union of imports against the full registry. This is source-level dependency coverage only. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
