@@ -1346,3 +1346,8 @@ The exact modularity predicates, residual mod-3 construction, both restricted li
 ## S5 root contract and exact proof-path matrix — 28 December 2026
 
 The conductor-level input, odd-prime q≠2,p reduction, separate residual-prime AtPNewLowering contract, strong-induction reduction to a divisor of two, and S5/S6 level-two contradiction interface are recorded in [S5_ROOT_EVIDENCE_MATRIX.md](S5_ROOT_EVIDENCE_MATRIX.md). The matrix identifies the q ≡ 1 (mod p) CastEqOneDescent split and preserves the distinction between a theorem's existential output and the actual contradiction proof body. S5 remains PARTIALLY_SOURCE_AUDITED; the q-branch/Ribet comparison and deeper finite-flat/Néron assumptions remain open.
+
+
+## S5 q ≡ 1 auxiliary-prime support route — 28 December 2026
+
+The q ≡ 1 (mod p) branch is now source-mapped through auxiliary-prime selection, level raising at q', a q-new/q-old split, lower-level JZero torsion/support transfer and final q' removal via MazurFamilies. Ten direct theorem/solution files are pinned in §118 of PINNED_SOURCES.md and described in [S5_ROOT_EVIDENCE_MATRIX.md](S5_ROOT_EVIDENCE_MATRIX.md). This records the formal proof mechanics only. The comparison of the two-new-eigenform torsion contract with Ribet Theorem 5.3 and the MazurFamilies/toric-dichotomy contract with Theorem 6.1 remains open. S5 stays PARTIALLY_SOURCE_AUDITED.

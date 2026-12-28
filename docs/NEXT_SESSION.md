@@ -34,18 +34,18 @@ Read, in this order:
 
 Use exact pinned upstream source files to verify declaration types and proof bodies before making mathematical claims.
 
-## 3. Immediate task — complete the S5 literature comparison and classify open branches
+## 3. Immediate task — finish the S5 literature comparison
 
-**The S5 root matrix is now complete at the root-contract/proof-path boundary.** Read [S5_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md) before starting; do not rebuild it or repeat S3/S4.
+The q ≡ 1 (mod P.p) formal route is now source-mapped in [S5_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md): choose q' with q' ≡ -1 (mod P.p), raise the level at q', split the q-new/q-old cases, use lower-level JZero torsion/support transfer in the q-new case, then remove q' through MazurFamilies.
 
-The next proof-critical comparison is specific:
+The next proof-critical checks are:
 
-1. Compare the q ≡ 1 (mod P.p) CastEqOneDescent route with Ribet's Theorems 5.3 and 1.1. The matrix records the exact formal split; the theorem-by-theorem classical match remains open.
-2. Compare the residual-prime finite-flat/Néron/Raynaud assumptions in AtPNewLowering with Ribet's Theorem 6.1 (printed p. 469). Preserve the equality of residual characteristic and lowered prime in the Frey application.
-3. Classify the remaining S5 branches as central proof-critical or deferred: both-degeneracy-pushforwards-zero abq fibre, reduction-surjectivity, Frobenius/decomposition, Chebotarev/Eisenstein and deeper Néron/Mathlib foundations.
-4. Keep the exact logical boundary of the S5/S6 interface: the public S5 theorem advertises a nonzero level-two cusp form, while its actual proof derives a contradiction from the level-one/level-two vanishing results and obtains the existential by false elimination. Do not describe it as a construction.
+1. Compare `exists_hasLowerLevelTorsion_jZero_of_twoNewEigenformCongruence_sqf_five` with Ribet Theorem 5.3. Check the two-new hypotheses, residual Hecke module, ideal, finite-level Jacobian torsion and the output `HasLowerLevelTorsion`; do not call it an equivalent theorem without matching all fields.
+2. Compare `isResiduallyModularOfLevel_div_of_mazurFamilies` and its `mazurPrinciple_of_ne_one_of_toricDichotomy` input with Ribet Theorem 6.1. Inspect the exact two-dimensional module, its embedding into JZero torsion, inertia invariance, Frobenius determinant and toric-dichotomy assumptions.
+3. Finish the separate finite-flat/Néron/Raynaud comparison for the residual-prime `AtPNewLoweringAtUniform` path.
+4. Classify the remaining abq-fibre/reduction-surjectivity and Chebotarev/Eisenstein branches as proof-critical or deferred.
 
-Do not recursively pin all imports. Only add a source pin when a named step in this comparison requires its exact statement or proof body. The §6.144 47-module frontier remains deferred.
+The ten direct q ≡ 1 route files are SHA-pinned in the source registry and listed in PINNED_SOURCES.md §118. Do not recurse through all imports of those files. Open a further dependency only where one of the theorem-contract comparisons requires it.
 
 ## 4. Dependency rule
 
@@ -82,5 +82,5 @@ At that point, close the bounded snapshot. Keep deeper transitive closure, full 
 - The local Lean package checks the statement bridge only; its axiom report is `[propext]`.
 - `SOURCE_AUDITED` means static source inspection, not a local kernel build.
 - S3, S4 and S5 remain `PARTIALLY_SOURCE_AUDITED`; S1, S2 and S6 remain `SOURCE_AUDITED`.
-- The source registry now contains 3,696 external FLT source pins, 3,408 unique S5 paths and 115 Mathlib file pins in the S5 matrix commit; the last pre-update verified checkpoint contained 3,691 and 3,403 respectively.
+- The source registry now contains 3,706 external FLT source pins, 3,418 unique S5 paths and 115 Mathlib file pins in the S5 matrix/auxiliary-prime commit; the last verified baseline before these source additions contained 3,691 and 3,403 respectively.
 - Never claim a new proof of FLT or an external replay that has not been performed.

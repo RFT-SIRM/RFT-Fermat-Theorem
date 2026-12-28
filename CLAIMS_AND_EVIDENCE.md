@@ -52,7 +52,7 @@ The bridge axiom report is `[propext]`. This does not replay the external Lean 4
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant and semistability criterion inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Selected p = 5 and p = 7/11/13 proof bodies, specialised large-prime inputs and local branch inspected; deeper dependencies and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Root contracts, both restricted lifting inputs, the public 3–5 switch and S4-to-S5 output are recorded in S4_ROOT_EVIDENCE_MATRIX.md. Direct deformation/Hecke/patching support bodies and primary-literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Root contracts, odd-prime q-division split, residual-prime AtPNewLowering and S5/S6 contradiction interface recorded in [S5_ROOT_EVIDENCE_MATRIX.md](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md); deeper finite-flat/Néron and q ≡ 1 (mod p) literature comparison remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Root contracts, odd-prime q-division split, auxiliary-prime q ≡ 1 route, residual-prime AtPNewLowering and S5/S6 contradiction interface recorded in [S5_ROOT_EVIDENCE_MATRIX.md](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md); exact Ribet 5.3/6.1 comparison and deeper finite-flat/Néron inputs remain open. |
 | S6 — final contradiction | SOURCE_AUDITED | Exact level-two vanishing proof and output type inspected. |
 
 ## Evidence boundary

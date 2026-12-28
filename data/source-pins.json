@@ -18491,6 +18491,56 @@
           "path": "P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.lean",
           "blob_sha": "f82fc4beff0448732350590dd89368da8c45e059",
           "role": "S5 q congruent to 1 modulo the residual prime CastEqOneDescent proof body."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_exists_hasLowerLevelTorsion_jZero_of_twoNewEigenformCongruence_sqf_five.lean",
+          "blob_sha": "baa5d2ae88c208f9b7ad51316ae473a1653817f8",
+          "role": "S5 q ≡ 1 branch: two-new eigenform to lower-level torsion contract."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_exists_hasLowerLevelTorsion_jZero_of_twoNewEigenformCongruence_sqf_five.lean",
+          "blob_sha": "00bff475e1f09ca8fa7fd1424b85b89a6ab1fe24",
+          "role": "S5 q ≡ 1 branch: Cerednik–Drinfeld and toric/Hecke torsion proof."
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_supportTransfer_jZero.lean",
+          "blob_sha": "c6a14fddcdf046ad9ae79b169c14c97f7a788312",
+          "role": "S5 q ≡ 1 branch: lower-level support-transfer contract."
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_supportTransfer_jZero.lean",
+          "blob_sha": "e2a4bebfbf85f0fce9a8d0176121a1d70c254221",
+          "role": "S5 q ≡ 1 branch: Hecke/Galois support-transfer proof."
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_isResiduallyModularOfLevel_div_of_mazurFamilies.lean",
+          "blob_sha": "96125af4bbf433e8c07178616930ff54c4122473",
+          "role": "S5 auxiliary-prime q' lowering contract via MazurFamilies."
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_isResiduallyModularOfLevel_div_of_mazurFamilies.lean",
+          "blob_sha": "706daf1df25423ebb8c1fd7b21fcce1393116b4d",
+          "role": "S5 auxiliary-prime lowering via Mazur principle and toric dichotomy."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_exists_newAt_congruentEigenform_of_levelRaisingCongruence.lean",
+          "blob_sha": "2ceb1f198fa31c9fec81aab3f24cbf0d036fc1b5",
+          "role": "S5 q ≡ 1 branch: level-raising wrapper at auxiliary prime q'."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_exists_newAt_congruentEigenform_of_levelRaisingCongruence.lean",
+          "blob_sha": "df52ad2a5cdc886d56170a03439b26f22415dc5d",
+          "role": "S5 q ≡ 1 branch: auxiliary-prime level-raising proof."
+        },
+        {
+          "path": "Theorems/Thm_WeierstrassCurve_exists_prime_isGoodPrimeFor_dvd_apOfModel_dvd_add_one.lean",
+          "blob_sha": "aacff937a34107629d6e9540fa613778b8ef42f7",
+          "role": "S5 q ≡ 1 branch: auxiliary-prime existence wrapper."
+        },
+        {
+          "path": "P2M/Sol/S_WeierstrassCurve_exists_prime_isGoodPrimeFor_dvd_apOfModel_dvd_add_one.lean",
+          "blob_sha": "9f7757afb750a7fa2d3ca4c8775ef6233387fc9e",
+          "role": "S5 q ≡ 1 branch: Frobenius-density construction of q'."
         }
       ]
     },

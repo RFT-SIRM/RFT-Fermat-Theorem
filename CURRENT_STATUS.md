@@ -22,8 +22,8 @@ This is the verified code-and-audit baseline before the S5 matrix and direct sup
 
 | Registry | Count | Meaning |
 |---|---:|---|
-| External FLT source blobs | 3,696 | Exact source pins at the immutable upstream FLT snapshot. |
-| Unique S5 source paths | 3,408 | S5 paths represented in the selected source registry. |
+| External FLT source blobs | 3,706 | Exact source pins at the immutable upstream FLT snapshot. |
+| Unique S5 source paths | 3,418 | S5 paths represented in the selected source registry. |
 | Mathlib source blobs | 115 | Selected Mathlib files pinned at the immutable external Mathlib revision. |
 
 Counts measure recorded source inventory, not proof completion.
@@ -50,7 +50,7 @@ The external build, Comparator and independent-kernel sequence have not been rer
 | S2 — Frey package | SOURCE_AUDITED | Normalization, integral model, discriminant, c₄ and semistability predicate. | Do not extend this to conductor or modularity-lifting claims. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Root-contract matrix records the Mazur_Frey case split, reducible-to-cofixed bridge, p ≥ 17 wrapper, specialised Mazur/Eisenstein contract, and local p = 2 inertia/branch-swap composition. | Still partial: deeper specialised Mazur/Eisenstein inputs, p = 2 valuation/critical-centre chain, and hypothesis-by-hypothesis literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Root matrix records the exact trace-based predicates, mod-3/mod-5 split, both restricted lifting contracts, public switch theorem and conductor-level output. | Direct weight-one/weight-two and deformation/Hecke/patching support bodies still need content audit; primary-paper comparison remains open. The abstract switch-predicate naming boundary is mapped. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Conductor representation, odd-prime lowering, separate p-step and S5/S6 interface are now recorded in [the S5 root matrix](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md), alongside selected Hecke/Cech/Proj/Néron/Frobenius/J-zero source slices through §6.144. | Forty-one machine-recorded obligations remain. The q ≡ 1 (mod p) CastEqOneDescent branch, deeper finite-flat/Néron inputs, the both-pushforwards-zero abq-fibre branch and the full Ribet comparison remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Conductor representation, odd-prime lowering, separate p-step and S5/S6 interface are now recorded in [the S5 root matrix](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md), alongside selected Hecke/Cech/Proj/Néron/Frobenius/J-zero source slices through §6.144. | Forty-one machine-recorded obligations remain. The q ≡ 1 (mod p) auxiliary-prime path is now mapped through level raising and torsion/support transfer; its precise Ribet Theorem 5.3 comparison, the finite-flat/Néron inputs, the abq-fibre branch and the full Ribet comparison remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact weight-two vanishing result, index-three calculation and weight-six norm argument. | Preserve the exact output type at the S5/S6 interface. |
 
 The S3 root matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md); the S4 root matrix is [proof_audit/S4_ROOT_EVIDENCE_MATRIX.md](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). The six-stage status and obligations are maintained in [data/audit-status.json](data/audit-status.json). Source-audit detail is in [STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md) and [STAGE_04_06_AUDIT.md](proof_audit/STAGE_04_06_AUDIT.md).
@@ -66,7 +66,7 @@ The S3 root matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_RO
 
 ## Next bounded action
 
-Do **not** start another recursive import-pin batch. The S5 root matrix is now recorded. The next bounded action is the precise literature comparison of the q ≡ 1 (mod p) branch and finite-flat p-step with Ribet, followed by the deferred-dependency classification under [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md). S3 and S4 lower dependencies and literature comparisons also remain open.
+Do **not** start another recursive import-pin batch. The S5 root matrix now records the q ≡ 1 (mod p) auxiliary-prime mechanism. The next bounded action is to compare its two-new-eigenform torsion and MazurFamilies contracts with Ribet, then complete the finite-flat p-step comparison and deferred-dependency classification under [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md). S3 and S4 lower dependencies and literature comparisons also remain open.
 
 The 47 theorem modules and one definition exposed by §6.144 are retained as a deferred inventory in [data/audit-status.json](data/audit-status.json). They are not the default next operation.
 

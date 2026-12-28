@@ -220,3 +220,30 @@ This matrix closes the root theorem contracts and the inspected transition logic
 The 47 theorem modules and one definition exposed by §6.144 remain a deferred inventory, not a mandatory continuation batch. A dependency may be reopened only when the finite proof-spine matrix identifies it as necessary for a named inference or a concrete hypothesis mismatch is found.
 
 **Status: S5 remains PARTIALLY_SOURCE_AUDITED.** This matrix records exact source contracts and proof mechanics; it does not promote S5 to complete.
+
+
+## 10. Detailed q ≡ 1 (mod p) auxiliary-prime proof route
+
+The 1126-line proof body for `CastEqOneDescent.roadA` does not apply the usual q-lowering theorem directly at the original q. It introduces an auxiliary prime q' and uses a two-step change of level.
+
+1. **Choose q'.** The theorem `exists_prime_isGoodPrimeFor_dvd_apOfModel_dvd_add_one` supplies a prime q' outside the prime factors of N*q*p and outside {2,3}, good for the integral Frey model, with p dividing both the Frobenius coefficient a_{q'}(W) and q'+1. Since p is odd, q' is not congruent to 1 modulo p.
+2. **Raise at q'.** The existing residual eigenform at level N*q satisfies the level-raising congruence at q': its q'-coefficient squared is congruent to (q'+1) squared modulo the maximal ideal. The theorem `exists_newAt_congruentEigenform_of_levelRaisingCongruence` produces a normalized eigenform g at level N*q*q', new at q', preserving the required good-prime coefficient congruences.
+3. **Separate the q-new and q-old cases.**
+   - If g is also new at the original q, `exists_hasLowerLevelTorsion_jZero_of_twoNewEigenformCongruence_sqf_five` supplies a finite support S and `HasLowerLevelTorsion S 𝔪 (JZero (N*q'))`. Its inputs include the two new-at-q/q' conditions, q congruent to 1 modulo p, q' not congruent to 1 modulo p, squarefreeness of N, unramifiedness at q, irreducibility and the residual coefficient congruences.
+   - If g is old at q, the proof extracts a normalized lower-level eigenform at N*q' and obtains the required residual modularity there from its Hecke eigensystem support. It does not use the two-new torsion lemma in this branch.
+4. **Transfer the lower-level support.** In the q-new case, `supportTransfer_jZero` transfers the `HasLowerLevelTorsion` witness from JZero(N*q') to the corresponding residual-modularity support condition at level N*q'. This removes the original q from the level. The q-old case has already produced residual modularity at N*q'.
+5. **Remove the auxiliary q'.** `isResiduallyModularOfLevel_div_of_mazurFamilies` is then applied to q' at level N*q'. It is applicable because q' is not congruent to 1 modulo p. Its explicit inputs include a two-dimensional residual Galois module embedded into the torsion of JZero(N*q'), Hecke compatibility, local inertia/Frobenius determinant conditions, and guarded toric-dichotomy data. It returns residual modularity at N.
+
+Thus the formal q ≡ 1 branch is a two-prime detour: first remove q through lower-level torsion/support transfer, then remove q' through the non-1-mod-p MazurFamilies route. This is the proof-body mechanism, not a direct invocation of Ribet's Theorem 6.1 at q.
+
+### Primary-source comparison boundary
+
+Ribet's Theorem 1.1 permits lowering when q is not congruent to 1 modulo the residual characteristic, or when the starting level is prime to that characteristic. When p divides the base level N, the latter alternative is unavailable for the original q-congruent-to-1 branch. The formal proof therefore uses the auxiliary q' construction above.
+
+Ribet's Theorem 5.3 is a relevant comparison for the appearance of lower-level Hecke torsion when residual modularity at a lowered level fails. However, the formal helper has a more specialised contract: a normalized eigenform new at two distinct primes q and q', coefficient congruences, and the stated Frey/irreducibility/local assumptions; it outputs a `HasLowerLevelTorsion` object on JZero(N*q'). **No equivalence with Ribet's Theorem 5.3 is claimed here.** The remaining comparison must identify the exact module, maximal ideal, level and local hypotheses on both sides.
+
+The final q'-removal uses a formal MazurFamilies/toric-dichotomy package. Its match with Ribet's Theorem 6.1 must be checked against the full two-dimensional representation, finite-at-q' condition, inertia action, Frobenius determinant and toric input—not inferred from the theorem name.
+
+### Direct source set
+
+The ten direct files for this route are SHA-pinned in [PINNED_SOURCES.md §118](../references/PINNED_SOURCES.md). Their text scans found no `sorry`, `admit`, `axiom` or `unsafe` token. This is static source evidence only; the external Lean project was not rebuilt.

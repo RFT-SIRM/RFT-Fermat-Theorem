@@ -55,7 +55,7 @@ The last verified source-audit checkpoint before the S4 matrix update is commit 
 - Python 3.11 registry, source-pin and documentation checks passed.
 - Python 3.13 registry, source-pin and documentation checks passed.
 
-The immutable source registry at that checkpoint contains **3,696 external FLT source pins**, **3,408 unique S5 source paths**, and **115 Mathlib file pins**. These counts describe source provenance and inventory; they are not a measure of mathematical completion or a claim that every transitive dependency has been audited.
+The immutable source registry at that checkpoint contains **3,706 external FLT source pins**, **3,418 unique S5 source paths**, and **115 Mathlib file pins**. These counts describe source provenance and inventory; they are not a measure of mathematical completion or a claim that every transitive dependency has been audited.
 
 ## Project finish policy
 
@@ -76,7 +76,7 @@ The S3 and S4 root-contract matrices are now recorded. The next finite task is t
 | [S4 root evidence matrix](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md) | Exact modularity predicates, both restricted lifts, 3–5 switch contracts, proof branches and open R=T/patching inputs. |
 | [S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md) | Modularity, level lowering and final contradiction evidence. |
 | [S4–S6 source map](proof_audit/STAGE_04_06_SOURCE_MAP.md) | Navigation through the selected source dependencies. |
-| [S5 root matrix](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md) | Exact S5 contracts, level-lowering path and Ribet comparison boundary. |
+| [S5 root matrix](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md) | Exact S5 contracts, the q ≡ 1 auxiliary-prime route, and the Ribet comparison boundary. |
 | [S5 dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md) | Detailed S5 branches and deferred dependency work. |
 | [Pinned sources](references/PINNED_SOURCES.md) | Immutable external source and Mathlib blob registry. |
 | [Claims and evidence](CLAIMS_AND_EVIDENCE.md) | Public claims, statuses and their limits. |

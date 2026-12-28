@@ -4706,3 +4706,23 @@ The following five files were fetched from the exact external snapshot and SHA-c
 | P2M/Sol/S_WeierstrassCurve_isResiduallyModularOfLevel_div_of_cast_eq_one_of_isUnramifiedAt_sqf.lean | f82fc4beff0448732350590dd89368da8c45e059 | CastEqOneDescent proof body (1126 lines) |
 
 The complete S5 root contract and evidence path is in proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. Deeper CastEqOneDescent, toric/Hecke, Néron and finite-flat branches remain open for content-level comparison.
+
+
+## 118. S5 q ≡ 1 auxiliary-prime route (§6.146)
+
+The following ten files form the direct proof path used by CastEqOneDescent.roadA: auxiliary-prime selection, level raising at q', the two-new eigenform/lower-level torsion step, support transfer, and final MazurFamilies lowering at q'. All files were fetched at the immutable external source and their blob SHAs match the values below. Text scans found no sorry, admit, axiom or unsafe token; this is static source evidence, not an external Lean replay.
+
+| External source path | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_WeierstrassCurve_exists_prime_isGoodPrimeFor_dvd_apOfModel_dvd_add_one.lean | aacff937a34107629d6e9540fa613778b8ef42f7 | Auxiliary-prime existence wrapper |
+| P2M/Sol/S_WeierstrassCurve_exists_prime_isGoodPrimeFor_dvd_apOfModel_dvd_add_one.lean | 9f7757afb750a7fa2d3ca4c8775ef6233387fc9e | Frobenius-density construction of q' |
+| Theorems/Thm_WeierstrassCurve_exists_newAt_congruentEigenform_of_levelRaisingCongruence.lean | 2ceb1f198fa31c9fec81aab3f24cbf0d036fc1b5 | Level-raising output at q' |
+| P2M/Sol/S_WeierstrassCurve_exists_newAt_congruentEigenform_of_levelRaisingCongruence.lean | df52ad2a5cdc886d56170a03439b26f22415dc5d | Level-raising proof body |
+| Theorems/Thm_WeierstrassCurve_exists_hasLowerLevelTorsion_jZero_of_twoNewEigenformCongruence_sqf_five.lean | baa5d2ae88c208f9b7ad51316ae473a1653817f8 | Two-new eigenform to lower-level torsion contract |
+| P2M/Sol/S_WeierstrassCurve_exists_hasLowerLevelTorsion_jZero_of_twoNewEigenformCongruence_sqf_five.lean | 00bff475e1f09ca8fa7fd1424b85b89a6ab1fe24 | Cerednik–Drinfeld and toric/Hecke torsion proof body |
+| Theorems/Thm_ModularCurve_supportTransfer_jZero.lean | c6a14fddcdf046ad9ae79b169c14c97f7a788312 | Lower-level torsion/support transfer contract |
+| P2M/Sol/S_ModularCurve_supportTransfer_jZero.lean | e2a4bebfbf85f0fce9a8d0176121a1d70c254221 | Hecke/Galois support-transfer proof body |
+| Theorems/Thm_ModularCurve_isResiduallyModularOfLevel_div_of_mazurFamilies.lean | 96125af4bbf433e8c07178616930ff54c4122473 | Non-1-mod-p auxiliary-prime lowering contract |
+| P2M/Sol/S_ModularCurve_isResiduallyModularOfLevel_div_of_mazurFamilies.lean | 706daf1df25423ebb8c1fd7b21fcce1393116b4d | Mazur-principle/toric-dichotomy proof body |
+
+The detailed proof path and q-new/q-old split are recorded in [S5_ROOT_EVIDENCE_MATRIX.md](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md). The exact comparison with Ribet Theorems 1.1, 5.3 and 6.1 remains open.

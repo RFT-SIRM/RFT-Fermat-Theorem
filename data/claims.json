@@ -102,7 +102,7 @@
       "id": "FLT-SOURCE-001",
       "title": "The six-stage source crosswalk is recorded against immutable external source files.",
       "status": "SOURCE_AUDITED",
-      "scope": "S1 and S2 are source-audited. S3 is partial: the p >= 17 dependency graph remains open, and the p = 2 valuation/critical-centre branch remains open. S4 and S5 are partially source-audited; S3/S4/S5 root-contract matrices are recorded, but material lower proof dependencies and primary-paper comparisons remain open, including the q ≡ 1 (mod p) residual-modularity branch and finite-flat/Néron inputs. S6 is source-audited at declaration/proof level. All statuses describe static source inspection, not a local rebuild of the external project.",
+      "scope": "S1 and S2 are source-audited. S3 is partial: the p >= 17 dependency graph remains open, and the p = 2 valuation/critical-centre branch remains open. S4 and S5 are partially source-audited; S3/S4/S5 root-contract matrices are recorded. The S5 q ≡ 1 (mod p) auxiliary-prime route is source-mapped through q' selection, level raising, lower-level JZero torsion, support transfer and MazurFamilies, but exact comparison with Ribet remains open; deeper finite-flat/Néron inputs also remain open. S6 is source-audited at declaration/proof level. All statuses describe static source inspection, not a local rebuild of the external project.",
       "sources": [
         "anthropic-flt-lean",
         "mathlib-external-flt",
@@ -111,12 +111,13 @@
       "revision": "6e837e75355538c7f80bab5b956861e86c4eacc2",
       "remaining_obligations": [
         "Complete the bounded S3/S4/S5 theorem-to-evidence crosswalk and the S5/S6 output-interface comparison.",
+        "Compare the S5 two-new eigenform to lower-level torsion mechanism with Ribet Theorem 5.3 and the MazurFamilies/toric-dichotomy interface with Ribet Theorem 6.1.",
         "Audit only proof-critical direct support bodies identified in the S3, S4 and S5 root matrices; do not recursively pin routine imports.",
-        "Compare material restricted S3/S4/S5 hypotheses with the relevant primary sources and explicitly record any difference, especially the S5 q ≡ 1 (mod p) branch.",
+        "Compare the residual-prime finite-flat/Néron assumptions with the exact primary-source hypotheses.",
         "Classify deeper transitive dependencies explicitly; do not treat the §6.144 frontier as a mandatory batch.",
         "Write and verify the complete independent classical reconstruction in the separate R2 workstream."
       ],
-      "next_step": "The S3 root-contract matrix is recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md; the S4 and S5 root-contract matrices are recorded in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md and proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. Continue with the exact Ribet comparison and deferred-dependency classification; do not recursively pin routine imports by default."
+      "next_step": "The S3, S4 and S5 root-contract matrices are recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md, proof_audit/S4_ROOT_EVIDENCE_MATRIX.md and proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. Complete the precise Ribet comparisons and deferred-dependency classification; do not recursively pin routine imports by default."
     }
   ]
 }

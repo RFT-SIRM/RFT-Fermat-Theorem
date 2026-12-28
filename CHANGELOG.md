@@ -564,3 +564,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Listed the direct weight-one/weight-two and deformation/Hecke/patching support wrappers that are not yet represented in the local source-pin registry; no recursive pin batch was added.
 - Added page-level Wiles and Taylor–Wiles comparison references. S4 remains PARTIALLY_SOURCE_AUDITED pending content audit of those support bodies and hypothesis-by-hypothesis literature comparison.
 - Updated the operational handoff to proceed to the S5 root matrix and S5/S6 output interface.
+
+
+### S5 q ≡ 1 auxiliary-prime support route (§6.146) — 28 December 2026
+
+- Expanded CastEqOneDescent.roadA: choose a good auxiliary prime q' with p|a_q'(W) and p|q'+1, raise the level at q', handle both q-new and q-old cases, transfer lower-level JZero torsion/support and remove q' through the non-1-mod-p MazurFamilies theorem.
+- Added ten exact source pins for auxiliary-prime selection, level raising, the two-new eigenform/lower-level torsion result, JZero support transfer and MazurFamilies lowering. All blob SHAs match the immutable upstream snapshot; text scans found no sorry, admit, axiom or unsafe markers.
+- Kept the primary comparison open: the lower-level torsion contract must be compared field-by-field with Ribet Theorem 5.3, and the MazurFamilies/toric-dichotomy input with Theorem 6.1.
+- S5 remains PARTIALLY_SOURCE_AUDITED; no complete transitive proof audit or upstream Lean replay is claimed.
