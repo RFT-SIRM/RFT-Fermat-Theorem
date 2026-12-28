@@ -1284,3 +1284,10 @@ The next layer exposes sheaf/representability criteria, affine-limit local finit
 Section 6.136 pins 37 theorem/solution pairs (74 exact blobs) directly imported by the seven §6.135 relative-Picard/finite-etale support proofs. The layer spans relative Picard sheaf and chart criteria, affine-limit finite presentation, Cech and base-change sections, effective Cartier-divisor ideals and twist modules, finite-etale descent, Riemann-Roch, separatedness and Abel-Jacobi/Poincare compatibility. Every wrapper and solution SHA was re-fetched from the immutable upstream snapshot and matched. The selected 37 solution files contain no `sorry`, `admit`, `axiom` or `unsafe` token.
 
 The union of custom imports, after excluding the full §6.136 package and current registry, contains 103 paths: 15 definitions and 88 theorem modules. This closes only the immediate source-import layer; transitive closure and external Lean 4.33.1 replay remain outstanding. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 definition support for relative Picard and Cartier divisors (§6.137)
+
+Section 6.137 pins fifteen definitions imported by the §6.136 relative-Picard support proofs, together with the SymmetricPower definition and the theorem/solution pair establishing invertibility of the inverse ideal-sheaf module. The definitions cover AffineLimit and FGSubalgebra, local representability, coherent base change and descent action, relative effective Cartier divisors, Picard chart/Theta/Abel-Jacobi data, the relative sub-Picard presheaf and smooth-proper curve finite-map data. All source blobs match the immutable upstream snapshot. Direct import checks found that all required paths are present after this package; the selected definitions and theorem solution contain no `sorry`, `admit`, `axiom` or `unsafe` token.
+
+This closes the definitions support branch only. The lower theorem modules imported by the §6.136 proof bodies remain to be pinned and audited. S5 remains **PARTIALLY_SOURCE_AUDITED**.

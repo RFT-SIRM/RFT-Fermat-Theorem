@@ -4343,3 +4343,29 @@ A combined custom-import scan of the 37 solution bodies against the full package
 | `P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_exists_finite_etale_isClosedImmersion_le_finrank_of_finiteMapData.lean` | `5d693fe0453af015c10611dbc576b73393f34035` | §6.136 AlgebraicGeometry_SmoothProperCurve_exists_finite_etale_isClosedImmersion_le_finrank_of_finiteMapData solution |
 | `Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi.lean` | `e74adf2bbfaec2f1b917040dc17a907b6a9ab832` | §6.136 AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi wrapper |
 | `P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi.lean` | `5ce056defe580c33ac99e05d4c31c9dad8f6a907` | §6.136 AlgebraicGeometry_SmoothProperCurve_exists_sections_injective_of_tensorProduct_algEquiv_pi solution |
+
+
+## 108. Affine-limit, relative Cartier-divisor and Picard definition support (§6.137)
+
+Eighteen exact source files are pinned at the immutable upstream snapshot `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. This includes the fifteen definition imports beneath §6.136: AffineLimit, CoherentBaseChange, DescentAction, FGSubalgebra, LocalRepresentabilityULift, relative effective Cartier-divisor functor/sum/support/twist structures, relative Picard Abel-Jacobi/chart/Theta families, the relative sub-Picard presheaf, smooth-proper curve finite-map data, and OverTotalPresheaf. It also pins the SymmetricPower definition imported by Cartier-divisor sums and the theorem/solution pair for invertibility of the inverse ideal sheaf module. All source blobs match the upstream snapshot. The 15 definitions contain no `sorry`, `admit`, `axiom` or `unsafe` tokens; the added theorem solution is also free of these markers. Direct custom imports of this definitions-support package resolve to the existing registry or these pins.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Definitions/Def_AlgebraicGeometry_AffineLimit.lean` | `76d61bb54cff4da82e7b666ba63de29c79f51116` | §6.137 AffineLimit support definition |
+| `Definitions/Def_AlgebraicGeometry_CoherentBaseChange.lean` | `dd4bf25c2c29764465611e22ae485a8ec8ce40b1` | §6.137 coherent base-change definition |
+| `Definitions/Def_AlgebraicGeometry_DescentAction.lean` | `cdc1595acd4e1982e28ccbaeb8a170db16da0fa3` | §6.137 finite-etale descent action definition |
+| `Definitions/Def_AlgebraicGeometry_FGSubalgebra.lean` | `728c24234a01069238b96c83ce38824a5f4f2adc` | §6.137 finitely generated subalgebra support definition |
+| `Definitions/Def_AlgebraicGeometry_LocalRepresentabilityULift.lean` | `4d66beb678aa14199c4d3472561e1127a7eac7a2` | §6.137 local representability lift definition |
+| `Definitions/Def_AlgebraicGeometry_RelEffCartierDivFunctor.lean` | `8805213dbd42491a7ba07962a4b1e280f899f57b` | §6.137 relative effective Cartier divisor functor definition |
+| `Definitions/Def_AlgebraicGeometry_RelEffCartierDivSum.lean` | `2c231d8f63a80a8d4b402ddd29c2101392f6dda9` | §6.137 relative effective Cartier divisor sum definition |
+| `Definitions/Def_AlgebraicGeometry_RelEffCartierDivSupportedIn.lean` | `b4f6441d76f47092ff2a75260a86a5f304052166` | §6.137 supported-in Cartier divisor subfunctor definition |
+| `Definitions/Def_AlgebraicGeometry_RelEffCartierDivTwist2.lean` | `3e334553248ad4de4df5cc9baf8b9e08553467dd` | §6.137 relative effective Cartier twist-module definition |
+| `Definitions/Def_AlgebraicGeometry_RelPicardAbelJacobiFamily.lean` | `f017ef2f370bf65baff6483f5a9e6a6aa233402f` | §6.137 relative Picard Abel-Jacobi family definition |
+| `Definitions/Def_AlgebraicGeometry_RelPicardChartSections.lean` | `43da995a3c8f04f95704044f6aeb3e83dd1b6c02` | §6.137 relative Picard chart-section family definition |
+| `Definitions/Def_AlgebraicGeometry_RelPicardThetaBundle.lean` | `577458cf0ec876cc316d13436d6d4ca755176d6d` | §6.137 relative Picard theta bundle definition |
+| `Definitions/Def_AlgebraicGeometry_RelSubPicPresheaf.lean` | `716be27fd5789573c9acf335d7e9e3f1a5ece809` | §6.137 relative sub-Picard presheaf definition |
+| `Definitions/Def_AlgebraicGeometry_SmoothProperCurveFiniteMapData.lean` | `12c8888276cb8345eeb1ea0752d99405dd89b116` | §6.137 smooth proper curve finite-map data definition |
+| `Definitions/Def_CategoryTheory_OverTotalPresheaf.lean` | `4b18fca6b492b0f7dd53dee56068f90175321bf2` | §6.137 over-category total presheaf definition |
+| `Definitions/Def_AlgebraicCurve_SymmetricPower.lean` | `2e73d33272e0b4621a0618c9a2ba93420859d8b9` | §6.137 symmetric-power definition imported by Cartier divisor sums |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_invModule.lean` | `47b5815605ea9b505a4ce53a672d7778d9e76e1f` | §6.137 inverse-module invertibility theorem wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_invModule.lean` | `5c0ce9e8c1f08902d7aaed9d047c8c73c7d9534b` | §6.137 inverse-module invertibility proof |

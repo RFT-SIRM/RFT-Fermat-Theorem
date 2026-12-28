@@ -1929,3 +1929,10 @@ The proof bodies expose the next unpinned imports: sheaf/representability and af
 Section 6.136 adds 37 theorem/solution pairs (74 blobs) at the fixed FLT snapshot. They close the direct custom theorem imports of the seven §6.135 support proofs for relative Picard representability, affine-limit finite presentation, Cech/section base-change, Cartier-divisor support and twist modules, finite-etale descent, Riemann-Roch charts, and Abel-Jacobi/Poincare compatibility. Every wrapper/solution SHA matches its upstream blob; source scans found no `sorry`, `admit`, `axiom` or `unsafe` token in the 37 solution files.
 
 A union scan against the full package and current registry leaves 103 lower custom imports: 15 definitions and 88 theorem modules. The current source boundary is not a transitive proof closure. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 65. Definition support for the relative Picard source graph (§6.137)
+
+Section 6.137 adds 15 definitions directly imported by the §6.136 support package, plus the SymmetricPower definition and the inverse-module invertibility theorem/solution pair. The additions resolve the definition-level AffineLimit, Cartier-divisor, Picard, coherent-base-change, descent and smooth-proper curve support. All blobs match the immutable source snapshot; the selected definitions and theorem solution contain no placeholder or axiom markers.
+
+The direct import requirements of the added definition files are now present in the source registry. This does not close the 87 remaining theorem modules in the §6.136 lower frontier and does not constitute full S5 source closure. External Lean 4.33.1 replay remains NOT_RUN.

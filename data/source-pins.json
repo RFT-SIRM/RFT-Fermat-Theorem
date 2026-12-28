@@ -178,6 +178,11 @@
           "role": "S5 Abel–Jacobi converse supporting definition: Riemann–Roch row and repartition structures"
         },
         {
+          "path": "Definitions/Def_AlgebraicCurve_SymmetricPower.lean",
+          "blob_sha": "2e73d33272e0b4621a0618c9a2ba93420859d8b9",
+          "role": "§6.137 symmetric-power definition imported by Cartier divisor sums"
+        },
+        {
           "path": "Definitions/Def_AlgebraicCurve_TateResidueCurrency.lean",
           "blob_sha": "a4b3a20c5ea0ceeafc0ed5f89ccfa11ef73a18c0",
           "role": "S5 Abel–Jacobi recursive supporting definition: Def AlgebraicCurve TateResidueCurrency"
@@ -188,9 +193,29 @@
           "role": "S5 Abel–Jacobi converse recursive definition: Weil differential structure induced by Kähler differentials"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_AffineLimit.lean",
+          "blob_sha": "76d61bb54cff4da82e7b666ba63de29c79f51116",
+          "role": "§6.137 AffineLimit support definition"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_CoherentBaseChange.lean",
+          "blob_sha": "dd4bf25c2c29764465611e22ae485a8ec8ce40b1",
+          "role": "§6.137 coherent base-change definition"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_DescentAction.lean",
+          "blob_sha": "cdc1595acd4e1982e28ccbaeb8a170db16da0fa3",
+          "role": "§6.137 finite-etale descent action definition"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_DoubleComplex.lean",
           "blob_sha": "4c4ddbdc52687c1d986c4f50cf24b3ae070fa7fc",
           "role": "S5 bounded double-complex structure with horizontal/vertical differentials, square-zero and commutation laws"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_FGSubalgebra.lean",
+          "blob_sha": "728c24234a01069238b96c83ce38824a5f4f2adc",
+          "role": "§6.137 finitely generated subalgebra support definition"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_FppfAmitsurTrivial.lean",
@@ -246,6 +271,11 @@
           "path": "Definitions/Def_AlgebraicGeometry_KaehlerModule.lean",
           "blob_sha": "ffbc98ebe82fb22f61f8757bcbf6c6ab1849f51c",
           "role": "§6.119 Def_AlgebraicGeometry_KaehlerModule.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_LocalRepresentabilityULift.lean",
+          "blob_sha": "4d66beb678aa14199c4d3472561e1127a7eac7a2",
+          "role": "§6.137 local representability lift definition"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_MazurRapoportAppendixGenericFibreOpenImmersionDVR.lean",
@@ -468,9 +498,34 @@
           "role": "Relative effective Cartier divisors"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_RelEffCartierDivFunctor.lean",
+          "blob_sha": "8805213dbd42491a7ba07962a4b1e280f899f57b",
+          "role": "§6.137 relative effective Cartier divisor functor definition"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_RelEffCartierDivOfPoint.lean",
           "blob_sha": "edb70d5fd3754d2003bc13ddecedae34cbf6f33a",
           "role": "Relative effective Cartier divisor associated with a point"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelEffCartierDivSum.lean",
+          "blob_sha": "2c231d8f63a80a8d4b402ddd29c2101392f6dda9",
+          "role": "§6.137 relative effective Cartier divisor sum definition"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelEffCartierDivSupportedIn.lean",
+          "blob_sha": "b4f6441d76f47092ff2a75260a86a5f304052166",
+          "role": "§6.137 supported-in Cartier divisor subfunctor definition"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelEffCartierDivTwist2.lean",
+          "blob_sha": "3e334553248ad4de4df5cc9baf8b9e08553467dd",
+          "role": "§6.137 relative effective Cartier twist-module definition"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelPicardAbelJacobiFamily.lean",
+          "blob_sha": "f017ef2f370bf65baff6483f5a9e6a6aa233402f",
+          "role": "§6.137 relative Picard Abel-Jacobi family definition"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_RelPicardAlgEquivZeroCut.lean",
@@ -483,6 +538,11 @@
           "role": "Relative Picard algebra equivalence with zero-group cut"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_RelPicardChartSections.lean",
+          "blob_sha": "43da995a3c8f04f95704044f6aeb3e83dd1b6c02",
+          "role": "§6.137 relative Picard chart-section family definition"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_RelPicardPullback.lean",
           "blob_sha": "5c912c25b6735e25ec40485782bba1dd12c3b686",
           "role": "Relative Picard pullback construction"
@@ -493,6 +553,11 @@
           "role": "§6.128: Relative Picard stage morphism infrastructure"
         },
         {
+          "path": "Definitions/Def_AlgebraicGeometry_RelPicardThetaBundle.lean",
+          "blob_sha": "577458cf0ec876cc316d13436d6d4ca755176d6d",
+          "role": "§6.137 relative Picard theta bundle definition"
+        },
+        {
           "path": "Definitions/Def_AlgebraicGeometry_RelSubPicBaseChange.lean",
           "blob_sha": "dd1a13a833b47a9860afc3ccc062a2318f343915",
           "role": "Base-change data for the relative sub-Picard functor"
@@ -501,6 +566,11 @@
           "path": "Definitions/Def_AlgebraicGeometry_RelSubPicGroup.lean",
           "blob_sha": "51495f8b31c4fc7939dba84efd8ec265c893c2ef",
           "role": "S5 recursive Picard/norm-module supporting definition: Def_AlgebraicGeometry_RelSubPicGroup"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_RelSubPicPresheaf.lean",
+          "blob_sha": "716be27fd5789573c9acf335d7e9e3f1a5ece809",
+          "role": "§6.137 relative sub-Picard presheaf definition"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_RepresentsRelSubPic.lean",
@@ -521,6 +591,11 @@
           "path": "Definitions/Def_AlgebraicGeometry_SmoothProperCurveBase.lean",
           "blob_sha": "a474a30e6774c128d0bf7c3cafe5abbba19cdb9a",
           "role": "Smooth proper curve base data"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_SmoothProperCurveFiniteMapData.lean",
+          "blob_sha": "12c8888276cb8345eeb1ea0752d99405dd89b116",
+          "role": "§6.137 smooth proper curve finite-map data definition"
         },
         {
           "path": "Definitions/Def_AlgebraicGeometry_SplitTorusMu.lean",
@@ -576,6 +651,11 @@
           "path": "Definitions/Def_AutomorphicForm_SiegelSetCover.lean",
           "blob_sha": "1b9eaa576b8ec4fe705d74d2af4e48768a997f99",
           "role": "S5 Abel–Jacobi converse supporting definition: Siegel-set cover for Gamma0 fundamental domains"
+        },
+        {
+          "path": "Definitions/Def_CategoryTheory_OverTotalPresheaf.lean",
+          "blob_sha": "4b18fca6b492b0f7dd53dee56068f90175321bf2",
+          "role": "§6.137 over-category total presheaf definition"
         },
         {
           "path": "Definitions/Def_Compat_Mathlib430.lean",
@@ -3986,6 +4066,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_comap_mul.lean",
           "blob_sha": "1aa30306b7784d3401596d8e7f0a517dad4d6122",
           "role": "S5 Poincare/ideal-sheaf pullback subtree: affine pushout and tensor-product kernel proof for comap multiplication (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_invModule.lean",
+          "blob_sha": "5c0ce9e8c1f08902d7aaed9d047c8c73c7d9534b",
+          "role": "§6.137 inverse-module invertibility proof"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_module.lean",
@@ -11906,6 +11991,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_comap_mul.lean",
           "blob_sha": "7e6cecca8bc2e176b49c12586baf8984406dc5ef",
           "role": "S5 Poincare/ideal-sheaf pullback subtree: ideal-sheaf multiplication commutes with pullback (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_invModule.lean",
+          "blob_sha": "47b5815605ea9b505a4ce53a672d7778d9e76e1f",
+          "role": "§6.137 inverse-module invertibility theorem wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_module.lean",

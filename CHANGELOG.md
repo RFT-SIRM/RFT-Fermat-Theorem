@@ -485,3 +485,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added 74 exact source pins for 37 theorem/solution pairs directly imported by the seven §6.135 relative-Picard and finite-etale support proofs.
 - Re-fetched and verified every wrapper/solution blob SHA against the immutable upstream snapshot; no selected proof body contains `sorry`, `admit`, `axiom` or `unsafe` tokens.
 - The combined proof-body import scan leaves 103 direct custom imports open (15 definitions and 88 theorem modules). Transitive closure and external Lean 4.33.1 replay remain incomplete.
+
+
+### S5 affine-limit and relative Picard definition support — 28 December 2026 (§6.137)
+
+- Added 18 exact source pins: fifteen definitions imported by the §6.136 relative-Picard support proofs, SymmetricPower, and the inverse-module invertibility theorem/solution pair.
+- Re-fetched and verified every blob SHA against the immutable upstream snapshot; no tactic placeholders or axiom markers were found in the selected definitions/proof.
+- The direct-import boundary of this definitions support branch is now resolved. The remaining theorem dependency graph is still open; external Lean 4.33.1 replay remains NOT_RUN.

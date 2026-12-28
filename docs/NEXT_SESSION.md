@@ -392,3 +392,10 @@ The next import layer contains representability/sheaf criteria, affine-limit loc
 Pinned 37 theorem/solution pairs (74 exact blobs) at the immutable FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. This closes the 37 previously unpinned direct theorem imports of the seven §6.135 support proofs. All wrapper/solution SHAs were re-fetched and matched; no `sorry`, `admit`, `axiom` or `unsafe` token was found in the selected solution files.
 
 The next import-depth scan identifies 103 unpinned custom imports (15 definitions and 88 theorem modules). Prioritize the affine-limit/definition and Cartier-divisor foundations, then two-affine-open/Cech and Riemann-Roch, followed by Picard/Abel-Jacobi/Poincare. For each theorem import, pin both its wrapper and solution, then rescan its imports. Do not claim transitive closure until that layer is also audited. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
+
+
+## §6.137 — Definition and inverse-module support
+
+Pinned the 15 definition imports identified beneath §6.136, plus the SymmetricPower definition and the inverse-module invertibility theorem/solution pair (18 files). Their wrapper/definition SHAs match the immutable upstream source. The direct import scan of all 15 definitions showed only three absent paths before this batch: SymmetricPower, the inverse-module theorem wrapper and its solution; all other direct imports were already present. The inverse-module proof itself imports only already-pinned definitions and theorem helpers. This closes the definitions support branch at its direct-import boundary.
+
+Next work is the remaining theorem frontier: group the curve-model/genus/function-field results, relative Cartier-divisor support/invertibility, Picard/Abel-Jacobi/Poincare, and two-affine-open/Cech/square-zero module base-change proofs. Recheck the exact registry before each source batch. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
