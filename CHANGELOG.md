@@ -241,3 +241,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Covered the inertia-fixed DVR subring, valuation/inertia equivalences, the maximal ideal and inertia subgroup in finite Galois rings of integers, closed-range section lifting from generic-graph closure, smooth DVR stalks and normality of smooth/etale prime localizations.
 - The selected proof bodies introduce no new unpinned direct custom theorem or definition import; their remaining direct dependencies are in the existing registry or this section.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; deeper Mathlib scheme gluing, relative-group-law correction/overlap, original chart-model, literature and external Lean replay remain open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.106)
+
+- Verified exact upstream pins for the affine Hartogs extension theorem/solution and the rational-map specialization theorem/solution.
+- Confirmed that the Hartogs solution's sole direct custom theorem import is the already-pinned height-one fraction-field criterion, whose solution imports the already-pinned associated-prime height-one theorem.
+- Inspected the 423-line Hartogs solution: affine height-one denominator argument, integral-closure localization, integral affine-neighbourhood construction, uniqueness on overlaps, and `Scheme.Cover.glueMorphisms` local-to-global assembly.
+- Removed the affine Hartogs/sheaf-affine-cover task from S5 remaining obligations. No new source pins were required; deeper Mathlib transitive foundations and external Lean replay remain open.
