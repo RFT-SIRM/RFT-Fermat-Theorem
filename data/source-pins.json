@@ -1403,6 +1403,11 @@
           "role": "principal divisor criterion from Abel–Jacobi membership in the path-period lattice (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean",
+          "blob_sha": "115c470094edb4ca1b5b8fa8554100198a01acc4",
+          "role": "S5 constant-field divisor descent: constructs the descended principal generator using unique place lifting, the span criterion and an effective degree-zero divisor"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_forall_pathIntegral_eq_two_pi_I_mul.lean",
           "blob_sha": "95a7597af7518033ff8b46f12853d9e72e7436b6",
           "role": "principal divisor criterion from integral path periods in 2πiℤ (proof)"
@@ -1746,6 +1751,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_mem_regularDiffs_iff.lean",
           "blob_sha": "1380c8cb5c7692e483b4a01e4571cd0aeaf0b739",
           "role": "S5 Abel–Jacobi converse recursive dependency: Membership criterion for regular differentials (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension.lean",
+          "blob_sha": "4f6c13f36eb5c07cbbd71d2c4216e3dd485feefc",
+          "role": "S5 constant-field divisor descent: trace-dual-basis proof of the span criterion from valuation nonnegativity away from lifted places"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_normFormulaAlong.lean",
@@ -7708,6 +7718,11 @@
           "role": "principal divisor criterion from Abel–Jacobi membership in the path-period lattice (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean",
+          "blob_sha": "17e1cc53ef574305cc4f7c9e20f0f1576f5fadca",
+          "role": "S5 constant-field divisor descent: principality descends when coefficients match at lifted places and vanish off the image"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_Divisor_isPrincipal_of_forall_pathIntegral_eq_two_pi_I_mul.lean",
           "blob_sha": "afaba3c9166ce1a9461217f59a52b5d72116029a",
           "role": "principal divisor criterion from integral path periods in 2πiℤ (theorem wrapper)"
@@ -8051,6 +8066,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_mem_regularDiffs_iff.lean",
           "blob_sha": "9f0ac5809d9f61e811a7f500ad51c4a232a80cc8",
           "role": "S5 Abel–Jacobi converse recursive dependency: Membership criterion for regular differentials (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension.lean",
+          "blob_sha": "a29294df828192a567d66ac18445f199a81395f2",
+          "role": "S5 constant-field divisor descent: theorem wrapper placing elements regular at all non-lifted places in the span of the lower function field"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_normFormulaAlong.lean",

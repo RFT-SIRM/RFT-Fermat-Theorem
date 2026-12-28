@@ -34,6 +34,8 @@ The current source-level map and its limits are recorded in [S3 dependency map](
 
 Sections 6.93–6.94 now record source-body audits of the Hecke divisor-map theorem, the prime-level `HeckeInputsAlong` bundle and the Abel–Jacobi converse. The converse proof constructs a prescribed-order meromorphic function and removes its multiplier via a cusp-form exponential correction; its five selected solution headers have all direct custom imports pinned. This is not an external Lean replay or a primary-literature comparison. Remaining obligations include constant-field divisor/place/genus/Riemann–Roch/valuation, Frobenius/decomposition, abq-fibre/reduction-surjectivity/degeneracy, Hartogs/sheaf gluing, fppf descent, deeper Mathlib foundations and Chebotarev/Eisenstein/Ribet comparison.
 
+Section 6.95 adds the constant-field span criterion and its principal-divisor descent consumer (4 exact pins). This closes that one named wrapper/solution layer only. The proof depends on unique place lifting, the already-pinned Gauss/linear-independence and place-valuation inputs; their recursive solution bodies are the next audit step. The wider constant-field place/genus/Riemann–Roch/constant-reduction, Frobenius/decomposition, abq-fibre/reduction-surjectivity/degeneracy, Hartogs/fppf, deeper Mathlib and Chebotarev/Eisenstein/Ribet obligations remain open.
+
 The detailed source route and remaining boundary are recorded in [S5 p-step dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). S5 remains partially source-audited.
 
 ## S5 §6.92 — Hecke divisor-map support

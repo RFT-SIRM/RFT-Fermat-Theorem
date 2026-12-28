@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Sections 6.93–6.94 complete source-body review of the Hecke map-domain divisor relation, prime-level HeckeInputsAlong assembly and the Abel–Jacobi converse. The Hecke map-domain proof constructs the divisor lift from Hecke translates, uses the single-place divisor formula to identify its mapped divisor, and shows the Abel–Jacobi difference is zero under the degree-zero condition. The prime-level wrapper assembles alpha/beta integrality, finite-along properties, the beta ramification–inertia identity, the alpha norm formula, characteristic-zero separability and the principal-divisor instance. The converse constructs a meromorphic function with prescribed ramification-weighted orders, removes its multiplier using a cusp-form exponential correction, and realizes the invariant function in the Laurent-base-change field to prove principality. Direct custom imports in the five reviewed converse solution bodies are all pinned; the scanned source contains no sorry/admit/local axiom tokens. These are source-level observations, not Lean compilation or external kernel replay. Next continue the constant-field divisor/place/genus/Riemann–Roch/valuation branch and the Frobenius/decomposition and abq-fibre/reduction-surjectivity/degeneracy branches. Hartogs/sheaf gluing, fppf kernel-pair descent, deeper Mathlib transitive foundations, Chebotarev/Eisenstein/Ribet literature comparison and full upstream Lean 4.33.1 replay remain separate acceptance gates. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.95 pins the constant-field principality-descent helper `mem_span_range_algebraMap_of_constantFieldExtension` and its consumer `Divisor.isPrincipal_of_constantFieldExtension` (two theorem/solution pairs, 4 exact pins). The helper uses a finite basis of F over K(x), base-changes it to F' over K'(x'), constructs the trace-dual basis and expresses z as a finite trace sum; valuation hypotheses away from lifted places force each trace coefficient into the lower-field span. The parent uniquely lifts places across the constant-field extension, applies the span representation and a Gauss valuation inequality to bound D by a principal divisor, then uses degree zero and effectivity to prove equality. Its other observed direct custom imports were already pinned. Next recursively inspect the solution bodies of `Place.exists_comap_algebraMap_eq_of_constantFieldExtension`, `Place.mem_range_algebraMap_of_forall_ord_eq_zero_of_isAlgClosed`, `Place.exists_of_valuationSubring`, and `linearIndependent_of_constantFieldExtension`; then continue place ramification/residue, constant-reduction, genus/Riemann–Roch and Frobenius branches. S5 remains PARTIALLY_SOURCE_AUDITED; no external Lean replay is claimed.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2785,7 +2785,11 @@
         "P2M/Sol/S_ProjSpaceCech_Twist_finite_cohomology.lean",
         "P2M/Sol/S_ProjSpaceCech_Twist_d_sq.lean",
         "Theorems/Thm_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean",
-        "P2M/Sol/S_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean"
+        "P2M/Sol/S_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean",
+        "Theorems/Thm_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension.lean",
+        "P2M/Sol/S_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension.lean",
+        "Theorems/Thm_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean",
+        "P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean"
       ],
       "remaining_obligations": [
         "Run the full upstream Lean 4.33.1 replay for the character-lattice/Gram-map/component-group/Kirchhoff-count chain; the source-level Mathlib PID/free-module/dual-basis/determinant/quotient-cardinality layer is now mapped and pinned but has not been independently compiled here.",

@@ -153,3 +153,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Completed source-body review of the Abel–Jacobi converse (§6.94): slash-invariant residue construction, multiplier character, Petersson/cusp-form exponential correction, and valuation recovery from Laurent-base-change realization.
 - Verified that the five selected converse solution headers have no unpinned direct custom imports and scanned the reviewed wrapper/solution text for `sorry`, `admit` and local `axiom` tokens; none were found.
 - These are source-level content checks, not external Lean 4.33.1 replay or primary-literature verification. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+### S5 source-audit update — 28 December 2026
+
+- Added four exact pins for the constant-field span criterion and its divisor-principality descent consumer (§6.95).
+- Audited the trace-dual-basis reconstruction, unique place lifting, Gauss valuation inequality and effective degree-zero divisor argument, preserving the curve/function-field and algebraically closed constant-field hypotheses.
+- Confirmed that the helper's remaining direct custom imports were already pinned; their recursive proof bodies remain open for the next pass.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; no full external Lean replay or literature comparison is claimed.

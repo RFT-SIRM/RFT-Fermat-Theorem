@@ -3354,3 +3354,15 @@ Both entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e753555
 |---|---|---|
 | Theorems/Thm_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean | a707835f2f1b4c428870fe0bf12f5128fbf6ad89 | S5 Hecke divisor-map dependency: inertia degree one for an integral Laurent-base-change map over an algebraically closed coefficient field (theorem wrapper) |
 | P2M/Sol/S_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean | f1606e6f27dc9200ad563d921a43ebcdab101c1e | S5 Hecke divisor-map dependency: reduces the inertia-degree identity to degree-one places over algebraically closed fields (proof) |
+
+
+## 70. File-level pins for S5 constant-field span and principality descent (§6.95)
+
+All entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension.lean | a29294df828192a567d66ac18445f199a81395f2 | S5 constant-field divisor descent: theorem wrapper placing elements regular at all non-lifted places in the span of the lower function field |
+| P2M/Sol/S_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension.lean | 4f6c13f36eb5c07cbbd71d2c4216e3dd485feefc | S5 constant-field divisor descent: trace-dual-basis proof of the span criterion from valuation nonnegativity away from lifted places |
+| Theorems/Thm_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean | 17e1cc53ef574305cc4f7c9e20f0f1576f5fadca | S5 constant-field divisor descent: principality descends when coefficients match at lifted places and vanish off the image |
+| P2M/Sol/S_AlgebraicCurve_Divisor_isPrincipal_of_constantFieldExtension.lean | 115c470094edb4ca1b5b8fa8554100198a01acc4 | S5 constant-field divisor descent: constructs the descended principal generator using unique place lifting, the span criterion and an effective degree-zero divisor |
