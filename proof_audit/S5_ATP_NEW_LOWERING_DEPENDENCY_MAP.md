@@ -1748,3 +1748,10 @@ This does not close the geometric root theorem: its solution still imports twelv
 ## 41. Geometric faithfully-flat descent graded-subalgebra and Proj support (§6.115)
 
 Two theorem/solution pairs (four exact source pins) are direct imports of the geometric faithfully-flat cocycle-descent solution. `Subalgebra.exists_gradedAlgebra_isBaseChange_of_bijective_of_decompose_mem` constructs the descended graded subalgebra and componentwise base-change data from the tensor-equalizer bijectivity and homogeneous decomposition closure. `HomogeneousIdeal.irrelevant_le_map_of_forall_le_span_image` establishes the target irrelevant-ideal inclusion from positive-degree span generation. Both solution bodies contain no direct custom theorem/definition imports and no `sorry`, `admit` or local `axiom` declarations. The root geometric descent solution still has ten unpinned theorem imports and three custom definitions; the section-ring/Proj/invertible-module/RelativePicard graph and upstream Lean replay remain open.
+
+
+## 42. Geometric descent Proj pullback and homogeneous-localization support (§6.116)
+
+Two theorem/solution pairs (four exact source pins) close the selected direct Proj-map pullback chain under the geometric faithfully-flat cocycle-descent theorem. `GradedOAlgebra.isPullback_projMap_of_isBaseChange` establishes the Proj square as a pullback from componentwise graded base-change and irrelevant-ideal inclusion. Its solution imports only `HomogeneousLocalization.Away.isPushout_map_of_isBaseChange`, whose solution has no additional direct custom theorem/definition imports. All four source blobs match the pinned external snapshot and no unsafe declaration tokens were found in the inspected solutions.
+
+This closes only the selected Proj pullback chain. The geometric root solution still has nine other direct theorem imports and three unpinned custom definitions; the section-ring/Proj construction, invertible-module/RelativePicard descent and external Lean 4.33.1 replay remain open.

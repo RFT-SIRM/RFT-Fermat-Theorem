@@ -320,3 +320,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Pinned the graded-subalgebra/base-change reconstruction from equalizer bijectivity and the homogeneous irrelevant-ideal inclusion from positive-degree span generation.
 - Inspected both solution bodies; neither has direct custom theorem/definition imports or `sorry`, `admit` or local `axiom` tokens.
 - Kept the geometric root theorem's ten remaining theorem imports, three custom definitions, section-ring/Proj bridge, invertible-module/RelativePicard descent and external replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.116)
+
+- Added two theorem-wrapper/solution pairs (four exact pins) for the geometric descent Proj pullback and its homogeneous-localization pushout support.
+- Closed the selected direct dependency chain from `GradedOAlgebra.isPullback_projMap_of_isBaseChange` to `HomogeneousLocalization.Away.isPushout_map_of_isBaseChange`.
+- Inspected both solution bodies; no further direct custom theorem/definition imports, `sorry`, `admit` or local `axiom` declarations were found in the supporting homogeneous-localization proof.
+- Kept the geometric root's nine other theorem imports, three custom definitions, remaining section-ring/Proj/invertible-module/RelativePicard descent and external replay open.

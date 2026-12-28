@@ -3785,3 +3785,15 @@ These four theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last
 | `P2M/Sol/S_Subalgebra_exists_gradedAlgebra_isBaseChange_of_bijective_of_decompose_mem.lean` | `59bf2bb1844413ce2cad7d1dcef2810fa3c4c5d6` | S5 §6.115 geometric faithfully-flat descent support: graded subalgebra/base-change reconstruction from equalizer bijectivity (proof) |
 | `Theorems/Thm_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean` | `fdcc6262c5390935f26f8f2c9cd4044c5cec74ee` | S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (theorem wrapper) |
 | `P2M/Sol/S_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean` | `86cd00c58acd67eaf5ae1ef4747a0b6a5424cae6` | S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (proof) |
+
+
+## 90. Geometric descent Proj pullback and homogeneous-localization support (§6.116)
+
+These four theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The Proj pullback theorem is a direct import of the geometric faithfully-flat cocycle-descent solution; its solution imports only the homogeneous-localization pushout theorem pinned here. The homogeneous-localization solution has no additional direct custom theorem/definition imports.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_isPullback_projMap_of_isBaseChange.lean` | `02348523e60714220fe330ae1b4a048379db1317` | S5 §6.116 Proj descent support: pullback square for Proj under componentwise graded base change (theorem wrapper) |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_isPullback_projMap_of_isBaseChange.lean` | `347814fbe6ed4017ab04d4de60e35431ae90c541` | S5 §6.116 Proj descent support: pullback square for Proj under componentwise graded base change (proof; uses §6.116 homogeneous-localization pushout) |
+| `Theorems/Thm_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean` | `13e8a206fdd40c298131409419dc2c04f6a69d50` | S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (theorem wrapper) |
+| `P2M/Sol/S_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean` | `2d43c5112e9bc5da1046f12773dd67b1e263b73b` | S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (proof) |

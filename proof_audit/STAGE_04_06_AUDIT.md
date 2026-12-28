@@ -1063,3 +1063,10 @@ This is a partial dependency slice only. The geometric root solution still has t
 Section 6.115 pins two theorem/solution pairs (four exact blobs) directly imported by the solution of `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle`. The graded-subalgebra theorem reconstructs the grading and componentwise base-change from the tensor-equalizer bijection and homogeneous decomposition closure. The homogeneous-ideal theorem proves the target irrelevant ideal is contained in the image of the source irrelevant ideal under positive-degree span-generation hypotheses. Both solution files have no additional direct custom theorem/definition imports and no unsafe declaration tokens.
 
 This does not close the geometric root solution: ten direct theorem imports and three custom definitions remain unpinned, including its section-ring/Proj and invertible-module/RelativePicard support. No external Lean 4.33.1 replay is claimed. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 geometric descent Proj pullback and homogeneous-localization support (§6.116)
+
+Section 6.116 pins two theorem/solution pairs (four exact blobs) for the Proj-map pullback square used by the geometric faithfully-flat cocycle-descent solution and its homogeneous-localization pushout helper. The Proj theorem assumes componentwise graded base-change and the irrelevant-ideal image inclusion; its proof's only custom theorem import is the homogeneous-localization pushout lemma. The homogeneous-localization proof is direct-import self-contained. All selected solutions were inspected at the pinned upstream commit; no `sorry`, `admit` or local `axiom` declaration was found.
+
+The root geometric descent solution remains open with nine other direct theorem imports and three custom definitions; no external Lean 4.33.1 replay is claimed. S5 remains **PARTIALLY_SOURCE_AUDITED**.

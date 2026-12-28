@@ -619,3 +619,8 @@ Six exact source pins now cover three direct theorem dependencies of the geometr
 ## S5 geometric faithfully-flat descent graded-subalgebra and Proj support (§6.115)
 
 Four exact source pins now cover two further direct theorem dependencies of the geometric faithfully-flat cocycle-descent solution: graded-subalgebra/base-change reconstruction from tensor-equalizer bijectivity, and the irrelevant homogeneous-ideal image inclusion from positive-degree span generation. Both selected solutions are direct-import self-contained. Ten theorem imports and three custom definitions remain outside the pinned geometric root frontier; section-ring/Proj, invertible-module/RelativePicard descent and external replay are still open.
+
+
+## S5 geometric descent Proj pullback support (§6.116)
+
+Four exact source pins close one direct Proj pullback dependency of the geometric faithfully-flat cocycle-descent solution and its homogeneous-localization pushout support. The Proj proof depends only on the pinned `HomogeneousLocalization.Away.isPushout_map_of_isBaseChange` pair; the latter solution has no further direct custom theorem imports. Nine other root theorem imports and three custom definitions remain unpinned.

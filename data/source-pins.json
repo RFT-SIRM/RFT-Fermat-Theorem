@@ -15051,6 +15051,26 @@
           "path": "P2M/Sol/S_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean",
           "blob_sha": "86cd00c58acd67eaf5ae1ef4747a0b6a5424cae6",
           "role": "S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_isPullback_projMap_of_isBaseChange.lean",
+          "blob_sha": "02348523e60714220fe330ae1b4a048379db1317",
+          "role": "S5 §6.116 Proj descent support: pullback square for Proj under componentwise graded base change (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_isPullback_projMap_of_isBaseChange.lean",
+          "blob_sha": "347814fbe6ed4017ab04d4de60e35431ae90c541",
+          "role": "S5 §6.116 Proj descent support: pullback square for Proj under componentwise graded base change (proof; uses §6.116 homogeneous-localization pushout)"
+        },
+        {
+          "path": "Theorems/Thm_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean",
+          "blob_sha": "13e8a206fdd40c298131409419dc2c04f6a69d50",
+          "role": "S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_HomogeneousLocalization_Away_isPushout_map_of_isBaseChange.lean",
+          "blob_sha": "2d43c5112e9bc5da1046f12773dd67b1e263b73b",
+          "role": "S5 §6.116 homogeneous-localization support: pushout square away from a homogeneous element under graded base change (proof)"
         }
       ]
     },
