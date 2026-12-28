@@ -66,3 +66,8 @@ The §6.128 Frobenius/dual-number target's Picard norm-module support graph is n
 ## Current S5 state after §6.130 — 28 December 2026
 
 The Frobenius norm-homomorphism/pushforward theorem proof body is now reviewed at the exact upstream source SHA. Its 36 direct custom imports resolve to existing pins; no new pins were required. Current registry counts remain **3,242** external FLT pins, **2,960** unique S5 paths and **115** Mathlib pins. The theorem's explicit Poincaré, finite-flat rank-`p`, norm-compatibility and Jacobian-specialization assumptions remain assumptions. The joint-zero abq-fibre branch and external Lean 4.33.1 replay remain open. S5 stays `PARTIALLY_SOURCE_AUDITED`.
+
+
+## Current S5 state after §6.131 — 28 December 2026
+
+The joint-zero abq-fibre/toric-kernel argument and both lower-level torsion routes now have their selected root and immediate helper source-import layers pinned. §6.131 adds **16 theorem/solution pairs (32 files)**: four root/support pairs and twelve direct-import helpers. Registry counts are now **3,274** external FLT source pins, **2,992** unique S5 source paths and **115** Mathlib file pins. The selected roots' direct custom imports resolve to the immutable source registry. Fourteen lower theorem dependencies below the support layer remain open and are listed in `data/audit-status.json` / `docs/NEXT_SESSION.md`. This is not full transitive closure and not the external Lean 4.33.1 replay. S5 remains `PARTIALLY_SOURCE_AUDITED`.

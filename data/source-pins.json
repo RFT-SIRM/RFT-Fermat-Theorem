@@ -2848,6 +2848,11 @@
           "role": "S5 relative group-law overlap: extend a compatible morphism from an open immersion (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_comp_eq_of_surjective_of_locallyOfFiniteType_of_isAlgClosed.lean",
+          "blob_sha": "a9f04127c1731635156dfdae817b21f838c0e8d6",
+          "role": "§6.131 geometric-point lifting proof"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_descent_of_faithfullyFlat_of_cocycle.lean",
           "blob_sha": "dce7aeefde5fc92f60270f5ac99b7fa9fc3ee45d",
           "role": "§6.124 faithfully-flat geometric descent root proof"
@@ -2996,6 +3001,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_ext_of_forall_geometricPoint_comp_eq_of_flat.lean",
           "blob_sha": "ef40812c11e0ad5986e433ceec1bf358eeab2cb7",
           "role": "S5 proof: use geometric-point detection under flatness"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_finite_and_natCard_sections_closedPoint_mem_le_of_finrank_opens_le.lean",
+          "blob_sha": "7ded780a82de21464da48c7fd89f29102eb9dae2",
+          "role": "§6.131 finite section count bound on closed points proof"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_finite_appTop_of_isProper_of_isNoetherianRing.lean",
@@ -4476,6 +4486,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_SmoothOfRelativeDimension_topologicalKrullDim_le.lean",
           "blob_sha": "b18282f3dec500477f08d53be0c1bdb865cba37b",
           "role": "§6.128: Krull-dimension bound from standard smoothness and Kähler differentials"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SplitTorus_moduleFinite_and_finrank_sections_preimage_opensRange_schemeKer_eq_pow.lean",
+          "blob_sha": "e7aecc201d825bb8d9325951ac02bbc2fc7d1214",
+          "role": "§6.131 split-torus kernel module-finiteness and rank proof"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_SubalgebraStages_nonempty_isLimit_cone.lean",
@@ -6633,6 +6648,11 @@
           "role": "S5 proof using Raynaud finite part, Eisenstein component module and inertia action"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_hasLowerLevelTorsion_of_mem_heckeTorsion_of_degeneracyPushforwardPair_ne_zero.lean",
+          "blob_sha": "3ce4a30db4d93ea04009180db34953f832a77d9e",
+          "role": "§6.131 Hecke torsion transfer from nonzero degeneracy pushforward proof"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_hasPrincipalDivisors_laurentBaseChange_modularFunctionFieldFull_unconditional.lean",
           "blob_sha": "46ad9744539d7f286efe62faa8d66c77149d6dd8",
           "role": "S5 curve-over Laurent/Kähler dependency: reduces the full-field principal-divisor property to the modular-polynomial-family construction (proof module)"
@@ -7028,6 +7048,11 @@
           "role": "S5 proof: compare twisted reduction sections and descend through the place action"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_comp_degeneracyHom_eq_degeneracyHom_comp.lean",
+          "blob_sha": "fd0b5113cbc9a2c7c083a929684fc744a01a971a",
+          "role": "§6.131 degeneracy composition identity via geometric-point comparison proof"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_comp_eq_zero_iff_exists_schemeHomOver_shGenLift_eq.lean",
           "blob_sha": "a4b980a769fdd349cc1abecc599d165155da2e4c",
           "role": "S5 proof of zero-class lift criterion"
@@ -7043,6 +7068,11 @@
           "role": "S5 proof: assemble kernel/range theorems with decomposition-group and Hecke-generator equivariance"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_addMonoidHom_finPts_eq_ptsSp_symm_fibreMap_abqFibre.lean",
+          "blob_sha": "ac5da53ce92b8446e7fad9d199428ab4419ee515",
+          "role": "§6.131 finite-point to abq-fibre homomorphism proof"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_inertiaInvariants_to_schemeHomOver_specGenericFibreInclusion_bijective.lean",
           "blob_sha": "4957d041a1aafc9640f6c1f59423b4cc3b3060f4",
           "role": "S5 proof of chart-point and inertia-invariant correspondence"
@@ -7056,6 +7086,11 @@
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_iso_torus_kerPair_abqFibre.lean",
           "blob_sha": "1b2ff1894813b69b6f0ff4c77716fd01a2ae22cd",
           "role": "Identify the abq fibre pair with the torus kernel pair (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_isOpenImmersion_torus_kerPair_degeneracyHom.lean",
+          "blob_sha": "7620daa3ee9985bd8e5f734786059e2975455772",
+          "role": "§6.131 torus-kernel open-immersion proof"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_toric_eq_fin_eq_of_forall_smul_sub_mem.lean",
@@ -7083,6 +7118,11 @@
           "role": "Identify the JZero abq fibre map with the specified pullback scheme morphism (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_and_natCard_le_pow_toricRank_of_ptsSp_symm_fibreMap_abqFibre_eq_zero.lean",
+          "blob_sha": "89c1d6609df6fb900c8d25c67d1e3cb9cd1755db",
+          "role": "§6.131 finite joint-zero locus and p^toricRank upper-bound proof"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_fixedPoints_frobSp_comp_self.lean",
           "blob_sha": "db5a69d50ae485120f528d65b7e66e6389d54e33",
           "role": "Finite fixed points of the Frobenius specialization composite (proof module)"
@@ -7093,9 +7133,19 @@
           "role": "S5 degeneracy-map case split and lower-level torsion proof"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_hasLowerLevelTorsion_of_ptsSp_symm_fibreMap_abqFibre_ne_zero.lean",
+          "blob_sha": "35ed6ddeaddc0cc05f768ad10589b974661ec602",
+          "role": "§6.131 Frobenius/Hecke reduction and lower-level torsion proof"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean",
           "blob_sha": "4caa41c66c3a5a39b153966d5d786e4802a83925",
           "role": "S5 proof of nonzero lower-level torsion"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_LevelData_reductionModL_smul_eq_ptsSp_symm_schemeHomOverComp.lean",
+          "blob_sha": "7b5b3ac5fbd7b6ae8fe79fb9062629814860ebc2",
+          "role": "§6.131 level-data reduction compatibility proof"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_LevelModel_fibrePt_eq_fibrePt_comp_frobenius_of_isFrobeniusAt.lean",
@@ -7116,6 +7166,11 @@
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_LevelModel_symm_fibreMap_frobeniusNormHom_eq_frobeniusPushforwardModL_symm.lean",
           "blob_sha": "93681f27af8bad7e51861041e800b58936f52dbc",
           "role": "S5 proof: compare norm-module, reduction and Frobenius maps on the Picard model"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_locallyQuasiFinite_schemeKerStr_kerPairLaw.lean",
+          "blob_sha": "961c49d2f8f88c0a7a038b92319cb37c6a5e376c",
+          "role": "§6.131 local quasi-finiteness proof for the degeneracy-kernel scheme"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_mem_finPts_iff.lean",
@@ -7208,6 +7263,16 @@
           "role": "S5 Neron extension model construction"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_pow_toricRank_le_card_toricPts.lean",
+          "blob_sha": "9397999b64652762fb65a0185ed8b966f4652c5e",
+          "role": "§6.131 character-injectivity and toric point cardinality lower-bound proof"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_ptsSp_symm_schemeHomOverComp_frobSp.lean",
+          "blob_sha": "154f5fd891d7c643209b665e8ce1d8d3964338c2",
+          "role": "§6.131 Frobenius action on geometric special-fibre points proof"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_range_abq_eq_torsionBy_of_forall_reductionModL_eq.lean",
           "blob_sha": "37c4ad36365cc7788836635e8dfd7543083ce108",
           "role": "S5 proof: use kernel identification and exact cardinality of finPts, toricPts and Jacobian torsion"
@@ -7236,6 +7301,11 @@
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_toricPts_of_pos.lean",
           "blob_sha": "fd2543a6c97d6d6fb5868121e19aba3bda2844bd",
           "role": "Positive-level toric point description (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_jZeroTorsionFinite.lean",
+          "blob_sha": "dd95b8114336f8a9e11f6f26d186fb6dcd11555f",
+          "role": "§6.131 J-zero torsion finiteness proof"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_kirchhoffCount_eq_eisensteinNumerator_of_massFormula.lean",
@@ -7381,6 +7451,11 @@
           "path": "P2M/Sol/S_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
           "blob_sha": "e9e776579e5cd983151c88a29bc0d3d151caa68a",
           "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_MTorsionNeBot_of_surjective_of_finite.lean",
+          "blob_sha": "8be4253bfa4079cb26de66f84afeff3392e27ec0",
+          "role": "§6.131 finite-surjection torsion-kernel proof"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_natCard_componentGroup_eq_eisensteinNumerator.lean",
@@ -7756,6 +7831,11 @@
           "path": "P2M/Sol/S_ModularCurve_surjOn_reductionModL_torsion_of_not_dvd.lean",
           "blob_sha": "e6db7d472b15c05719077d94b5eb00df58ab73f8",
           "role": "Surjectivity of reduction on prime-to-l torsion (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_surjOn_reductionModL_torsion_pow.lean",
+          "blob_sha": "4229203c30eaf495789ef7ac2499220d0ab5a09a",
+          "role": "§6.131 torsion-power reduction surjectivity proof"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_tateCuspCriterion_jQuotVelu.lean",
@@ -10348,6 +10428,11 @@
           "role": "S5 relative group-law overlap: extend a compatible morphism from an open immersion (wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_comp_eq_of_surjective_of_locallyOfFiniteType_of_isAlgClosed.lean",
+          "blob_sha": "3b54446433c714cc7df19edd2bab0bbc65ece811",
+          "role": "§6.131 geometric-point lifting for surjective locally finite type maps wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_descent_of_faithfullyFlat_of_cocycle.lean",
           "blob_sha": "645f0087952518d774165730b2366a2f9f0c2749",
           "role": "§6.124 faithfully-flat geometric descent root theorem wrapper"
@@ -10496,6 +10581,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_ext_of_forall_geometricPoint_comp_eq_of_flat.lean",
           "blob_sha": "056a613b4c383f41411fd382577d772dd2446357",
           "role": "S5 wrapper: extensionality on geometric points for flat scheme morphisms"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_finite_and_natCard_sections_closedPoint_mem_le_of_finrank_opens_le.lean",
+          "blob_sha": "e80d507a71bfae899a6a7bdd4a77ff5d3a6a8b59",
+          "role": "§6.131 finite section count bound on closed points wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_finite_appTop_of_isProper_of_isNoetherianRing.lean",
@@ -11976,6 +12066,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_SmoothOfRelativeDimension_topologicalKrullDim_le.lean",
           "blob_sha": "0db39c07107f2cd7e0221c49679d7745ce487cf7",
           "role": "§6.128: Smooth relative-dimension to topological Krull-dimension wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SplitTorus_moduleFinite_and_finrank_sections_preimage_opensRange_schemeKer_eq_pow.lean",
+          "blob_sha": "8eda472c1444e50a8ecb7adc429d7081af1cda21",
+          "role": "§6.131 module-finiteness and section-rank bound for the split-torus kernel wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_SubalgebraStages_nonempty_isLimit_cone.lean",
@@ -14083,6 +14178,11 @@
           "role": "S5 finite-flat rank-two torsion descent theorem"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_hasLowerLevelTorsion_of_mem_heckeTorsion_of_degeneracyPushforwardPair_ne_zero.lean",
+          "blob_sha": "397273da5ac66bb77bab6458fe9c8000e542582f",
+          "role": "§6.131 alternative lower-level torsion from nonzero Hecke degeneracy pair wrapper"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_hasPrincipalDivisors_laurentBaseChange_modularFunctionFieldFull_unconditional.lean",
           "blob_sha": "847818d7baeb9b67b93b97d5093830776e05ae2e",
           "role": "S5 curve-over Laurent/Kähler dependency: unconditional principal-divisor property after Laurent base change to the full modular function field (theorem wrapper)"
@@ -14478,6 +14578,11 @@
           "role": "S5 theorem wrapper: abq commutes with decomposition-group action"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_comp_degeneracyHom_eq_degeneracyHom_comp.lean",
+          "blob_sha": "220e53a2dc6d79dca4d9f3df526e4618c1a5db4d",
+          "role": "§6.131 composition relation for degeneracy maps wrapper"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_comp_eq_zero_iff_exists_schemeHomOver_shGenLift_eq.lean",
           "blob_sha": "4f4e9212ceddcf118e9d70212e746d4ada5fa483",
           "role": "S5 zero component class criterion for existence of chart-zero lift"
@@ -14493,6 +14598,11 @@
           "role": "S5 theorem wrapper: package the abq family with kernel, range, level, Hecke and Galois properties"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_addMonoidHom_finPts_eq_ptsSp_symm_fibreMap_abqFibre.lean",
+          "blob_sha": "0ea3444d948fbcdd29ad29684c9257b0e3ea1580",
+          "role": "§6.131 additive map from finite points to abq-fibre points wrapper"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_inertiaInvariants_to_schemeHomOver_specGenericFibreInclusion_bijective.lean",
           "blob_sha": "3fc7c6352a4a6f0b6b85b870409bce3d4008eb70",
           "role": "S5 generic-fibre chart points identified with inertia invariants"
@@ -14506,6 +14616,11 @@
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_iso_torus_kerPair_abqFibre.lean",
           "blob_sha": "59a0f0055af11ee9afa8599a31afe61864740d91",
           "role": "Identify the abq fibre pair with the torus kernel pair (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_isOpenImmersion_torus_kerPair_degeneracyHom.lean",
+          "blob_sha": "286822b2208f667a42315807c4828dfa67c278ca",
+          "role": "§6.131 torus-kernel open-immersion wrapper"
         },
         {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_toric_eq_fin_eq_of_forall_smul_sub_mem.lean",
@@ -14533,6 +14648,11 @@
           "role": "Identify the JZero abq fibre map with the specified pullback scheme morphism (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_finite_and_natCard_le_pow_toricRank_of_ptsSp_symm_fibreMap_abqFibre_eq_zero.lean",
+          "blob_sha": "6a360564cdffed38aecf195bbfd7c06e212f60f0",
+          "role": "§6.131 joint-zero locus finite-cardinality upper-bound wrapper"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_finite_fixedPoints_frobSp_comp_self.lean",
           "blob_sha": "facde2d179a06e515db218d3e94ae05b686fbdbb",
           "role": "Finite fixed points of the Frobenius specialization composite (theorem wrapper)"
@@ -14543,9 +14663,19 @@
           "role": "S5 lower-level torsion from finite non-toric point"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_hasLowerLevelTorsion_of_ptsSp_symm_fibreMap_abqFibre_ne_zero.lean",
+          "blob_sha": "d1cdc8fcac92ef99075518a3fa69d54de03e5d97",
+          "role": "§6.131 lower-level torsion from a nonzero abq-fibre wrapper"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean",
           "blob_sha": "5ce86127d5ce666115157f63010f446eebc9eae6",
           "role": "S5 nonzero lower-level Hecke torsion from finite non-toric point"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_LevelData_reductionModL_smul_eq_ptsSp_symm_schemeHomOverComp.lean",
+          "blob_sha": "587f1f0f5562e3cf26489ad05cd5514fd7e381f8",
+          "role": "§6.131 level-data reduction compatibility wrapper"
         },
         {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_LevelModel_fibrePt_eq_fibrePt_comp_frobenius_of_isFrobeniusAt.lean",
@@ -14566,6 +14696,11 @@
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_LevelModel_symm_fibreMap_frobeniusNormHom_eq_frobeniusPushforwardModL_symm.lean",
           "blob_sha": "46061d046bec7dafea4acd7bffb50d6af22f94c7",
           "role": "S5 wrapper: identify the Frobenius norm-module map with Frobenius pushforward on reduction"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_locallyQuasiFinite_schemeKerStr_kerPairLaw.lean",
+          "blob_sha": "6371b1335de0a9c60d4ed737d111219f5ffed331",
+          "role": "§6.131 local quasi-finiteness of the scheme-kernel structure wrapper"
         },
         {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_mem_finPts_iff.lean",
@@ -14643,6 +14778,16 @@
           "role": "S5 finPts membership criterion"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_pow_toricRank_le_card_toricPts.lean",
+          "blob_sha": "0473a440fe35be2024875f690f3fdb7adb50bacc",
+          "role": "§6.131 lower cardinality bound for the toric point subgroup wrapper"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_ptsSp_symm_schemeHomOverComp_frobSp.lean",
+          "blob_sha": "f43f3676773f3288ea2629455c9da4b0629680a3",
+          "role": "§6.131 Frobenius action on geometric special-fibre points wrapper"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_range_abq_eq_torsionBy_of_forall_reductionModL_eq.lean",
           "blob_sha": "2147447df6c8eb4cc69dd153a4280fa95174b086",
           "role": "S5 theorem wrapper: image of abq is the full m-torsion subgroup of JZero × JZero"
@@ -14671,6 +14816,11 @@
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_toricPts_of_pos.lean",
           "blob_sha": "f3cab08da8ee0d8d15902f0346cf78b06aa26107",
           "role": "Positive-level toric point description (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_jZeroTorsionFinite.lean",
+          "blob_sha": "8c534487b8c9e88381361c04156030fe9c31842b",
+          "role": "§6.131 finiteness of J-zero torsion wrapper"
         },
         {
           "path": "Theorems/Thm_ModularCurve_kirchhoffCount_eq_eisensteinNumerator_of_massFormula.lean",
@@ -14816,6 +14966,11 @@
           "path": "Theorems/Thm_ModularCurve_moduliPointExists_jQuotVelu_of_mult_two.lean",
           "blob_sha": "fb10d2f9caca49fd2e816757bf92393ebc70f701",
           "role": "S3 source-level dependency audit"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_MTorsionNeBot_of_surjective_of_finite.lean",
+          "blob_sha": "63c9794c5b9a90da6d98f4061b30cf5297b5ff6b",
+          "role": "§6.131 nontrivial torsion kernel under finite surjectivity wrapper"
         },
         {
           "path": "Theorems/Thm_ModularCurve_natCard_componentGroup_eq_eisensteinNumerator.lean",
@@ -15191,6 +15346,11 @@
           "path": "Theorems/Thm_ModularCurve_surjOn_reductionModL_torsion_of_not_dvd.lean",
           "blob_sha": "9746c203232b20f5b57ee76d14c7898c5ad3bd92",
           "role": "Surjectivity of reduction on prime-to-l torsion (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_surjOn_reductionModL_torsion_pow.lean",
+          "blob_sha": "3fdf66209cd63a48e55b0bae1a1c0fbfc48fbd51",
+          "role": "§6.131 surjectivity of reduction on torsion powers wrapper"
         },
         {
           "path": "Theorems/Thm_ModularCurve_tateCuspCriterion_jQuotVelu.lean",

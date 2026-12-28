@@ -4125,3 +4125,43 @@ Thirty-two exact source blobs (sixteen theorem/solution pairs) are pinned at `an
 | `P2M/Sol/S_AlgebraicGeometry_RelPicard_exists_algEquiv_sections_stage_baseChange_of_isAffineOpen.lean` | `c9b71460db3d85124abc8d14759deab6de26eefd` | affine-open algebra-equivalence and stage transport proof |
 | `Theorems/Thm_Module_Projective_nonempty_linearEquiv_of_baseChange_quotient_of_squareZero.lean` | `7f7e3f7514e722c2cc3341f57da445ae1a859130` | projective module equivalence after square-zero quotient base change wrapper |
 | `P2M/Sol/S_Module_Projective_nonempty_linearEquiv_of_baseChange_quotient_of_squareZero.lean` | `ebec7d8d489f2ea3ba7d3cb6a6537a8ff96deb63` | projective module base-change equivalence proof |
+
+
+## 102. Joint-zero abq-fibre, toric cardinality and lower-level torsion graph (§6.131)
+
+Thirty-two exact FLT source blobs (sixteen theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The package covers the finite upper bound for the simultaneous zero locus of the degeneracy pushforward pair, the lower cardinality bound for the toric subgroup, the nonzero abq-fibre implication, and the two lower-level torsion routes. It also pins the twelve immediate theorem/solution helpers imported by the finite-bound and nonzero-fibre proofs. The four relevant root theorem/solution pairs' direct custom imports now resolve to the immutable source registry. The selected 32 files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens. Fourteen lower dependencies remain open and are listed in the current S5 machine status.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_finite_and_natCard_le_pow_toricRank_of_ptsSp_symm_fibreMap_abqFibre_eq_zero.lean` | `6a360564cdffed38aecf195bbfd7c06e212f60f0` | §6.131 joint-zero locus finite-cardinality upper-bound wrapper |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_and_natCard_le_pow_toricRank_of_ptsSp_symm_fibreMap_abqFibre_eq_zero.lean` | `89c1d6609df6fb900c8d25c67d1e3cb9cd1755db` | §6.131 finite joint-zero locus and p^toricRank upper-bound proof |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_pow_toricRank_le_card_toricPts.lean` | `0473a440fe35be2024875f690f3fdb7adb50bacc` | §6.131 lower cardinality bound for the toric point subgroup wrapper |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_pow_toricRank_le_card_toricPts.lean` | `9397999b64652762fb65a0185ed8b966f4652c5e` | §6.131 character-injectivity and toric point cardinality lower-bound proof |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_hasLowerLevelTorsion_of_ptsSp_symm_fibreMap_abqFibre_ne_zero.lean` | `d1cdc8fcac92ef99075518a3fa69d54de03e5d97` | §6.131 lower-level torsion from a nonzero abq-fibre wrapper |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_hasLowerLevelTorsion_of_ptsSp_symm_fibreMap_abqFibre_ne_zero.lean` | `35ed6ddeaddc0cc05f768ad10589b974661ec602` | §6.131 Frobenius/Hecke reduction and lower-level torsion proof |
+| `Theorems/Thm_ModularCurve_hasLowerLevelTorsion_of_mem_heckeTorsion_of_degeneracyPushforwardPair_ne_zero.lean` | `397273da5ac66bb77bab6458fe9c8000e542582f` | §6.131 alternative lower-level torsion from nonzero Hecke degeneracy pair wrapper |
+| `P2M/Sol/S_ModularCurve_hasLowerLevelTorsion_of_mem_heckeTorsion_of_degeneracyPushforwardPair_ne_zero.lean` | `3ce4a30db4d93ea04009180db34953f832a77d9e` | §6.131 Hecke torsion transfer from nonzero degeneracy pushforward proof |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_locallyQuasiFinite_schemeKerStr_kerPairLaw.lean` | `6371b1335de0a9c60d4ed737d111219f5ffed331` | §6.131 local quasi-finiteness of the scheme-kernel structure wrapper |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_locallyQuasiFinite_schemeKerStr_kerPairLaw.lean` | `961c49d2f8f88c0a7a038b92319cb37c6a5e376c` | §6.131 local quasi-finiteness proof for the degeneracy-kernel scheme |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_isOpenImmersion_torus_kerPair_degeneracyHom.lean` | `286822b2208f667a42315807c4828dfa67c278ca` | §6.131 torus-kernel open-immersion wrapper |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_isOpenImmersion_torus_kerPair_degeneracyHom.lean` | `7620daa3ee9985bd8e5f734786059e2975455772` | §6.131 torus-kernel open-immersion proof |
+| `Theorems/Thm_AlgebraicGeometry_finite_and_natCard_sections_closedPoint_mem_le_of_finrank_opens_le.lean` | `e80d507a71bfae899a6a7bdd4a77ff5d3a6a8b59` | §6.131 finite section count bound on closed points wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_finite_and_natCard_sections_closedPoint_mem_le_of_finrank_opens_le.lean` | `7ded780a82de21464da48c7fd89f29102eb9dae2` | §6.131 finite section count bound on closed points proof |
+| `Theorems/Thm_AlgebraicGeometry_SplitTorus_moduleFinite_and_finrank_sections_preimage_opensRange_schemeKer_eq_pow.lean` | `8eda472c1444e50a8ecb7adc429d7081af1cda21` | §6.131 module-finiteness and section-rank bound for the split-torus kernel wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_SplitTorus_moduleFinite_and_finrank_sections_preimage_opensRange_schemeKer_eq_pow.lean` | `e7aecc201d825bb8d9325951ac02bbc2fc7d1214` | §6.131 split-torus kernel module-finiteness and rank proof |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_comp_degeneracyHom_eq_degeneracyHom_comp.lean` | `220e53a2dc6d79dca4d9f3df526e4618c1a5db4d` | §6.131 composition relation for degeneracy maps wrapper |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_comp_degeneracyHom_eq_degeneracyHom_comp.lean` | `fd0b5113cbc9a2c7c083a929684fc744a01a971a` | §6.131 degeneracy composition identity via geometric-point comparison proof |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_LevelData_reductionModL_smul_eq_ptsSp_symm_schemeHomOverComp.lean` | `587f1f0f5562e3cf26489ad05cd5514fd7e381f8` | §6.131 level-data reduction compatibility wrapper |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_LevelData_reductionModL_smul_eq_ptsSp_symm_schemeHomOverComp.lean` | `7b5b3ac5fbd7b6ae8fe79fb9062629814860ebc2` | §6.131 level-data reduction compatibility proof |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_ptsSp_symm_schemeHomOverComp_frobSp.lean` | `f43f3676773f3288ea2629455c9da4b0629680a3` | §6.131 Frobenius action on geometric special-fibre points wrapper |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_ptsSp_symm_schemeHomOverComp_frobSp.lean` | `154f5fd891d7c643209b665e8ce1d8d3964338c2` | §6.131 Frobenius action on geometric special-fibre points proof |
+| `Theorems/Thm_AlgebraicGeometry_exists_comp_eq_of_surjective_of_locallyOfFiniteType_of_isAlgClosed.lean` | `3b54446433c714cc7df19edd2bab0bbc65ece811` | §6.131 geometric-point lifting for surjective locally finite type maps wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_exists_comp_eq_of_surjective_of_locallyOfFiniteType_of_isAlgClosed.lean` | `a9f04127c1731635156dfdae817b21f838c0e8d6` | §6.131 geometric-point lifting proof |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_exists_addMonoidHom_finPts_eq_ptsSp_symm_fibreMap_abqFibre.lean` | `0ea3444d948fbcdd29ad29684c9257b0e3ea1580` | §6.131 additive map from finite points to abq-fibre points wrapper |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_addMonoidHom_finPts_eq_ptsSp_symm_fibreMap_abqFibre.lean` | `ac5da53ce92b8446e7fad9d199428ab4419ee515` | §6.131 finite-point to abq-fibre homomorphism proof |
+| `Theorems/Thm_ModularCurve_MTorsionNeBot_of_surjective_of_finite.lean` | `63c9794c5b9a90da6d98f4061b30cf5297b5ff6b` | §6.131 nontrivial torsion kernel under finite surjectivity wrapper |
+| `P2M/Sol/S_ModularCurve_MTorsionNeBot_of_surjective_of_finite.lean` | `8be4253bfa4079cb26de66f84afeff3392e27ec0` | §6.131 finite-surjection torsion-kernel proof |
+| `Theorems/Thm_ModularCurve_surjOn_reductionModL_torsion_pow.lean` | `3fdf66209cd63a48e55b0bae1a1c0fbfc48fbd51` | §6.131 surjectivity of reduction on torsion powers wrapper |
+| `P2M/Sol/S_ModularCurve_surjOn_reductionModL_torsion_pow.lean` | `4229203c30eaf495789ef7ac2499220d0ab5a09a` | §6.131 torsion-power reduction surjectivity proof |
+| `Theorems/Thm_ModularCurve_jZeroTorsionFinite.lean` | `8c534487b8c9e88381361c04156030fe9c31842b` | §6.131 finiteness of J-zero torsion wrapper |
+| `P2M/Sol/S_ModularCurve_jZeroTorsionFinite.lean` | `dd95b8114336f8a9e11f6f26d186fb6dcd11555f` | §6.131 J-zero torsion finiteness proof |

@@ -440,3 +440,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Verified both blob SHAs against the registry and all 36 direct custom imports of the solution against the existing pins. No new pins were required; the selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 - Audited the reduction/Frobenius setup, relative-Picard group-law compatibility, divisor-class closure induction, proper extension of point divisors, Frobenius-place reduction identity and Abel–Jacobi/Poincaré comparison.
 - Recorded the explicit Poincaré, finite-flat rank-`p`, norm-compatibility and Jacobian-specialization hypotheses as assumptions. The joint-zero abq-fibre branch and external Lean 4.33.1 replay remain open.
+
+
+### S5 joint-zero abq-fibre and lower-level torsion audit — 28 December 2026 (§6.131)
+
+- Added 32 exact source pins for sixteen theorem/solution pairs: joint-zero finite-cardinality upper bound, toric point cardinality lower bound, nonzero abq-fibre to lower-level torsion, the alternate Hecke-torsion route, and twelve direct proof helpers.
+- Verified wrapper/solution SHAs at the immutable upstream FLT snapshot and checked the selected 32 files for `sorry`, `admit`, `axiom` and `unsafe` tokens; none were found.
+- Confirmed the root proof compares the finite joint-zero locus upper bound with the toric subgroup lower bound to force a nonzero abq-fibre for points outside `toricPts`.
+- Fourteen lower theorem dependencies of these support proofs remain explicit open items. §6.131 closes the selected source-import layer only; external Lean 4.33.1 replay remains NOT_RUN.
