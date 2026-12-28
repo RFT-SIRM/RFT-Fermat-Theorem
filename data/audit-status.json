@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.91 adds the two previously unpinned projective-Cech foundations (Twist and GradedModule) and eleven theorem/proof pairs for ordered-cover augmentation exactness, graded-module presentations, product cohomology, twist comparison and finite cohomology (24 exact pins). Recursive inspection of these eleven solution bodies shows all custom project imports resolve to the newly pinned wrappers/definitions or to earlier pinned definitions and P2M.Util; no further unpinned custom imports were found in this branch. The proper-Cech/Leray/projective-Cech dependency slice from §§6.88–6.91 is source-pinned at the inspected import boundary, but the wider S5 obligations remain: Hecke divisor-map relation, prime-level integrality/finiteness/norm, constant-field/Frobenius/abq, Hartogs and fppf descent, arithmetic literature comparison and external Lean replay. S5 remains PARTIALLY_SOURCE_AUDITED.",
+      "next_action": "Section 6.92 pins the `inertiaDegAlong_eq_one_laurentBaseChange` theorem/solution pair (2 exact pins), the remaining direct custom import of the `ComplexPlaceDictionary.heckeDivBar_single_pt` solution. Its proof assumes an algebraically closed coefficient field and an integral Laurent-base-change algebra map, and reduces inertia degree one to the degree-one-place lemma. A source-header pass over the 18 selected Hecke divisor-map and prime-level-input solution files found no other unpinned custom import after this pair is added; this closes only that inspected import boundary, not the full Hecke proof or literature comparison. Next review the full `exists_mapDomain_eq_heckeDivBar_abelJacobi_sub_mem_periodLattice` and `heckeInputsAlong_of_prime` proof contracts, then continue the Abel–Jacobi converse, constant-field/Frobenius/abq and Hartogs/fppf branches. Chebotarev/Eisenstein/Ribet comparison and the full external Lean 4.33.1 replay remain separate acceptance gates. S5 remains PARTIALLY_SOURCE_AUDITED.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2783,7 +2783,9 @@
         "P2M/Sol/S_ProjSpaceCech_GradedModule_finite_cohomology_FD.lean",
         "P2M/Sol/S_ProjSpaceCech_GradedModule_nonempty_HEquiv_FD.lean",
         "P2M/Sol/S_ProjSpaceCech_Twist_finite_cohomology.lean",
-        "P2M/Sol/S_ProjSpaceCech_Twist_d_sq.lean"
+        "P2M/Sol/S_ProjSpaceCech_Twist_d_sq.lean",
+        "Theorems/Thm_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean",
+        "P2M/Sol/S_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean"
       ],
       "remaining_obligations": [
         "Run the full upstream Lean 4.33.1 replay for the character-lattice/Gram-map/component-group/Kirchhoff-count chain; the source-level Mathlib PID/free-module/dual-basis/determinant/quotient-cardinality layer is now mapped and pinned but has not been independently compiled here.",

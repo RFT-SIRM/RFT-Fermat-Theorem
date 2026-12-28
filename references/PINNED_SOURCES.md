@@ -3344,3 +3344,13 @@ All entries below are source blobs at `anthropics/fermats-last-theorem @ 6e837e7
 | P2M/Sol/S_ProjSpaceCech_GradedModule_nonempty_HEquiv_FD.lean | 69abb65e6ab1a889328b148111703b3b536d7a3d | S5 proof of the twist/graded-free-module cohomology equivalence |
 | P2M/Sol/S_ProjSpaceCech_Twist_finite_cohomology.lean | b613c7f93f49a22c6692353bc96bf8c41c977db9 | S5 proof of finite generation for projective-space twist Cech cohomology |
 | P2M/Sol/S_ProjSpaceCech_Twist_d_sq.lean | d23a13a26f1bca69743b6314580fb43457294773 | S5 proof of square-zero for the projective twist Cech differential |
+
+
+## 69. File-level pins for S5 Hecke divisor-action inertia-degree support (§6.92)
+
+Both entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean | a707835f2f1b4c428870fe0bf12f5128fbf6ad89 | S5 Hecke divisor-map dependency: inertia degree one for an integral Laurent-base-change map over an algebraically closed coefficient field (theorem wrapper) |
+| P2M/Sol/S_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean | f1606e6f27dc9200ad563d921a43ebcdab101c1e | S5 Hecke divisor-map dependency: reduces the inertia-degree identity to degree-one places over algebraically closed fields (proof) |

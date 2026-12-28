@@ -500,3 +500,8 @@ Section 6.90 adds three definitions and seventeen theorem-wrapper/solution pairs
 ## S5 projective-Cech twist and graded-module closure (§6.91)
 
 Section 6.91 adds two ProjSpaceCech definitions and eleven theorem-wrapper/solution pairs (24 exact pins). This corrects and closes the recursively inspected imports from §6.90: two ordered-cover augmentation exactness theorems, the graded-module differential square-zero, presentation kernel/cohomology finite generation, finite-product cohomology equivalences, twist/graded-free comparison and twist cohomology finiteness. The eleven solution headers reveal no further unpinned custom module imports after including the two previously missing definitions. This closes the inspected Cech/Leray/Proj subgraph only; S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 Hecke divisor-map inertia-degree support (§6.92)
+
+Section 6.92 adds the `inertiaDegAlong_eq_one_laurentBaseChange` theorem/solution pair (2 exact pins). Under an algebraically closed coefficient field and an integral Laurent-base-change map, it reduces inertia-degree one to the degree-one target-place result via the multiplicative degree relation. This was the only unpinned custom import in the inspected `heckeDivBar_single_pt` proof header; the helper's other custom imports were already pinned. The selected Hecke map-domain and prime-level-input proof headers have no other missing custom-import pin at this pass. Full theorem-content review, literature comparison and upstream Lean replay remain distinct gates; S5 stays PARTIALLY_SOURCE_AUDITED.

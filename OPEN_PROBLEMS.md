@@ -34,6 +34,10 @@ The current source-level map and its limits are recorded in [S3 dependency map](
 
 The detailed source route and remaining boundary are recorded in [S5 p-step dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). S5 remains partially source-audited.
 
+## S5 §6.92 — Hecke divisor-map support
+
+The source-level Hecke support now includes the inertia-degree-one theorem/solution pair required by the pointwise Hecke divisor-action proof. The map-domain divisor relation and prime-level `HeckeInputsAlong` wrapper/solution are pinned, and their selected direct imports are represented in the registry. Full theorem-contract/content review, any deeper source imports, the prime-level norm/literature comparison, and external Lean replay remain open.
+
 ## S7–S8 — literature comparison and classical reconstruction
 
 1. Write the general-exponent reduction with no omitted even or small-prime cases.

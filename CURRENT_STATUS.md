@@ -22,7 +22,7 @@ An external MIT verification record reports successful checks of three equivalen
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.91 cover Abel–Jacobi/Hecke, valuation/residue, Tate/Frobenius, component-group/Eisenstein, overlap, proper-flat, generic-image/Hartogs, ideal-power Cech devissage, Chow/Leray and projective Cech finite-generation interfaces. §6.91 adds two projective-Cech definitions and eleven theorem/solution pairs (24 exact pins), covering ordered-cover augmentation exactness, graded-module presentations, twist comparison and finite cohomology. All recursively observed custom imports in this §§6.88–6.91 Cech/Leray/Proj branch now resolve to pinned files. Broader Hartogs/fppf descent, Hecke/norm/Frobenius branches, primary comparison and external Lean replay remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.92 cover Abel–Jacobi/Hecke, valuation/residue, Tate/Frobenius, component-group/Eisenstein, overlap, proper-flat, generic-image/Hartogs, Cech/Leray/Proj and the first Hecke divisor-map support layer. §6.92 adds the `inertiaDegAlong_eq_one_laurentBaseChange` theorem/solution pair (2 exact pins), which closes the only unpinned custom import found in the inspected `heckeDivBar_single_pt` proof header. The selected Hecke map-domain and prime-level-input solution headers now have their direct custom imports pinned; theorem-contract review, deeper proof/literature comparison, Abel–Jacobi converse, constant-field/Frobenius/abq, Hartogs/fppf and external replay remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
 Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.90 is `79f068d50ec173b929c8ca84baa376c86610769b`, Actions run [52181905220](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52181905220) completed successfully on this exact HEAD. The §6.89 commit requires its own exact-HEAD CI check; local CI does not replay the external Lean 4.33.1 project.
+- Last verified green baseline before §6.92 is `65cdc12a97f610eefc1629760d4710a33c1ae2ed`, Actions run [52182651458](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52182651458) completed successfully on this exact HEAD. The §6.92 commit requires its own exact-HEAD CI check; local CI does not replay the external Lean 4.33.1 project.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates
@@ -44,7 +44,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 The external source reports resource requirements well beyond an ordinary hosted runner. Those are upstream-reported observations, not measurements made here. No independent RFT-SIRM proof of FLT is claimed.
 
-- Current source inventory after §6.91: 2,739 external FLT source pins, 2,630 S5 paths and 106 Mathlib file pins; these are separate inventories.
+- Current source inventory after §6.92: 2,741 external FLT source pins, 2,632 S5 paths and 106 Mathlib file pins; these are separate inventories.
 - Historical CI records before earlier audit slices:
 - Last verified green baseline before §6.77: `5c1b146ba2d5d04fdb158be87e405b1303515911`, Actions run [52133708982](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52133708982) succeeded on that exact HEAD. The immediately preceding §6.76 HEAD `eea1dc56e5afb6bb181b755acb94dcea9284ad4a` had run [52134112995](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52134112995) still in progress at the latest check; neither run replays the external upstream Lean 4.33.1 project.
 

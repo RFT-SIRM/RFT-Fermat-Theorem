@@ -138,3 +138,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Corrected the §6.90 recursive frontier from nine to eleven wrappers after inspecting the `finite_cohomology_pi_FD` proof imports.
 - Confirmed the eleven solution bodies have no further unpinned custom imports within this audited branch.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or FLT proof claim is made.
+
+
+### S5 source-audit update — 28 December 2026
+
+- Added the exact inertia-degree-one theorem-wrapper/solution pair (two immutable source pins) required by the single-place Hecke divisor-action proof (§6.92).
+- Recurred through the selected Hecke map-domain and prime-level-input solution headers; this pair was the only unpinned custom import found in the inspected set.
+- Kept the full Hecke divisor-map content review, prime-level norm/literature comparison, broader S5 obligations and external Lean 4.33.1 replay open. S5 remains PARTIALLY_SOURCE_AUDITED.

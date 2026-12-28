@@ -5738,6 +5738,11 @@
           "role": "S5 proof: combine finite chart, infinite chart and residue-field smoothness"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean",
+          "blob_sha": "f1606e6f27dc9200ad563d921a43ebcdab101c1e",
+          "role": "S5 Hecke divisor-map dependency: reduces the inertia-degree identity to degree-one places over algebraically closed fields (proof)"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_inertiaField_comap_isDVR_and_residue_surjective_and_place_fixed.lean",
           "blob_sha": "00b55fb6e3135b32c394ebea7800d8832976c516",
           "role": "S5 proof of residue extension and fixed place"
@@ -11991,6 +11996,11 @@
           "path": "Theorems/Thm_ModularCurve_IgusaScheme_smoothOfRelativeDimension_one_pullback_residue.lean",
           "blob_sha": "4e50d63a3dc68460de25163d33218dd4b8d9f0db",
           "role": "S5 wrapper: smoothness of the Igusa pullback on the residue fibre"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_inertiaDegAlong_eq_one_laurentBaseChange.lean",
+          "blob_sha": "a707835f2f1b4c428870fe0bf12f5128fbf6ad89",
+          "role": "S5 Hecke divisor-map dependency: inertia degree one for an integral Laurent-base-change map over an algebraically closed coefficient field (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ModularCurve_inertiaField_comap_isDVR_and_residue_surjective_and_place_fixed.lean",
