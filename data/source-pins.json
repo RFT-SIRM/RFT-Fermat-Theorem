@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-27",
+  "snapshot_date": "2026-12-28",
   "sources": [
     {
       "id": "anthropic-flt-lean",
@@ -1808,6 +1808,11 @@
           "role": "S5 Abel–Jacobi converse recursive dependency: Membership criterion for regular differentials (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain.lean",
+          "blob_sha": "ac99daeeb7e62801c8d22ded02ab7767adcbfb18",
+          "role": "S5 recursive Riemann–Roch dependency (§6.99): recovers lower Riemann–Roch-space membership of each coefficient from an upper-space linear combination (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension_of_isAlgClosed.lean",
           "blob_sha": "92e26f9b9796e148a47512eb26f007f74cabd4c1",
           "role": "S5 proof of the constant-field span criterion through trace-dual basis and valuation regularity"
@@ -2206,6 +2211,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_ofHeightOneSpectrum_ne_zero_iff.lean",
           "blob_sha": "21c84ef28b2b6dc700662e980a0ff4551096a0c0",
           "role": "S5 rational-function-field curve-over dependency: reduces order nonvanishing to divisibility by the corresponding irreducible polynomial (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension.lean",
+          "blob_sha": "222e350c6e8bd17974c36402a361b433370a8bc5",
+          "role": "S5 recursive Riemann–Roch dependency (§6.99): valuation-order bound and nonvanishing for sums with linearly independent constant coefficients (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_Place_ordDiff_D_eq_ord_sub_one.lean",
@@ -8203,6 +8213,11 @@
           "role": "S5 Abel–Jacobi converse recursive dependency: Membership criterion for regular differentials (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain.lean",
+          "blob_sha": "567398ca76ddaa24015b4d00488e7f52c6698949",
+          "role": "S5 recursive Riemann–Roch dependency (§6.99): recovers lower Riemann–Roch-space membership of each coefficient from an upper-space linear combination (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension_of_isAlgClosed.lean",
           "blob_sha": "bea194d79386ab62b4c7a8ffe354352b9755ad42",
           "role": "S5 constant-field genus support: trace-span criterion for elements regular at all non-lifted places"
@@ -8601,6 +8616,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_Place_ord_ofHeightOneSpectrum_ne_zero_iff.lean",
           "blob_sha": "e967eaf3eb5cdcb7e6ddeab4c56078a0f945f7a8",
           "role": "S5 rational-function-field curve-over dependency: criterion for a place order to be nonzero at a height-one polynomial place (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension.lean",
+          "blob_sha": "1c34901fede569a948ef21c067e19de09ec9ded2",
+          "role": "S5 recursive Riemann–Roch dependency (§6.99): valuation-order bound and nonvanishing for sums with linearly independent constant coefficients (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_Place_ordDiff_D_eq_ord_sub_one.lean",

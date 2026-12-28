@@ -74,3 +74,6 @@ The external full build, Comparator and independent-kernel runs are not part of 
 ## S3 specialized Mazur/Eisenstein dependency
 
 The direct theorem/proof pair for `WeierstrassCurve.mazurStepThree_not_inZeroComponentAt` is pinned in [data/source-pins.json](data/source-pins.json). Its inspected core uses the Eisenstein quotient, cuspidal class survival, quotient specialization and Tate cusp criterion. The transitive dependency graph underneath these inputs remains an acceptance obligation; S3 is not complete.
+
+
+Section 6.99 adds the Riemann–Roch coefficient-recovery theorem and the valuation-order estimate it consumes (two theorem/solution pairs, four exact pins). Together with §§6.97–6.98, the selected constant-field genus/Riemann–Roch solution headers now have no observed unpinned direct custom theorem imports. This closes only the inspected source-import boundary; deeper constant-field reduction, Frobenius/decomposition, abq-fibre/reduction-surjectivity/degeneracy, Hartogs/sheaf and fppf descent, wider Mathlib dependencies, literature comparison and full external Lean 4.33.1 replay remain open. S5 remains partially source-audited.

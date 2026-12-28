@@ -1594,3 +1594,13 @@ Section 6.98 pins the six missing theorem pairs from the §6.97 solution headers
 - The zero-index single-place theorem turns a genus-reached divisor into a multiple of an arbitrary chosen place with zero index of speciality. Its solution uses finite-dimensionality of the omega space for genus-reached divisors; §6.98 pins that supporting theorem/solution pair.
 
 The L-space proof imports one further theorem wrapper, `mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain` (wrapper SHA `567398ca76ddaa24015b4d00488e7f52c6698949`, solution SHA `ac99daeeb7e62801c8d22ded02ab7767adcbfb18`). That solution imports `Place.ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension` (wrapper SHA `1c34901fede569a948ef21c067e19de09ec9ded2`, solution SHA `222e350c6e8bd17974c36402a361b433370a8bc5`); the latter's other custom imports are already pinned. These two layers are the next source-audit frontier. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## 22. Riemann–Roch coefficient recovery and valuation-sum support (§6.99)
+
+Section 6.99 adds the two theorem/solution pairs exposed recursively by §6.98:
+
+- `AlgebraicCurve.mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain` assumes a linearly independent family of upper constant-field coefficients and an algebraMap-weighted finite sum in the upper L-space of the lifted divisor. Its conclusion places each lower-field coefficient in the lower L-space. The proof uses the valuation-order estimate for the nonzero sum.
+- `AlgebraicCurve.Place.ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension` establishes nonvanishing and bounds the lifted-place order of the algebraMap-weighted sum by the order of each contributing lower coefficient. Its other direct custom theorem imports are the already pinned place-order membership criteria.
+
+These two pairs close the two direct custom theorem imports named in the §6.98 L-space proof. Together with §§6.97–6.98, the selected constant-field genus/Riemann–Roch solution headers now have no observed unpinned direct custom theorem imports. This does not close the deeper constant-field reduction, other S5 branches, Mathlib transitive dependencies, literature comparison or external Lean replay. S5 remains PARTIALLY_SOURCE_AUDITED.

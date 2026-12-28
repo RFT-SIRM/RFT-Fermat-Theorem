@@ -532,3 +532,8 @@ Section 6.97 adds seven theorem/solution pairs (14 exact pins), proving the two 
 ## S5 constant-field Riemann–Roch support (§6.98)
 
 Section 6.98 adds seven theorem/solution pairs (14 exact pins) for constant-field linear independence, separable valuation-subring lifting, separable transcendental generation, trace-span, L-space mapDomain inclusion, zero-index single-place construction and omega-space finite-dimensionality. This closes the six imports exposed by §6.97 and adds the omega-space finite-dimensionality support. The L-space inclusion proof reveals one next Riemann–Roch membership theorem, whose solution then imports a valuation-sum inequality helper; these form the next recursive import boundary. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 Riemann–Roch coefficient recovery and valuation-sum support (§6.99)
+
+Section 6.99 adds two theorem/solution pairs (4 exact pins) beneath the §6.98 L-space mapDomain theorem. They establish the coefficient-wise lower L-space membership criterion and the valuation-order/nonvanishing estimate it consumes. Their other direct custom theorem imports are already pinned. Combined with §§6.97–6.98, the selected constant-field genus/Riemann–Roch dependency slice has no remaining unpinned direct custom theorem imports at the inspected header boundary; broader S5 dependencies and the external Lean replay remain open.

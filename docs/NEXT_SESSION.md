@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last confirmed green baseline before §6.91 is `79f068d50ec173b929c8ca84baa376c86610769b`; Actions run [52181905220](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52181905220) succeeded on that exact SHA. §6.90 run [52182352331](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52182352331) remained in progress on `fc5b65cd22080faf4946f3742305cfb0fb4cb111` at the last check; inspect it and the §6.91 exact-HEAD run. Neither workflow replays the external Lean 4.33.1 project.
+- Last confirmed green baseline before §6.98 is `8d1e5118342e5379397a969c6a0523d96112af23`; Actions run [52234857990](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52234857990) succeeded on that exact SHA. The subsequent §6.98 commit `d8edfaa96cf675eb00facdd484f8693edeaaa54a` has Actions run [52235422610](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52235422610) in progress at the last check. These workflows validate registry/repository tests and the local statement bridge; they do not replay the external Lean 4.33.1 project.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -31,7 +31,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 | S2 | SOURCE_AUDITED | Do not extend to conductor or lifting claims. |
 | S3 | PARTIALLY_SOURCE_AUDITED | Continue below the four specialised Mazur inputs and the p=2 valuation/critical-centre graph. The p=5 and p=7,11,13 proof bodies and their main descent/PID certificates are mapped; finish the literature/hypothesis comparison. See the S3 dependency map. |
 | S4 | PARTIALLY_SOURCE_AUDITED | Trace both restricted modularity-lifting proofs through deformation, Hecke/Galois and patching dependencies; compare primary hypotheses. |
-| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.91 cover Abel–Jacobi/Hecke, local algebra, Cech devissage, Chow/Leray and projective Cech finite-generation. §6.91 adds two projective-Cech definitions and eleven theorem/solution pairs (24 pins), closing the recursively inspected import chain from §6.90. The proper-Cech/Leray/Proj dependency slice is source-pinned at the inspected custom-import boundary. Wider Hecke/norm/Frobenius, Hartogs/fppf, arithmetic comparison and external Lean replay remain open. |
+| S5 | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.99 cover Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field principality and genus/Riemann–Roch. §§6.98–6.99 add nine theorem/solution pairs (18 pins) and close the observed direct custom theorem imports of the selected constant-field genus/Riemann–Roch solution headers. Deeper constant-field reduction, Frobenius/decomposition, abq-fibre, Hartogs/fppf, wider Mathlib, literature comparison and external Lean replay remain open. |
 | S6 | SOURCE_AUDITED | Keep the exact level-two weight-two type aligned with S5 output. |
 
 Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call inventory](../proof_audit/S3_LARGE_PRIME_CALL_INVENTORY.md), [S4–S6 audit](../proof_audit/STAGE_04_06_AUDIT.md), [source pins](../references/PINNED_SOURCES.md).
@@ -42,7 +42,7 @@ Detailed records: [S1–S3 audit](../proof_audit/STAGE_01_03_AUDIT.md), [S3 call
 2. Compare the residual-irreducibility prime ranges and local hypotheses against primary literature.
 3. Finish the transitive imports of both S4 modularity-lifting proofs and compare the restricted statements with primary sources.
 4. §§6.72–6.77 close selected cell-dissection/paired-cell source imports, and §6.78 records the raw reciprocity sign/hypothesis audit. Next close the remaining S5 Mathlib PID/free-module, dual-basis, determinant, quotient-cardinality and Noetherian dependencies beneath the character-lattice/Gram-map/component-group/Kirchhoff-count chain. Then address the open-overlap/Néron chart gluing, standard-smooth/Henselian lifting, associated-prime/normalization/DVR, Hartogs/sheaf gluing, generic-image/birational DVR, regular-local/Cohen–Macaulay and fppf descent trees. Finish the Chebotarev/Eisenstein/Ribet comparison, Frobenius/abq obligations and full upstream Lean 4.33.1 replay separately.
-5. Recursively pin the remaining §6.83 imports: regular-local quotient and regular-sequence ascent; finite-type/algebraic-independence/hypersurface-model helpers for the monic irreducible polynomial theorem; greatest-open and diagonal-difference gluing; proper-flat subalgebra stages, faithfully-flat pullbacks and Noetherian-local criteria. Then complete Hartogs/generic-image and fppf descent, followed by independent Chebotarev/Eisenstein/Ribet comparison and full upstream Lean replay.
+5. Continue S5 with deeper constant-field reduction and place/valuation foundations beneath §§6.95–6.99, then Frobenius/decomposition and the abq-fibre/reduction-surjectivity/degeneracy branches. Keep Hartogs/sheaf gluing, fppf descent, deeper Mathlib foundations, Chebotarev/Eisenstein/Ribet comparison and full upstream Lean 4.33.1 replay as separate gates.
 
 ## Constraints
 

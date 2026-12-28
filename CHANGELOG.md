@@ -185,3 +185,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Closed the six imports exposed by §6.97 and added the omega-space finite-dimensionality dependency required by the single-place branch.
 - Recorded the next Riemann–Roch membership theorem and its valuation-sum helper as the immediate recursive source-audit frontier.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or literature comparison is claimed.
+
+
+### S5 source-audit update — 28 December 2026
+
+- Added two theorem-wrapper/solution pairs (4 exact pins) for coefficient-wise Riemann–Roch membership and its valuation-order/nonvanishing helper (§6.99).
+- Closed the two direct custom theorem imports exposed by the §6.98 L-space mapDomain proof; their remaining custom dependencies were already pinned.
+- Together with §§6.97–6.98, the selected constant-field genus/Riemann–Roch solution headers now have no observed unpinned direct custom theorem imports. The nine-pair source scan found no `sorry`, `admit` or local `axiom` declarations.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or literature comparison is claimed.

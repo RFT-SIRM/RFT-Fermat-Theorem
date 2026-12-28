@@ -3422,3 +3422,15 @@ All fourteen entries are source blobs at `anthropics/fermats-last-theorem @ 6e83
 | P2M/Sol/S_AlgebraicCurve_exists_indexOfSpecialty_nsmul_single_eq_zero_of_genusReached.lean | 74519a7ada70855eeebd4c7327dbeefb4d594546 | S5 proof of the zero-index single-place multiple using finite-dimensional omega-space support |
 | Theorems/Thm_AlgebraicCurve_omegaSpace_finite_of_genusReached.lean | 7fd8b2eb6cfc50fa573809f8d9c105b1bbafe8e8 | S5 supporting theorem: finite dimensionality of the omega space under a genus-reached hypothesis |
 | P2M/Sol/S_AlgebraicCurve_omegaSpace_finite_of_genusReached.lean | ec2cb48f6fdd12b117545a81cccdd78527b8ba9d | S5 supporting proof of omega-space finite dimensionality using the genus-reached adele/Riemann–Roch argument |
+
+
+## 74. File-level pins for S5 Riemann–Roch coefficient and valuation-sum dependencies (§6.99)
+
+All four entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicCurve_mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain.lean | 567398ca76ddaa24015b4d00488e7f52c6698949 | S5 recursive Riemann–Roch dependency (§6.99): recovers lower Riemann–Roch-space membership of each coefficient from an upper-space linear combination (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain.lean | ac99daeeb7e62801c8d22ded02ab7767adcbfb18 | S5 recursive Riemann–Roch dependency (§6.99): recovers lower Riemann–Roch-space membership of each coefficient from an upper-space linear combination (proof) |
+| Theorems/Thm_AlgebraicCurve_Place_ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension.lean | 1c34901fede569a948ef21c067e19de09ec9ded2 | S5 recursive Riemann–Roch dependency (§6.99): valuation-order bound and nonvanishing for sums with linearly independent constant coefficients (theorem wrapper) |
+| P2M/Sol/S_AlgebraicCurve_Place_ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension.lean | 222e350c6e8bd17974c36402a361b433370a8bc5 | S5 recursive Riemann–Roch dependency (§6.99): valuation-order bound and nonvanishing for sums with linearly independent constant coefficients (proof) |
