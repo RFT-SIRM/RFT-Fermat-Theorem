@@ -76,3 +76,8 @@ The joint-zero abq-fibre/toric-kernel argument and both lower-level torsion rout
 ## Current S5 state after §6.132 — 28 December 2026
 
 §6.132 adds **14 theorem/solution pairs (28 files)** beneath the §6.131 joint-zero/torsion support layer. Registry counts are now **3,302** external FLT source pins, **3,020** unique S5 source paths and **115** Mathlib file pins. The new source layer covers valuation Krull-dimension, geometric-section finiteness, scheme-kernel base change and special-fibre rank, open immersion, section-count estimates, valuation-ring residue lifting, Hecke action commutation, the J-zero abelian-scheme bundle, Hopf torsion, finite-flat scheme multiplication, Abel-Jacobi torsion cardinality and the localized DVR. Twenty-five lower theorem imports remain explicitly open in `data/audit-status.json`. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.
+
+
+## Current S5 state after §6.133 — 28 December 2026
+
+§6.133 adds **seven theorem/solution pairs (14 files)**, including their three direct theorem helpers, to close the compact valuation/counting/rank subgraph beneath §6.132. Registry counts are now **3,316** external FLT source pins, **3,034** unique S5 source paths and **115** Mathlib file pins. Twenty-one deeper theorem imports remain open: the J-zero model/abelian-scheme foundation, finite-flat scheme-multiplication/fibre lemmas, modular-function-field and period-lattice/Abel-Jacobi branches, and Hecke commutation support. They are enumerated in `data/audit-status.json`. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.

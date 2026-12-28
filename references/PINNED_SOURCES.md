@@ -4201,3 +4201,25 @@ Twenty-eight exact FLT source blobs (fourteen theorem/solution pairs) are pinned
 | `P2M/Sol/S_ModularCurve_JZero_exists_abelJacobiCard.lean` | `182f5e83d940a2732a69922597af9050b377168d` | Abel-Jacobi torsion-cardinality proof |
 | `Theorems/Thm_GaloisRep_isDiscreteValuationRing_ratLocalizedAt.lean` | `c172ab2c9e62cdde46095e047da8660d912080c9` | Discrete valuation ring at a rational prime localization wrapper |
 | `P2M/Sol/S_GaloisRep_isDiscreteValuationRing_ratLocalizedAt.lean` | `b5ffcb4aaa6550de72c2c8977734410e7a7b4c89` | DVR structure at a rational prime localization proof |
+
+
+## 104. Compact valuation, scheme-kernel rank and section-count closure (§6.133)
+
+Fourteen exact source blobs (seven theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The package closes the compact valuation/counting/rank dependencies beneath §6.132: Krull-dimension of a valuation-subring comap, finite scheme-kernel rank for an open torus immersion, finite section-count bounds by tensor-product rank, and residue-pullback equality of section ranks. It also pins the three direct theorem helpers used by these proofs: the comap/transcendence-degree dimension estimate, algebra-hom cardinality versus tensor rank, and the global-sections pullback/tensor-product equivalence. The selected seven wrapper/solution pairs were source-scanned; no `sorry`, `admit`, `axiom` or `unsafe` token was found.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_ValuationSubring_ringKrullDim_le_toENat_trdeg_rat_add_one.lean` | `3db3d6f25bf27d3addd4e4484796f0db6ee21dc1` | §6.133 Krull-dimension bound for an algebraic extension of Q wrapper |
+| `P2M/Sol/S_ValuationSubring_ringKrullDim_le_toENat_trdeg_rat_add_one.lean` | `197ecdca4af0a98094cf0662b03595e2200899c5` | §6.133 Krull-dimension bound proof |
+| `Theorems/Thm_AlgebraicGeometry_isFinite_schemeKerStr_and_finrank_le_of_isOpenImmersion_torus.lean` | `fd0e1d89cccbdfcc3edb085ce37d697f19974b58` | §6.133 finite scheme-kernel and section-rank bound for an open torus immersion wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_isFinite_schemeKerStr_and_finrank_le_of_isOpenImmersion_torus.lean` | `c0591c35a94b4555732a8d40f8aff522fec1f820` | §6.133 finite scheme-kernel rank proof |
+| `Theorems/Thm_AlgebraicGeometry_finite_and_natCard_le_finrank_tensorProduct_sections_of_isFinite.lean` | `dbbfed7f049404a0e92659949c6e8d1d28a98bab` | §6.133 finite section-count bound by tensor-product rank wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_finite_and_natCard_le_finrank_tensorProduct_sections_of_isFinite.lean` | `f7057bcfeb1fff08bb11c18cf8fd77c475d36cad` | §6.133 finite section-count bound by tensor-product rank proof |
+| `Theorems/Thm_AlgebraicGeometry_finrank_sections_eq_finrank_tensorProduct_of_isPullback_residue_of_isFinite.lean` | `5093e42b9f965f02408e97ad9155f6219344016e` | §6.133 equality of section rank and residue tensor-product rank wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_finrank_sections_eq_finrank_tensorProduct_of_isPullback_residue_of_isFinite.lean` | `d2edb59ae32a37ef6d94fd55f6ad5635f23376bc` | §6.133 residue-pullback section-rank equality proof |
+| `Theorems/Thm_ValuationSubring_ringKrullDim_le_ringKrullDim_comap_add_trdeg.lean` | `8d301a57e6f21462170d9867e14c9a7bc08c2574` | §6.133 Krull-dimension bound for a valuation-subring comap and transcendence degree wrapper |
+| `P2M/Sol/S_ValuationSubring_ringKrullDim_le_ringKrullDim_comap_add_trdeg.lean` | `d6031c18472c907e343ba7afdb0b9fde28b1387a` | §6.133 valuation-subring/comap transcendence-degree dimension proof |
+| `Theorems/Thm_Algebra_card_algHom_le_finrank_residueField_tensorProduct.lean` | `5aec9638bdd275756cccc189835431a9097b43e8` | §6.133 bound on algebra homomorphisms by residue-field tensor rank wrapper |
+| `P2M/Sol/S_Algebra_card_algHom_le_finrank_residueField_tensorProduct.lean` | `67dc55a1d2947e0b1ceec0f5173c482376491d09` | §6.133 algebra homomorphism cardinality versus tensor rank proof |
+| `Theorems/Thm_AlgebraicGeometry_exists_algEquiv_globalSections_pullback_spec_tensorProduct.lean` | `3ce4b3e0867ad5e5ce3b91c863b79e167aff6f42` | §6.133 global-sections algebra equivalence for a pullback spectrum/tensor product wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_exists_algEquiv_globalSections_pullback_spec_tensorProduct.lean` | `e78a5bdc9f2567f85e6d496a85ac0525b78a31ec` | §6.133 global-sections pullback/tensor-product algebra equivalence proof |

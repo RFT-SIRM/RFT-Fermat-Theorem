@@ -456,3 +456,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - The selected layer covers the valuation Krull-dimension helper, finite geometric-section criterion, scheme-kernel base change, special-fibre kernel finiteness/rank, open-immersion and section-count estimates, valuation-ring residue lift, Hecke action commutation, J-zero model bundle, Hopf torsion structure, finite-flat multiplication, Abel-Jacobi torsion cardinality and localized DVR.
 - Selected wrapper/solution blobs match the immutable upstream snapshot; source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 - Twenty-five lower theorem imports remain explicit open obligations. This is source pinning, not transitive closure or external Lean 4.33.1 replay.
+
+
+### S5 compact valuation/counting/rank closure — 28 December 2026 (§6.133)
+
+- Added fourteen exact source pins for seven theorem/solution pairs: valuation-comap Krull dimension, finite scheme-kernel rank, finite section-count by tensor rank, residue-pullback section-rank equality, and their three direct helpers.
+- Checked exact wrapper/solution SHAs at the immutable upstream snapshot; selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+- The compact valuation/counting/rank subgraph is source-pinned through its direct helper layer. Twenty-one larger model, finite-flat, modular-function-field, period-lattice and Hecke dependencies remain open; external Lean 4.33.1 replay remains NOT_RUN.

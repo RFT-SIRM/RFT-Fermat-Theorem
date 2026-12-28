@@ -1293,6 +1293,11 @@
           "role": "S5 §6.114 geometric faithfully-flat descent support: graded tensor equalizer under a cocycle (proof; imports §6.113 equalizer-locus base change)"
         },
         {
+          "path": "P2M/Sol/S_Algebra_card_algHom_le_finrank_residueField_tensorProduct.lean",
+          "blob_sha": "67dc55a1d2947e0b1ceec0f5173c482376491d09",
+          "role": "§6.133 algebra homomorphism cardinality versus tensor rank proof"
+        },
+        {
           "path": "P2M/Sol/S_Algebra_DescentCofaces_exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary.lean",
           "blob_sha": "c5d540a678d6f8963cf8d971249a231b5d161b9b",
           "role": "S5 faithfully-flat DescentCofaces cocycle/coboundary criterion (§6.113): proof"
@@ -2843,6 +2848,11 @@
           "role": "S5 solution module: AlgebraicGeometry_etale_of_forall_dualNumber_eq_comp"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_algEquiv_globalSections_pullback_spec_tensorProduct.lean",
+          "blob_sha": "e78a5bdc9f2567f85e6d496a85ac0525b78a31ec",
+          "role": "§6.133 global-sections pullback/tensor-product algebra equivalence proof"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_comp_eq_of_isOpenImmersion_of_abelianSchemePropertyBundle.lean",
           "blob_sha": "1b021a7bc48d2448d128380da9e1456f21308f44",
           "role": "S5 relative group-law overlap: extend a compatible morphism from an open immersion (proof)"
@@ -3003,6 +3013,11 @@
           "role": "S5 proof: use geometric-point detection under flatness"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_finite_and_natCard_le_finrank_tensorProduct_sections_of_isFinite.lean",
+          "blob_sha": "f7057bcfeb1fff08bb11c18cf8fd77c475d36cad",
+          "role": "§6.133 finite section-count bound by tensor-product rank proof"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_finite_and_natCard_sections_closedPoint_mem_le_of_finrank_opens_le.lean",
           "blob_sha": "7ded780a82de21464da48c7fd89f29102eb9dae2",
           "role": "§6.131 finite section count bound on closed points proof"
@@ -3016,6 +3031,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_finite_appTop_of_isProper_of_isNoetherianRing.lean",
           "blob_sha": "ac03f9c78e5ba93f99a72daaa1c8d247a3e29d6f",
           "role": "S5 generic-image/Hartogs recursive dependency: Finiteness of global sections for a proper scheme over a Noetherian ring (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_finrank_sections_eq_finrank_tensorProduct_of_isPullback_residue_of_isFinite.lean",
+          "blob_sha": "d2edb59ae32a37ef6d94fd55f6ad5635f23376bc",
+          "role": "§6.133 residue-pullback section-rank equality proof"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Flat_of_comp_of_flat_of_surjective.lean",
@@ -3201,6 +3221,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_isFinite_of_finite_setOf_exists_section_of_isAlgClosed.lean",
           "blob_sha": "ede2f7663099763f5d577dd0fbd9379513c451a5",
           "role": "§6.132: Finiteness from finite geometric sections proof"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_isFinite_schemeKerStr_and_finrank_le_of_isOpenImmersion_torus.lean",
+          "blob_sha": "c0591c35a94b4555732a8d40f8aff522fec1f820",
+          "role": "§6.133 finite scheme-kernel rank proof"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_IsIntegral_isIntegrallyClosed_sections_of_forall_isIntegrallyClosed_stalk.lean",
@@ -8728,6 +8753,16 @@
           "role": "S5 Igusa chart/properness/smoothness dependency: S_ValuationSubring_residueField_charP_of_liesOverPrime (proof module)"
         },
         {
+          "path": "P2M/Sol/S_ValuationSubring_ringKrullDim_le_ringKrullDim_comap_add_trdeg.lean",
+          "blob_sha": "d6031c18472c907e343ba7afdb0b9fde28b1387a",
+          "role": "§6.133 valuation-subring/comap transcendence-degree dimension proof"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_ringKrullDim_le_toENat_trdeg_rat_add_one.lean",
+          "blob_sha": "197ecdca4af0a98094cf0662b03595e2200899c5",
+          "role": "§6.133 Krull-dimension bound proof"
+        },
+        {
           "path": "P2M/Sol/S_ValuationSubring_valuation_sub_lt_one_of_mem_inertiaSubgroupIn.lean",
           "blob_sha": "9eff43f5685b910cb046208fd2437b7468d60808",
           "role": "S5 Neron-glue, overlap and inertia dependency (§6.105): shows an inertia automorphism changes an integral element by a difference of valuation strictly below one (proof)"
@@ -8941,6 +8976,11 @@
           "path": "Theorems/Thm_Algebra_bijective_tensorProduct_equalizer_of_faithfullyFlat_of_cocycle.lean",
           "blob_sha": "c6a9cdea7e284b398ed9dab4bc26d0aff01eb7af",
           "role": "S5 §6.114 geometric faithfully-flat descent support: graded tensor equalizer under a cocycle (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_card_algHom_le_finrank_residueField_tensorProduct.lean",
+          "blob_sha": "5aec9638bdd275756cccc189835431a9097b43e8",
+          "role": "§6.133 bound on algebra homomorphisms by residue-field tensor rank wrapper"
         },
         {
           "path": "Theorems/Thm_Algebra_DescentCofaces_exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary.lean",
@@ -10493,6 +10533,11 @@
           "role": "S5 theorem wrapper: AlgebraicGeometry_etale_of_forall_dualNumber_eq_comp"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_algEquiv_globalSections_pullback_spec_tensorProduct.lean",
+          "blob_sha": "3ce4b3e0867ad5e5ce3b91c863b79e167aff6f42",
+          "role": "§6.133 global-sections algebra equivalence for a pullback spectrum/tensor product wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_comp_eq_of_isOpenImmersion_of_abelianSchemePropertyBundle.lean",
           "blob_sha": "2182cbdbc73b32d96ca2ee8472f6dc70ebd74c17",
           "role": "S5 relative group-law overlap: extend a compatible morphism from an open immersion (wrapper)"
@@ -10653,6 +10698,11 @@
           "role": "S5 wrapper: extensionality on geometric points for flat scheme morphisms"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_finite_and_natCard_le_finrank_tensorProduct_sections_of_isFinite.lean",
+          "blob_sha": "dbbfed7f049404a0e92659949c6e8d1d28a98bab",
+          "role": "§6.133 finite section-count bound by tensor-product rank wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_finite_and_natCard_sections_closedPoint_mem_le_of_finrank_opens_le.lean",
           "blob_sha": "e80d507a71bfae899a6a7bdd4a77ff5d3a6a8b59",
           "role": "§6.131 finite section count bound on closed points wrapper"
@@ -10666,6 +10716,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_finite_appTop_of_isProper_of_isNoetherianRing.lean",
           "blob_sha": "6d7e01881a86f8273f6dc2bdd1f4c7217f3a4eb1",
           "role": "S5 generic-image/Hartogs recursive dependency: Finiteness of global sections for a proper scheme over a Noetherian ring (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_finrank_sections_eq_finrank_tensorProduct_of_isPullback_residue_of_isFinite.lean",
+          "blob_sha": "5093e42b9f965f02408e97ad9155f6219344016e",
+          "role": "§6.133 equality of section rank and residue tensor-product rank wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Flat_of_comp_of_flat_of_surjective.lean",
@@ -10851,6 +10906,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_isFinite_of_finite_setOf_exists_section_of_isAlgClosed.lean",
           "blob_sha": "e11701970f1425a55d10c555b13beaf8fb4a28ac",
           "role": "§6.132: Finiteness from a finite geometric section set wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_isFinite_schemeKerStr_and_finrank_le_of_isOpenImmersion_torus.lean",
+          "blob_sha": "fd0e1d89cccbdfcc3edb085ce37d697f19974b58",
+          "role": "§6.133 finite scheme-kernel and section-rank bound for an open torus immersion wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_IsIntegral_isIntegrallyClosed_sections_of_forall_isIntegrallyClosed_stalk.lean",
@@ -16311,6 +16371,16 @@
           "path": "Theorems/Thm_ValuationSubring_residueField_charP_of_liesOverPrime.lean",
           "blob_sha": "cff2a9cf5918c498d4695bde801a0605b7f0280a",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_ValuationSubring_residueField_charP_of_liesOverPrime (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_ringKrullDim_le_ringKrullDim_comap_add_trdeg.lean",
+          "blob_sha": "8d301a57e6f21462170d9867e14c9a7bc08c2574",
+          "role": "§6.133 Krull-dimension bound for a valuation-subring comap and transcendence degree wrapper"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_ringKrullDim_le_toENat_trdeg_rat_add_one.lean",
+          "blob_sha": "3db3d6f25bf27d3addd4e4484796f0db6ee21dc1",
+          "role": "§6.133 Krull-dimension bound for an algebraic extension of Q wrapper"
         },
         {
           "path": "Theorems/Thm_ValuationSubring_valuation_sub_lt_one_of_mem_inertiaSubgroupIn.lean",
