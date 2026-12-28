@@ -15176,6 +15176,216 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Proj_basicOpen_mul_eq_basicOpen_awayToSection.lean",
           "blob_sha": "1f28bbd345e0cb56b5970869bcea802e439b3704",
           "role": "S5 §6.118 Proj basic-open support: basic-open product identity for away-to-section localization (proof)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean",
+          "blob_sha": "aff938785ad5defb83a8bac2bac33c4aeded7f27",
+          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean",
+          "blob_sha": "1fc2c719d1163fc6868ef977bfd143029915bd78",
+          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean",
+          "blob_sha": "653ff392c01d5bcabddeddff02b5ef9fca4ffd02",
+          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean",
+          "blob_sha": "cb2f8cdba015ebf121e3779e70b8873d3bf87cd3",
+          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean",
+          "blob_sha": "5c56819c26ef23592cf621cc433207682136b2c2",
+          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean",
+          "blob_sha": "071ba2c1d56885972f23f1b750e46062cbe0a413",
+          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean",
+          "blob_sha": "f401c18d7dcb3a056a1f9fe86194f4de12af93fe",
+          "role": "§6.119 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean",
+          "blob_sha": "63023163e5b836f74cb50fc1914f9ffb9ee67402",
+          "role": "§6.119 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean",
+          "blob_sha": "e83d76367f9c5cdd11492476dbe8f0ea2e80ffdf",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean",
+          "blob_sha": "81201192a693d5104ee79afca93cfbe3d9f61a1e",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean",
+          "blob_sha": "da739f2bb8519d228c5b667c46629584db430823",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean",
+          "blob_sha": "ffd2ff77cc85d3670ea9e4a924388b562bea584a",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean",
+          "blob_sha": "c9eab7d29f28c7a208cbf6a1541d089d52c8ddb6",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean",
+          "blob_sha": "4d100963dbb135edabad5eb954497b582adc6fe2",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean",
+          "blob_sha": "98e92fa6c1ac60e46491191adbafd230211cbac6",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean",
+          "blob_sha": "4611a28f626c0d4fffddd66bd56f8cbc947ffe82",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean",
+          "blob_sha": "f1bbb26ec47a667e6d7b3e1de21abc8878010c7b",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean",
+          "blob_sha": "8ad8f41f0e7f78304fc3bbded9844d5d382ecd67",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "f96b0dc25771f603a96d9644b64e378ec720dd28",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean",
+          "blob_sha": "a15281fbfc332a6a01422ac742ad1c0ddf3373d8",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean",
+          "blob_sha": "f2ee23f3729cee57b16ec11ce1546c2dc75a199b",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean",
+          "blob_sha": "c2a25018e48bd4fc62933ba8a62e63d5982d8a0a",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean",
+          "blob_sha": "8f264272f9e0b5441f45d1edfaa51336ef7aae35",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean",
+          "blob_sha": "c5dc801da59bca99ed50b2ed020677841c87ef7b",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean",
+          "blob_sha": "6d36713a8045c6d285a5011300d557705e6c3052",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean",
+          "blob_sha": "af9e085cb53b716e3e97ac4da3bc000fc9fc10de",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean",
+          "blob_sha": "27813a1397c7a3dcd96ba79c99f7daf8d021911c",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean",
+          "blob_sha": "60b84d1f8e177e149b7276ad356ff87da05610ae",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean",
+          "blob_sha": "ae6a2be685207314d3e506c388a40bb9966a9295",
+          "role": "§6.119 Thm_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean",
+          "blob_sha": "b3dc29bf39a3804b133b502f3f7c758106719335",
+          "role": "§6.119 S_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean",
+          "blob_sha": "3673107fcb5a0aa291e7d8edd07ffb176374486d",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean",
+          "blob_sha": "7a8788942f99b77b18f9a00fc48547eac6d3563b",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean",
+          "blob_sha": "f9d8eb0ff9a3705b4178d1fcae2a1baf183b03ef",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean",
+          "blob_sha": "e750e6b2ef4b05e30db20ba2afa85671586278af",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean",
+          "blob_sha": "2dcdef16c7185537edf829c6a7def5ece1179d93",
+          "role": "§6.119 Thm_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean",
+          "blob_sha": "6006d82e013aef115abc59ec435616a888a4e2a4",
+          "role": "§6.119 S_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_OModulePresheafOfModules.lean",
+          "blob_sha": "25863056ca5c419ca7892b855eb012a5fdad4bed",
+          "role": "§6.119 Def_AlgebraicGeometry_OModulePresheafOfModules.lean"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicGeometry_KaehlerModule.lean",
+          "blob_sha": "ffbc98ebe82fb22f61f8757bcbf6c6ab1849f51c",
+          "role": "§6.119 Def_AlgebraicGeometry_KaehlerModule.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean",
+          "blob_sha": "f16c0f0b4371d7b5027cc8807150176fd293213a",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean",
+          "blob_sha": "1b7390e841da10f4a638779e75c1aac065c1de55",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean",
+          "blob_sha": "b6fa9ba0710b23c7d2bbf386a21e33492dc51e33",
+          "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean",
+          "blob_sha": "fe99cc1493ed6f25606be46a11b287462c57e1fb",
+          "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean"
         }
       ]
     },

@@ -3834,3 +3834,57 @@ These 16 source blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e753
 | `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_comp_projMap_eq.lean` | `44e5d56636375e504066614ce15aea31b54d50ff` | S5 §6.118 Proj composition support: preimage of a basic open under canonical-map/Proj-map composition (proof; uses the Proj basic-open product identity below) |
 | `Theorems/Thm_AlgebraicGeometry_Proj_basicOpen_mul_eq_basicOpen_awayToSection.lean` | `4f94af417dd379b6d3dae4c9f88fd2413d54701a` | S5 §6.118 Proj basic-open support: basic-open product identity for away-to-section localization (theorem wrapper) |
 | `P2M/Sol/S_AlgebraicGeometry_Proj_basicOpen_mul_eq_basicOpen_awayToSection.lean` | `1f28bbd345e0cb56b5970869bcea802e439b3704` | S5 §6.118 Proj basic-open support: basic-open product identity for away-to-section localization (proof) |
+
+
+## 93. Section-ring pullback and invertible-module reconstruction for includeLeft/includeRight (§6.119)
+
+The following 46 paths form the selected dependency graph at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. Forty-two source blobs were newly pinned in §6.119 (20 theorem/solution pairs and two definitions). The pullback frame-on and local-triviality localization theorem/solution pairs were already pinned and are reused, not duplicated. Together they close both direct root imports `GradedOAlgebra.IsSectionRing.exists_algHom_bijective_lift_of_isPullback_includeLeft` and `...`includeRight`.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean` | `aff938785ad5defb83a8bac2bac33c4aeded7f27` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeLeft.lean` | `1fc2c719d1163fc6868ef977bfd143029915bd78` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean` | `653ff392c01d5bcabddeddff02b5ef9fca4ffd02` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_bijective_lift_of_isPullback_includeRight.lean` | `cb2f8cdba015ebf121e3779e70b8873d3bf87cd3` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean` | `5c56819c26ef23592cf621cc433207682136b2c2` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_algHom_apply_eq_pullback_of_isPullback.lean` | `071ba2c1d56885972f23f1b750e46062cbe0a413` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean` | `f401c18d7dcb3a056a1f9fe86194f4de12af93fe` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_isBaseChange_of_apply_eq_pullback_of_flat.lean` | `63023163e5b836f74cb50fc1914f9ffb9ee67402` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean` | `e83d76367f9c5cdd11492476dbe8f0ea2e80ffdf` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_tensorPowAdd_tensorSections.lean` | `81201192a693d5104ee79afca93cfbe3d9f61a1e` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean` | `da739f2bb8519d228c5b667c46629584db430823` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_unitSection.lean` | `ffd2ff77cc85d3670ea9e4a924388b562bea584a` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean` | `c9eab7d29f28c7a208cbf6a1541d089d52c8ddb6` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_app_pullbackTensorPowIso_tensorPowMapIso_baseScalar_smul.lean` | `4d100963dbb135edabad5eb954497b582adc6fe2` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean` | `98e92fa6c1ac60e46491191adbafd230211cbac6` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_map_tensorPowAdd_hom_comp_pullbackTensorPowIso_tensorPowMapIso_hom.lean` | `4611a28f626c0d4fffddd66bd56f8cbc947ffe82` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean` | `f1bbb26ec47a667e6d7b3e1de21abc8878010c7b` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorObjIso_hom_app_pullbackLocalSection_monoidalV2.lean` | `8ad8f41f0e7f78304fc3bbded9844d5d382ecd67` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean` | `f96b0dc25771f603a96d9644b64e378ec720dd28` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_tensorHom_app_tensorSections_monoidalV2.lean` | `a15281fbfc332a6a01422ac742ad1c0ddf3373d8` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean` | `f2ee23f3729cee57b16ec11ce1546c2dc75a199b` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection_monoidalV2.lean` | `c2a25018e48bd4fc62933ba8a62e63d5982d8a0a` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean` | `8f264272f9e0b5441f45d1edfaa51336ef7aae35` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_of_flat.lean` | `c5dc801da59bca99ed50b2ed020677841c87ef7b` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean` | `6d36713a8045c6d285a5011300d557705e6c3052` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_eq_of_forall_map_homOfLE_eq_and_exists_of_compatible.lean` | `af9e085cb53b716e3e97ac4da3bc000fc9fc10de` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean` | `27813a1397c7a3dcd96ba79c99f7daf8d021911c` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensorProduct_linearEquiv_sections_pullback_preimage_of_isAffineOpen.lean` | `60b84d1f8e177e149b7276ad356ff87da05610ae` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean` | `ae6a2be685207314d3e506c388a40bb9966a9295` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_IsSeparated_isAffineOpen_inf_and_exists_eq_sum_mul_of_isAffineOpen.lean` | `b3dc29bf39a3804b133b502f3f7c758106719335` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean` | `3673107fcb5a0aa291e7d8edd07ffb176374486d` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean` | `7a8788942f99b77b18f9a00fc48547eac6d3563b` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean` | `f9d8eb0ff9a3705b4178d1fcae2a1baf183b03ef` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean` | `e750e6b2ef4b05e30db20ba2afa85671586278af` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean` | `2dcdef16c7185537edf829c6a7def5ece1179d93` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_OModulePresheaf_isQuasicoherent_ofModules_of_locallyTrivial.lean` | `6006d82e013aef115abc59ec435616a888a4e2a4` | §6.119 source pin |
+| `Definitions/Def_AlgebraicGeometry_OModulePresheafOfModules.lean` | `25863056ca5c419ca7892b855eb012a5fdad4bed` | §6.119 source pin |
+| `Definitions/Def_AlgebraicGeometry_KaehlerModule.lean` | `ffbc98ebe82fb22f61f8757bcbf6c6ab1849f51c` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean` | `f16c0f0b4371d7b5027cc8807150176fd293213a` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensorPow_monoidalV2.lean` | `1b7390e841da10f4a638779e75c1aac065c1de55` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean` | `b6fa9ba0710b23c7d2bbf386a21e33492dc51e33` | §6.119 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_tensor_monoidalV2.lean` | `fe99cc1493ed6f25606be46a11b287462c57e1fb` | §6.119 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_of_pullback_iso_unit.lean` | `0ebb8f65136d99576d946b2c7f74c97cf0d62476` | reused pre-existing source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_isFrameOn_of_pullback_iso_unit.lean` | `2595127844421eafd474b7bc1a53542a34d59c4a` | reused pre-existing source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_locallyTrivial.lean` | `f376f197ba62576eba9fba91f7d0b03528680e9c` | reused pre-existing source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isLocalization_basicOpen_of_locallyTrivial.lean` | `67d919dc8623745baa93ad6ae17db8119fd76c62` | reused pre-existing source pin |

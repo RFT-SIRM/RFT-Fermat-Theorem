@@ -344,3 +344,12 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Pinned four intermediate Proj composition theorem/solution pairs, the Proj basic-open product identity pair and four GradedOAlgebra/module V2 definitions; reused all lower module/sheaf dependencies already in the registry.
 - Closed the selected direct custom theorem/definition imports for `IsCanonicalToProj_comp_map_eq_comp`; no unsafe declaration tokens were found in the inspected solution bodies.
 - Kept the geometric root's seven other direct theorem imports, remaining section-ring/Proj and invertible-module/RelativePicard descent, and external replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.119)
+
+- Added 42 exact source pins: 20 theorem/solution pairs and two definitions.
+- Closed both direct section-ring pullback imports `includeLeft` and `includeRight`, together with their shared tensor-power, section-linear-equivalence, affine-open and invertible-module dependency graph.
+- Reused two pre-existing theorem/solution pairs: the pullback frame-on helper and locally-trivial basic-open localization; lower Cech/module/Proj/RelativePicard/ExteriorPower/ModulesDet dependencies also remain reused.
+- Inspected the custom imports of all 20 new solution files; all resolve to the new paths or the existing source registry. No `sorry`, `admit` or local `axiom` token was found in the selected proof bodies.
+- Kept five direct theorem imports in the geometric root, the root wrapper/solution itself and the external Lean 4.33.1 replay open.
