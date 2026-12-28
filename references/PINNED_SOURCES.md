@@ -4165,3 +4165,39 @@ Thirty-two exact FLT source blobs (sixteen theorem/solution pairs) are pinned at
 | `P2M/Sol/S_ModularCurve_surjOn_reductionModL_torsion_pow.lean` | `4229203c30eaf495789ef7ac2499220d0ab5a09a` | §6.131 torsion-power reduction surjectivity proof |
 | `Theorems/Thm_ModularCurve_jZeroTorsionFinite.lean` | `8c534487b8c9e88381361c04156030fe9c31842b` | §6.131 finiteness of J-zero torsion wrapper |
 | `P2M/Sol/S_ModularCurve_jZeroTorsionFinite.lean` | `dd95b8114336f8a9e11f6f26d186fb6dcd11555f` | §6.131 J-zero torsion finiteness proof |
+
+
+## 103. Néron-kernel counting, valuation lifting and Frobenius torsion foundations (§6.132)
+
+Twenty-eight exact FLT source blobs (fourteen theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. They cover the direct support layer for the §6.131 joint-zero cardinality estimate and lower-level torsion proof: valuation Krull-dimension, finite geometric-section criterion, base change of the scheme-kernel pair, special-fibre kernel finiteness/rank, open immersion, section-count estimates, valuation-ring residue lift, Hecke action commutation, the J-zero abelian-scheme model bundle, Hopf-algebra torsion structure, finite-flat multiplication, Abel-Jacobi torsion cardinality and the localized DVR. Their own next theorem imports remain explicit open work.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_ValuationSubring_krullDimLE_one_of_isAlgebraic_rat.lean` | `3db3d6f25bf27d3addd4e4484796f0db6ee21dc1` | Krull-dimension bound for algebraic extensions of Q wrapper |
+| `P2M/Sol/S_ValuationSubring_krullDimLE_one_of_isAlgebraic_rat.lean` | `197ecdca4af0a98094cf0662b03595e2200899c5` | Krull-dimension bound proof |
+| `Theorems/Thm_AlgebraicGeometry_isFinite_of_finite_setOf_exists_section_of_isAlgClosed.lean` | `e11701970f1425a55d10c555b13beaf8fb4a28ac` | Finiteness from a finite geometric section set wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_isFinite_of_finite_setOf_exists_section_of_isAlgClosed.lean` | `ede2f7663099763f5d577dd0fbd9379513c451a5` | Finiteness from finite geometric sections proof |
+| `Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isPullback_schemeKer_kerPairLaw_baseChange.lean` | `29bbea6237f19ed68757d1edbc6a0d19dc8129c7` | Base-change pullback identification for the scheme-kernel pair wrapper |
+| `P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_isPullback_schemeKer_kerPairLaw_baseChange.lean` | `d7b2751fadb3d038f543b2fb2506b887d81f0ade` | Base-change pullback identification proof |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_isFinite_schemeKerStr_kerPairLaw_special_and_finrank_le.lean` | `d77b21e57fd1f5a10d131b3d1beb3472f3243581` | Finiteness and special-fibre rank bound for the Néron scheme-kernel wrapper |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_isFinite_schemeKerStr_kerPairLaw_special_and_finrank_le.lean` | `100b7520bb7dbed659ba277bd269b8a4d86afb5e` | Finiteness and special-fibre rank proof for the Néron scheme-kernel |
+| `Theorems/Thm_AlgebraicGeometry_isOpenImmersion_of_isClosedImmersion_of_isReduced_of_finite_index.lean` | `4e16168e1ea56039d5fcabc73eb491a2224a290c` | Open immersion from closed immersion and finite index wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_isOpenImmersion_of_isClosedImmersion_of_isReduced_of_finite_index.lean` | `129eb3a417318eb620266ad24bfba3e84d341dfc` | Reduced finite-index closed-immersion argument |
+| `Theorems/Thm_AlgebraicGeometry_finite_and_natCard_sections_le_of_finrank_specialFibre_le.lean` | `c1cd6a0da83a3aac584e631f26ead07bf9352f31` | Finite section-count bound from special-fibre rank wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_finite_and_natCard_sections_le_of_finrank_specialFibre_le.lean` | `aa91ea06f94d4c090186bc89b68b6d29b5e6a8a7` | Finite section-count bound from special-fibre rank proof |
+| `Theorems/Thm_AlgebraicGeometry_SchemeHomOver_eq_of_isSeparated_of_valuationRing_of_fst_eq.lean` | `b32b1591c84e9ede83faef1a167828378791f82c` | Uniqueness over a valuation ring for a separated target wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_SchemeHomOver_eq_of_isSeparated_of_valuationRing_of_fst_eq.lean` | `2e8c63fa080e51a6d0a5e03d36edb95c798c21ba` | Separated-target uniqueness over a valuation ring proof |
+| `Theorems/Thm_ModularCurve_smulCommClass_JZero_of_heckeOperatorsCommuteBar.lean` | `e035c34ce17e89b355940029b3b8b36542d4a0d5` | Hecke-operator commutation action on J-zero points wrapper |
+| `P2M/Sol/S_ModularCurve_smulCommClass_JZero_of_heckeOperatorsCommuteBar.lean` | `fcc0d79c8bc3c1194274d36f5307cf3d25f00873` | Hecke action commutation proof |
+| `Theorems/Thm_ModularCurve_exists_abelianSchemePropertyBundle_model_jZero.lean` | `2cf22e7130b0b930405f5b17c97439ecdac95462` | Abelian-scheme property bundle for the J-zero model wrapper |
+| `P2M/Sol/S_ModularCurve_exists_abelianSchemePropertyBundle_model_jZero.lean` | `30860e585a076c0bc484bda0b7d8c42143b61b44` | Abelian-scheme property bundle construction for the J-zero model |
+| `Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_torsion_of_isFinite_of_flat_schemeNsmul.lean` | `9aec3a8fbf677d8b1ccff0b3618a8efa8523f1a6` | Hopf-algebra torsion structure for finite flat scheme multiplication wrapper |
+| `P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_torsion_of_isFinite_of_flat_schemeNsmul.lean` | `61d8681c56c4e977ac33d774c20cc6448372a3b8` | Hopf-algebra torsion structure proof |
+| `Theorems/Thm_ModularCurve_isFinite_and_flat_schemeNsmul_pow_of_jZeroC_points.lean` | `60d81060cf1f87b996a2e39440e60f1bb3d6cf5d` | Finite-flat scheme multiplication by a prime power on J-zero points wrapper |
+| `P2M/Sol/S_ModularCurve_isFinite_and_flat_schemeNsmul_pow_of_jZeroC_points.lean` | `5dc5ae71c0b698e58397abb1207290a7b7502c2f` | Finite-flat scheme multiplication proof |
+| `Theorems/Thm_ValuationRing_exists_algHom_lift_residue_of_finite_flat.lean` | `f7853f0fc932aac73c765fc16c3e5dbd9b7bc326` | Lift from residue field through a finite flat algebra wrapper |
+| `P2M/Sol/S_ValuationRing_exists_algHom_lift_residue_of_finite_flat.lean` | `d3fe1e1a55164be8087405ef8f43d3a8207849d5` | Finite-flat residue-field algebra lift proof |
+| `Theorems/Thm_ModularCurve_JZero_exists_abelJacobiCard.lean` | `7af6e702941c4690e9da314ce89a853f176b107d` | Cardinality of J-zero torsion via Abel-Jacobi wrapper |
+| `P2M/Sol/S_ModularCurve_JZero_exists_abelJacobiCard.lean` | `182f5e83d940a2732a69922597af9050b377168d` | Abel-Jacobi torsion-cardinality proof |
+| `Theorems/Thm_GaloisRep_isDiscreteValuationRing_ratLocalizedAt.lean` | `c172ab2c9e62cdde46095e047da8660d912080c9` | Discrete valuation ring at a rational prime localization wrapper |
+| `P2M/Sol/S_GaloisRep_isDiscreteValuationRing_ratLocalizedAt.lean` | `b5ffcb4aaa6550de72c2c8977734410e7a7b4c89` | DVR structure at a rational prime localization proof |

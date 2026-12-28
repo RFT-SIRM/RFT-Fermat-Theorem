@@ -3008,6 +3008,11 @@
           "role": "§6.131 finite section count bound on closed points proof"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_finite_and_natCard_sections_le_of_finrank_specialFibre_le.lean",
+          "blob_sha": "aa91ea06f94d4c090186bc89b68b6d29b5e6a8a7",
+          "role": "§6.132: Finite section-count bound from special-fibre rank proof"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_finite_appTop_of_isProper_of_isNoetherianRing.lean",
           "blob_sha": "ac03f9c78e5ba93f99a72daaa1c8d247a3e29d6f",
           "role": "S5 generic-image/Hartogs recursive dependency: Finiteness of global sections for a proper scheme over a Noetherian ring (proof)"
@@ -3193,6 +3198,11 @@
           "role": "S5 proper-flat dependency: closed immersion descends to a finite subalgebra pullback (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_isFinite_of_finite_setOf_exists_section_of_isAlgClosed.lean",
+          "blob_sha": "ede2f7663099763f5d577dd0fbd9379513c451a5",
+          "role": "§6.132: Finiteness from finite geometric sections proof"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_IsIntegral_isIntegrallyClosed_sections_of_forall_isIntegrallyClosed_stalk.lean",
           "blob_sha": "f3f5c0e39c4d11f67fbca5890225ab932f45ed42",
           "role": "S5 generic-image/Hartogs recursive dependency: Integrally closed affine sections from integrally closed stalks on an integral scheme (proof)"
@@ -3226,6 +3236,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_isOpen_irreducibleComponent_of_isDomain_stalk.lean",
           "blob_sha": "f445e4835ac93da81762dfebccc693ef7e5f4bfe",
           "role": "S5 proof of the irreducible-component openness result"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_isOpenImmersion_of_isClosedImmersion_of_isReduced_of_finite_index.lean",
+          "blob_sha": "129eb3a417318eb620266ad24bfba3e84d341dfc",
+          "role": "§6.132: Reduced finite-index closed-immersion argument"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_isOpenImmersion_of_locallyQuasiFinite_of_isIntegrallyClosed_stalk_of_denseRange.lean",
@@ -4413,6 +4428,11 @@
           "role": "S5 solution module: AlgebraicGeometry_Scheme_TwoAffineOpenCover_sectionsOf_isInvertible_projective_finite_finrank"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SchemeHomOver_eq_of_isSeparated_of_valuationRing_of_fst_eq.lean",
+          "blob_sha": "2e8c63fa080e51a6d0a5e03d36edb95c798c21ba",
+          "role": "§6.132: Separated-target uniqueness over a valuation ring proof"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_SchemeHomOver_ext_of_forall_algebraicClosure_point_of_isReduced_of_flat.lean",
           "blob_sha": "e224eefd059df30138fdfb42a36748a73acf64fa",
           "role": "Extensionality of scheme morphisms from algebraically closed geometric points under flatness/reducedness (proof module)"
@@ -4808,6 +4828,11 @@
           "role": "inspected source"
         },
         {
+          "path": "P2M/Sol/S_GaloisRep_isDiscreteValuationRing_ratLocalizedAt.lean",
+          "blob_sha": "b5ffcb4aaa6550de72c2c8977734410e7a7b4c89",
+          "role": "§6.132: DVR structure at a rational prime localization proof"
+        },
+        {
           "path": "P2M/Sol/S_GaloisRep_isFractionRing_ratLocalizedAt.lean",
           "blob_sha": "be2727b375e71dba25bd7fe2a1870524e21fe27b",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_GaloisRep_isFractionRing_ratLocalizedAt (proof module)"
@@ -4933,6 +4958,11 @@
           "role": "S5 proof of finite-part Hopf algebra"
         },
         {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_torsion_of_isFinite_of_flat_schemeNsmul.lean",
+          "blob_sha": "61d8681c56c4e977ac33d774c20cc6448372a3b8",
+          "role": "§6.132: Hopf-algebra torsion structure proof"
+        },
+        {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_isGreatest_opens_difference_extension_of_dense.lean",
           "blob_sha": "5549e3e658d61a3b130e8529ed010ce510716a6e",
           "role": "S5 overlap dependency: greatest open diagonal-difference extension on a dense locus (proof)"
@@ -4961,6 +4991,11 @@
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_irreducibleSpace_range_eq_connectedComponent_finiteIndex.lean",
           "blob_sha": "6db04898e3b97021bdf190b36973058bb82a4e4b",
           "role": "S5 component subgroup dependency: finite-index irreducible-component subgroup as an open immersion (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_isPullback_schemeKer_kerPairLaw_baseChange.lean",
+          "blob_sha": "d7b2751fadb3d038f543b2fb2506b887d81f0ade",
+          "role": "§6.132: Base-change pullback identification proof"
         },
         {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_opens_diagonal_difference_extension_of_forall_ringKrullDim_le_one.lean",
@@ -6283,6 +6318,11 @@
           "role": "S5 Abel–Jacobi converse recursive dependency: Eventual slash-norm bound for the inverse integral coefficient function (proof)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_exists_abelianSchemePropertyBundle_model_jZero.lean",
+          "blob_sha": "30860e585a076c0bc484bda0b7d8c42143b61b44",
+          "role": "§6.132: Abelian-scheme property bundle construction for the J-zero model"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_exists_addMonoidHom_exp_eq_of_norm_eq_one_of_trace_sq_le_four.lean",
           "blob_sha": "17afa5ff969f0d99315bcca2481e53f4395943da",
           "role": "S5 Abel–Jacobi recursive dependency: ModularCurve exists addMonoidHom exp eq of norm eq one of trace sq le four (proof)"
@@ -6948,6 +6988,11 @@
           "role": "S5 Abel–Jacobi converse direct dependency: cusp valuation criterion (proof)"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_isFinite_and_flat_schemeNsmul_pow_of_jZeroC_points.lean",
+          "blob_sha": "5dc5ae71c0b698e58397abb1207290a7b7502c2f",
+          "role": "§6.132: Finite-flat scheme multiplication proof"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_isIntegral_adjoin_coeffEmb_jq_of_forall_isBoundedUnder_realize.lean",
           "blob_sha": "69a8c6351e359e8dd9b438acada88538b22d4279",
           "role": "S5 complex-place point-identification support: bounded realization implies algebraic integrality over the j-adjunction"
@@ -7026,6 +7071,11 @@
           "path": "P2M/Sol/S_ModularCurve_JZero_divisible.lean",
           "blob_sha": "f9f85760148e243fa22f1e1c5865adcf7deef091",
           "role": "S5 Frobenius norm-pushforward dependency: Pic0/Hecke/period-lattice route to divisibility (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZero_exists_abelJacobiCard.lean",
+          "blob_sha": "182f5e83d940a2732a69922597af9050b377168d",
+          "role": "§6.132: Abel-Jacobi torsion-cardinality proof"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_jZero_zsmul_surjective.lean",
@@ -7141,6 +7191,11 @@
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean",
           "blob_sha": "4caa41c66c3a5a39b153966d5d786e4802a83925",
           "role": "S5 proof of nonzero lower-level torsion"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_isFinite_schemeKerStr_kerPairLaw_special_and_finrank_le.lean",
+          "blob_sha": "100b7520bb7dbed659ba277bd269b8a4d86afb5e",
+          "role": "§6.132: Finiteness and special-fibre rank proof for the Néron scheme-kernel"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_LevelData_reductionModL_smul_eq_ptsSp_symm_schemeHomOverComp.lean",
@@ -7781,6 +7836,11 @@
           "path": "P2M/Sol/S_ModularCurve_separable_cosetTwoVarPoly.lean",
           "blob_sha": "7c0b1782a95d4bfc2baf8d61478ead420fb5575e",
           "role": "S5 special-fibre separability dependency: ModularCurve_separable_cosetTwoVarPoly (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_smulCommClass_JZero_of_heckeOperatorsCommuteBar.lean",
+          "blob_sha": "fcc0d79c8bc3c1194274d36f5307cf3d25f00873",
+          "role": "§6.132: Hecke action commutation proof"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_ssCountFormula_eq_genus.lean",
@@ -8563,6 +8623,11 @@
           "role": "S5 Abel–Jacobi fibre support: unfolds orbit representatives, stabilizers and residue transport"
         },
         {
+          "path": "P2M/Sol/S_ValuationRing_exists_algHom_lift_residue_of_finite_flat.lean",
+          "blob_sha": "d3fe1e1a55164be8087405ef8f43d3a8207849d5",
+          "role": "§6.132: Finite-flat residue-field algebra lift proof"
+        },
+        {
           "path": "P2M/Sol/S_ValuationSubring_addMonoidAlgebra_algHom_apply_mem_of_isOfFinAddOrder.lean",
           "blob_sha": "40ea2a175bf4f244e8d907072ca59e445ec1c0f6",
           "role": "Valuation control for finite-additive-order monoid-algebra characters (proof module)"
@@ -8641,6 +8706,11 @@
           "path": "P2M/Sol/S_ValuationSubring_isPGroup_of_forall_mem_iff_smul_sub_mem_sq.lean",
           "blob_sha": "f67f790e1334e09f3ad917de60cbf80fdae46d9e",
           "role": "First filtration layer p-group proof"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_krullDimLE_one_of_isAlgebraic_rat.lean",
+          "blob_sha": "197ecdca4af0a98094cf0662b03595e2200899c5",
+          "role": "§6.132: Krull-dimension bound proof"
         },
         {
           "path": "P2M/Sol/S_ValuationSubring_mem_inertiaSubgroupIn_of_valuation_sub_lt_one.lean",
@@ -10588,6 +10658,11 @@
           "role": "§6.131 finite section count bound on closed points wrapper"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_finite_and_natCard_sections_le_of_finrank_specialFibre_le.lean",
+          "blob_sha": "c1cd6a0da83a3aac584e631f26ead07bf9352f31",
+          "role": "§6.132: Finite section-count bound from special-fibre rank wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_finite_appTop_of_isProper_of_isNoetherianRing.lean",
           "blob_sha": "6d7e01881a86f8273f6dc2bdd1f4c7217f3a4eb1",
           "role": "S5 generic-image/Hartogs recursive dependency: Finiteness of global sections for a proper scheme over a Noetherian ring (theorem wrapper)"
@@ -10773,6 +10848,11 @@
           "role": "S5 proper-flat dependency: closed immersion descends to a finite subalgebra pullback (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_isFinite_of_finite_setOf_exists_section_of_isAlgClosed.lean",
+          "blob_sha": "e11701970f1425a55d10c555b13beaf8fb4a28ac",
+          "role": "§6.132: Finiteness from a finite geometric section set wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_IsIntegral_isIntegrallyClosed_sections_of_forall_isIntegrallyClosed_stalk.lean",
           "blob_sha": "0255e57e03cf6cd7dc7ba56bb6dce220bae6709b",
           "role": "S5 generic-image/Hartogs recursive dependency: Integrally closed affine sections from integrally closed stalks on an integral scheme (theorem wrapper)"
@@ -10806,6 +10886,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_isOpen_irreducibleComponent_of_isDomain_stalk.lean",
           "blob_sha": "431b60525bc914863b418d51369585edcffa03fc",
           "role": "S5 openness of irreducible components from domain stalks"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_isOpenImmersion_of_isClosedImmersion_of_isReduced_of_finite_index.lean",
+          "blob_sha": "4e16168e1ea56039d5fcabc73eb491a2224a290c",
+          "role": "§6.132: Open immersion from closed immersion and finite index wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_isOpenImmersion_of_locallyQuasiFinite_of_isIntegrallyClosed_stalk_of_denseRange.lean",
@@ -11993,6 +12078,11 @@
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_TwoAffineOpenCover_sectionsOf_isInvertible_projective_finite_finrank"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_SchemeHomOver_eq_of_isSeparated_of_valuationRing_of_fst_eq.lean",
+          "blob_sha": "b32b1591c84e9ede83faef1a167828378791f82c",
+          "role": "§6.132: Uniqueness over a valuation ring for a separated target wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_SchemeHomOver_ext_of_forall_algebraicClosure_point_of_isReduced_of_flat.lean",
           "blob_sha": "9d9e05eaf2d09807a97ace905ef12388e9d48d1f",
           "role": "Extensionality of scheme morphisms from algebraically closed geometric points under flatness/reducedness (theorem wrapper)"
@@ -12338,6 +12428,11 @@
           "role": "S5 conversion to pinned new-at trace package"
         },
         {
+          "path": "Theorems/Thm_GaloisRep_isDiscreteValuationRing_ratLocalizedAt.lean",
+          "blob_sha": "c172ab2c9e62cdde46095e047da8660d912080c9",
+          "role": "§6.132: Discrete valuation ring at a rational prime localization wrapper"
+        },
+        {
           "path": "Theorems/Thm_GaloisRep_isFractionRing_ratLocalizedAt.lean",
           "blob_sha": "0ab7a785bd55dd2a65bb61a3b7d125d508199f51",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_GaloisRep_isFractionRing_ratLocalizedAt (theorem wrapper)"
@@ -12463,6 +12558,11 @@
           "role": "S5 Hopf algebra for finite part of special fibre"
         },
         {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_hopfAlgebra_torsion_of_isFinite_of_flat_schemeNsmul.lean",
+          "blob_sha": "9aec3a8fbf677d8b1ccff0b3618a8efa8523f1a6",
+          "role": "§6.132: Hopf-algebra torsion structure for finite flat scheme multiplication wrapper"
+        },
+        {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isGreatest_opens_difference_extension_of_dense.lean",
           "blob_sha": "04afc2416c181bf702f7f4a1421ca93ff6a9add0",
           "role": "S5 overlap dependency: greatest open diagonal-difference extension on a dense locus (wrapper)"
@@ -12491,6 +12591,11 @@
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_irreducibleSpace_range_eq_connectedComponent_finiteIndex.lean",
           "blob_sha": "ddb82909c0baf4553a3e77663b0f95787cdee97d",
           "role": "S5 component subgroup dependency: finite-index irreducible-component subgroup as an open immersion (wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isPullback_schemeKer_kerPairLaw_baseChange.lean",
+          "blob_sha": "29bbea6237f19ed68757d1edbc6a0d19dc8129c7",
+          "role": "§6.132: Base-change pullback identification for the scheme-kernel pair wrapper"
         },
         {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_opens_diagonal_difference_extension_of_forall_ringKrullDim_le_one.lean",
@@ -13813,6 +13918,11 @@
           "role": "S5 Abel–Jacobi converse recursive dependency: Eventual slash-norm bound for the inverse integral coefficient function (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_exists_abelianSchemePropertyBundle_model_jZero.lean",
+          "blob_sha": "2cf22e7130b0b930405f5b17c97439ecdac95462",
+          "role": "§6.132: Abelian-scheme property bundle for the J-zero model wrapper"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_exists_addMonoidHom_exp_eq_of_norm_eq_one_of_trace_sq_le_four.lean",
           "blob_sha": "48967b9fdfdb5c048ffd55ca855057bb08be7a85",
           "role": "S5 Abel–Jacobi recursive dependency: ModularCurve exists addMonoidHom exp eq of norm eq one of trace sq le four (theorem wrapper)"
@@ -14478,6 +14588,11 @@
           "role": "S5 Abel–Jacobi converse direct dependency: cusp valuation criterion (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_isFinite_and_flat_schemeNsmul_pow_of_jZeroC_points.lean",
+          "blob_sha": "60d81060cf1f87b996a2e39440e60f1bb3d6cf5d",
+          "role": "§6.132: Finite-flat scheme multiplication by a prime power on J-zero points wrapper"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_isIntegral_adjoin_coeffEmb_jq_of_forall_isBoundedUnder_realize.lean",
           "blob_sha": "8bf1270144fdbcd2642cd6c8f87e5687962a56d3",
           "role": "S5 complex-place point-identification support: theorem wrapper turning bounded realization into integrality over the j-adjunction"
@@ -14556,6 +14671,11 @@
           "path": "Theorems/Thm_ModularCurve_JZero_divisible.lean",
           "blob_sha": "b4b8207d4a9ba123cfa162f7bdf9e0bcb9a2f0de",
           "role": "S5 Frobenius norm-pushforward dependency: divisibility of the JZero group (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZero_exists_abelJacobiCard.lean",
+          "blob_sha": "7af6e702941c4690e9da314ce89a853f176b107d",
+          "role": "§6.132: Cardinality of J-zero torsion via Abel-Jacobi wrapper"
         },
         {
           "path": "Theorems/Thm_ModularCurve_jZero_zsmul_surjective.lean",
@@ -14671,6 +14791,11 @@
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_heckeTorsion_ne_bot_of_mem_finPts_of_not_mem_toricPts.lean",
           "blob_sha": "5ce86127d5ce666115157f63010f446eebc9eae6",
           "role": "S5 nonzero lower-level Hecke torsion from finite non-toric point"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_isFinite_schemeKerStr_kerPairLaw_special_and_finrank_le.lean",
+          "blob_sha": "d77b21e57fd1f5a10d131b3d1beb3472f3243581",
+          "role": "§6.132: Finiteness and special-fibre rank bound for the Néron scheme-kernel wrapper"
         },
         {
           "path": "Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_LevelData_reductionModL_smul_eq_ptsSp_symm_schemeHomOverComp.lean",
@@ -15296,6 +15421,11 @@
           "path": "Theorems/Thm_ModularCurve_separable_cosetTwoVarPoly.lean",
           "blob_sha": "e279eaaeaccdca975ca6f837fe6648742aede043",
           "role": "S5 special-fibre separability dependency: ModularCurve_separable_cosetTwoVarPoly (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_smulCommClass_JZero_of_heckeOperatorsCommuteBar.lean",
+          "blob_sha": "e035c34ce17e89b355940029b3b8b36542d4a0d5",
+          "role": "§6.132: Hecke-operator commutation action on J-zero points wrapper"
         },
         {
           "path": "Theorems/Thm_ModularCurve_ssCountFormula_eq_genus.lean",
@@ -16078,6 +16208,11 @@
           "role": "S5 Abel–Jacobi fibre support: reduces Gamma0 orbit-residue sums to the level-one residue theorem"
         },
         {
+          "path": "Theorems/Thm_ValuationRing_exists_algHom_lift_residue_of_finite_flat.lean",
+          "blob_sha": "f7853f0fc932aac73c765fc16c3e5dbd9b7bc326",
+          "role": "§6.132: Lift from residue field through a finite flat algebra wrapper"
+        },
+        {
           "path": "Theorems/Thm_ValuationSubring_addMonoidAlgebra_algHom_apply_mem_of_isOfFinAddOrder.lean",
           "blob_sha": "33f753357cb010f6b7453dda2604073321e2b50f",
           "role": "Valuation control for finite-additive-order monoid-algebra characters (theorem wrapper)"
@@ -16156,6 +16291,11 @@
           "path": "Theorems/Thm_ValuationSubring_isPGroup_of_forall_mem_iff_smul_sub_mem_sq.lean",
           "blob_sha": "a72247cc95bec8dddbae6eb57b7591c2340ccf08",
           "role": "p-group criterion wrapper"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_krullDimLE_one_of_isAlgebraic_rat.lean",
+          "blob_sha": "3db3d6f25bf27d3addd4e4484796f0db6ee21dc1",
+          "role": "§6.132: Krull-dimension bound for algebraic extensions of Q wrapper"
         },
         {
           "path": "Theorems/Thm_ValuationSubring_mem_inertiaSubgroupIn_of_valuation_sub_lt_one.lean",

@@ -71,3 +71,8 @@ The Frobenius norm-homomorphism/pushforward theorem proof body is now reviewed a
 ## Current S5 state after §6.131 — 28 December 2026
 
 The joint-zero abq-fibre/toric-kernel argument and both lower-level torsion routes now have their selected root and immediate helper source-import layers pinned. §6.131 adds **16 theorem/solution pairs (32 files)**: four root/support pairs and twelve direct-import helpers. Registry counts are now **3,274** external FLT source pins, **2,992** unique S5 source paths and **115** Mathlib file pins. The selected roots' direct custom imports resolve to the immutable source registry. Fourteen lower theorem dependencies below the support layer remain open and are listed in `data/audit-status.json` / `docs/NEXT_SESSION.md`. This is not full transitive closure and not the external Lean 4.33.1 replay. S5 remains `PARTIALLY_SOURCE_AUDITED`.
+
+
+## Current S5 state after §6.132 — 28 December 2026
+
+§6.132 adds **14 theorem/solution pairs (28 files)** beneath the §6.131 joint-zero/torsion support layer. Registry counts are now **3,302** external FLT source pins, **3,020** unique S5 source paths and **115** Mathlib file pins. The new source layer covers valuation Krull-dimension, geometric-section finiteness, scheme-kernel base change and special-fibre rank, open immersion, section-count estimates, valuation-ring residue lifting, Hecke action commutation, the J-zero abelian-scheme bundle, Hopf torsion, finite-flat scheme multiplication, Abel-Jacobi torsion cardinality and the localized DVR. Twenty-five lower theorem imports remain explicitly open in `data/audit-status.json`. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.

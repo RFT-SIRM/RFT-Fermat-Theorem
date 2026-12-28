@@ -448,3 +448,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Verified wrapper/solution SHAs at the immutable upstream FLT snapshot and checked the selected 32 files for `sorry`, `admit`, `axiom` and `unsafe` tokens; none were found.
 - Confirmed the root proof compares the finite joint-zero locus upper bound with the toric subgroup lower bound to force a nonzero abq-fibre for points outside `toricPts`.
 - Fourteen lower theorem dependencies of these support proofs remain explicit open items. §6.131 closes the selected source-import layer only; external Lean 4.33.1 replay remains NOT_RUN.
+
+
+### S5 Néron-kernel and Frobenius torsion foundation pins — 28 December 2026 (§6.132)
+
+- Added 28 exact source pins for fourteen theorem/solution pairs beneath the §6.131 joint-zero/torsion branch.
+- The selected layer covers the valuation Krull-dimension helper, finite geometric-section criterion, scheme-kernel base change, special-fibre kernel finiteness/rank, open-immersion and section-count estimates, valuation-ring residue lift, Hecke action commutation, J-zero model bundle, Hopf torsion structure, finite-flat multiplication, Abel-Jacobi torsion cardinality and localized DVR.
+- Selected wrapper/solution blobs match the immutable upstream snapshot; source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+- Twenty-five lower theorem imports remain explicit open obligations. This is source pinning, not transitive closure or external Lean 4.33.1 replay.
