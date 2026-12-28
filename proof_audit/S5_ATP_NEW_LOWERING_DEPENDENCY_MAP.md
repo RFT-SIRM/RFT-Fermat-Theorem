@@ -1725,3 +1725,14 @@ The relative-group-law proof uses the already-pinned kernel definition and the n
 The selected Amitsur section-existence chain now has exact source pins for the root theorem/solution, five helper theorem/solution pairs and five supporting definitions (17 entries). It assumes a short-exact sequence of fppf abelian sheaves terminating in the constant ℤ sheaf, plus the explicit Amitsur-triviality condition over all faithfully-flat finite-presentation ℤ-algebras. Under those hypotheses the proof produces a global splitting section.
 
 The helper chain covers finite fppf-cover refinement, finite-product sheaf bijectivity, singleton product-Spec precoverage, unique section descent from the two Amitsur cofaces, and the Spec Z unit-section extension. The supporting definitions cover tensor cofaces, Amitsur triviality, Fppf Kummer Prop. 17, fppf cohomology LES and Gm representability. The selected direct custom imports are closed. This does not establish Amitsur triviality in general or close the separate cocycle/module/Picard descent branch.
+
+
+## 39. Faithfully-flat DescentCofaces cocycle/coboundary source chain (§6.113)
+
+The selected algebraic descent theorem `Algebra.DescentCofaces.exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary` now has ten exact theorem/solution pairs pinned (20 source blobs), reusing the previously pinned `Def_Algebra_DescentCofaces` definition.
+
+Its root hypotheses are p ≠ 0, faithful flatness of A over ℤ, and an additive coface-cocycle identity for a locally constant ZMod p-valued function on `PrimeSpectrum (R₂ ℤ A)`. Its output constructs a finite, flat, formally unramified ℤ-algebra B and an algebra equivalence after base change; the existence of a ring map B → ℤ is equivalent to the cocycle being a coboundary on `PrimeSpectrum A`.
+
+The source graph contains four PrimeSpectrum pairs: locally constant fibre ↔ complete orthogonal idempotent correspondences, additive coface maps to the idempotent convolution identity, and the subtraction criterion. Two Module.FaithfullyFlat pairs construct the equalizer submodule as a base change and reconstruct the complete orthogonal idempotents. Their remaining support pairs are the descent-datum equalizer-locus base-change theorem, the formally-unramified integer-point criterion and the NumberField rank-one theorem. The selected solution files have exact SHA matches at the pinned external commit; their direct custom imports resolve to this set or the already pinned DescentCofaces definition. No `sorry`, `admit` or local `axiom` token was found in the ten solution bodies.
+
+This closes only the selected algebraic coface/coboundary direct-import boundary. The larger geometric faithfully-flat descent consumer, module/line-bundle/Picard descent, general fppf sheaf descent, relative-group-law open-overlap/cocycle gluing, deeper Mathlib transitive foundations and external Lean 4.33.1 replay remain open. S5 remains PARTIALLY_SOURCE_AUDITED.

@@ -296,3 +296,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Covered finite fppf-cover refinement, finite-product sheaf bijectivity, singleton product-Spec precoverage, faithfully-flat Amitsur equalizer/unique section and the Spec ℤ unit-section helper.
 - Recorded the exact hypothesis boundary: the section-existence result assumes Amitsur triviality for the kernel sheaf over all faithfully-flat finite-presentation ℤ-algebras; the proof source closure does not establish that hypothesis in general.
 - Kept other faithfully-flat cocycle/module/Picard descent, general fppf sheaf descent, relative-group-law chart gluing and external Lean replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.113)
+
+- Added ten theorem-wrapper/solution pairs (20 exact pins) for the faithfully-flat DescentCofaces cocycle/coboundary criterion.
+- Closed the selected direct dependency graph through PrimeSpectrum fibre/idempotent correspondences, faithfully-flat equalizer/base-change, formally-unramified integer points and the NumberField rank-one support; reused the already pinned DescentCofaces definition.
+- Inspected all ten solution bodies at the exact upstream snapshot; no `sorry`, `admit` or local `axiom` declaration was found.
+- Kept the larger geometric faithfully-flat module/line-bundle/Picard descent consumers, general fppf descent, relative-group-law chart gluing, deeper Mathlib transitive foundations and external Lean 4.33.1 replay open.

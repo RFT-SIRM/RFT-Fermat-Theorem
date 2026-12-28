@@ -10,7 +10,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 1. Inspect live branch HEAD and latest Actions runs.
 2. Read README.md, CURRENT_STATUS.md, ROADMAP.md and this handoff.
 3. Open exact pinned external source files before making mathematical claims.
-4. §§6.110–6.112 close the selected fppf action/kernel-pair quotient, commutative relative-group-law section sheaf, and the Amitsur-triviality section-existence direct-import graph. The Amitsur theorem remains conditional on its stated triviality hypothesis; next address other faithfully-flat cocycle/module/Picard descent consumers, then full relative-group-law open-overlap/cocycle chart gluing, deeper Mathlib transitive foundations, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature comparison and external Lean replay.
+4. §§6.110–6.113 close the selected fppf action/kernel-pair quotient, commutative relative-group-law section sheaf, Amitsur-triviality section-existence graph, and one faithfully-flat DescentCofaces cocycle/coboundary slice. The Amitsur theorem remains conditional on its stated triviality hypothesis; next address the larger geometric faithfully-flat module/line-bundle/Picard descent consumers, then full relative-group-law open-overlap/cocycle chart gluing, deeper Mathlib transitive foundations, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature comparison and external Lean replay.
 5. Inspect the exact diff before each source update.
 
 ## Verified foundation
@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.112: `f4f95cb199a9a5f943d8050760cb50ba83553ef8`, Actions run [52259584324](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52259584324) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
+- Last verified green baseline before §6.113: `fd99afdbef0261dea258a6828fe13471fe565102`, Actions run [52260738283](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52260738283) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -233,3 +233,12 @@ Section 6.112 pins the root section-existence theorem, five theorem/solution hel
 ## S5 fppf Amitsur-triviality section-existence source chain (§6.112)
 
 Seventeen exact source pins now close the selected `exists_section_of_fppfAmitsurTrivial` direct import chain: the root theorem/solution; the finite-cover refinement, finite-product fppf sheaf bijectivity, singleton product-Spec precoverage, faithfully-flat Amitsur equalizer/unique-section and Spec ℤ unit-section helper theorem/solution pairs; and the FppfKummerProp17, FppfAmitsurTrivial, DescentCofaces, FppfCohomologyLES and FppfGmRepresentable definitions. The root result assumes a short-exact sequence of fppf abelian sheaves ending in the constant ℤ sheaf and Amitsur triviality on all faithfully-flat finite-presentation ℤ-algebras; under that hypothesis it constructs a splitting section. The selected direct custom theorem/definition imports are closed. This does not prove the Amitsur-triviality hypothesis in general or close other faithfully-flat cocycle/module/Picard descent consumers.
+
+
+## 39. Faithfully-flat DescentCofaces cocycle/coboundary criterion (§6.113)
+
+Section 6.113 adds ten theorem/solution pairs (20 exact source pins) for `Algebra.DescentCofaces.exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary`. Under p ≠ 0, faithful flatness of A over ℤ and the stated locally constant ZMod p coface-cocycle condition on `PrimeSpectrum (R₂ ℤ A)`, the theorem constructs a finite, flat, formally unramified ℤ-algebra B and characterizes the existence of a ring map B → ℤ by whether the cocycle is a coboundary on `PrimeSpectrum A`.
+
+The selected direct import graph covers four PrimeSpectrum fibre/idempotent helpers, two faithfully-flat Module helpers, an equalizer-locus base-change theorem, a formally-unramified integer-point criterion and the NumberField rank-one support. All 20 blobs are pinned at the exact external snapshot; the pre-existing `Def_Algebra_DescentCofaces` pin is reused. No unsafe declaration tokens were found in the ten inspected solution bodies. This is source inspection, not an external Lean 4.33.1 replay.
+
+Next inspect the larger geometric `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle` consumer and its line-bundle/Picard dependencies. Do not mark the whole module/line-bundle descent branch closed based on this algebraic coface criterion. S5 remains PARTIALLY_SOURCE_AUDITED.

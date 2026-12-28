@@ -3731,3 +3731,31 @@ All seventeen source entries below are from anthropics/fermats-last-theorem @ 6e
 | Definitions/Def_Algebra_DescentCofaces.lean | 256dbbb8431f3723542ab7d2776876a63be30441 | tensor-square/cube coface maps and their Amitsur identities |
 | Definitions/Def_AlgebraicGeometry_FppfCohomologyLES.lean | b304f16a0ab61dc7f2db76c92725d21f9ac02648 | fppf cohomology long-exact-sequence and restriction-map infrastructure |
 | Definitions/Def_AlgebraicGeometry_FppfGmRepresentable.lean | 6952b0dd5c0a1512cb3a1121812d36a018b4a8b3 | representability and sheaf infrastructure for the fppf multiplicative group |
+
+
+## 87. Faithfully-flat DescentCofaces cocycle/coboundary source chain (§6.113)
+
+These 20 theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. They close the selected direct source-import graph beneath `Algebra.DescentCofaces.exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary`. The supporting `Definitions/Def_Algebra_DescentCofaces.lean` was already pinned in the existing registry and is not duplicated here.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_Algebra_DescentCofaces_exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary.lean` | `3b6aa58963459ac4e5f16e33d8495b1f7a0298da` | S5 faithfully-flat DescentCofaces cocycle/coboundary criterion (§6.113): theorem wrapper |
+| `P2M/Sol/S_Algebra_DescentCofaces_exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary.lean` | `c5d540a678d6f8963cf8d971249a231b5d161b9b` | S5 faithfully-flat DescentCofaces cocycle/coboundary criterion (§6.113): proof |
+| `Theorems/Thm_PrimeSpectrum_exists_completeOrthogonalIdempotents_forall_apply_eq_iff.lean` | `ff364a20ae865130cfaec4768e633f38fd8746f8` | S5 §6.113 PrimeSpectrum: locally constant fibres to complete orthogonal idempotents (theorem wrapper) |
+| `P2M/Sol/S_PrimeSpectrum_exists_completeOrthogonalIdempotents_forall_apply_eq_iff.lean` | `4c9bd0a9686f4a418b9c4e23ad363e3c7100e809` | S5 §6.113 PrimeSpectrum: locally constant fibres to complete orthogonal idempotents (proof) |
+| `Theorems/Thm_PrimeSpectrum_exists_locallyConstant_forall_apply_eq_iff.lean` | `dfa88b375cc661530a4a52fe45089680ed85f9a0` | S5 §6.113 PrimeSpectrum: complete orthogonal idempotents to locally constant fibres (theorem wrapper) |
+| `P2M/Sol/S_PrimeSpectrum_exists_locallyConstant_forall_apply_eq_iff.lean` | `aa77446b106d7a541f2dce908fd81be7df72933b` | S5 §6.113 PrimeSpectrum: complete orthogonal idempotents to locally constant fibres (proof) |
+| `Theorems/Thm_PrimeSpectrum_sum_map_mul_map_eq_map_of_forall_comap_add.lean` | `19d119bdacd20264ca43de5bd8aad104e64b26e9` | S5 §6.113 PrimeSpectrum: additive coface maps induce idempotent convolution identity (theorem wrapper) |
+| `P2M/Sol/S_PrimeSpectrum_sum_map_mul_map_eq_map_of_forall_comap_add.lean` | `be538b046358a750f5c9fb52b81807b6bcf6ff03` | S5 §6.113 PrimeSpectrum: additive coface maps induce idempotent convolution identity (proof) |
+| `Theorems/Thm_PrimeSpectrum_forall_sub_apply_eq_iff.lean` | `560907285ba5d959c32992c394b70be4db91a9cb` | S5 §6.113 PrimeSpectrum: subtraction and idempotent convolution criterion (theorem wrapper) |
+| `P2M/Sol/S_PrimeSpectrum_forall_sub_apply_eq_iff.lean` | `da08ccf49b25fe97dd772d24fb804cf05c39237b` | S5 §6.113 PrimeSpectrum: subtraction and idempotent convolution criterion (proof) |
+| `Theorems/Thm_Module_FaithfullyFlat_exists_submodule_forall_mem_iff_sum_mul_tmul_isBaseChange.lean` | `ddd7537591ef52818d234e130f7b3fd26d543558` | S5 §6.113 faithfully-flat descent: equalizer submodule and base-change criterion (theorem wrapper) |
+| `P2M/Sol/S_Module_FaithfullyFlat_exists_submodule_forall_mem_iff_sum_mul_tmul_isBaseChange.lean` | `f6851e7f4351fab6011dd315292c9b410365e703` | S5 §6.113 faithfully-flat descent: equalizer submodule and base-change criterion (proof) |
+| `Theorems/Thm_Module_FaithfullyFlat_exists_completeOrthogonalIdempotents_eq_sum_tmul_of_isBaseChange.lean` | `16694ceb870f32efb2706237de046d57e887ac52` | S5 §6.113 faithfully-flat descent: reconstruction of complete orthogonal idempotents (theorem wrapper) |
+| `P2M/Sol/S_Module_FaithfullyFlat_exists_completeOrthogonalIdempotents_eq_sum_tmul_of_isBaseChange.lean` | `91ebfadb616db5e7b1f6888eb364045b0f9eb23b` | S5 §6.113 faithfully-flat descent: reconstruction of complete orthogonal idempotents (proof) |
+| `Theorems/Thm_Module_FaithfullyFlat_isBaseChange_eqLocus_of_descentDatum.lean` | `9cc9989a2a047ccd8eeb31a332bda5d60868a4f8` | S5 §6.113 faithfully-flat descent: descent-datum equalizer-locus base-change criterion (theorem wrapper) |
+| `P2M/Sol/S_Module_FaithfullyFlat_isBaseChange_eqLocus_of_descentDatum.lean` | `96f13f142793685a61747c3c53c18a615fbe30fc` | S5 §6.113 faithfully-flat descent: descent-datum equalizer-locus base-change criterion (proof) |
+| `Theorems/Thm_Algebra_FormallyUnramified_nonempty_ringHom_int.lean` | `76afe28b8335e5e3ba8e8535aaefe68d8c0dda17` | S5 §6.113 formally-unramified integer-point criterion (theorem wrapper) |
+| `P2M/Sol/S_Algebra_FormallyUnramified_nonempty_ringHom_int.lean` | `9e2fa5304fedaa651e57018f68b6c75eeb09eda4` | S5 §6.113 formally-unramified integer-point criterion (proof) |
+| `Theorems/Thm_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean` | `e9bb600495a747fb0af359804d6a8e9358ff6d12` | S5 §6.113 NumberField rank-one criterion under universal unramifiedness (theorem wrapper) |
+| `P2M/Sol/S_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean` | `f0ccf44dd302229daf818ec36755f059fe254c64` | S5 §6.113 NumberField rank-one criterion under universal unramifiedness (proof) |

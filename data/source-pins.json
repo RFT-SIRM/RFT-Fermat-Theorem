@@ -14901,6 +14901,106 @@
           "path": "Theorems/Thm_ZMod_chordMatrix_transpose_eq_neg.lean",
           "blob_sha": "c5c40d99b9bd2006129f24f89421edeb57df7205",
           "role": "skew-symmetry of the chord intersection matrix over ZMod (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_DescentCofaces_exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary.lean",
+          "blob_sha": "3b6aa58963459ac4e5f16e33d8495b1f7a0298da",
+          "role": "S5 faithfully-flat DescentCofaces cocycle/coboundary criterion (§6.113): theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_DescentCofaces_exists_finite_flat_unramified_nonempty_ringHom_iff_isCoboundary.lean",
+          "blob_sha": "c5d540a678d6f8963cf8d971249a231b5d161b9b",
+          "role": "S5 faithfully-flat DescentCofaces cocycle/coboundary criterion (§6.113): proof"
+        },
+        {
+          "path": "Theorems/Thm_PrimeSpectrum_exists_completeOrthogonalIdempotents_forall_apply_eq_iff.lean",
+          "blob_sha": "ff364a20ae865130cfaec4768e633f38fd8746f8",
+          "role": "S5 §6.113 PrimeSpectrum: locally constant fibres to complete orthogonal idempotents (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_PrimeSpectrum_exists_completeOrthogonalIdempotents_forall_apply_eq_iff.lean",
+          "blob_sha": "4c9bd0a9686f4a418b9c4e23ad363e3c7100e809",
+          "role": "S5 §6.113 PrimeSpectrum: locally constant fibres to complete orthogonal idempotents (proof)"
+        },
+        {
+          "path": "Theorems/Thm_PrimeSpectrum_exists_locallyConstant_forall_apply_eq_iff.lean",
+          "blob_sha": "dfa88b375cc661530a4a52fe45089680ed85f9a0",
+          "role": "S5 §6.113 PrimeSpectrum: complete orthogonal idempotents to locally constant fibres (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_PrimeSpectrum_exists_locallyConstant_forall_apply_eq_iff.lean",
+          "blob_sha": "aa77446b106d7a541f2dce908fd81be7df72933b",
+          "role": "S5 §6.113 PrimeSpectrum: complete orthogonal idempotents to locally constant fibres (proof)"
+        },
+        {
+          "path": "Theorems/Thm_PrimeSpectrum_sum_map_mul_map_eq_map_of_forall_comap_add.lean",
+          "blob_sha": "19d119bdacd20264ca43de5bd8aad104e64b26e9",
+          "role": "S5 §6.113 PrimeSpectrum: additive coface maps induce idempotent convolution identity (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_PrimeSpectrum_sum_map_mul_map_eq_map_of_forall_comap_add.lean",
+          "blob_sha": "be538b046358a750f5c9fb52b81807b6bcf6ff03",
+          "role": "S5 §6.113 PrimeSpectrum: additive coface maps induce idempotent convolution identity (proof)"
+        },
+        {
+          "path": "Theorems/Thm_PrimeSpectrum_forall_sub_apply_eq_iff.lean",
+          "blob_sha": "560907285ba5d959c32992c394b70be4db91a9cb",
+          "role": "S5 §6.113 PrimeSpectrum: subtraction and idempotent convolution criterion (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_PrimeSpectrum_forall_sub_apply_eq_iff.lean",
+          "blob_sha": "da08ccf49b25fe97dd772d24fb804cf05c39237b",
+          "role": "S5 §6.113 PrimeSpectrum: subtraction and idempotent convolution criterion (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Module_FaithfullyFlat_exists_submodule_forall_mem_iff_sum_mul_tmul_isBaseChange.lean",
+          "blob_sha": "ddd7537591ef52818d234e130f7b3fd26d543558",
+          "role": "S5 §6.113 faithfully-flat descent: equalizer submodule and base-change criterion (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_FaithfullyFlat_exists_submodule_forall_mem_iff_sum_mul_tmul_isBaseChange.lean",
+          "blob_sha": "f6851e7f4351fab6011dd315292c9b410365e703",
+          "role": "S5 §6.113 faithfully-flat descent: equalizer submodule and base-change criterion (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Module_FaithfullyFlat_exists_completeOrthogonalIdempotents_eq_sum_tmul_of_isBaseChange.lean",
+          "blob_sha": "16694ceb870f32efb2706237de046d57e887ac52",
+          "role": "S5 §6.113 faithfully-flat descent: reconstruction of complete orthogonal idempotents (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_FaithfullyFlat_exists_completeOrthogonalIdempotents_eq_sum_tmul_of_isBaseChange.lean",
+          "blob_sha": "91ebfadb616db5e7b1f6888eb364045b0f9eb23b",
+          "role": "S5 §6.113 faithfully-flat descent: reconstruction of complete orthogonal idempotents (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Module_FaithfullyFlat_isBaseChange_eqLocus_of_descentDatum.lean",
+          "blob_sha": "9cc9989a2a047ccd8eeb31a332bda5d60868a4f8",
+          "role": "S5 §6.113 faithfully-flat descent: descent-datum equalizer-locus base-change criterion (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Module_FaithfullyFlat_isBaseChange_eqLocus_of_descentDatum.lean",
+          "blob_sha": "96f13f142793685a61747c3c53c18a615fbe30fc",
+          "role": "S5 §6.113 faithfully-flat descent: descent-datum equalizer-locus base-change criterion (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_FormallyUnramified_nonempty_ringHom_int.lean",
+          "blob_sha": "76afe28b8335e5e3ba8e8535aaefe68d8c0dda17",
+          "role": "S5 §6.113 formally-unramified integer-point criterion (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_FormallyUnramified_nonempty_ringHom_int.lean",
+          "blob_sha": "9e2fa5304fedaa651e57018f68b6c75eeb09eda4",
+          "role": "S5 §6.113 formally-unramified integer-point criterion (proof)"
+        },
+        {
+          "path": "Theorems/Thm_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean",
+          "blob_sha": "e9bb600495a747fb0af359804d6a8e9358ff6d12",
+          "role": "S5 §6.113 NumberField rank-one criterion under universal unramifiedness (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_NumberField_finrank_eq_one_of_forall_isUnramifiedAt.lean",
+          "blob_sha": "f0ccf44dd302229daf818ec36755f059fe254c64",
+          "role": "S5 §6.113 NumberField rank-one criterion under universal unramifiedness (proof)"
         }
       ]
     },
