@@ -596,3 +596,13 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Traced that model into the finite-flat rank-two Hecke-torsion theorem, the lower-level JZero torsion witness and the Np→N residual-modularity transfer under p²∤M.
 - Distinguished the finite-at-p route from the q'≠p unramified route. The external declarations use ℤ_(p); base change to ℤ_p is the standard finite-flat base-change, not a literal restatement in the source declaration.
 - Bounded the Ribet 5.3 comparison as a contract mismatch: the two-new helper is not described as an equivalent theorem. S5 remains PARTIALLY_SOURCE_AUDITED; deeper Néron/Raynaud and abq-fibre/Chebotarev branches remain open.
+
+
+### S5 abq-fibre lower-torsion bridge — 28 December 2026
+
+- Traced the root p-step theorem through the finite-flat/rank-two Hecke-torsion theorem to the Néron-data field `fin_heckeTorsion_detectsLowerLevel`.
+- Confirmed that the `JZeroNeronAtPDataOrdV22` constructor receives the `hS1` lower-torsion implication and that the Néron-extension constructor installs it in the structure field later consumed by the rank-two theorem.
+- Inspected both cases of `hS1`: a nonzero degeneracy pushforward gives lower-level torsion directly; when both vanish, a non-toric point forces one specialised abq-fibre map to be nonzero.
+- Traced the zero-abq contradiction through `trivLocus = toricPts`, obtained from the finite/cardinality upper bound for the zero locus and the matching lower bound for the toric subgroup.
+- Traced the nonzero abq map through Hecke compatibility, reduction at good primes and finiteness of the lower-level p-torsion to a nonzero `HasLowerLevelTorsion` witness.
+- This closes the previously unspecified abq root transition at static source level. It does not complete the deeper DR-model, Čech/Igusa or Néron/Raynaud support graph, does not run the external Lean build, and does not promote S5 beyond PARTIALLY_SOURCE_AUDITED.

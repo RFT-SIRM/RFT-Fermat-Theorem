@@ -85,6 +85,6 @@ Any new mathematical contribution must begin with a precise proposition, a compa
 
 ## Verified source-audit checkpoint — 28 December 2026
 
-The current verified main-branch checkpoint is `d9b657bc8cde6c8b9c89deef4fc48a7b89973936`; GitHub Actions run [52334370838](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52334370838) passed on that exact SHA with all three jobs successful. The workflow built the local statement bridge and passed the Python 3.11/3.13 registry, source-pin, documentation and test checks; it did not rebuild the external FLT project.
+The last fully verified checkpoint before this documentation update is `51cc1883d983a44eb65786515197b4b6d71f8dac`; GitHub Actions run [52336450508](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52336450508) passed on that exact SHA with all three jobs successful. The workflow built the local statement bridge and passed the Python 3.11/3.13 registry, source-pin, documentation and test checks; it did not rebuild the external FLT project.
 
-The current source inventory is 3,706 external FLT source pins, 3,418 unique S5 source paths and 115 Mathlib file pins. Counts are provenance inventory, not mathematical completion.
+The current source inventory is 3,706 external FLT source pins, 3,418 unique S5 source paths and 115 Mathlib file pins. Counts are provenance inventory, not mathematical completion. At the next session entry, verify the live `main` SHA and its own Actions result rather than assuming this pre-update checkpoint remains HEAD.

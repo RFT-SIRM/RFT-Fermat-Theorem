@@ -52,7 +52,7 @@ The bridge axiom report is `[propext]`. This does not replay the external Lean 4
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant and semistability criterion inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Selected p = 5 and p = 7/11/13 proof bodies, specialised large-prime inputs and local branch inspected; deeper dependencies and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Root contracts, both restricted lifting inputs, the public 3–5 switch and S4-to-S5 output are recorded in S4_ROOT_EVIDENCE_MATRIX.md. Direct deformation/Hecke/patching support bodies and primary-literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Root contracts, q ≡ 1 auxiliary-prime route, q'-removal and the characteristic-p finite-flat prolongation are recorded in [S5_ROOT_EVIDENCE_MATRIX.md](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md); the two-new helper is not a Ribet 5.3 restatement. Deeper Néron/Raynaud, abq-fibre and other proof-critical branches remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Root contracts, q ≡ 1 route, q'-removal, characteristic-p finite-flat E[p] model, and the abq-fibre-to-`fin_heckeTorsion_detectsLowerLevel` transition are recorded in [S5_ROOT_EVIDENCE_MATRIX.md](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md). The two-new helper is not a Ribet 5.3 restatement. Deeper Néron/DR-model/Čech/Igusa support and Chebotarev/Eisenstein classification remain open. |
 | S6 — final contradiction | SOURCE_AUDITED | Exact level-two vanishing proof and output type inspected. |
 
 ## Evidence boundary

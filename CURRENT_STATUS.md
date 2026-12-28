@@ -6,13 +6,13 @@
 
 Fermat's Last Theorem is established in the literature. This repository audits the published proof and maintains a separate local statement-verification record; it does not claim a new proof.
 
-## Latest verified main-branch checkpoint
+## Last fully verified main-branch checkpoint before this documentation update
 
-- Exact `main` HEAD: `d9b657bc8cde6c8b9c89deef4fc48a7b89973936` (`Restore source evidence ledger checkpoint`).
-- GitHub Actions: [run 52334370838](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52334370838), completed `success` on that exact SHA.
+- Exact checkpoint: `51cc1883d983a44eb65786515197b4b6d71f8dac` (`Record the finite-flat residual-prime descent`).
+- GitHub Actions: [run 52336450508](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52336450508), completed `success` on that exact SHA.
 - All three jobs passed: local Lean statement bridge/axiom audit, Python 3.11 and Python 3.13 project-integrity checks.
 
-The earlier regression on `f85e6ad` was a stale string assertion in the machine claim record; the phrase was restored in `a3ad567` without changing the test. The subsequent S5 comparison and claims-ledger restoration commits also passed all three jobs. The current workflow does not rebuild the external FLT Lean 4.33.1 project.
+At the next session entry, inspect the actual live `main` HEAD and the run attached to that exact SHA; this checkpoint deliberately does not predict the result of the documentation commit now being prepared. The workflow does not rebuild the external FLT Lean 4.33.1 project.
 
 ## Source inventory
 

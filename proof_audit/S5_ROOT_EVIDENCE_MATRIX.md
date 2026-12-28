@@ -296,6 +296,36 @@ The local finite-flat input is constructive. `exists_finiteFlat_prolongation_tor
 
 These blob values were fetched at the immutable external source revision shown at the top of this matrix. This is a static source comparison, not an external Lean 4.33.1 replay.
 
+### 10.4 The abq-fibre split supplies the Néron lower-torsion field
+
+The characteristic-p descent in §10.3 reaches its critical lower-level Hecke-torsion conclusion through the root theorem `hasLowerLevelTorsion_jZero_of_isPeuRamifieeAt_of_five_le`. Its proof first invokes the finite-flat/rank-two theorem `hasLowerLevelTorsion_of_finiteFlat_rankTwo_heckeTorsion`. That theorem constructs `JZeroNeronAtPDataCore`, places the rank-two Hecke module inside the finite part using the Raynaud field, removes the toric alternative by the inertia/Frobenius determinant argument, and then calls the data field `fin_heckeTorsion_detectsLowerLevel` on a finite, Hecke-torsion point outside the toric subgroup.
+
+The origin of that field is now traced. The `JZeroNeronAtPDataOrdV22` constructor takes as input `hS1`: every finite p-torsion point annihilated by a maximal Hecke ideal containing p and lying outside the toric points must yield `HasLowerLevelTorsion` on `JZero N₀`. The Néron-extension constructor assigns this exact hypothesis to the structure field `fin_heckeTorsion_detectsLowerLevel` (its `supp1` obligation). The rank-two theorem later consumes that field. This is the concrete constructor-to-root path; it is not merely an import-graph inference.
+
+The proof of `hS1` splits as follows.
+
+1. **A nonzero degeneracy pushforward.** The existing direct helper gives lower-level Hecke torsion from a finite p-torsion Hecke eigenpoint when either member of `degeneracyPushforwardPair` is nonzero.
+2. **Both degeneracy pushforwards vanish.** For a point outside the toric subgroup, the proof shows that at least one of the two specialised abq-fibre maps is nonzero. If both were zero, the point would lie in `trivLocus`. The equality `trivLocus = toricPts` follows from a cardinality sandwich: the zero-abq locus is finite with cardinality at most `p ^ toricRank`, while the toric subgroup has cardinality at least that same bound. This contradicts the assumed non-toric point.
+3. **A nonzero abq-fibre image.** The nonzero specialised fibre map is represented by an additive homomorphism from the finite-points subgroup to `JZero N₀ × JZero N₀`. The chosen point has nonzero image. Hecke compatibility and the reduction identity for good-prime Hecke operators are then used with finiteness of `JZero N₀[p]` to extract a nonzero lower-level point annihilated by the maximal ideal. That point is the required `HasLowerLevelTorsion` witness.
+
+The abq package itself is part of the Néron-data contract: its kernel is exactly the toric subgroup, its range is the full relevant torsion subgroup of the lower-level product, and it is compatible with change of torsion order, Hecke operators and the decomposition-group action. The zero-abq cardinality estimate is proved using the torus open immersion in the special fibre, the relative-group-law pullback isomorphism, the split-torus section bound and an injective map into the resulting finite kernel points.
+
+**Comparison boundary:** the proof-critical bridge from the finite-flat p-step through `hS1` to the lower-level Hecke-torsion witness is now traced at the theorem/solution level, including both degeneracy cases. The classification is therefore not “abq unknown”: this branch is proof-critical and its root transition is mapped. The broader construction of the Néron extension, the DR model, the two-chart Čech/Igusa inputs and deeper Néron/Raynaud support are not thereby declared fully audited. Reopen those only when a named field or transition in the six-stage crosswalk requires them. S5 remains `PARTIALLY_SOURCE_AUDITED`.
+
+| Inspected external source | Upstream blob SHA |
+|---|---|
+| `Definitions/Def_ModularCurve_JZeroNeronAtPDataCore.lean` | `a3b5f025d97261fa88c86e8e0788d115ff2176a3` |
+| `Theorems/Thm_ModularCurve_hasLowerLevelTorsion_of_finiteFlat_rankTwo_heckeTorsion.lean` | `1ed38b2127098d6647e432cc4b4ed0f64114e3bc` |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_ptsSp_symm_fibreMap_abqFibre_ne_zero_of_mem_finPts_of_not_mem_toricPts.lean` | `f25b6a8a90e21e2ba378ac411e43fb0fafb2e03d` |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_ptsSp_symm_fibreMap_abqFibre_ne_zero_of_mem_finPts_of_not_mem_toricPts.lean` | `f0f85478902b74002a6831b204b627af0f2d43e6` |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_finite_and_natCard_le_pow_toricRank_of_ptsSp_symm_fibreMap_abqFibre_eq_zero.lean` | `6a360564cdffed38aecf195bbfd7c06e212f60f0` |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_and_natCard_le_pow_toricRank_of_ptsSp_symm_fibreMap_abqFibre_eq_zero.lean` | `89c1d6609df6fb900c8d25c67d1e3cb9cd1755db` |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_hasLowerLevelTorsion_of_ptsSp_symm_fibreMap_abqFibre_ne_zero.lean` | `d1cdc8fcac92ef99075518a3fa69d54de03e5d97` |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_hasLowerLevelTorsion_of_ptsSp_symm_fibreMap_abqFibre_ne_zero.lean` | `35ed6ddeaddc0cc05f768ad10589b974661ec602` |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_of_children_of_neronExtension.lean` | `221bd92ba62c91b123580e872d51cccd7b6a561d` |
+
+These are immutable blob identifiers at external source revision `6e837e75355538c7f80bab5b956861e86c4eacc2`. This is static source inspection, not an external Lean replay.
+
 ### Direct source set
 
 The ten direct files for this route are SHA-pinned in [PINNED_SOURCES.md §118](../references/PINNED_SOURCES.md). Their text scans found no `sorry`, `admit`, `axiom` or `unsafe` token. This is static source evidence only; the external Lean project was not rebuilt.

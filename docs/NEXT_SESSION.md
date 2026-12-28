@@ -4,7 +4,7 @@
 **Repository:** https://github.com/RFT-SIRM/RFT-Fermat-Theorem  
 **Branch:** `main`  
 **Current verified main HEAD:** `d9b657bc8cde6c8b9c89deef4fc48a7b89973936`  
-**Latest integrity CI:** [run 52334370838 — success on the exact HEAD](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52334370838)  
+**Latest fully verified checkpoint:** `51cc1883d983a44eb65786515197b4b6d71f8dac`; [run 52336450508 passed on that exact SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52336450508). The next session must still inspect live `main` and its own CI run.
 **External source:** `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`  
 **External Mathlib:** `db584cd6d46c92f209a44c0f1c829460d327499d`
 
@@ -40,7 +40,7 @@ The local comparisons now recorded are:
 2. **Two-new torsion helper:** its `HasLowerLevelTorsion` conclusion and hypotheses differ from Ribet Theorem 5.3's dimension-two `J₀(N)[m]` conclusion and non-lower-modularity hypothesis. The matrix records this as a non-equivalence boundary. Do not pursue an artificial theorem bridge unless a named root-transition inference requires it.
 3. **Residual-characteristic p-step:** `IsPeuRamifieeAt` plus semistability constructs a finite-flat Hopf model of E[p] over ℤ_(p), used in the JZero lower-torsion and Np→N transfer. This is the finite-at-p route, not the q'≠p unramified route. The direct theorem contracts and source blobs are listed in §10.3 of the S5 matrix. The deeper Néron/Raynaud support graph remains partial and should be reopened only for a proof-critical transition.
 
-The next S5 task is to classify the both-degeneracy-pushforwards-zero abq-fibre/reduction-surjectivity branch and the Chebotarev/Eisenstein prime-selection branch as proof-critical or deferred. Keep the 47 theorem modules and one definition exposed by §6.144 deferred; do not turn them into a batch. The S3/S4 primary-source comparisons and their material lower support gates remain open.
+The abq-fibre branch is no longer an unclassified handoff item. Its two degeneracy cases, zero-case cardinality argument, nonzero abq map, lower-level Hecke-torsion output, and use by `fin_heckeTorsion_detectsLowerLevel` are traced in [S5_ROOT_EVIDENCE_MATRIX.md §10.4](../proof_audit/S5_ROOT_EVIDENCE_MATRIX.md). The bounded next S5 task is the Chebotarev/Eisenstein prime-selection branch; reopen deeper DR-model/Néron/Čech/Igusa support only where a named transition requires it. Keep the 47 theorem modules and one definition exposed by §6.144 deferred. The S3/S4 primary-source comparisons and material lower support gates remain open.
 
 ## 4. Dependency rule
 

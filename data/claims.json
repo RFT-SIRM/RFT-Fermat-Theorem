@@ -102,7 +102,7 @@
       "id": "FLT-SOURCE-001",
       "title": "The six-stage source crosswalk is recorded against immutable external source files.",
       "status": "SOURCE_AUDITED",
-      "scope": "S1 and S2 are source-audited. S3 is partial: the p >= 17 dependency graph remains open, and the p = 2 valuation/critical-centre branch remains open. S4 and S5 are partially source-audited; S3/S4/S5 root-contract matrices are recorded. The S5 q ≡ 1 (mod p) auxiliary-prime route is source-mapped through q' selection, level raising, lower-level JZero torsion, support transfer and MazurFamilies. The auxiliary q'-removal has a contract-level comparison with Ribet Theorem 6.1. The residual-characteristic p-step constructs a finite-flat Hopf model of E[p] over ℤ_(p) from the peu-ramifiée discriminant-valuation condition and semistability, then transfers lower-level Hecke torsion. The two-new torsion helper is not equivalent to Ribet Theorem 5.3 as stated; deeper Néron/Raynaud and abq-fibre/Chebotarev branches remain partially audited. S6 is source-audited at declaration/proof level. All statuses describe static source inspection, not a local rebuild of the external project.",
+      "scope": "S1 and S2 are source-audited. S3 is partial: the p >= 17 dependency graph remains open, and the p = 2 valuation/critical-centre branch remains open. S4 and S5 are partially source-audited; S3/S4/S5 root-contract matrices are recorded. The S5 q ≡ 1 (mod p) auxiliary-prime route and q'-removal are mapped against Ribet 6.1 at contract level. The residual-characteristic p-step constructs a finite-flat Hopf model of E[p] over ℤ_(p), then the Néron lower-torsion field is traced through the abq-fibre zero/nonzero split into the finite-flat/rank-two theorem. The two-new torsion helper is not equivalent to Ribet Theorem 5.3 as stated. Deeper Néron/DR-model/Čech/Igusa support and the Chebotarev/Eisenstein branch remain partially audited. S6 is source-audited at declaration/proof level. All statuses describe static source inspection, not a local rebuild of the external project.",
       "sources": [
         "anthropic-flt-lean",
         "mathlib-external-flt",
@@ -111,13 +111,13 @@
       "revision": "6e837e75355538c7f80bab5b956861e86c4eacc2",
       "remaining_obligations": [
         "Complete the bounded S3/S4/S5 theorem-to-evidence crosswalk and the S5/S6 output-interface comparison.",
-        "Classify the abq-fibre/reduction-surjectivity and Chebotarev/Eisenstein branches as proof-critical or deferred, and record the evidence for each decision.",
+        "Classify the Chebotarev/Eisenstein prime-selection branch as proof-critical or deferred, and record the exact evidence for the decision.",
         "Audit only proof-critical direct support bodies identified in the S3, S4 and S5 root matrices; do not recursively pin routine imports.",
         "Compare the remaining S3/S4 material hypotheses with the exact primary-source statements; retain explicit unresolved labels where the source comparison is incomplete.",
-        "Classify deeper S5 Néron/Raynaud and other transitive dependencies explicitly; the 47 theorem modules and one definition after §6.144 are not a mandatory batch.",
+        "Classify deeper S5 Néron/DR-model/Čech/Igusa and other transitive dependencies explicitly; the 47 theorem modules and one definition after §6.144 are not a mandatory batch.",
         "Write and verify the complete independent classical reconstruction in the separate R2 workstream."
       ],
-      "next_step": "The S3 root-contract matrix is recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md; the S4 and S5 root-contract matrices are recorded in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md and proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. The S5 q ≡ 1 route, auxiliary q'-removal, and residual-characteristic p finite-flat E[p] model are now mapped. The two-new helper is not a Ribet 5.3 restatement. Classify the abq-fibre/reduction-surjectivity and Chebotarev/Eisenstein branches as proof-critical or deferred; do not recursively pin routine imports."
+      "next_step": "The S3 root-contract matrix is recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md; the S4 and S5 root-contract matrices are recorded in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md and proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. The S5 q ≡ 1 route, auxiliary q'-removal, finite-flat characteristic-p model, and abq-fibre-to-lower-Hecke-torsion field are mapped. Do not repeat the abq source pass or recurse through routine imports. Next classify the Chebotarev/Eisenstein branch and any deeper Néron/DR-model support required by a named transition, then close the remaining S3/S4 primary-source gates."
     }
   ]
 }
