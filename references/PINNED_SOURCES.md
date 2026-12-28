@@ -3773,3 +3773,15 @@ These six theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last-
 | `P2M/Sol/S_Algebra_TensorProduct_descent_datum_trans_symm_of_apply_tmul.lean` | `0dfae81be08cbdebbb2916f37e579fffd9073514` | S5 §6.114 tensor descent-datum comparison identity from pure tensors (proof) |
 | `Theorems/Thm_GradedAlgebra_bijective_tensorProduct_lift_of_forall_isBaseChange.lean` | `7ef27223bd0438d7b043c4a5ca8552ef8deede4f` | S5 §6.114 graded-algebra tensor-product lift from componentwise base-change (theorem wrapper) |
 | `P2M/Sol/S_GradedAlgebra_bijective_tensorProduct_lift_of_forall_isBaseChange.lean` | `907712d6983a68ad7f7bf068398f68e549048997` | S5 §6.114 graded-algebra tensor-product lift from componentwise base-change (proof) |
+
+
+## 89. Geometric faithfully-flat descent graded-subalgebra and Proj support (§6.115)
+
+These four theorem-wrapper/solution blobs are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. Both are direct theorem imports of the solution for `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle`; both solutions have no additional direct custom theorem/definition imports.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_Subalgebra_exists_gradedAlgebra_isBaseChange_of_bijective_of_decompose_mem.lean` | `f426c0b2fb73e3b75b379236aaf3f87acdfb7200` | S5 §6.115 geometric faithfully-flat descent support: graded subalgebra/base-change reconstruction from equalizer bijectivity (theorem wrapper) |
+| `P2M/Sol/S_Subalgebra_exists_gradedAlgebra_isBaseChange_of_bijective_of_decompose_mem.lean` | `59bf2bb1844413ce2cad7d1dcef2810fa3c4c5d6` | S5 §6.115 geometric faithfully-flat descent support: graded subalgebra/base-change reconstruction from equalizer bijectivity (proof) |
+| `Theorems/Thm_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean` | `fdcc6262c5390935f26f8f2c9cd4044c5cec74ee` | S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (theorem wrapper) |
+| `P2M/Sol/S_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean` | `86cd00c58acd67eaf5ae1ef4747a0b6a5424cae6` | S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (proof) |

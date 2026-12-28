@@ -15031,6 +15031,26 @@
           "path": "P2M/Sol/S_GradedAlgebra_bijective_tensorProduct_lift_of_forall_isBaseChange.lean",
           "blob_sha": "907712d6983a68ad7f7bf068398f68e549048997",
           "role": "S5 §6.114 graded-algebra tensor-product lift from componentwise base-change (proof)"
+        },
+        {
+          "path": "Theorems/Thm_Subalgebra_exists_gradedAlgebra_isBaseChange_of_bijective_of_decompose_mem.lean",
+          "blob_sha": "f426c0b2fb73e3b75b379236aaf3f87acdfb7200",
+          "role": "S5 §6.115 geometric faithfully-flat descent support: graded subalgebra/base-change reconstruction from equalizer bijectivity (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_Subalgebra_exists_gradedAlgebra_isBaseChange_of_bijective_of_decompose_mem.lean",
+          "blob_sha": "59bf2bb1844413ce2cad7d1dcef2810fa3c4c5d6",
+          "role": "S5 §6.115 geometric faithfully-flat descent support: graded subalgebra/base-change reconstruction from equalizer bijectivity (proof)"
+        },
+        {
+          "path": "Theorems/Thm_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean",
+          "blob_sha": "fdcc6262c5390935f26f8f2c9cd4044c5cec74ee",
+          "role": "S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (theorem wrapper)"
+        },
+        {
+          "path": "P2M/Sol/S_HomogeneousIdeal_irrelevant_le_map_of_forall_le_span_image.lean",
+          "blob_sha": "86cd00c58acd67eaf5ae1ef4747a0b6a5424cae6",
+          "role": "S5 §6.115 graded Proj support: irrelevant ideal inclusion from positive-degree span generation (proof)"
         }
       ]
     },

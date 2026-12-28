@@ -614,3 +614,8 @@ Twenty exact source pins (ten theorem/solution pairs) now close the selected `Al
 ## S5 geometric faithfully-flat descent tensor support (§6.114)
 
 Six exact source pins now cover three direct theorem dependencies of the geometric faithfully-flat cocycle-descent solution: the graded tensor equalizer, the tensor descent-datum comparison identity from pure tensors, and the graded-algebra tensor-product lift under componentwise base-change. The equalizer solution uses the §6.113 equalizer-locus base-change theorem, while the other two selected solutions are direct-import self-contained. This does not close the geometric root solution, which still has twelve other theorem imports and three custom definitions unpinned; section-ring/Proj, invertible-module/Picard descent and external replay remain open.
+
+
+## S5 geometric faithfully-flat descent graded-subalgebra and Proj support (§6.115)
+
+Four exact source pins now cover two further direct theorem dependencies of the geometric faithfully-flat cocycle-descent solution: graded-subalgebra/base-change reconstruction from tensor-equalizer bijectivity, and the irrelevant homogeneous-ideal image inclusion from positive-degree span generation. Both selected solutions are direct-import self-contained. Ten theorem imports and three custom definitions remain outside the pinned geometric root frontier; section-ring/Proj, invertible-module/RelativePicard descent and external replay are still open.

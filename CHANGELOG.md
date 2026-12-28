@@ -312,3 +312,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Closed the selected tensor equalizer, descent-datum comparison and graded-algebra base-change lift support. The equalizer solution reuses the §6.113 faithfully-flat equalizer-locus base-change pin.
 - Inspected the three solution bodies and found no `sorry`, `admit` or local `axiom` declaration.
 - Kept the geometric root theorem, its twelve other theorem imports, three custom definitions, section-ring/Proj construction, invertible-module/Picard descent and external Lean replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.115)
+
+- Added two theorem-wrapper/solution pairs (four exact pins) directly imported by the geometric faithfully-flat cocycle-descent solution.
+- Pinned the graded-subalgebra/base-change reconstruction from equalizer bijectivity and the homogeneous irrelevant-ideal inclusion from positive-degree span generation.
+- Inspected both solution bodies; neither has direct custom theorem/definition imports or `sorry`, `admit` or local `axiom` tokens.
+- Kept the geometric root theorem's ten remaining theorem imports, three custom definitions, section-ring/Proj bridge, invertible-module/RelativePicard descent and external replay open.

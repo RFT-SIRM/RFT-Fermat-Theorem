@@ -10,7 +10,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 1. Inspect live branch HEAD and latest Actions runs.
 2. Read README.md, CURRENT_STATUS.md, ROADMAP.md and this handoff.
 3. Open exact pinned external source files before making mathematical claims.
-4. §§6.110–6.114 close selected fppf quotient/sheaf and two separate faithfully-flat descent source slices. §6.112 remains conditional on its stated Amitsur-triviality hypothesis; §§6.113–6.114 close only the algebraic coface/coboundary path and three tensor/graded-algebra dependencies of the larger geometric descent consumer. Continue its remaining section-ring/Proj/invertible-module/Picard imports, then the full relative-group-law open-overlap/cocycle chart proof, deeper Mathlib transitive foundations, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature comparison and external Lean replay.
+4. §§6.110–6.115 close selected fppf quotient/sheaf and faithfully-flat descent source slices. §6.112 remains conditional on its stated Amitsur-triviality hypothesis; §§6.113–6.115 close only the algebraic coface/coboundary path and five selected direct dependencies of the larger geometric descent consumer. Ten other theorem imports and three custom definitions remain before that root's direct source frontier is closed. Continue the remaining section-ring/Proj/invertible-module/Picard imports, then the full relative-group-law open-overlap/cocycle chart proof, deeper Mathlib transitive foundations, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature comparison and external Lean replay.
 5. Inspect the exact diff before each source update.
 
 ## Verified foundation
@@ -249,3 +249,10 @@ Next inspect the larger geometric `AlgebraicGeometry.exists_descent_of_faithfull
 Section 6.114 pins three direct theorem dependencies of `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle`: the faithfully-flat graded tensor equalizer; the tensor descent-datum comparison identity from pure tensors; and the graded-algebra tensor-product lift from componentwise base-change. Their three theorem wrappers and three solutions have exact blob-SHA matches at the upstream snapshot. The equalizer solution reuses the `Module.FaithfullyFlat.isBaseChange_eqLocus_of_descentDatum` theorem pinned in §6.113; the other two solution bodies contain no direct custom theorem/definition imports. No unsafe declaration tokens were found in the inspected solutions.
 
 This does not close the root geometric descent theorem. Its solution still has twelve other direct theorem imports and three custom definitions not yet pinned. The root's section-ring/Proj construction, invertible-module descent, and RelativePicard dependencies remain open. Next continue from the remaining direct imports, preserving the exact root hypotheses. S5 remains PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay is claimed.
+
+
+## 41. Geometric faithfully-flat descent graded-subalgebra and Proj support (§6.115)
+
+Section 6.115 pins two more theorem/solution pairs directly imported by the geometric faithfully-flat cocycle-descent solution. The first proves existence of a graded algebra structure on the equalizer subalgebra and componentwise base-change from the equalizer bijectivity and homogeneous-component closure hypotheses. The second proves the irrelevant homogeneous ideal of the target is contained in the image of the source irrelevant ideal when each positive-degree component is spanned by images. Both solutions have no further direct custom theorem/definition imports. The inspected bodies contain no unsafe declaration tokens.
+
+The root geometric descent solution still has ten direct theorem imports and three custom definitions not pinned; its section-ring/Proj and invertible-module/RelativePicard descent remains open. No external Lean 4.33.1 replay is claimed. S5 remains PARTIALLY_SOURCE_AUDITED.

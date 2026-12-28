@@ -1056,3 +1056,10 @@ This is source-level import closure only. It does not close the larger geometric
 Section 6.114 pins three theorem/solution pairs (six exact blobs) directly imported by the solution of `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle`: the faithfully-flat graded tensor equalizer under a cocycle; the tensor descent-datum comparison identity obtained from pure tensors; and the graded-algebra tensor-product lift from componentwise base-change. The equalizer solution's only custom theorem import is the equalizer-locus base-change theorem pinned in §6.113; the other two selected solutions have no direct custom theorem/definition imports. All three solution bodies were inspected at the pinned upstream commit; no `sorry`, `admit` or local `axiom` declaration was found.
 
 This is a partial dependency slice only. The geometric root solution still has twelve other direct theorem imports and three unpinned custom definitions. Its section-ring/Proj construction, invertible-module/Picard dependencies, deeper transitive imports and external Lean 4.33.1 replay remain open. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 geometric faithfully-flat descent graded-subalgebra and irrelevant-ideal support (§6.115)
+
+Section 6.115 pins two theorem/solution pairs (four exact blobs) directly imported by the solution of `AlgebraicGeometry.exists_descent_of_faithfullyFlat_of_cocycle`. The graded-subalgebra theorem reconstructs the grading and componentwise base-change from the tensor-equalizer bijection and homogeneous decomposition closure. The homogeneous-ideal theorem proves the target irrelevant ideal is contained in the image of the source irrelevant ideal under positive-degree span-generation hypotheses. Both solution files have no additional direct custom theorem/definition imports and no unsafe declaration tokens.
+
+This does not close the geometric root solution: ten direct theorem imports and three custom definitions remain unpinned, including its section-ring/Proj and invertible-module/RelativePicard support. No external Lean 4.33.1 replay is claimed. S5 remains **PARTIALLY_SOURCE_AUDITED**.
