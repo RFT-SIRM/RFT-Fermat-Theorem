@@ -129,3 +129,13 @@ That solution imports the next valuation-sum inequality theorem:
 - `Theorems/Thm_AlgebraicCurve_Place_ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension.lean` — wrapper SHA `1c34901fede569a948ef21c067e19de09ec9ded2`; solution SHA `222e350c6e8bd17974c36402a361b433370a8bc5`.
 
 The second helper's other direct project imports (Place valuation membership/ordering and divisor/curve definitions) are already pinned. Inspect both contracts and full solution bodies before extending the registry.
+
+
+## S5 Riemann–Roch coefficient and valuation-sum support (§6.99)
+
+Section 6.99 adds two theorem/solution pairs (4 exact pins) exposed by the §6.98 L-space mapDomain solution:
+
+- `mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain` proves coefficient-wise membership in the lower Riemann–Roch space from an upper L-space linear combination, under the linearly independent coefficient-family hypothesis.
+- `Place.ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension` proves the required nonvanishing and valuation-order bound. Its other direct custom theorem imports are the already pinned place-order membership lemmas.
+
+Together with §§6.97–6.98, the selected constant-field genus/Riemann–Roch solution headers have no observed unpinned direct custom theorem imports. The source scan over the nine selected pairs covers 3,794 lines and found no `sorry`, `admit` or local `axiom` declarations. This remains a source-level audit: no external Lean 4.33.1 replay is claimed. The next S5 work is deeper constant-field reduction/place/valuation foundations, then Frobenius/decomposition and abq-fibre/reduction-surjectivity/degeneracy. Hartogs/sheaf gluing, fppf descent, Mathlib transitive closure, literature comparison and external replay remain separate gates.
