@@ -116,7 +116,7 @@
         "Classify deeper transitive dependencies explicitly; do not treat the §6.144 frontier as a mandatory batch.",
         "Write and verify the complete independent classical reconstruction in the separate R2 workstream."
       ],
-      "next_step": "The S3, S4 and S5 root-contract matrices are recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md, proof_audit/S4_ROOT_EVIDENCE_MATRIX.md and proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. Continue with the exact Ribet comparison and deferred-dependency classification; do not recursively pin routine imports by default."
+      "next_step": "The S3 root-contract matrix is recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md; the S4 and S5 root-contract matrices are recorded in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md and proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. Continue with the exact Ribet comparison and deferred-dependency classification; do not recursively pin routine imports by default."
     }
   ]
 }
