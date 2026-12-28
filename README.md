@@ -42,28 +42,28 @@ The local Lean target is aligned with Mathlib's `FermatLastTheorem` formulation 
 | S2 — Frey package | SOURCE_AUDITED | Normalization, integral model, discriminant, c₄ and semistability criterion inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Small-prime routes and selected large-prime inputs inspected; the remaining p ≥ 17 and p = 2 dependency branches and literature comparison are open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Exact modularity predicates and restricted lifting interfaces inspected; deeper patching/deformation dependencies and literature comparison are open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Level-lowering interfaces, selected proof branches and §6.144 imports inspected; the AtPNewLowering/newform chain, other S5 branches and Ribet comparison remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Conductor-level input, odd-prime lowering including the q ≡ 1 (mod p) auxiliary-prime route, residual-prime AtPNewLowering, and the S5/S6 interface inspected; exact Ribet comparisons, deeper finite-flat/Néron inputs and other proof-critical branches remain open. |
 | S6 — final contradiction | SOURCE_AUDITED | The level-two weight-two vanishing argument and its exact output type inspected. |
 
 The machine-readable stage register is [data/audit-status.json](data/audit-status.json). A status of `SOURCE_AUDITED` means static inspection of pinned declarations and proof files; it does not mean a local rebuild of the external project.
 
 ## Verified checkpoint and source inventory
 
-The last verified source-audit checkpoint before the S4 matrix update is commit [`3601030`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/3601030aea20f5916dcae5e77874959da9baea51). Its GitHub Actions run [52309629363](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52309629363) succeeded on that exact commit:
+The last fully green main-branch integrity checkpoint before the q ≡ 1 auxiliary-prime route update is commit [`ee5fce6`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/ee5fce6ae6a1cf489abbca8191446d43a153da78). GitHub Actions run [52328762936](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52328762936) succeeded on that exact SHA:
 
 - Lean target and local statement bridge built; the local axiom audit completed.
 - Python 3.11 registry, source-pin and documentation checks passed.
 - Python 3.13 registry, source-pin and documentation checks passed.
 
-The immutable source registry at that checkpoint contains **3,706 external FLT source pins**, **3,418 unique S5 source paths**, and **115 Mathlib file pins**. These counts describe source provenance and inventory; they are not a measure of mathematical completion or a claim that every transitive dependency has been audited.
+The q ≡ 1 route update adds ten exact source pins after that green checkpoint. The current registry snapshot contains **3,706 external FLT source pins**, **3,418 unique S5 source paths**, and **115 Mathlib file pins**. These counts describe source provenance and inventory; they are not a measure of mathematical completion or a claim that every transitive dependency has been audited.
 
 ## Project finish policy
 
-The work must not continue as an unbounded sequence of import-pin batches. The next task is to establish a finite theorem-to-evidence crosswalk for the S3, S4 and S5 transitions, starting from the exact root declarations and their hypotheses. An imported helper is expanded only when its mathematical content is necessary to justify a named inference or resolve a concrete discrepancy.
+The work must not continue as an unbounded sequence of import-pin batches. The S3, S4 and S5 root-contract matrices are now recorded. The remaining R1-B work is the finite comparison of material hypotheses with primary sources and the explicit classification of proof-critical versus deferred dependencies. An imported helper is expanded only when its mathematical content is necessary to justify a named inference or resolve a concrete discrepancy.
 
 The 47 theorem modules and one definition exposed by §6.144 are preserved as a **deferred dependency frontier**, not as the automatic next task. See [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md), [ROADMAP.md](ROADMAP.md), and [docs/NEXT_SESSION.md](docs/NEXT_SESSION.md).
 
-The S3 and S4 root-contract matrices are now recorded. The next finite task is the S5 root-contract matrix and the S5/S6 output interface. S3 and S4 remain partial because lower proof-critical dependencies and complete literature comparisons remain open. A bounded source-audit snapshot can be completed with S3/S4/S5 still honestly marked partial, provided that the six-stage proof spine, root theorem contracts, material assumptions, literature comparisons, and remaining trust boundaries are explicit. Such a snapshot is **not** a complete transitive audit, a human-readable proof, or an independent replay of the external Lean project. Those are separate workstreams.
+The S3, S4 and S5 root-contract matrices and the S5/S6 output interface are recorded. The next bounded task is to compare the q ≡ 1 (mod p) auxiliary-prime route with Ribet Theorems 5.3 and 6.1, complete the separate finite-flat/Néron comparison for the residual-prime step, and classify the remaining proof-critical and deferred branches. S3, S4 and S5 remain partial wherever deeper dependencies or literature comparisons are open. The bounded source-audit snapshot is **not** a complete transitive audit, a human-readable proof, or an independent replay of the external Lean project. Those are separate workstreams.
 
 ## Research architecture
 

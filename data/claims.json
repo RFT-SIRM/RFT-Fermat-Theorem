@@ -54,8 +54,8 @@
       "remaining_obligations": [],
       "next_step": "Keep the statement bridge and its toolchain pins stable; rerun local CI after changes.",
       "verification": {
-        "workflow_run": 52299496811,
-        "commit": "7dd00c4c2532c7bd55d6086dc80aac8ea37d7b2f",
+        "workflow_run": 52328762936,
+        "commit": "ee5fce6ae6a1cf489abbca8191446d43a153da78",
         "lean_toolchain": "leanprover/lean4:v4.37.1",
         "mathlib_commit": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
         "jobs": [
@@ -117,7 +117,7 @@
         "Classify deeper transitive dependencies explicitly; do not treat the §6.144 frontier as a mandatory batch.",
         "Write and verify the complete independent classical reconstruction in the separate R2 workstream."
       ],
-      "next_step": "The S3, S4 and S5 root-contract matrices are recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md, proof_audit/S4_ROOT_EVIDENCE_MATRIX.md and proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. Complete the precise Ribet comparisons and deferred-dependency classification; do not recursively pin routine imports by default."
+      "next_step": "The S3 root-contract matrix is recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md; the S4 and S5 root-contract matrices are recorded in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md and proof_audit/S5_ROOT_EVIDENCE_MATRIX.md. The S5 q ≡ 1 (mod p) auxiliary-prime route is source-mapped through q' selection, level raising, lower-level JZero torsion, support transfer and MazurFamilies. Complete the precise Ribet comparisons and deferred-dependency classification; do not recursively pin routine imports by default."
     }
   ]
 }

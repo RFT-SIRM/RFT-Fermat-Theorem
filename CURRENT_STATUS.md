@@ -6,17 +6,17 @@
 
 Fermat's Last Theorem is established in the literature. This repository audits the published proof and maintains a separate local statement-verification record; it does not claim a new proof.
 
-## Verified repository checkpoint
+## Last fully green main-branch checkpoint
 
-The last fully verified checkpoint before the S4 root-matrix update is:
+The last all-green checkpoint before the q ≡ 1 auxiliary-prime route update is:
 
-- Commit: `3601030aea20f5916dcae5e77874959da9baea51`
-- Commit message: `Record the S3 root evidence matrix`
-- GitHub Actions: [run 52309629363](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52309629363), completed successfully on that exact SHA.
+- Commit: `ee5fce6ae6a1cf489abbca8191446d43a153da78`
+- Commit message: `Preserve the S3 source-audit claim anchor`
+- GitHub Actions: [run 52328762936](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52328762936), completed successfully on that exact SHA.
 
-All three jobs passed. The Lean job installed the pinned local toolchain, restored the Lake cache, built the local FLT statement library and completed the axiom audit. Python 3.11 and 3.13 jobs both passed registry/source-pin/documentation validation and project tests.
+All three jobs passed: the local Lean statement bridge and axiom audit, plus the Python 3.11 and 3.13 registry/source-pin/documentation/test jobs.
 
-This is the verified code-and-audit baseline before the S5 matrix and direct support-pin update. The new evidence commit must pass its own integrity workflow before it is called green.
+The subsequent q ≡ 1 route commit `f85e6ad22feb9e1d82c51b526cfb2d76c3ba4676` added ten exact source pins. Its registry validator and Lean job passed, but both Python jobs caught one stale wording assertion in `FLT-SOURCE-001.next_step`. The current correction restores the tested S3 root-matrix anchor without changing the test or promoting any audit status. The correction must be judged by the integrity run attached to its exact commit; a pass closes this CI regression only, not the remaining mathematical comparisons.
 
 ## Source inventory
 
@@ -66,7 +66,7 @@ The S3 root matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_RO
 
 ## Next bounded action
 
-Do **not** start another recursive import-pin batch. The S5 root matrix now records the q ≡ 1 (mod p) auxiliary-prime mechanism. The next bounded action is to compare its two-new-eigenform torsion and MazurFamilies contracts with Ribet, then complete the finite-flat p-step comparison and deferred-dependency classification under [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md). S3 and S4 lower dependencies and literature comparisons also remain open.
+Do **not** start another recursive import-pin batch. The next bounded deliverable is the field-by-field comparison of the two-new-eigenform/lower-level torsion contract with Ribet Theorem 5.3 and the MazurFamilies/toric-dichotomy contract with Theorem 6.1; next compare the finite-flat/Néron assumptions in the residual-prime p-step, then classify remaining proof-critical and deferred branches under [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md). S3 and S4 lower dependencies and their primary-source comparisons remain open.
 
 The 47 theorem modules and one definition exposed by §6.144 are retained as a deferred inventory in [data/audit-status.json](data/audit-status.json). They are not the default next operation.
 

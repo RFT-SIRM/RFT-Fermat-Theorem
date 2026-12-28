@@ -9,9 +9,9 @@ Each session must produce one bounded evidence deliverable. The aim is to close 
 | S2 | Frey package | SOURCE_AUDITED | Preserve normalization, integral model and semistability boundary. |
 | S3 | Residual irreducibility | PARTIALLY_SOURCE_AUDITED | Root-contract matrix recorded in `proof_audit/S3_ROOT_EVIDENCE_MATRIX.md`; lower dependencies and primary-source comparison remain open. |
 | S4 | Semistable modularity | PARTIALLY_SOURCE_AUDITED | Root matrix recorded; direct deformation/Hecke/patching support and primary-source comparison remain open. |
-| S5 | Level lowering | PARTIALLY_SOURCE_AUDITED | NEXT: AtPNewLowering/newform interface, conductor-to-level-two matrix and Ribet comparison. |
+| S5 | Level lowering | PARTIALLY_SOURCE_AUDITED | Root matrix and q ≡ 1 auxiliary-prime route recorded; next compare its critical contracts with Ribet 5.3/6.1 and finish the finite-flat/Néron p-step comparison. |
 | S6 | Level-two contradiction | SOURCE_AUDITED | Confirm exact S5 output type matches the level-two vanishing theorem. |
-| R1-B | Bounded source-audit snapshot | IN PROGRESS | S3/S4 root matrices recorded; S5 matrix and S5/S6 interface remain. Then classify deferred dependencies and run final integrity CI. |
+| R1-B | Bounded source-audit snapshot | IN PROGRESS | S3/S4/S5 root matrices and S5/S6 interface recorded; finish material primary-source comparisons, classify deferred dependencies, reconcile all status documents, then pass integrity CI on the exact final SHA. |
 | R2 | Classical reconstruction | NOT_STARTED | Complete written proof with every hypothesis and citation. |
 | R3 | Local Lean verification | STATEMENT BRIDGE COMPLETE | Do not describe it as a local FLT proof. |
 | R4 | Independent replay/release readiness | NOT_STARTED | Separate provisioned external replay and clean-checkout release review. |

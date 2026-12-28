@@ -3,7 +3,7 @@
 **Snapshot:** 28 December 2026  
 **Repository:** https://github.com/RFT-SIRM/RFT-Fermat-Theorem  
 **Branch:** `main`  
-**Last verified checkpoint:** `3601030aea20f5916dcae5e77874959da9baea51`  
+**Last fully green checkpoint before the q ≡ 1 route update:** `ee5fce6ae6a1cf489abbca8191446d43a153da78`  
 **External source:** `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`  
 **External Mathlib:** `db584cd6d46c92f209a44c0f1c829460d327499d`
 
@@ -11,14 +11,11 @@ This is the operational handoff. Historical section notes remain in [CHANGELOG.m
 
 ## 1. Verify the live state first
 
-At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA. Do not assume the checkpoint above is still HEAD. The last verified checkpoint was `3601030`; Actions run [52309629363](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52309629363) succeeded on that exact commit.
+At session entry, inspect the actual `main` HEAD and the CI run attached to that exact SHA. Do not assume the checkpoint above is still HEAD. The last fully green baseline before the q ≡ 1 route update was `ee5fce6`; Actions run [52328762936](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52328762936) passed on that exact commit.
 
-That run passed:
-- local Lean target and statement bridge build plus the local axiom audit;
-- Python 3.11 registry, source-pin, documentation and test checks;
-- Python 3.13 registry, source-pin, documentation and test checks.
+That run passed the local Lean target/statement bridge and axiom audit, plus both Python 3.11 and 3.13 registry/source-pin/documentation/test jobs. It did not rebuild the external FLT Lean 4.33.1 project.
 
-It did not rebuild the external FLT Lean 4.33.1 project.
+The later q ≡ 1 route commit `f85e6ad` added ten exact pins and updated the S5 matrix. Its registry validator and Lean job passed, but the two Python jobs failed on one assertion requiring the literal anchor `S3 root-contract matrix` in `FLT-SOURCE-001.next_step`. The claim wording is corrected in the current change; do not weaken or delete the test. Verify the exact CI run on the new `main` head before proceeding.
 
 ## 2. Read the current source of truth
 
@@ -82,5 +79,5 @@ At that point, close the bounded snapshot. Keep deeper transitive closure, full 
 - The local Lean package checks the statement bridge only; its axiom report is `[propext]`.
 - `SOURCE_AUDITED` means static source inspection, not a local kernel build.
 - S3, S4 and S5 remain `PARTIALLY_SOURCE_AUDITED`; S1, S2 and S6 remain `SOURCE_AUDITED`.
-- The source registry now contains 3,706 external FLT source pins, 3,418 unique S5 paths and 115 Mathlib file pins in the S5 matrix/auxiliary-prime commit; the last verified baseline before these source additions contained 3,691 and 3,403 respectively.
+- The source registry now contains 3,706 external FLT source pins, 3,418 unique S5 paths and 115 Mathlib file pins in the S5 matrix/auxiliary-prime commit; the last fully green baseline before the ten-pin q ≡ 1 route update contained 3,696 and 3,408 respectively.
 - Never claim a new proof of FLT or an external replay that has not been performed.

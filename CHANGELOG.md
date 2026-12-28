@@ -572,3 +572,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added ten exact source pins for auxiliary-prime selection, level raising, the two-new eigenform/lower-level torsion result, JZero support transfer and MazurFamilies lowering. All blob SHAs match the immutable upstream snapshot; text scans found no sorry, admit, axiom or unsafe markers.
 - Kept the primary comparison open: the lower-level torsion contract must be compared field-by-field with Ribet Theorem 5.3, and the MazurFamilies/toric-dichotomy input with Theorem 6.1.
 - S5 remains PARTIALLY_SOURCE_AUDITED; no complete transitive proof audit or upstream Lean replay is claimed.
+
+
+### Source-claim and handoff consistency correction — 28 December 2026
+
+- Restored the exact `S3 root-contract matrix` anchor in `FLT-SOURCE-001.next_step`, preserving the S3/S4/S5 matrix references and the newer q ≡ 1 auxiliary-prime route description.
+- Kept the integrity test unchanged; no stage status, proof claim or audit boundary was promoted.
+- Synchronized the README, current status, roadmap, claims ledger, session plan and next-session handoff with the recorded S5 matrix and the last fully green CI baseline.

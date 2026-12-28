@@ -85,6 +85,6 @@ Any new mathematical contribution must begin with a precise proposition, a compa
 
 ## Verified source-audit checkpoint — 28 December 2026
 
-The pre-S4-matrix verified checkpoint is commit `3601030aea20f5916dcae5e77874959da9baea51`. GitHub Actions run [52318026402](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52318026402) passed on that exact SHA. Its jobs built the local statement bridge and passed the Python 3.11/3.13 registry, source-pin, documentation and test checks. This workflow did not rebuild the external FLT project.
+The last fully green main-branch checkpoint before the q ≡ 1 auxiliary-prime update is commit `ee5fce6ae6a1cf489abbca8191446d43a153da78`; GitHub Actions run [52328762936](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52328762936) passed on that exact SHA with all three jobs successful. The workflow built the local statement bridge and passed the Python 3.11/3.13 registry, source-pin, documentation and test checks; it did not rebuild the external FLT project.
 
-The source inventory at that checkpoint was 3,691 external FLT source pins, 3,403 unique S5 source paths and 115 Mathlib file pins. The S5 matrix update adds five directly relevant source files, bringing the current registry snapshot to 3,696 external FLT source pins and 3,408 unique S5 source paths.
+The subsequent q ≡ 1 route update added ten exact pins. The current source inventory is 3,706 external FLT source pins, 3,418 unique S5 source paths and 115 Mathlib file pins. On that update, the registry validator and Lean job passed; both Python test jobs exposed the same stale assertion on the exact S3 root-matrix wording in `FLT-SOURCE-001.next_step`. The correction preserves the assertion and restores the phrase in the claim record.
