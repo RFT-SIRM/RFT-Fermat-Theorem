@@ -1098,3 +1098,10 @@ This closes two direct theorem imports of the geometric root only. Five other di
 Section 6.120 pins eight theorem/solution pairs (16 exact source blobs) for the direct `GradedOAlgebra.exists_isSectionRing` dependency of the geometric faithfully-flat descent solution. The source graph covers invertible-module FrameOn monoidality, tensor-power and tensor-section FrameOn criteria, tensor-power addition, right-unitor and associator on tensor sections, and sheafify multiplication on sections. The associator proof reuses the sheafify helper and the existing tensorHom theorem/solution pair. Remaining lower module/sheaf definitions and inverse-image monoidal support were already pinned. All eight selected solution bodies were inspected and contain no `sorry`, `admit` or local `axiom` declaration.
 
 Four direct theorem imports remain in the geometric root; the root wrapper/solution itself and external Lean 4.33.1 replay are not yet closed. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 canonical-to-Proj construction and isomorphism support (§6.121)
+
+Section 6.121 pins fifteen theorem/solution pairs (30 exact blobs) for the canonical-to-Proj construction and isomorphism branches. The selected support proves the section-ring closed-immersion/frame-generation bridge, scalar-power identities, frame/unit criteria, global-section Proj map behaviour, basic-open hom ext/preimage, local restriction isomorphism, universal closedness and dense range. The transitive source imports reuse the previously pinned GradedOAlgebra/Proj definitions, §6.118 basic-open multiplication, §6.120 FrameOn tensor-sections and §6.119 compatible module-map equality. All selected solution bodies were checked; no `sorry`, `admit` or local `axiom` token was found.
+
+Two direct theorem imports remain in the geometric root: invertible-module cocycle pullback and section-ring cocycle symmetry. The root wrapper/solution and external Lean 4.33.1 replay are not yet closed. S5 remains **PARTIALLY_SOURCE_AUDITED**.

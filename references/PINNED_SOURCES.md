@@ -3912,3 +3912,41 @@ These 16 theorem/solution blobs (eight exact pairs) are pinned at `anthropics/fe
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_associator_hom_app_tensorSections_monoidalV2.lean` | `0fb0c1a008cbe54f233d0f597bac506a23bf8648` | §6.120 source pin |
 | `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean` | `a2b9d0c4729e5c94f865f29069bd6f168a50290e` | §6.120 source pin |
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean` | `c4f1a684c1afe33e3c6b0316583492f15580a00d` | §6.120 source pin |
+
+
+## 95. Canonical-to-Proj construction and isomorphism support (§6.121)
+
+These thirty source blobs (fifteen theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. They close the direct `IsSectionRing.exists_isCanonicalToProj` and `IsCanonicalToProj.isIso` root dependencies and their construction, basic-open, local restriction, closedness and dense-range helpers. The lower Proj/GradedOAlgebra definitions and the §6.118/§6.119/§6.120 Proj, FrameOn and local-map supports are reused from the existing registry.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean` | `a62eb480e5502220c2651bf1bd1e63dd352c1b63` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean` | `75c7200689a4c4910978366b2543f43a783ae8ae` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean` | `4e954356100de308da50437eaa7ed8652e0624c3` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean` | `c2eb9e8d91d6b026d3d7ca6ec9f47b011d3fba70` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean` | `8309a97744caf232d169e071feb356b000f0d2ca` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean` | `3f0e562b4669e849ca4884fac5095067d886fa1d` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean` | `ee2ede9d3799765bc2688fec0ba223498abd336f` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean` | `1f63daf4c23cc5055508ca9bac56505faf451d1b` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean` | `052a368130eb763592834b27392763a8b83e641b` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean` | `6ee01eb20b7f6dc69b8584f76b5a0003d2d9f182` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean` | `b8dae4914ad6d468fe43452b406ecac065eac4ee` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean` | `67ebd46e9b0998425c275f2676fa5dce4039f469` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean` | `c38a427c222e00274e892b4fff70249120b93cbb` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean` | `97b5ba9e28d5f7fc186710751d253d4b0f5f0376` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean` | `b4b9f88d4302ec790dd5aea840b4a52d5eba5f50` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean` | `85beec04cc22855cbeedc7fcae292724ba7c52c6` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean` | `b2ef879fdb3a67515c6f82f9b959df562558e04f` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean` | `e0f618602d569d4eb6d7706660cb2979a862db5a` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean` | `1096667723232c054a2dad086bcd433da24cb094` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean` | `fa605b6ce8fa81efce6d27b11743c3dcdfe74a2c` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean` | `3cd6579f1799dbeb4374a9fd9a99d8736e551a3f` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean` | `abb95c4601cc4b4a552649c317432872bd3c4766` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean` | `ad66a7490b7dd8f7b4d2a6154fedf81e33fff5e3` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean` | `40c436076b3abf3de7c0f7c3e5493a08323c3685` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean` | `9b93b20df6eb01bf3fee3ca6288a2bf35ad4e0f0` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean` | `418e94432acb707230ace68596afc4080e3770f0` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean` | `07a5b2f51ed901284632bbadffee7688275a0143` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean` | `b502c312cf87ab4fa8725a7329098fc86d067043` | §6.121 source pin |
+| `Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean` | `fbef71709a6409b2fbca1fbb94a23e6c2f36bdd9` | §6.121 source pin |
+| `P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean` | `5f54faecfcc22863b1437a9e4ce68d799bc0070f` | §6.121 source pin |

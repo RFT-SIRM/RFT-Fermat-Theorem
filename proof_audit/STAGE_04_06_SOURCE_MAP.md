@@ -644,3 +644,8 @@ Forty-two new pins (20 theorem/solution pairs and two definitions) close both `i
 ## S5 section-ring construction and FrameOn/tensor-section support (§6.120)
 
 Sixteen exact pins close the direct section-ring construction dependency and its FrameOn/tensor-section graph: eight theorem/solution pairs for invertible-module monoidality, tensor-power/section FrameOn, tensor-power addition, right-unitor, associator and sheafify multiplication. The graph reuses lower module/sheaf definitions and the already pinned tensorHom/inverse-image monoidal support. Four direct theorem imports remain in the geometric faithful-flat root.
+
+
+## S5 canonical-to-Proj construction and isomorphism support (§6.121)
+
+Thirty new pins (fifteen theorem/solution pairs) close the canonical-to-Proj construction and isomorphism imports, together with their frame-generation, scalar-power, basic-open, local restriction, universally-closed and dense-range support. The lower GradedOAlgebra/Proj definitions and earlier §6.118/§6.119/§6.120 helpers are reused. Two direct theorem imports remain in the geometric faithful-flat root proof.

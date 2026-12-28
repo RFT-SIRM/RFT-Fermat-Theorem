@@ -362,3 +362,12 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Reused lower module/sheaf/monoidal definitions and the already pinned tensorHom/inverse-image support; no lower dependencies were duplicated.
 - Inspected all eight solution bodies; no `sorry`, `admit` or local `axiom` declaration was found.
 - Kept four direct theorem imports of the geometric root, the root wrapper/solution itself and external Lean 4.33.1 replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.121)
+
+- Added 30 exact source pins (15 theorem/solution pairs) closing the direct canonical-to-Proj construction and canonical-to-Proj isomorphism imports.
+- Pinned supporting closed-immersion/frame-generation, section-ring scalar-power, frame/unit, Proj global-section/basic-open, local restriction-isomorphism, universal-closedness and dense-range pairs.
+- Reused the existing GradedOAlgebra/Proj definitions, §6.118 basic-open product identity, §6.120 FrameOn tensor-section support and §6.119 compatible-local-map equality.
+- Inspected all fifteen solution bodies; no `sorry`, `admit` or local `axiom` declaration was found.
+- Kept the invertible-module cocycle pullback and section-ring cocycle symmetry imports, root wrapper/solution and external Lean replay open.

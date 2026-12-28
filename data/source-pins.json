@@ -15466,6 +15466,156 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean",
           "blob_sha": "c4f1a684c1afe33e3c6b0316583492f15580a00d",
           "role": "§6.120 S_AlgebraicGeometry_Scheme_Modules_sheafify_mu_app_tensorSections_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean",
+          "blob_sha": "a62eb480e5502220c2651bf1bd1e63dd352c1b63",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean",
+          "blob_sha": "75c7200689a4c4910978366b2543f43a783ae8ae",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_isCanonicalToProj.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean",
+          "blob_sha": "4e954356100de308da50437eaa7ed8652e0624c3",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean",
+          "blob_sha": "c2eb9e8d91d6b026d3d7ca6ec9f47b011d3fba70",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean",
+          "blob_sha": "8309a97744caf232d169e071feb356b000f0d2ca",
+          "role": "§6.121 Thm_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean",
+          "blob_sha": "3f0e562b4669e849ca4884fac5095067d886fa1d",
+          "role": "§6.121 S_AlgebraicGeometry_Scheme_Modules_ClosedImmersionBySections_exists_iSup_eq_top_isFrameOn_of_isSectionRing.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean",
+          "blob_sha": "ee2ede9d3799765bc2688fec0ba223498abd336f",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean",
+          "blob_sha": "1f63daf4c23cc5055508ca9bac56505faf451d1b",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsSectionRing_exists_ringHom_smul_map_pow_eq.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean",
+          "blob_sha": "052a368130eb763592834b27392763a8b83e641b",
+          "role": "§6.121 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean",
+          "blob_sha": "6ee01eb20b7f6dc69b8584f76b5a0003d2d9f182",
+          "role": "§6.121 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_isUnit_of_isFrameOn_smul.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean",
+          "blob_sha": "b8dae4914ad6d468fe43452b406ecac065eac4ee",
+          "role": "§6.121 Thm_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean",
+          "blob_sha": "67ebd46e9b0998425c275f2676fa5dce4039f469",
+          "role": "§6.121 S_AlgebraicGeometry_Proj_fromOfGlobalSections_appLE_awayToSection_mk_mul_pow.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean",
+          "blob_sha": "c38a427c222e00274e892b4fff70249120b93cbb",
+          "role": "§6.121 Thm_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean",
+          "blob_sha": "97b5ba9e28d5f7fc186710751d253d4b0f5f0376",
+          "role": "§6.121 S_AlgebraicGeometry_Proj_hom_ext_of_forall_exists_basicOpen.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean",
+          "blob_sha": "b4b9f88d4302ec790dd5aea840b4a52d5eba5f50",
+          "role": "§6.121 Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean",
+          "blob_sha": "85beec04cc22855cbeedc7fcae292724ba7c52c6",
+          "role": "§6.121 S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup_monoidalV2.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean",
+          "blob_sha": "b2ef879fdb3a67515c6f82f9b959df562558e04f",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean",
+          "blob_sha": "e0f618602d569d4eb6d7706660cb2979a862db5a",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_preimage_basicOpen_eq_preimage_of_projPresentation_of_isClosedImmersion.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean",
+          "blob_sha": "1096667723232c054a2dad086bcd433da24cb094",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean",
+          "blob_sha": "fa605b6ce8fa81efce6d27b11743c3dcdfe74a2c",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_smul_map_pow_eq_map_of_section.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean",
+          "blob_sha": "3cd6579f1799dbeb4374a9fd9a99d8736e551a3f",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean",
+          "blob_sha": "abb95c4601cc4b4a552649c317432872bd3c4766",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_mul_eq_zero_of_map_eq_zero.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean",
+          "blob_sha": "ad66a7490b7dd8f7b4d2a6154fedf81e33fff5e3",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean",
+          "blob_sha": "40c436076b3abf3de7c0f7c3e5493a08323c3685",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_exists_pow_eq_zero_of_preimage_basicOpen_eq_bot.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean",
+          "blob_sha": "9b93b20df6eb01bf3fee3ca6288a2bf35ad4e0f0",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean",
+          "blob_sha": "418e94432acb707230ace68596afc4080e3770f0",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_isIso_morphismRestrict_basicOpen_of_isAffineOpen.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean",
+          "blob_sha": "07a5b2f51ed901284632bbadffee7688275a0143",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean",
+          "blob_sha": "b502c312cf87ab4fa8725a7329098fc86d067043",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_universallyClosed.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean",
+          "blob_sha": "fbef71709a6409b2fbca1fbb94a23e6c2f36bdd9",
+          "role": "§6.121 Thm_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean",
+          "blob_sha": "5f54faecfcc22863b1437a9e4ce68d799bc0070f",
+          "role": "§6.121 S_AlgebraicGeometry_GradedOAlgebra_IsCanonicalToProj_denseRange.lean"
         }
       ]
     },
