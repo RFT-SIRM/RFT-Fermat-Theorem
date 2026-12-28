@@ -512,3 +512,9 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added 50 exact source pins for 25 theorem/solution pairs: the 17 direct imports beneath §6.139 and eight recursively exposed support pairs.
 - Re-fetched all 50 upstream blobs at the immutable FLT snapshot and matched their Git blob SHAs; the selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 - A registry-aware import scan leaves eight lower theorem modules open. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
+
+### S5 adelic, Cech and invertible-module import closure — 28 December 2026 (§6.141)
+
+- Added 26 exact source pins for 13 theorem/solution pairs: the eight direct imports exposed by §6.140 and five recursively exposed support pairs.
+- Re-fetched all 26 wrapper and solution blobs at the immutable FLT snapshot and matched their Git blob SHAs; selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+- The combined registry-aware custom-import union for the 13 pairs resolves to existing pins or this batch. This closes the selected source-import branch only; broader S5 obligations and external Lean 4.33.1 replay remain open.

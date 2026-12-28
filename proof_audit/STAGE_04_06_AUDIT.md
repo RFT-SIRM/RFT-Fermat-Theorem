@@ -1311,3 +1311,9 @@ A registry-aware union scan leaves seventeen direct theorem imports open below t
 Section 6.140 pins 25 theorem/solution pairs (50 exact FLT source blobs): the seventeen direct imports beneath §6.139 and eight additional theorem pairs exposed by those solutions. The SHA values match the immutable upstream snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`; no `sorry`, `admit`, `axiom` or `unsafe` tokens were found in the selected files.
 
 The current registry-aware import union leaves eight lower theorem modules open. Their exact identifiers are recorded in `data/audit-status.json`. This is static source auditing, not a local build or kernel replay of the external Lean 4.33.1 project. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+## S5 adelic, Cech and invertible-module import closure (§6.141)
+
+Section 6.141 pins thirteen theorem/solution pairs (26 exact FLT source blobs): the eight open theorem imports identified after §6.140 and five recursively exposed supporting pairs. Every selected wrapper and solution SHA matches the immutable source snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`; source-text scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+
+The combined custom-import union of all thirteen selected solution bodies resolves to the existing source registry or this package. This closes only the selected curve-model/adelic/Cech/Place/invertible-module source-import branch, not all S5 obligations. The broader model, Hecke, Frobenius/abq, prime-selection and primary-literature dependencies remain open, and external Lean 4.33.1 replay remains NOT_RUN. S5 stays PARTIALLY_SOURCE_AUDITED.

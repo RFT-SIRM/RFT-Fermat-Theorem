@@ -429,3 +429,26 @@ A combined registry-aware import scan leaves eight lower theorem imports open:
 - `AlgebraicCurve_Place_exists_forall_adicValuation_sub_eq`
 
 Fetch and inspect their exact wrapper/solution pairs, then recompute the union of imports against the full registry. This is source-level dependency coverage only. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
+
+## §6.141 — Adelic, Cech and invertible-module import closure
+
+Pinned 13 theorem/solution pairs (26 exact blobs) at the immutable upstream FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. This package covers the eight direct theorem imports reported after §6.140 and five additional support pairs discovered by their solution imports. All 26 upstream blob SHAs match the fixed snapshot; selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+
+The combined registry-aware custom-import union for all thirteen pairs resolves to existing source pins or entries in this package. The selected curve-model/adelic/Cech/valuation/invertible-module source-import branch is therefore closed at this direct-import boundary; this is not full S5 transitive closure or an external Lean replay.
+
+Next, select one remaining independent S5 branch from the machine audit: J-zero/Igusa model construction; Hecke divisor-map, prime-level norm and period-lattice/Abel–Jacobi dependencies; Frobenius/decomposition and joint-zero abq-fibre/reduction/degeneracy; or Chebotarev/Eisenstein and Ribet/Neron hypothesis comparison. Recompute the exact import union against the current registry before adding any paths. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
+
+The §6.141 package modules are:
+- `AlgebraicCurve_mem_adeleSpace_iff_mem_repartitions`
+- `AlgebraicCurve_mem_repartitionsOf_iff_coe_mem_adeleBdd`
+- `AlgebraicCurve_exists_forall_adicValuation_sub_le_of_riemannGenusReachedAt`
+- `AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_ev_app_and_isIso_curry_braiding_ev`
+- `AlgebraicGeometry_Scheme_Modules_ofUnitSection_sectionDual_app`
+- `AlgebraicGeometry_Scheme_IdealSheafData_exists_comap_eq_of_openCover`
+- `AlgebraicGeometry_Scheme_IdealSheafData_ideal_comap_of_le`
+- `AlgebraicCurve_Place_exists_forall_adicValuation_sub_eq`
+- `AlgebraicCurve_adeleSpace_eq_of_genusReached`
+- `CategoryTheory_MonoidalClosed_isIso_ev_app_and_isIso_curry_braiding_ev_of_tensor_iso_unit`
+- `AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensor_inverse`
+- `AlgebraicCurve_Place_exists_forall_adicValuation_sub_le`
+- `AlgebraicCurve_Place_exists_forall_ord_eq_finset`

@@ -4500,3 +4500,36 @@ Fifty exact source files (25 theorem/solution pairs) are pinned at `anthropics/f
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_coeffIdeal_le_and_ideal_zeroSchemeIdeal_eq.lean` | `b3395efbd8222c27b906bda1ff7e3b34bb103740` | §6.140 AlgebraicGeometry_Scheme_Modules_IsInvertible_coeffIdeal_le_and_ideal_zeroSchemeIdeal_eq solution |
 | `Theorems/Thm_AlgebraicCurve_exists_mem_lSpaceOn_adicValuation_eq_of_riemannGenusReachedAt.lean` | `ed56f604f5c96e231bb8f23aa2f3db081f24db08` | §6.140 AlgebraicCurve_exists_mem_lSpaceOn_adicValuation_eq_of_riemannGenusReachedAt theorem wrapper |
 | `P2M/Sol/S_AlgebraicCurve_exists_mem_lSpaceOn_adicValuation_eq_of_riemannGenusReachedAt.lean` | `51eb74a0f1fa7aba7c44313b6477460c31753261` | §6.140 AlgebraicCurve_exists_mem_lSpaceOn_adicValuation_eq_of_riemannGenusReachedAt solution |
+
+## 112. Adelic, Cech and invertible-module source dependencies (§6.141)
+
+Twenty-six exact source files (thirteen theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The group closes the eight direct theorem imports identified after §6.140 and five additional theorem pairs exposed by their solution imports. All wrapper/solution SHAs were fetched from the immutable upstream snapshot; selected source scans found no placeholder or axiom tokens.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicCurve_mem_adeleSpace_iff_mem_repartitions.lean` | `d8ad4c3213db4cbdd1508d1ba64f9f70c957906b` | §6.141 AlgebraicCurve_mem_adeleSpace_iff_mem_repartitions theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_mem_adeleSpace_iff_mem_repartitions.lean` | `1e66be81b925584abb4a3ac5f4a9d271577d7bf3` | §6.141 AlgebraicCurve_mem_adeleSpace_iff_mem_repartitions solution |
+| `Theorems/Thm_AlgebraicCurve_mem_repartitionsOf_iff_coe_mem_adeleBdd.lean` | `7d0366b9ae8b13c38f30e7c0042d7a4e5c8e80cc` | §6.141 AlgebraicCurve_mem_repartitionsOf_iff_coe_mem_adeleBdd theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_mem_repartitionsOf_iff_coe_mem_adeleBdd.lean` | `e1717f7b337cc50abe9197adc37fde88f76deb6c` | §6.141 AlgebraicCurve_mem_repartitionsOf_iff_coe_mem_adeleBdd solution |
+| `Theorems/Thm_AlgebraicCurve_exists_forall_adicValuation_sub_le_of_riemannGenusReachedAt.lean` | `36e25634d5500faf63e2aafab6a0860aef401716` | §6.141 AlgebraicCurve_exists_forall_adicValuation_sub_le_of_riemannGenusReachedAt theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_exists_forall_adicValuation_sub_le_of_riemannGenusReachedAt.lean` | `534a0b7e5b5386a757cac33602fe135e24494e81` | §6.141 AlgebraicCurve_exists_forall_adicValuation_sub_le_of_riemannGenusReachedAt solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_ev_app_and_isIso_curry_braiding_ev.lean` | `169f58df5cba1eac6e97ac17f1bd04ef19d2b98e` | §6.141 AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_ev_app_and_isIso_curry_braiding_ev theorem wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_ev_app_and_isIso_curry_braiding_ev.lean` | `9af8302ac02119d923428d965a7673dcb9343c01` | §6.141 AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_ev_app_and_isIso_curry_braiding_ev solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_ofUnitSection_sectionDual_app.lean` | `1d979495994be0275126ef13bea69524bffe0718` | §6.141 AlgebraicGeometry_Scheme_Modules_ofUnitSection_sectionDual_app theorem wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_ofUnitSection_sectionDual_app.lean` | `36c14c79cc588bbf9c83b52aadb4ef551749ace0` | §6.141 AlgebraicGeometry_Scheme_Modules_ofUnitSection_sectionDual_app solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_exists_comap_eq_of_openCover.lean` | `534592f1784a5cc3e9dd84b5b886c32360dcbc10` | §6.141 AlgebraicGeometry_Scheme_IdealSheafData_exists_comap_eq_of_openCover theorem wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_exists_comap_eq_of_openCover.lean` | `9906c6d1a9168218c8736a3e3d9a97688737ee62` | §6.141 AlgebraicGeometry_Scheme_IdealSheafData_exists_comap_eq_of_openCover solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_ideal_comap_of_le.lean` | `65c76e790486b1374e094a3e49f20191161218fc` | §6.141 AlgebraicGeometry_Scheme_IdealSheafData_ideal_comap_of_le theorem wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_ideal_comap_of_le.lean` | `aa3e1b167ad8a2a1e4f8da040ab0951a74e523f3` | §6.141 AlgebraicGeometry_Scheme_IdealSheafData_ideal_comap_of_le solution |
+| `Theorems/Thm_AlgebraicCurve_Place_exists_forall_adicValuation_sub_eq.lean` | `b7247357d50a19a95f65531d71454bfdcbc2de5e` | §6.141 AlgebraicCurve_Place_exists_forall_adicValuation_sub_eq theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_Place_exists_forall_adicValuation_sub_eq.lean` | `cb285e68860b0650ee01f714924045f6e9070548` | §6.141 AlgebraicCurve_Place_exists_forall_adicValuation_sub_eq solution |
+| `Theorems/Thm_AlgebraicCurve_adeleSpace_eq_of_genusReached.lean` | `33cb3c05435753ac3ae86023f6d20180ce12cfc9` | §6.141 AlgebraicCurve_adeleSpace_eq_of_genusReached theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_adeleSpace_eq_of_genusReached.lean` | `2b670e654a16c927c58dd6496e5576a022031edf` | §6.141 AlgebraicCurve_adeleSpace_eq_of_genusReached solution |
+| `Theorems/Thm_CategoryTheory_MonoidalClosed_isIso_ev_app_and_isIso_curry_braiding_ev_of_tensor_iso_unit.lean` | `435af343d428ec11f8c36f1b170e6773e9c991d6` | §6.141 CategoryTheory_MonoidalClosed_isIso_ev_app_and_isIso_curry_braiding_ev_of_tensor_iso_unit theorem wrapper |
+| `P2M/Sol/S_CategoryTheory_MonoidalClosed_isIso_ev_app_and_isIso_curry_braiding_ev_of_tensor_iso_unit.lean` | `700a1744181bc8f8af4a348151b6aad3c760ddcb` | §6.141 CategoryTheory_MonoidalClosed_isIso_ev_app_and_isIso_curry_braiding_ev_of_tensor_iso_unit solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensor_inverse.lean` | `5cb4666d0bad3884625fe02d31e93e43b4f56379` | §6.141 AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensor_inverse theorem wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensor_inverse.lean` | `24ce4d0a72a255be8b42d7d485854a730a582347` | §6.141 AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensor_inverse solution |
+| `Theorems/Thm_AlgebraicCurve_Place_exists_forall_adicValuation_sub_le.lean` | `2f6ac57f4c319ffa2da5e0557392704244c69eb2` | §6.141 AlgebraicCurve_Place_exists_forall_adicValuation_sub_le theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_Place_exists_forall_adicValuation_sub_le.lean` | `c6b9e71952d12d7df0a8d0b21e03dbd1a0ad388b` | §6.141 AlgebraicCurve_Place_exists_forall_adicValuation_sub_le solution |
+| `Theorems/Thm_AlgebraicCurve_Place_exists_forall_ord_eq_finset.lean` | `da8480d74103de5e4e9f50d082d5d45d2d531913` | §6.141 AlgebraicCurve_Place_exists_forall_ord_eq_finset theorem wrapper |
+| `P2M/Sol/S_AlgebraicCurve_Place_exists_forall_ord_eq_finset.lean` | `2b98312f0d34cd227a163da4f194e9c6decb1544` | §6.141 AlgebraicCurve_Place_exists_forall_ord_eq_finset solution |

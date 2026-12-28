@@ -17691,6 +17691,136 @@
           "path": "P2M/Sol/S_AlgebraicCurve_exists_mem_lSpaceOn_adicValuation_eq_of_riemannGenusReachedAt.lean",
           "blob_sha": "51eb74a0f1fa7aba7c44313b6477460c31753261",
           "role": "§6.140 AlgebraicCurve_exists_mem_lSpaceOn_adicValuation_eq_of_riemannGenusReachedAt solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_mem_adeleSpace_iff_mem_repartitions.lean",
+          "blob_sha": "d8ad4c3213db4cbdd1508d1ba64f9f70c957906b",
+          "role": "§6.141 AlgebraicCurve_mem_adeleSpace_iff_mem_repartitions theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_mem_adeleSpace_iff_mem_repartitions.lean",
+          "blob_sha": "1e66be81b925584abb4a3ac5f4a9d271577d7bf3",
+          "role": "§6.141 AlgebraicCurve_mem_adeleSpace_iff_mem_repartitions solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_mem_repartitionsOf_iff_coe_mem_adeleBdd.lean",
+          "blob_sha": "7d0366b9ae8b13c38f30e7c0042d7a4e5c8e80cc",
+          "role": "§6.141 AlgebraicCurve_mem_repartitionsOf_iff_coe_mem_adeleBdd theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_mem_repartitionsOf_iff_coe_mem_adeleBdd.lean",
+          "blob_sha": "e1717f7b337cc50abe9197adc37fde88f76deb6c",
+          "role": "§6.141 AlgebraicCurve_mem_repartitionsOf_iff_coe_mem_adeleBdd solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_forall_adicValuation_sub_le_of_riemannGenusReachedAt.lean",
+          "blob_sha": "36e25634d5500faf63e2aafab6a0860aef401716",
+          "role": "§6.141 AlgebraicCurve_exists_forall_adicValuation_sub_le_of_riemannGenusReachedAt theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_forall_adicValuation_sub_le_of_riemannGenusReachedAt.lean",
+          "blob_sha": "534a0b7e5b5386a757cac33602fe135e24494e81",
+          "role": "§6.141 AlgebraicCurve_exists_forall_adicValuation_sub_le_of_riemannGenusReachedAt solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_ev_app_and_isIso_curry_braiding_ev.lean",
+          "blob_sha": "169f58df5cba1eac6e97ac17f1bd04ef19d2b98e",
+          "role": "§6.141 AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_ev_app_and_isIso_curry_braiding_ev theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_ev_app_and_isIso_curry_braiding_ev.lean",
+          "blob_sha": "9af8302ac02119d923428d965a7673dcb9343c01",
+          "role": "§6.141 AlgebraicGeometry_Scheme_Modules_IsInvertible_isIso_ev_app_and_isIso_curry_braiding_ev solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_ofUnitSection_sectionDual_app.lean",
+          "blob_sha": "1d979495994be0275126ef13bea69524bffe0718",
+          "role": "§6.141 AlgebraicGeometry_Scheme_Modules_ofUnitSection_sectionDual_app theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_ofUnitSection_sectionDual_app.lean",
+          "blob_sha": "36c14c79cc588bbf9c83b52aadb4ef551749ace0",
+          "role": "§6.141 AlgebraicGeometry_Scheme_Modules_ofUnitSection_sectionDual_app solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_exists_comap_eq_of_openCover.lean",
+          "blob_sha": "534592f1784a5cc3e9dd84b5b886c32360dcbc10",
+          "role": "§6.141 AlgebraicGeometry_Scheme_IdealSheafData_exists_comap_eq_of_openCover theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_exists_comap_eq_of_openCover.lean",
+          "blob_sha": "9906c6d1a9168218c8736a3e3d9a97688737ee62",
+          "role": "§6.141 AlgebraicGeometry_Scheme_IdealSheafData_exists_comap_eq_of_openCover solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_ideal_comap_of_le.lean",
+          "blob_sha": "65c76e790486b1374e094a3e49f20191161218fc",
+          "role": "§6.141 AlgebraicGeometry_Scheme_IdealSheafData_ideal_comap_of_le theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_ideal_comap_of_le.lean",
+          "blob_sha": "aa3e1b167ad8a2a1e4f8da040ab0951a74e523f3",
+          "role": "§6.141 AlgebraicGeometry_Scheme_IdealSheafData_ideal_comap_of_le solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_forall_adicValuation_sub_eq.lean",
+          "blob_sha": "b7247357d50a19a95f65531d71454bfdcbc2de5e",
+          "role": "§6.141 AlgebraicCurve_Place_exists_forall_adicValuation_sub_eq theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_forall_adicValuation_sub_eq.lean",
+          "blob_sha": "cb285e68860b0650ee01f714924045f6e9070548",
+          "role": "§6.141 AlgebraicCurve_Place_exists_forall_adicValuation_sub_eq solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_adeleSpace_eq_of_genusReached.lean",
+          "blob_sha": "33cb3c05435753ac3ae86023f6d20180ce12cfc9",
+          "role": "§6.141 AlgebraicCurve_adeleSpace_eq_of_genusReached theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_adeleSpace_eq_of_genusReached.lean",
+          "blob_sha": "2b670e654a16c927c58dd6496e5576a022031edf",
+          "role": "§6.141 AlgebraicCurve_adeleSpace_eq_of_genusReached solution"
+        },
+        {
+          "path": "Theorems/Thm_CategoryTheory_MonoidalClosed_isIso_ev_app_and_isIso_curry_braiding_ev_of_tensor_iso_unit.lean",
+          "blob_sha": "435af343d428ec11f8c36f1b170e6773e9c991d6",
+          "role": "§6.141 CategoryTheory_MonoidalClosed_isIso_ev_app_and_isIso_curry_braiding_ev_of_tensor_iso_unit theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_CategoryTheory_MonoidalClosed_isIso_ev_app_and_isIso_curry_braiding_ev_of_tensor_iso_unit.lean",
+          "blob_sha": "700a1744181bc8f8af4a348151b6aad3c760ddcb",
+          "role": "§6.141 CategoryTheory_MonoidalClosed_isIso_ev_app_and_isIso_curry_braiding_ev_of_tensor_iso_unit solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensor_inverse.lean",
+          "blob_sha": "5cb4666d0bad3884625fe02d31e93e43b4f56379",
+          "role": "§6.141 AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensor_inverse theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensor_inverse.lean",
+          "blob_sha": "24ce4d0a72a255be8b42d7d485854a730a582347",
+          "role": "§6.141 AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_tensor_inverse solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_forall_adicValuation_sub_le.lean",
+          "blob_sha": "2f6ac57f4c319ffa2da5e0557392704244c69eb2",
+          "role": "§6.141 AlgebraicCurve_Place_exists_forall_adicValuation_sub_le theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_forall_adicValuation_sub_le.lean",
+          "blob_sha": "c6b9e71952d12d7df0a8d0b21e03dbd1a0ad388b",
+          "role": "§6.141 AlgebraicCurve_Place_exists_forall_adicValuation_sub_le solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_forall_ord_eq_finset.lean",
+          "blob_sha": "da8480d74103de5e4e9f50d082d5d45d2d531913",
+          "role": "§6.141 AlgebraicCurve_Place_exists_forall_ord_eq_finset theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_forall_ord_eq_finset.lean",
+          "blob_sha": "2b98312f0d34cd227a163da4f194e9c6decb1544",
+          "role": "§6.141 AlgebraicCurve_Place_exists_forall_ord_eq_finset solution"
         }
       ]
     },
