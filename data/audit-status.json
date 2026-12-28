@@ -152,7 +152,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "Section 6.97 adds seven theorem/solution pairs (14 pins): the two constant-field genus inequalities, unique place lifting, Riemann–Roch ell/mapDomain invariance, existence of an index-zero transported divisor, the genus-reached index-zero criterion, degree-one finite residue places, finite-dimensional L-spaces, and the Stichtenoth single-place genus-reached helper. These cover the six direct custom theorem imports from the §6.96 genus comparison solutions plus the transitive single-place helper. The remaining six unpinned direct theorem wrappers are: constant-field linear independence; separable valuation-subring extension; finite-dimensional separable adjunction; the algebraically closed constant-field span criterion; L-space mapDomain span inclusion; and the index-zero multiple-of-a-single-place criterion. Their exact upstream blob SHAs are recorded in docs/NEXT_SESSION.md. Audit these six wrappers and paired solutions next. S5 remains PARTIALLY_SOURCE_AUDITED; the full external Lean 4.33.1 replay remains separate.",
+      "next_action": "Section 6.98 adds seven theorem/solution pairs (14 pins): constant-field linear independence, separable valuation-subring lifting, existence of a separable finite-dimensional transcendental generator, the constant-field trace-span criterion, L-space mapDomain span inclusion, the zero-index single-place multiple, and finite dimensionality of the omega space. These close the six §6.97 imports plus the omega-space theorem required by the single-place solution. The L-space mapDomain solution exposes one next direct import: `mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain` (wrapper SHA 567398ca76ddaa24015b4d00488e7f52c6698949; solution SHA ac99daeeb7e62801c8d22ded02ab7767adcbfb18). Its solution in turn imports `Place.ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension` (wrapper SHA 1c34901fede569a948ef21c067e19de09ec9ded2; solution SHA 222e350c6e8bd17974c36402a361b433370a8bc5), whose other direct custom imports are already pinned. Audit these two layers next. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean replay remains separate.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_ModularRep.lean",
         "Definitions/Def_FreyPackage_IsConductorLevel.lean",
@@ -2807,7 +2807,21 @@
         "Theorems/Thm_AlgebraicCurve_finiteDimensional_lSpace.lean",
         "P2M/Sol/S_AlgebraicCurve_finiteDimensional_lSpace.lean",
         "Theorems/Thm_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean",
-        "P2M/Sol/S_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean"
+        "P2M/Sol/S_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean",
+        "Theorems/Thm_AlgebraicCurve_linearIndependent_of_constantFieldExtension_of_isAlgClosed.lean",
+        "P2M/Sol/S_AlgebraicCurve_linearIndependent_of_constantFieldExtension_of_isAlgClosed.lean",
+        "Theorems/Thm_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom_of_isSeparable.lean",
+        "P2M/Sol/S_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom_of_isSeparable.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_finiteDimensional_isSeparable_adjoin_of_constantFieldExtension_of_isAlgClosed.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_finiteDimensional_isSeparable_adjoin_of_constantFieldExtension_of_isAlgClosed.lean",
+        "Theorems/Thm_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension_of_isAlgClosed.lean",
+        "P2M/Sol/S_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension_of_isAlgClosed.lean",
+        "Theorems/Thm_AlgebraicCurve_lSpace_mapDomain_subset_span_image_lSpace_of_constantFieldExtension_of_isAlgClosed.lean",
+        "P2M/Sol/S_AlgebraicCurve_lSpace_mapDomain_subset_span_image_lSpace_of_constantFieldExtension_of_isAlgClosed.lean",
+        "Theorems/Thm_AlgebraicCurve_exists_indexOfSpecialty_nsmul_single_eq_zero_of_genusReached.lean",
+        "P2M/Sol/S_AlgebraicCurve_exists_indexOfSpecialty_nsmul_single_eq_zero_of_genusReached.lean",
+        "Theorems/Thm_AlgebraicCurve_omegaSpace_finite_of_genusReached.lean",
+        "P2M/Sol/S_AlgebraicCurve_omegaSpace_finite_of_genusReached.lean"
       ],
       "remaining_obligations": [
         "Run the full upstream Lean 4.33.1 replay for the character-lattice/Gram-map/component-group/Kirchhoff-count chain; the source-level Mathlib PID/free-module/dual-basis/determinant/quotient-cardinality layer is now mapped and pinned but has not been independently compiled here.",
@@ -2821,7 +2835,8 @@
         "The direct q-expansion/Hecke/PhiGen and squarefree function-field-generation layer is source-pinned in section 6.22: analytic discriminant/Eisenstein q-expansions, Hecke transforms and coefficient uniqueness, cyclotomic descent and integer coefficients, prime-level splitting and q-twist irreducibility, jqN minimal-polynomial/relative-rank proofs, modular-polynomial uniqueness, and squarefree field generation. Its selected direct custom theorem imports are represented by 63 theorem-wrapper/solution pairs plus two definitions, reusing two previously pinned pairs. Standard Mathlib transitive foundations have not been replayed locally.",
         "Finish prime-selection/Chebotarev and Eisenstein-component support; compare local hypotheses against Ribet Theorem 6.1 and Neron-model lemmas.",
         "Trace S3/S4 assumptions into the final theorem without strengthening trace congruence to representation isomorphism.",
-        "The §6.97 genus-comparison support is pinned (seven theorem/solution pairs). Six direct theorem wrappers remain unpinned: constant-field linear independence, separable valuation-subring extension, finite-dimensional separable adjunction, constant-field span, L-space mapDomain span inclusion, and index-zero multiple-of-a-single-place. Recurse through their paired solutions, then continue constant reduction, Frobenius/decomposition and abq-fibre obligations."
+        "The §6.97 genus-comparison support is pinned (seven theorem/solution pairs). Six direct theorem wrappers remain unpinned: constant-field linear independence, separable valuation-subring extension, finite-dimensional separable adjunction, constant-field span, L-space mapDomain span inclusion, and index-zero multiple-of-a-single-place. Recurse through their paired solutions, then continue constant reduction, Frobenius/decomposition and abq-fibre obligations.",
+        "The §6.98 L-space mapDomain proof has one direct unpinned Riemann–Roch membership import: mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain. Its paired solution imports Place.ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension; inspect and pin those next, while preserving all constant-field and valuation assumptions."
       ],
       "dependency_map": "proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md"
     },

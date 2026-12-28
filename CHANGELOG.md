@@ -177,3 +177,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Closed the six direct theorem imports exposed by the §6.96 genus comparison solution headers, plus the transitive Stichtenoth single-place helper.
 - Recorded six further unpinned theorem wrappers exposed by the new solution headers as the next recursive source-audit frontier.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or literature comparison is claimed.
+
+
+### S5 source-audit update — 28 December 2026
+
+- Added seven theorem-wrapper/solution pairs (14 exact pins) for constant-field linear independence, separable place lifting, separable transcendental generation, the trace-span criterion, L-space mapDomain inclusion and genus-reached omega/single-place support (§6.98).
+- Closed the six imports exposed by §6.97 and added the omega-space finite-dimensionality dependency required by the single-place branch.
+- Recorded the next Riemann–Roch membership theorem and its valuation-sum helper as the immediate recursive source-audit frontier.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; no external Lean 4.33.1 replay or literature comparison is claimed.

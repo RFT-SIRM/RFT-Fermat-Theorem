@@ -114,3 +114,18 @@ The newly pinned solutions leave six unpinned direct theorem wrappers:
 - Theorems/Thm_AlgebraicCurve_exists_indexOfSpecialty_nsmul_single_eq_zero_of_genusReached.lean — upstream blob 2dd71c3563a25b79b072c56cd0ef6c739c7a1687
 
 The six represent constant-field linear independence, separable valuation-subring extension, finite-dimensional separable adjunction, the algebraically closed constant-field span criterion, L-space mapDomain span inclusion, and the index-zero multiple-of-a-single-place criterion. Inspect the wrapper contracts and paired solutions before extending the registry. These are direct imports only; recursive descendants may add further work.
+
+
+## S5 constant-field genus and Riemann–Roch support (§6.98)
+
+Section 6.98 adds seven theorem/solution pairs (14 exact pins): preservation of linear independence under constant-field extension; construction of a place by pulling back a valuation subring along a separable finite-type field map; existence of a separable finite-dimensional transcendental generator; the trace-span criterion; L-space mapDomain span inclusion; a zero-index multiple of a single place; and finite-dimensionality of the omega space for a genus-reached divisor.
+
+These close the six §6.97 theorem imports and add the omega-space finite-dimensionality lemma required by the single-place branch. The new L-space proof exposes one direct next import:
+
+- `Theorems/Thm_AlgebraicCurve_mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain.lean` — wrapper SHA `567398ca76ddaa24015b4d00488e7f52c6698949`; solution SHA `ac99daeeb7e62801c8d22ded02ab7767adcbfb18`.
+
+That solution imports the next valuation-sum inequality theorem:
+
+- `Theorems/Thm_AlgebraicCurve_Place_ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension.lean` — wrapper SHA `1c34901fede569a948ef21c067e19de09ec9ded2`; solution SHA `222e350c6e8bd17974c36402a361b433370a8bc5`.
+
+The second helper's other direct project imports (Place valuation membership/ordering and divisor/curve definitions) are already pinned. Inspect both contracts and full solution bodies before extending the registry.

@@ -1483,6 +1483,11 @@
           "role": "eventual linear growth identity for Riemann–Roch section dimensions (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_finiteDimensional_isSeparable_adjoin_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "ec83869b622da113bf978aa13cde16e7fed3c36d",
+          "role": "S5 proof of separable transcendental generator existence using algebraically closed perfect constants"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_exists_finset_forall_not_mem_ramificationIndex_eq_one.lean",
           "blob_sha": "4fc99bf741e49d5b22368bffe61295467bd0960e",
           "role": "finite exceptional set outside which ramification index is one (proof)"
@@ -1496,6 +1501,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_exists_indexOfSpecialty_mapDomain_eq_zero_of_constantFieldExtension_of_isAlgClosed.lean",
           "blob_sha": "f6570ee65a985746f014ad551de8dbe53c1fa62b",
           "role": "S5 proof constructing an index-zero divisor through the Stichtenoth genus and degree-one-place inputs"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_indexOfSpecialty_nsmul_single_eq_zero_of_genusReached.lean",
+          "blob_sha": "74519a7ada70855eeebd4c7327dbeefb4d594546",
+          "role": "S5 proof of the zero-index single-place multiple using finite-dimensional omega-space support"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_exists_isPrimitiveAlong_of_forall_ordDifferential_nonneg.lean",
@@ -1768,6 +1778,11 @@
           "role": "S5 constant-field genus comparison proof via Stichtenoth genus divisor transport and Riemann–Roch index bounds"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_linearIndependent_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "32155d675f7bfff07c0a27a1fbd426cc216c8435",
+          "role": "S5 proof of constant-field linear independence using a separating transcendental and coefficient independence"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_linearIndependent_of_constantFieldExtension.lean",
           "blob_sha": "bf9669ca4ae950c7af1d53356bdbb50bc40927c1",
           "role": "linear independence over a finite constant-field extension (proof)"
@@ -1776,6 +1791,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_localUnitDerivativeRegular_of_isCurveOver.lean",
           "blob_sha": "ef68604aa3087c2641bbd4a6ca4678575bd05629",
           "role": "regularity of local differential coefficient at a unit (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_lSpace_mapDomain_subset_span_image_lSpace_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "61ace4f720fd444be5bff2ede8425c92f0af1919",
+          "role": "S5 proof of L-space mapDomain span inclusion from the constant-field span criterion and Riemann–Roch membership"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_map_ne_zero_of_tame.lean",
@@ -1788,6 +1808,11 @@
           "role": "S5 Abel–Jacobi converse recursive dependency: Membership criterion for regular differentials (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "92e26f9b9796e148a47512eb26f007f74cabd4c1",
+          "role": "S5 proof of the constant-field span criterion through trace-dual basis and valuation regularity"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension.lean",
           "blob_sha": "4f6c13f36eb5c07cbbd71d2c4216e3dd485feefc",
           "role": "S5 constant-field divisor descent: trace-dual-basis proof of the span criterion from valuation nonnegativity away from lifted places"
@@ -1796,6 +1821,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_normFormulaAlong.lean",
           "blob_sha": "a0db2a7c9c0af94793083f99c87dad6b4a8a6297",
           "role": "S5 prime-level Hecke input: divisor norm formula along an extension (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_omegaSpace_finite_of_genusReached.lean",
+          "blob_sha": "ec2cb48f6fdd12b117545a81cccdd78527b8ba9d",
+          "role": "S5 supporting proof of omega-space finite dimensionality using the genus-reached adele/Riemann–Roch argument"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_pathIntegral_finset_sum_smul.lean",
@@ -2021,6 +2051,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_restrict_eq.lean",
           "blob_sha": "485c76ca43677069bf99d287ded8576258ef48fe",
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: uses the finite sum of ramification indices and inertia degrees over the restricted place"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom_of_isSeparable.lean",
+          "blob_sha": "d8799c71b950df08d1a6de44a3c4c8bbe1007fdf",
+          "role": "S5 proof of valuation-subring pullback place construction from a transcendental generator and separable finite extension"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom.lean",
@@ -7843,6 +7878,11 @@
           "role": "eventual linear growth identity for Riemann–Roch section dimensions (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_finiteDimensional_isSeparable_adjoin_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "8c8d33f4a5a9b5f720c0680971b4bbcf3c440e4e",
+          "role": "S5 constant-field genus support: chooses a transcendental generator whose induced finite function-field extension is separable"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_exists_finset_forall_not_mem_ramificationIndex_eq_one.lean",
           "blob_sha": "5fa8dc4d577a90d92689ae6d3ef8216c785ef780",
           "role": "finite exceptional set outside which ramification index is one (theorem wrapper)"
@@ -7856,6 +7896,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_exists_indexOfSpecialty_mapDomain_eq_zero_of_constantFieldExtension_of_isAlgClosed.lean",
           "blob_sha": "04c590e15c7119eb737918c4f2bc3c8a5628e629",
           "role": "S5 constant-field genus dependency: existence of a divisor whose lifted mapDomain has zero index of speciality"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_indexOfSpecialty_nsmul_single_eq_zero_of_genusReached.lean",
+          "blob_sha": "2dd71c3563a25b79b072c56cd0ef6c739c7a1687",
+          "role": "S5 constant-field genus support: finds a multiple of a single place with zero index of speciality from a genus-reached divisor"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_exists_isPrimitiveAlong_of_forall_ordDifferential_nonneg.lean",
@@ -8128,6 +8173,11 @@
           "role": "S5 constant-field genus comparison: lower function-field genus is no greater than the upper extension genus"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_linearIndependent_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "2cf995f8d67dee4d317a39941e5aac49162ec81d",
+          "role": "S5 constant-field genus support: linear independence is preserved when extending algebraically closed constants"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_linearIndependent_of_constantFieldExtension.lean",
           "blob_sha": "11e11023ee306ecef2215ac236e228bda1b1fef3",
           "role": "linear independence over a finite constant-field extension (theorem wrapper)"
@@ -8136,6 +8186,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_localUnitDerivativeRegular_of_isCurveOver.lean",
           "blob_sha": "afaff4d63f82e4a2e28dfd2c0ec8bae6a027c8a7",
           "role": "regularity of local differential coefficient at a unit (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_lSpace_mapDomain_subset_span_image_lSpace_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "7eb066c97dbc8c629e9acd19af1bfe3f427170ea",
+          "role": "S5 constant-field genus support: upper L-space after divisor mapDomain lies in the span of the lower L-space image"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_map_ne_zero_of_tame.lean",
@@ -8148,6 +8203,11 @@
           "role": "S5 Abel–Jacobi converse recursive dependency: Membership criterion for regular differentials (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension_of_isAlgClosed.lean",
+          "blob_sha": "bea194d79386ab62b4c7a8ffe354352b9755ad42",
+          "role": "S5 constant-field genus support: trace-span criterion for elements regular at all non-lifted places"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension.lean",
           "blob_sha": "a29294df828192a567d66ac18445f199a81395f2",
           "role": "S5 constant-field divisor descent: theorem wrapper placing elements regular at all non-lifted places in the span of the lower function field"
@@ -8156,6 +8216,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_normFormulaAlong.lean",
           "blob_sha": "5a40329645e673b71e8b076219cb8c4e56bb381a",
           "role": "S5 prime-level Hecke input: divisor norm formula along an extension (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_omegaSpace_finite_of_genusReached.lean",
+          "blob_sha": "7fd8b2eb6cfc50fa573809f8d9c105b1bbafe8e8",
+          "role": "S5 supporting theorem: finite dimensionality of the omega space under a genus-reached hypothesis"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_pathIntegral_finset_sum_smul.lean",
@@ -8381,6 +8446,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_Place_exists_restrict_eq.lean",
           "blob_sha": "6e734d6006c36082f8b35c46c942b19b55775f95",
           "role": "S5 generic-fibre essential-finite-type/jBar-jNBar subtree: existence of a place extension with the required restriction (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom_of_isSeparable.lean",
+          "blob_sha": "3fcae882f984edc3cc5ba17be2d35722cbe29e9a",
+          "role": "S5 constant-field genus support: constructs a place whose valuation subring is the pullback of a target valuation under a separable finite-type field map"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom.lean",

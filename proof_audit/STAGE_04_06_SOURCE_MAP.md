@@ -527,3 +527,8 @@ Section 6.96 adds the two genus comparison inequalities (two theorem/solution pa
 ## S5 constant-field genus comparison and Stichtenoth divisor support (§6.97)
 
 Section 6.97 adds seven theorem/solution pairs (14 exact pins), proving the two genus inequalities and recording their Place, divisor, Riemann–Roch, finite-residue and Stichtenoth support. This closes the six direct imports from the §6.96 genus-comparison solutions plus the transitive single-place genus-reached helper. The seven solutions expose six further wrappers for constant-field linear independence, separable valuation lifting, finite-dimensional adjunction, constant-field span, L-space mapDomain inclusion and index-zero single-place construction. Those are the next recursive boundary. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## S5 constant-field Riemann–Roch support (§6.98)
+
+Section 6.98 adds seven theorem/solution pairs (14 exact pins) for constant-field linear independence, separable valuation-subring lifting, separable transcendental generation, trace-span, L-space mapDomain inclusion, zero-index single-place construction and omega-space finite-dimensionality. This closes the six imports exposed by §6.97 and adds the omega-space finite-dimensionality support. The L-space inclusion proof reveals one next Riemann–Roch membership theorem, whose solution then imports a valuation-sum inequality helper; these form the next recursive import boundary. S5 remains PARTIALLY_SOURCE_AUDITED.

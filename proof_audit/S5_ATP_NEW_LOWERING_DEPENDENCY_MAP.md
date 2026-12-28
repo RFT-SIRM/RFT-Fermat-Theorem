@@ -1580,3 +1580,17 @@ The lower-to-upper inequality transports a divisor with zero index of speciality
 The reverse inequality starts with a Stichtenoth genus divisor `D₀` whose genus is reached, derives `indexOfSpecialty D₀ = 0`, and constructs a multiple of a single place that still reaches the same genus. It transports that divisor, proves degree and `ell` invariance, then compares the Riemann–Roch inequalities through the nonnegative specialty index upstairs.
 
 The seven theorem/solution pairs in §6.97 expose six further unpinned direct theorem imports: `linearIndependent_of_constantFieldExtension_of_isAlgClosed`, `Place.exists_toValuationSubring_eq_comap_ringHom_of_isSeparable`, `exists_finiteDimensional_isSeparable_adjoin_of_constantFieldExtension_of_isAlgClosed`, `mem_span_range_algebraMap_of_constantFieldExtension_of_isAlgClosed`, `lSpace_mapDomain_subset_span_image_lSpace_of_constantFieldExtension_of_isAlgClosed`, and `exists_indexOfSpecialty_nsmul_single_eq_zero_of_genusReached`. Their exact wrapper paths and SHA values are listed in `docs/NEXT_SESSION.md`. They are the next source-audit frontier, not a claim of transitive closure. S5 remains PARTIALLY_SOURCE_AUDITED.
+
+
+## 21. Constant-field linear independence and Riemann–Roch L-space support (§6.98)
+
+Section 6.98 pins the six missing theorem pairs from the §6.97 solution headers and the additional omega-space finite-dimensionality pair (seven pairs, fourteen pins).
+
+- Constant-field linear independence lifts a K-linearly independent family from F to F' under algebraically closed constants and finite/transcendental generator hypotheses. Its proof uses a separating transcendental element and coefficient independence in the algebraic closure.
+- Separable valuation-subring lifting pulls a target valuation subring back along `φ : F →+* F'` to a place of F, assuming the constant field maps into the target valuation ring and some element of F maps outside it.
+- The finite-dimensional separable-adjunction theorem finds a transcendental generator for F' over K' whose generated intermediate-field extension is finite dimensional and separable.
+- The constant-field trace-span theorem is the trace-dual criterion established in §6.95 and requires the place lifting and linear-independence inputs.
+- The L-space mapDomain theorem proves that if a finite sum of mapped lower functions with linearly independent constant coefficients lies in the upper L-space of the transported divisor, then each lower coefficient belongs to the lower L-space.
+- The zero-index single-place theorem turns a genus-reached divisor into a multiple of an arbitrary chosen place with zero index of speciality. Its solution uses finite-dimensionality of the omega space for genus-reached divisors; §6.98 pins that supporting theorem/solution pair.
+
+The L-space proof imports one further theorem wrapper, `mem_riemannRochSpace_of_sum_basis_smul_algebraMap_mem_mapDomain` (wrapper SHA `567398ca76ddaa24015b4d00488e7f52c6698949`, solution SHA `ac99daeeb7e62801c8d22ded02ab7767adcbfb18`). That solution imports `Place.ord_sum_algebraMap_mul_le_ord_of_linearIndependent_of_constantFieldExtension` (wrapper SHA `1c34901fede569a948ef21c067e19de09ec9ded2`, solution SHA `222e350c6e8bd17974c36402a361b433370a8bc5`); the latter's other custom imports are already pinned. These two layers are the next source-audit frontier. S5 remains PARTIALLY_SOURCE_AUDITED.

@@ -3400,3 +3400,25 @@ All fourteen entries are source blobs at `anthropics/fermats-last-theorem @ 6e83
 | P2M/Sol/S_AlgebraicCurve_finiteDimensional_lSpace.lean | 7394318da82786bf2388bc7303eda4c25a4f45c8 | S5 proof of finite-dimensional Riemann–Roch spaces via bounded adeles and the global function subspace |
 | Theorems/Thm_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean | 01fcb03b56b1e07e62445205b10051f384559c10 | S5 auxiliary theorem producing a genus-reached multiple of a single place from Stichtenoth genus existence |
 | P2M/Sol/S_AlgebraicCurve_exists_riemannGenusReachedAt_nsmul_single_of_stichtenothGenusExists.lean | ab845c51c88e1083889b451dd27953c697dc5464 | S5 short proof reducing the Stichtenoth genus witness to a multiple of a single place |
+
+
+## 73. File-level pins for S5 constant-field linear independence and Riemann–Roch support (§6.98)
+
+All fourteen entries are source blobs at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`.
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Theorems/Thm_AlgebraicCurve_linearIndependent_of_constantFieldExtension_of_isAlgClosed.lean | 2cf995f8d67dee4d317a39941e5aac49162ec81d | S5 constant-field genus support: linear independence is preserved when extending algebraically closed constants |
+| P2M/Sol/S_AlgebraicCurve_linearIndependent_of_constantFieldExtension_of_isAlgClosed.lean | 32155d675f7bfff07c0a27a1fbd426cc216c8435 | S5 proof of constant-field linear independence using a separating transcendental and coefficient independence |
+| Theorems/Thm_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom_of_isSeparable.lean | 3fcae882f984edc3cc5ba17be2d35722cbe29e9a | S5 constant-field genus support: constructs a place whose valuation subring is the pullback of a target valuation under a separable finite-type field map |
+| P2M/Sol/S_AlgebraicCurve_Place_exists_toValuationSubring_eq_comap_ringHom_of_isSeparable.lean | d8799c71b950df08d1a6de44a3c4c8bbe1007fdf | S5 proof of valuation-subring pullback place construction from a transcendental generator and separable finite extension |
+| Theorems/Thm_AlgebraicCurve_exists_finiteDimensional_isSeparable_adjoin_of_constantFieldExtension_of_isAlgClosed.lean | 8c8d33f4a5a9b5f720c0680971b4bbcf3c440e4e | S5 constant-field genus support: chooses a transcendental generator whose induced finite function-field extension is separable |
+| P2M/Sol/S_AlgebraicCurve_exists_finiteDimensional_isSeparable_adjoin_of_constantFieldExtension_of_isAlgClosed.lean | ec83869b622da113bf978aa13cde16e7fed3c36d | S5 proof of separable transcendental generator existence using algebraically closed perfect constants |
+| Theorems/Thm_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension_of_isAlgClosed.lean | bea194d79386ab62b4c7a8ffe354352b9755ad42 | S5 constant-field genus support: trace-span criterion for elements regular at all non-lifted places |
+| P2M/Sol/S_AlgebraicCurve_mem_span_range_algebraMap_of_constantFieldExtension_of_isAlgClosed.lean | 92e26f9b9796e148a47512eb26f007f74cabd4c1 | S5 proof of the constant-field span criterion through trace-dual basis and valuation regularity |
+| Theorems/Thm_AlgebraicCurve_lSpace_mapDomain_subset_span_image_lSpace_of_constantFieldExtension_of_isAlgClosed.lean | 7eb066c97dbc8c629e9acd19af1bfe3f427170ea | S5 constant-field genus support: upper L-space after divisor mapDomain lies in the span of the lower L-space image |
+| P2M/Sol/S_AlgebraicCurve_lSpace_mapDomain_subset_span_image_lSpace_of_constantFieldExtension_of_isAlgClosed.lean | 61ace4f720fd444be5bff2ede8425c92f0af1919 | S5 proof of L-space mapDomain span inclusion from the constant-field span criterion and Riemann–Roch membership |
+| Theorems/Thm_AlgebraicCurve_exists_indexOfSpecialty_nsmul_single_eq_zero_of_genusReached.lean | 2dd71c3563a25b79b072c56cd0ef6c739c7a1687 | S5 constant-field genus support: finds a multiple of a single place with zero index of speciality from a genus-reached divisor |
+| P2M/Sol/S_AlgebraicCurve_exists_indexOfSpecialty_nsmul_single_eq_zero_of_genusReached.lean | 74519a7ada70855eeebd4c7327dbeefb4d594546 | S5 proof of the zero-index single-place multiple using finite-dimensional omega-space support |
+| Theorems/Thm_AlgebraicCurve_omegaSpace_finite_of_genusReached.lean | 7fd8b2eb6cfc50fa573809f8d9c105b1bbafe8e8 | S5 supporting theorem: finite dimensionality of the omega space under a genus-reached hypothesis |
+| P2M/Sol/S_AlgebraicCurve_omegaSpace_finite_of_genusReached.lean | ec2cb48f6fdd12b117545a81cccdd78527b8ba9d | S5 supporting proof of omega-space finite dimensionality using the genus-reached adele/Riemann–Roch argument |

@@ -22,7 +22,7 @@ An external MIT verification record reports successful checks of three equivalen
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.97 include Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field principality and genus comparison. §6.97 adds seven theorem/solution pairs (14 exact pins), covering the two genus inequalities, place lifting, Riemann–Roch dimension transport, index-zero divisor support, finite residue degree and Stichtenoth single-place support. Their solution headers expose six remaining unpinned theorem wrappers: constant-field linear independence, separable valuation lifting, finite-dimensional adjunction, constant-field span, L-space mapDomain span inclusion, and index-zero single-place construction. These dependencies, constant reduction, Frobenius/abq, Hartogs/fppf, deeper Mathlib, literature comparison and external Lean replay remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.98 cover Hecke/Abel–Jacobi, Cech/Leray/Proj and constant-field genus comparison. §6.98 adds seven theorem/solution pairs (14 exact pins), closing the six §6.97 imports plus the omega-space finite-dimensionality input needed by the single-place index-zero proof. The L-space mapDomain solution exposes one remaining Riemann–Roch membership theorem; its solution exposes the next valuation-sum inequality helper. These, constant reduction, Frobenius/abq, Hartogs/fppf, deeper Mathlib foundations, literature comparison and external Lean replay remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
 Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.97 is `d2ffcb65f01107b9af22504147921a878125ca3b`, Actions run [52234108688](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52234108688) completed successfully on this exact HEAD. This workflow validates the registry, repository tests and local statement bridge; it does not replay the external Lean 4.33.1 proof.
+- Last verified green baseline before §6.98 is `8d1e5118342e5379397a969c6a0523d96112af23`, Actions run [52234857990](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52234857990) completed successfully on this exact HEAD. This workflow validates the registry, repository tests and local statement bridge; it does not replay the external Lean 4.33.1 proof.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates
@@ -44,7 +44,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 The external source reports resource requirements well beyond an ordinary hosted runner. Those are upstream-reported observations, not measurements made here. No independent RFT-SIRM proof of FLT is claimed.
 
-- Current source inventory after §6.92: 2,763 external FLT source pins, 2,654 S5 paths and 106 Mathlib file pins; these are separate inventories.
+- Current source inventory after §6.92: 2,777 external FLT source pins, 2,668 S5 paths and 106 Mathlib file pins; these are separate inventories.
 - Historical CI records before earlier audit slices:
 - Last verified green baseline before §6.77: `5c1b146ba2d5d04fdb158be87e405b1303515911`, Actions run [52133708982](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52133708982) succeeded on that exact HEAD. The immediately preceding §6.76 HEAD `eea1dc56e5afb6bb181b755acb94dcea9284ad4a` had run [52134112995](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52134112995) still in progress at the latest check; neither run replays the external upstream Lean 4.33.1 project.
 

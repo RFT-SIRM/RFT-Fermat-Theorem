@@ -40,6 +40,8 @@ Section 6.96 pins the two genus inequalities comparing a function field with its
 
 Section 6.97 adds seven theorem/solution pairs for constant-field genus comparison and its Place/Riemann–Roch/Stichtenoth support. Six theorem wrappers remain unpinned for recursive review: constant-field linear independence, separable valuation lifting, finite-dimensional separable adjunction, constant-field span, L-space mapDomain span inclusion and the index-zero single-place criterion. Their proof bodies and descendants remain open, together with constant reduction, Frobenius/decomposition, abq-fibre, Hartogs/fppf, deeper Mathlib foundations and literature/replay acceptance.
 
+Section 6.98 adds seven wrapper/solution pairs for constant-field linear independence, separable place lifting, separable transcendental generators, the trace-span criterion, Riemann–Roch L-space transport and the genus-reached omega/single-place support. The next open direct import is the Riemann–Roch membership theorem; its solution exposes a valuation-sum inequality helper. These remain under source review, as do constant reduction, Frobenius/decomposition, abq-fibre, Hartogs/fppf, deeper Mathlib and full replay/literature gates.
+
 The detailed source route and remaining boundary are recorded in [S5 p-step dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md). S5 remains partially source-audited.
 
 ## S5 §6.92 — Hecke divisor-map support
