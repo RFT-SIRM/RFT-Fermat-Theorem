@@ -1323,3 +1323,9 @@ The combined custom-import union of all thirteen selected solution bodies resolv
 Section 6.142 pins eight theorem/solution pairs and the JacJ1_ChartAlgebra definition (17 source blobs) at the immutable snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. All selected SHA values match the upstream source tree; theorem source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 
 Their combined import union exposes 25 direct lower dependencies (22 theorem modules and three definitions); the generic-fibre rat-place helper exposes two additional unpinned PlaceOfPoint pairs. These are the next source frontier. This closes only the direct root import layer, not the full J-zero/Igusa model construction. S5 remains PARTIALLY_SOURCE_AUDITED and external Lean 4.33.1 replay remains NOT_RUN.
+
+## S5 J-zero Igusa model dependency layer (§6.143)
+
+Section 6.143 pins 24 theorem/solution pairs and three definitions (51 exact FLT source blobs) at snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. The selected source SHAs match the immutable upstream snapshot, and source scans found no placeholder or axiom tokens.
+
+The complete import union resolves to current pins or the §6.143 package except for 34 additional theorem modules. These are recorded as the next S5 source frontier. This closes only this direct import layer, not the J-zero/Igusa construction; S5 remains PARTIALLY_SOURCE_AUDITED and external Lean 4.33.1 replay remains NOT_RUN.

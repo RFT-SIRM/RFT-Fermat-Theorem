@@ -487,3 +487,45 @@ Their combined import union exposes 25 direct missing paths, comprising 22 theor
 - `AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap`
 
 Process theorem wrappers with their matching solutions and definition modules at the exact snapshot. Recompute the combined custom-import union against the full live registry before pinning. This is a direct-source dependency audit; it is not a completed Igusa/J-zero model proof or external Lean replay. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
+
+## §6.143 — J-zero Igusa model and characteristic-p import layer
+
+Pinned 24 theorem/solution pairs and three definitions (51 exact blobs) at the immutable upstream FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`. This includes the three direct theorem helper pairs, two chart algebra/equivalence pairs, the fibre-model/cusp-chart lifting and coefficient-reduction results, integral-coefficient and valuation-place modules, finite-map support, and the two CurveModel PlaceOfPoint pairs. All wrapper, solution and definition SHAs match the upstream snapshot; source scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+
+The complete import union of all 51 selected files resolves to existing registry entries or files in this package except for 34 new theorem modules. The exact next frontier is:
+- `ModularCurve_CharPModel_exists_integral_lift_jChart_and_jInvChart`
+- `ModularCurve_relfinrank_adjoin_jqModC_modularFunctionFieldC_eq_dedekindPsi`
+- `ModularCurve_exists_phiIrreducible`
+- `ModularCurve_minpoly_jqN_eq_toAdjoin`
+- `Subalgebra_isIntegrallyClosed_adjoin_singleton_of_transcendental`
+- `Polynomial_natDegree_aeval_symm_minpoly_adjoin_coeff_le_of_transcendental`
+- `ModularCurve_ModularPolynomialData_natDegree_coeff_le_mul_dedekindPsi_sub`
+- `ModularCurve_ModularPolynomialData_evalSymm_of_prime`
+- `ModularCurve_CharPModel_exists_fibreModel_cuspChart_integrallyClosed_of_lift`
+- `ModularCurve_CharPModel_FibreModel_red_surjective`
+- `ModularCurve_isRoot_map_Phi_apply_jBar`
+- `ModularCurve_laurentBaseChange_le_of_divisor_generators_mem`
+- `ModularCurve_exists_forall_coeff_smul_mem_and_exists_inv_coeff_mem_of_forall_ord_neg`
+- `ValuationSubring_algebraMap_rat_mem_iff_of_liesOverPrime`
+- `ModularCurve_CharPModel_FibreModel_place_eq_of_forall_finChart_mem_nonunits_iff`
+- `ModularCurve_IgusaScheme_piFin_image_spans_chartAlg`
+- `ModularCurve_CharPModel_FibreModel_place_eq_of_forall_infChart_mem_nonunits_iff`
+- `ModularCurve_IgusaScheme_piInf_image_spans_chartAlg`
+- `AlgebraicGeometry_SmoothProperCurve_exists_twoChartPoleDatum_transcendental_le_isUnit_of_twoAffineOpenCover`
+- `AlgebraicGeometry_Scheme_Opens_isAffineOpen_and_finite_aeval_of_twoChart`
+- `AlgebraicGeometry_Scheme_Opens_isAffineOpen_and_finite_aeval_of_twoChart_right`
+- `AlgebraicGeometry_SmoothProperCurve_levelSet_free_of_twoChartPoleDatum`
+- `Algebra_exists_polynomial_isUnit_aeval_imp_etale_levelSet`
+- `AlgebraicGeometry_isDomain_tensorProduct_sections_of_geometricallyIntegral`
+- `AlgebraicCurve_Place_mem_toValuationSubring_of_isIntegral_adjoin`
+- `AlgebraicCurve_RegularProlongation_existsUnique_place_forall_residue_sub_mem_nonunits`
+- `AlgebraicCurve_RegularProlongation_sum_ord_eq_ord_residue_of_residue_integralClosure_surjective`
+- `ModularCurve_exists_regularProlongation_modularFunctionFieldBar`
+- `ModularCurve_modularFunctionFieldC_eq_modularFunctionFieldFullC_of_charP_pos`
+- `ModularCurve_isCurveOver_modularFunctionFieldC_of_perfectField`
+- `ModularCurve_CompEq_finrank_adjoin_jBar_eq_dedekindPsi`
+- `ModularCurve_finrank_adjoin_jqModC_modularFunctionFieldFullC_eq_dedekindPsi`
+- `ModularCurve_CharPModel_FibreModel_spPlace_d0_j`
+- `ModularCurve_CharPModel_FibreModel_spPlace_d0_j_pole`
+
+Fetch each missing theorem wrapper with its matching solution from the same immutable snapshot; recompute the combined import union against the live registry before adding any further paths. This is source dependency coverage only, not a local Lean 4.33.1 replay or completed J-zero/Igusa model. S5 remains PARTIALLY_SOURCE_AUDITED; external replay remains NOT_RUN.

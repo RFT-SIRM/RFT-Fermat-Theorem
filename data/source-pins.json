@@ -17906,6 +17906,261 @@
           "path": "Definitions/Def_JacJ1_ChartAlgebra.lean",
           "blob_sha": "21630cb986f4754c4f7f78e32958b41fd2332692",
           "role": "§6.142 Jacobian J1 chart-algebra definition"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_genericFibreIso_chartPin_and_galoisCompat.lean",
+          "blob_sha": "8eadc6708e721b935e41e7961d2ad2fcb853057c",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_genericFibreIso_chartPin_and_galoisCompat theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_genericFibreIso_chartPin_and_galoisCompat.lean",
+          "blob_sha": "479b956b6e8edbd52abcb3f4299866a324134a6a",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_genericFibreIso_chartPin_and_galoisCompat solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_genericFibreIso_rat_chartPin.lean",
+          "blob_sha": "c4e73b54f8ca709d23da8d202f7c36727edd90db",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_genericFibreIso_rat_chartPin theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_genericFibreIso_rat_chartPin.lean",
+          "blob_sha": "ea113fec632d3031bfbe70ddfaaaa9d749bb8afb",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_genericFibreIso_rat_chartPin solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_ratPlaceCompat_of_chartPins.lean",
+          "blob_sha": "ba44203de7fe231c2b124ec826b8aea863b66395",
+          "role": "§6.143 ModularCurve_IgusaScheme_ratPlaceCompat_of_chartPins theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_ratPlaceCompat_of_chartPins.lean",
+          "blob_sha": "67088840c647bc127ac6008ee8c949bf2b3cac69",
+          "role": "§6.143 ModularCurve_IgusaScheme_ratPlaceCompat_of_chartPins solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_iso_glued_pullback_igusaTo_of_algEquiv_chartAlg_chartRing.lean",
+          "blob_sha": "de0bc72bb4e4d7e8b8d997c378d16080c9458a2a",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_iso_glued_pullback_igusaTo_of_algEquiv_chartAlg_chartRing theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_iso_glued_pullback_igusaTo_of_algEquiv_chartAlg_chartRing.lean",
+          "blob_sha": "51aaf416f63b8b8dea2b78114852b450674a15ed",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_iso_glued_pullback_igusaTo_of_algEquiv_chartAlg_chartRing solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing_apply_tmul.lean",
+          "blob_sha": "51158ec3b14e9c2a6c98c69526ec39bc48539c06",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing_apply_tmul theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing_apply_tmul.lean",
+          "blob_sha": "cf7970d12fbd7eb18d38c047a9f7dcdd6b7f2c5d",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_algEquiv_residueField_tensor_chartAlg_chartRing_apply_tmul solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_fibreModel_cuspChart_of_chartAlg_of_lift.lean",
+          "blob_sha": "4a533d2b48c8fee8cbba2297108e35fe6d27610c",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_fibreModel_cuspChart_of_chartAlg_of_lift theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_fibreModel_cuspChart_of_chartAlg_of_lift.lean",
+          "blob_sha": "f1d4c46d2734cac9e625cc6b1fa76e2c6d6817a1",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_fibreModel_cuspChart_of_chartAlg_of_lift solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_CharPModel_FibreModel_coe_piFin_eq_coeffRed.lean",
+          "blob_sha": "11b86e838eba310b668de6b60796ce8e296da74f",
+          "role": "§6.143 ModularCurve_CharPModel_FibreModel_coe_piFin_eq_coeffRed theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_CharPModel_FibreModel_coe_piFin_eq_coeffRed.lean",
+          "blob_sha": "bdafaf8e63e33ae1324424a3eb56c7b3a42a4a8e",
+          "role": "§6.143 ModularCurve_CharPModel_FibreModel_coe_piFin_eq_coeffRed solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_CharPModel_FibreModel_coe_piInf_eq_coeffRed_of_cuspChart.lean",
+          "blob_sha": "808272ff25194367312c7070324c6f89316ad668",
+          "role": "§6.143 ModularCurve_CharPModel_FibreModel_coe_piInf_eq_coeffRed_of_cuspChart theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_CharPModel_FibreModel_coe_piInf_eq_coeffRed_of_cuspChart.lean",
+          "blob_sha": "83ba04dd0082ad8519a709a055c91b775ae2b3e8",
+          "role": "§6.143 ModularCurve_CharPModel_FibreModel_coe_piInf_eq_coeffRed_of_cuspChart solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_mem_integralCoeffs_of_integral_affineBaseFin.lean",
+          "blob_sha": "c5e6ffe840bb1ec1098879ccc184f5af61f468fe",
+          "role": "§6.143 ModularCurve_mem_integralCoeffs_of_integral_affineBaseFin theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_mem_integralCoeffs_of_integral_affineBaseFin.lean",
+          "blob_sha": "83f9204da4ec44c90a078d71da75c909fd021c53",
+          "role": "§6.143 ModularCurve_mem_integralCoeffs_of_integral_affineBaseFin solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_mem_integralCoeffs_of_integral_affineBaseInf.lean",
+          "blob_sha": "81d0340d926ca8e82c459578f8731ddac6539606",
+          "role": "§6.143 ModularCurve_mem_integralCoeffs_of_integral_affineBaseInf theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_mem_integralCoeffs_of_integral_affineBaseInf.lean",
+          "blob_sha": "f72b015249a728666e4df9bd0528230902443735",
+          "role": "§6.143 ModularCurve_mem_integralCoeffs_of_integral_affineBaseInf solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_CurveModel_coe_mem_and_sub_algebraMap_mem_nonunits_of_range_stalk_eq_iota0.lean",
+          "blob_sha": "e1ab1c7dabd4d9f94f1f4c637e484b30e65aa4b7",
+          "role": "§6.143 AlgebraicCurve_CurveModel_coe_mem_and_sub_algebraMap_mem_nonunits_of_range_stalk_eq_iota0 theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_CurveModel_coe_mem_and_sub_algebraMap_mem_nonunits_of_range_stalk_eq_iota0.lean",
+          "blob_sha": "b274ff2c2a63371595722f0dc4863d90bc9b7f9e",
+          "role": "§6.143 AlgebraicCurve_CurveModel_coe_mem_and_sub_algebraMap_mem_nonunits_of_range_stalk_eq_iota0 solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_CurveModel_coe_mem_and_sub_algebraMap_mem_nonunits_of_range_stalk_eq_iotaInf.lean",
+          "blob_sha": "bbb557d5b03c64826db1b4b599d8811b00afe389",
+          "role": "§6.143 AlgebraicCurve_CurveModel_coe_mem_and_sub_algebraMap_mem_nonunits_of_range_stalk_eq_iotaInf theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_CurveModel_coe_mem_and_sub_algebraMap_mem_nonunits_of_range_stalk_eq_iotaInf.lean",
+          "blob_sha": "98d3d5407692a7d48b3e16fe71585577f3b29828",
+          "role": "§6.143 AlgebraicCurve_CurveModel_coe_mem_and_sub_algebraMap_mem_nonunits_of_range_stalk_eq_iotaInf solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_jqModC_ne_zero.lean",
+          "blob_sha": "b4ed1eb3e9cd1bc2b816d1d5042b2111deef9ef4",
+          "role": "§6.143 ModularCurve_jqModC_ne_zero theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_jqModC_ne_zero.lean",
+          "blob_sha": "7d64c1030e874d829b91e647abbd8901b9302863",
+          "role": "§6.143 ModularCurve_jqModC_ne_zero solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_finiteDimensional_adjoin_jqModC.lean",
+          "blob_sha": "b53df81a65ccb16fc67a3b9e385f2c23f4f13147",
+          "role": "§6.143 ModularCurve_finiteDimensional_adjoin_jqModC theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_finiteDimensional_adjoin_jqModC.lean",
+          "blob_sha": "65ab725c3bc2f31c6eefb2a6344e555f03d792f6",
+          "role": "§6.143 ModularCurve_finiteDimensional_adjoin_jqModC solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_isSeparable_adjoin_jqModC_of_isAlgebraic.lean",
+          "blob_sha": "6896d5d573293ed2bc9b24be53946f1d0e304b00",
+          "role": "§6.143 ModularCurve_isSeparable_adjoin_jqModC_of_isAlgebraic theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_isSeparable_adjoin_jqModC_of_isAlgebraic.lean",
+          "blob_sha": "24c00ce4f79b1783387e41373c3c0622873bddb7",
+          "role": "§6.143 ModularCurve_isSeparable_adjoin_jqModC_of_isAlgebraic solution"
+        },
+        {
+          "path": "Theorems/Thm_ValuationSubring_exists_ratLocalizedAt_ringHom_of_liesOverPrime.lean",
+          "blob_sha": "91a97bccc7e28533858c1b5307a9629b9e27cf8d",
+          "role": "§6.143 ValuationSubring_exists_ratLocalizedAt_ringHom_of_liesOverPrime theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ValuationSubring_exists_ratLocalizedAt_ringHom_of_liesOverPrime.lean",
+          "blob_sha": "e5ba38db99a00d0aa934ca6982e8b55a9ce1981b",
+          "role": "§6.143 ValuationSubring_exists_ratLocalizedAt_ringHom_of_liesOverPrime solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_CharPModel_FibreModel_placeFullC_eq_congr_spPlace_of_finChart_centrePin.lean",
+          "blob_sha": "cdb3885a3d583f754f0715850523f948028dcef0",
+          "role": "§6.143 ModularCurve_CharPModel_FibreModel_placeFullC_eq_congr_spPlace_of_finChart_centrePin theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_CharPModel_FibreModel_placeFullC_eq_congr_spPlace_of_finChart_centrePin.lean",
+          "blob_sha": "27f26da8e407653d6fb75ecad09282d4b131710f",
+          "role": "§6.143 ModularCurve_CharPModel_FibreModel_placeFullC_eq_congr_spPlace_of_finChart_centrePin solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_CharPModel_FibreModel_placeFullC_eq_congr_spPlace_of_infChart_centrePin_of_mem_maximalIdeal.lean",
+          "blob_sha": "1a4a2d27b515ae6627f24c724ebfa69881f81bdf",
+          "role": "§6.143 ModularCurve_CharPModel_FibreModel_placeFullC_eq_congr_spPlace_of_infChart_centrePin_of_mem_maximalIdeal theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_CharPModel_FibreModel_placeFullC_eq_congr_spPlace_of_infChart_centrePin_of_mem_maximalIdeal.lean",
+          "blob_sha": "83666b25b774ba1b317bc93b7fc6d61201f9d348",
+          "role": "§6.143 ModularCurve_CharPModel_FibreModel_placeFullC_eq_congr_spPlace_of_infChart_centrePin_of_mem_maximalIdeal solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_IgusaScheme_exists_eq_spec_map_comp_iotaFin_or_iotaInf_of_mem_maximalIdeal.lean",
+          "blob_sha": "f8f849f400b035fa55bc53360a8e048a7eaabf25",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_eq_spec_map_comp_iotaFin_or_iotaInf_of_mem_maximalIdeal theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_IgusaScheme_exists_eq_spec_map_comp_iotaFin_or_iotaInf_of_mem_maximalIdeal.lean",
+          "blob_sha": "4403b2ca7cce05ed359c13327665172cffa04576",
+          "role": "§6.143 ModularCurve_IgusaScheme_exists_eq_spec_map_comp_iotaFin_or_iotaInf_of_mem_maximalIdeal solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_exists_finiteMapData_le_isUnit_of_twoAffineOpenCover.lean",
+          "blob_sha": "f29a31b2a751a638307c394cdc15d9cbc5376f32",
+          "role": "§6.143 AlgebraicGeometry_SmoothProperCurve_exists_finiteMapData_le_isUnit_of_twoAffineOpenCover theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_exists_finiteMapData_le_isUnit_of_twoAffineOpenCover.lean",
+          "blob_sha": "60bfceaa3c0ba287bd11394ec2d64fd94546af02",
+          "role": "§6.143 AlgebraicGeometry_SmoothProperCurve_exists_finiteMapData_le_isUnit_of_twoAffineOpenCover solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothProperCurve_exists_polynomial_isUnit_aeval_imp_etale_levelSet.lean",
+          "blob_sha": "0b72736ab4920f2411a87b41d3d5bf4e713d54b8",
+          "role": "§6.143 AlgebraicGeometry_SmoothProperCurve_exists_polynomial_isUnit_aeval_imp_etale_levelSet theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothProperCurve_exists_polynomial_isUnit_aeval_imp_etale_levelSet.lean",
+          "blob_sha": "417fe6338a893e252a649c8b59f52fa16869bd33",
+          "role": "§6.143 AlgebraicGeometry_SmoothProperCurve_exists_polynomial_isUnit_aeval_imp_etale_levelSet solution"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_CharPModel_FibreModel_mapDomain_spPlace_eq_ord_coeffMap.lean",
+          "blob_sha": "6d7a89a3693db91560c170bbf70984a1de25a905",
+          "role": "§6.143 ModularCurve_CharPModel_FibreModel_mapDomain_spPlace_eq_ord_coeffMap theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_CharPModel_FibreModel_mapDomain_spPlace_eq_ord_coeffMap.lean",
+          "blob_sha": "7e8c383738c5a03dbc84825b18e87a6cb48155ae",
+          "role": "§6.143 ModularCurve_CharPModel_FibreModel_mapDomain_spPlace_eq_ord_coeffMap solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iota0_comap.lean",
+          "blob_sha": "7bad91152a7b1d1af6133b50af9a6ac7f3c8c6b8",
+          "role": "§6.143 AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iota0_comap theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iota0_comap.lean",
+          "blob_sha": "2510a1776bef27c1b76b725018d50d316d40192e",
+          "role": "§6.143 AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iota0_comap solution"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap.lean",
+          "blob_sha": "a4671fd70f4c16fa138155ced96a4879894a6822",
+          "role": "§6.143 AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap theorem wrapper"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap.lean",
+          "blob_sha": "0f5312b26c3f42dd231fbcfc6f4e39427c21c77",
+          "role": "§6.143 AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap solution"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_SpecializationMap.lean",
+          "blob_sha": "9350722e8a304f48b91bb4bcc8b642a093c44720",
+          "role": "§6.143 modular-curve specialization map definition"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_FibreModelCuspChart.lean",
+          "blob_sha": "18b2fb30cdab532953878e5a4f127600b203e8a8",
+          "role": "§6.143 fibre-model cusp-chart definition"
+        },
+        {
+          "path": "Definitions/Def_ModularCurve_CharPReduction.lean",
+          "blob_sha": "0f2b6e623e89a4a2dae0308de17dc21c96249acb",
+          "role": "§6.143 characteristic-p reduction definition"
         }
       ]
     },
