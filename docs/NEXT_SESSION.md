@@ -10,7 +10,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 1. Inspect live branch HEAD and latest Actions runs.
 2. Read README.md, CURRENT_STATUS.md, ROADMAP.md and this handoff.
 3. Open exact pinned external source files before making mathematical claims.
-4. Work on one acceptance gate at a time.
+4. §§6.109–6.110 close the selected Cohen–Macaulay depth/height chain and the fppf action/kernel-pair quotient direct-import graph. Continue broader fppf sheaf descent for other actions, full relative-group-law cocycle/open-overlap chart gluing, remaining Mathlib transitive foundations, finite scheme-kernel/special-fibre, reduction/Frobenius/abq, literature comparison and the separate external Lean 4.33.1 replay.
 5. Inspect the exact diff before each source update.
 
 ## Verified foundation
@@ -20,7 +20,7 @@ Pinned external source: anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab
 - External independent verification is documented separately; its checker sequence has not been replayed here.
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks statement equivalence only.
 - Local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline before §6.109: `6424dc71dfed6797c33a11c221544b3f01226829`, Actions run [52245514683](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52245514683) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
+- Last verified green baseline before §6.110: `bba13b510935949aea144513df03c18c6cdfeacc`, Actions run [52255382040](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52255382040) completed successfully on that exact SHA. This validates registry consistency, repository tests and the local statement bridge; it does not replay the external Lean 4.33.1 project.
 - No independent RFT-SIRM proof of FLT is claimed.
 
 ## Current six-stage audit state
@@ -204,3 +204,16 @@ The resulting chain now contains exact sources for the depth-at-associated-prime
 ## S5 Cohen–Macaulay and regular-local depth/height source closure (§6.109)
 
 Five theorem/solution pairs (10 exact pins) now close the direct custom import chain beneath the Cohen–Macaulay quotient-height theorem and diagonal-difference extension. The pairs cover local dimension drop by a parameter, depth bounds at associated primes, depth decrement for regular elements, quotient-module depth invariance, and prime-ideal height decrement. The Cohen–Macaulay solution's imports are covered by these four helpers plus the already-pinned Cohen–Macaulay definition; the Ideal helper imports the newly pinned local dimension theorem; Module depth solutions import only the already-pinned Patching_SystemTypes definition. All source files were checked at the exact external snapshot, and no `sorry`, `admit` or local `axiom` token was found. Fppf kernel-pair descent remains open.
+
+
+## 36. Fppf action, kernel-pair quotient and saturated-slice source chain (§6.110)
+
+Section 6.110 adds 38 theorem/solution pairs and the `RelativeGroupLawAction` definition (77 exact pins). The selected chain covers the action-shear equivalence relation, étale finite-locally-free slice relations, saturated quotient opens, affine quotient construction, local fppf quotients, scheme-level gluing, and the global quotient map whose self-pullback is the action kernel pair and which satisfies the coequalizer property. Its recursively exposed flatness, local Noetherianity/finite-presentation, affine/étale slice, finite-equivalence-relation pushout, locally-quasi-finite, Kähler and stalk-maximal-ideal dependencies are pinned. The selected direct custom-import boundary is closed; general fppf sheaf descent and deeper Mathlib foundations remain open.
+
+
+
+## S5 fppf action, kernel-pair quotient and saturated-slice source closure (§6.110)
+
+Thirty-eight theorem/solution pairs and one supporting definition (77 exact pins) now cover the selected fppf quotient of the closed-subgroup action. The graph runs from the action-shear equivalence relation and étale finite-locally-free slice relations through saturated local quotient opens, affine quotient construction, and scheme-level gluing of local fppf quotients. The global quotient theorem constructs a flat, locally-finitely-presented, quasi-compact, surjective map whose self-pullback is the action kernel pair, together with the coequalizer property.
+
+The recursively inspected support includes flatness under affine/faithfully-flat composition, locally Noetherian and finite-presentation transfer, affine neighbourhoods for finite maps, finite-locally-free equalizer/pushout rings, étale/formally-unramified stalk criteria, locally-quasi-finite finite restrictions, Kähler-differential bases, stalk maximal-ideal comparisons and the relative-group-law germ correction. The `RelativeGroupLawAction` definition is now pinned with this graph. The selected solution headers have no unpinned direct custom theorem/definition imports. This closes this selected action/kernel-pair quotient source path only; general fppf sheaf descent for other actions and deeper Mathlib transitive foundations remain open.

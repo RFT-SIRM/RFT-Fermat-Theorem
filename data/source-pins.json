@@ -608,6 +608,11 @@
           "role": "S5 Abel–Jacobi converse recursive definition: Gamma0 Hecke operator homomorphism on coefficient data"
         },
         {
+          "path": "Definitions/Def_GoodReductionJacobian_RelativeGroupLawAction.lean",
+          "blob_sha": "9ae71227fcb3db0e839b3b658c6cd7c87ec415cd",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): relative group-law action structure used to form the action relation and quotient"
+        },
+        {
           "path": "Definitions/Def_GoodReductionJacobian_RelativeGroupLawBaseChange.lean",
           "blob_sha": "c60b5bab3df3faa1630f521490bd57230d9140e4",
           "role": "Base-change data for relative group laws under good reduction"
@@ -1208,6 +1213,11 @@
           "role": "Geometric points/rank proof"
         },
         {
+          "path": "P2M/Sol/S_Algebra_Etale_of_formallyUnramified_of_isStandardSmoothOfRelativeDimension.lean",
+          "blob_sha": "993f3567d1bfbe93cdedf4d04cbc17c862e19b07",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Algebra_Etale_of_formallyUnramified_of_isStandardSmoothOfRelativeDimension (proof)"
+        },
+        {
           "path": "P2M/Sol/S_Algebra_Etale_of_isReduced_of_perfectField.lean",
           "blob_sha": "78dcfda69e5bf12391f91a0129c62ed9d1d1a746",
           "role": "Etale structure from perfect-field reducedness proof"
@@ -1228,6 +1238,11 @@
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_exists_monoidHom_algebraMap_eq_norm_of_isIntegrallyClosed (proof module)"
         },
         {
+          "path": "P2M/Sol/S_Algebra_FormallySmooth_etale_aeval_of_basis_kaehlerDifferential.lean",
+          "blob_sha": "e2b69ca3d8922be2173d46aadc7f6f3ff1d6f924",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Algebra_FormallySmooth_etale_aeval_of_basis_kaehlerDifferential (proof)"
+        },
+        {
           "path": "P2M/Sol/S_Algebra_IsStandardSmooth_exists_isStandardSmoothOfRelativeDimension_of_field.lean",
           "blob_sha": "2045fc8905f132aba5f57ba5bc6a646c5c0e8fc4",
           "role": "S5 standard-smooth dependency: standard smooth presentation over a field (proof)"
@@ -1246,6 +1261,11 @@
           "path": "P2M/Sol/S_Algebra_norm_one_tmul_eq_algebraMap_norm.lean",
           "blob_sha": "3776e415ce66cdb1f6af424f5f5b116aa9e2add8",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_norm_one_tmul_eq_algebraMap_norm (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_QuasiFinite_exists_not_mem_finite_awayMap_of_mem_minimalPrimes.lean",
+          "blob_sha": "d4eff6b7972ddc309c53ec208b31faa9f0f0cd5b",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Algebra_QuasiFinite_exists_not_mem_finite_awayMap_of_mem_minimalPrimes (proof)"
         },
         {
           "path": "P2M/Sol/S_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isIntegrallyClosed_of_isLocalization_atPrime.lean",
@@ -2703,6 +2723,11 @@
           "role": "S5 relative group-law overlap: factor a morphism through the second pullback projection under properness (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_etale_opensInclusion_comp_of_formallyUnramified_stalkMap_of_smoothOfRelativeDimension.lean",
+          "blob_sha": "11a425193f74983619f8204fa9a7d9b3e9610b95",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_exists_etale_opensInclusion_comp_of_formallyUnramified_stalkMap_of_smoothOfRelativeDimension (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_fg_subalgebra_hom_pullback_of_hom_pullback_of_locallyOfFinitePresentation.lean",
           "blob_sha": "99ba3857da24ced6bfd6d34785678784436a1916",
           "role": "S5 proper-flat dependency: lift a pullback map to a finite subalgebra stage (proof)"
@@ -2736,6 +2761,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_fg_subalgebra_pullback_fst_comp_eq_of_locallyOfFiniteType.lean",
           "blob_sha": "73deccb79f1a8e6657352c72a6d2e55df4ccc162",
           "role": "S5 proper-flat dependency: preserve the first pullback projection under a finite subalgebra stage (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_isAffineOpen_subset_of_finite_of_isAffine.lean",
+          "blob_sha": "f2da4dda62603203f3f733b93aeb7862ce50598f",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_exists_isAffineOpen_subset_of_finite_of_isAffine (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_isFinite_isOpenImmersion_disjoint_cover_of_locallyQuasiFinite_of_henselianLocalRing.lean",
@@ -2833,6 +2863,16 @@
           "role": "S5 generic-image/Hartogs recursive dependency: Finiteness of global sections for a proper scheme over a Noetherian ring (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Flat_of_comp_of_flat_of_surjective.lean",
+          "blob_sha": "5405a46f2da50d9ec1f1c2cc75807ebc8ab202eb",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Flat_of_comp_of_flat_of_surjective (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Flat_of_comp_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "f12e74b723329b29ba30d9737656dc1642792625",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Flat_of_comp_of_isAffineHom_of_flat_of_surjective (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_GeometricallyConnected_descendsAlong_surjective.lean",
           "blob_sha": "b7fc9ba9ee8d8ce919b885986047a99a769dc7ee",
           "role": "S5 geometric connectedness descends along a surjective morphism (proof)"
@@ -2893,6 +2933,11 @@
           "role": "S5 proof: establish the open-immersion isomorphism from geometric-point lifting"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_isLocallyNoetherian_of_flat_of_surjective_of_quasiCompact.lean",
+          "blob_sha": "96b45b515d402250c3e2f788da526ec891e8fadb",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_isLocallyNoetherian_of_flat_of_surjective_of_quasiCompact (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_isOpen_irreducibleComponent_of_isDomain_stalk.lean",
           "blob_sha": "f445e4835ac93da81762dfebccc693ef7e5f4bfe",
           "role": "S5 proof of the irreducible-component openness result"
@@ -2933,9 +2978,34 @@
           "role": "S5 proof of separatedness chart criterion"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_locallyOfFinitePresentation_of_comp_eq_of_isLocallyNoetherian.lean",
+          "blob_sha": "1caeb4f780ca803fa10b80318c510a664a921742",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_locallyOfFinitePresentation_of_comp_eq_of_isLocallyNoetherian (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_locallyOfFiniteType_and_quasiCompact_of_finite_openCover.lean",
           "blob_sha": "68afc1e8e755a5aba104b762495c11303e5734d7",
           "role": "S5 proof of local and quasi-compact properties"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_LocallyQuasiFinite_exists_isFinite_morphismRestrict_of_irreducibleSpace.lean",
+          "blob_sha": "c2f994140f4e0360ce4d2c0e6e262df111e3c034",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_LocallyQuasiFinite_exists_isFinite_morphismRestrict_of_irreducibleSpace (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_maximalIdeal_stalk_pullback_eq_map_stalkMap_fst_sup_map_stalkMap_snd_of_section.lean",
+          "blob_sha": "a28778257b70d03212d41f7835df61558c880f05",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_maximalIdeal_stalk_pullback_eq_map_stalkMap_fst_sup_map_stalkMap_snd_of_section (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections_of_isAffine.lean",
+          "blob_sha": "a9ed70e9b3c22502798ce0580551205641ad0953",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections_of_isAffine (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections.lean",
+          "blob_sha": "f2984cd2b7dc159c853d04f1c7988066a5b25ca5",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_mem_image_of_mem_closure_image_of_forall_specializes.lean",
@@ -3183,9 +3253,24 @@
           "role": "S5 solution module: AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_affine_quotient_of_finiteLocallyFree_equivalenceRelation.lean",
+          "blob_sha": "076986cf9f7feb8a48764aad0dd3d1155a568232",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Scheme_exists_affine_quotient_of_finiteLocallyFree_equivalenceRelation (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_fppf_quotient_of_forall_exists_quotient_restrict.lean",
+          "blob_sha": "f7df904e2c03643a45c9c30286afd2f97131b29e",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Scheme_exists_fppf_quotient_of_forall_exists_quotient_restrict (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_fromSpecStalk_specializes_and_mem_iff_residue_eq_zero_and_eq_genericPoint_iff.lean",
           "blob_sha": "df4866f32613a064e73cff4b319c5b39a6e12a81",
           "role": "S5 generic-image/Hartogs dependency: Specialization and residue characterization of points of a scheme stalk spectrum (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_invariant_isAffineOpen_of_finiteLocallyFree_equivalenceRelation.lean",
+          "blob_sha": "24caf24da665e7295d7a047b25b4a742e6343eba",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Scheme_exists_invariant_isAffineOpen_of_finiteLocallyFree_equivalenceRelation (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_isOpenImmersion_isPullback_of_glue_cocycle.lean",
@@ -3211,6 +3296,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_opens_extension_of_pointwise_extension_dense.lean",
           "blob_sha": "a6b03695149b80682690e1a894f1828261deeae2",
           "role": "S5 proof of dense pointwise-to-open extension"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_quotient_of_finiteLocallyFree_equivalenceRelation.lean",
+          "blob_sha": "46dfb2057f6e8f6482f854d392889f2705a3c482",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Scheme_exists_quotient_of_finiteLocallyFree_equivalenceRelation (proof)"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_mem_closure_range.lean",
@@ -3723,6 +3813,11 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_SmoothOfRelativeDimension_isDiscreteValuationRing_stalk_of_isClosed (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_SmoothOfRelativeDimension_nonempty_basis_kaehlerDifferential_stalk.lean",
+          "blob_sha": "aef97e81142b074eba1e684970d660662a929c19",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_SmoothOfRelativeDimension_nonempty_basis_kaehlerDifferential_stalk (proof)"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed.lean",
           "blob_sha": "3a2abf7d2ebc85a16f1aff3448fc2d4e7f0d5302",
           "role": "S5 Igusa chart/properness/smoothness dependency: S_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed (proof module)"
@@ -4063,6 +4158,11 @@
           "role": "S5 relative group-law overlap: glue locally defined relative group laws with prescribed identity (proof)"
         },
         {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_action_shear_and_equivalence_of_isClosedImmersion.lean",
+          "blob_sha": "32564c942645c0c4f450f0b40f809604ba10a96b",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_action_shear_and_equivalence_of_isClosedImmersion (proof)"
+        },
+        {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_comp_mul_eq_mul_comp_of_comp_one_eq_one_of_abelianSchemePropertyBundle.lean",
           "blob_sha": "87943d8f933e7271bcf4d6e9633d4732fa190cf8",
           "role": "S5 relative group-law overlap: scheme-hom composition respects multiplication when it preserves the identity (proof)"
@@ -4088,6 +4188,26 @@
           "role": "Torsion point reduction criterion under a residue equality (proof module)"
         },
         {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_etale_isSeparated_quasiCompact_pullback_snd_action_slice.lean",
+          "blob_sha": "46296ee8b87b6b3dfdeb497c471ff48cb8f25828",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_etale_isSeparated_quasiCompact_pullback_snd_action_slice (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_affine_etale_slice_of_isAlgClosed.lean",
+          "blob_sha": "58d73cdcc44ac7bbe3afb850da730b7d3c2cc4cc",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_affine_etale_slice_of_isAlgClosed (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_affine_formallyUnramified_stalkMap_action_one.lean",
+          "blob_sha": "2f84f052e8c3f5cdea1398be4b7d972b6fece73e",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_affine_formallyUnramified_stalkMap_action_one (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_base_mem_of_forall_isFinite_morphismRestrict_le_of_stable.lean",
+          "blob_sha": "1fabef8bf7d33d3495b5f56248ae45ce449d2257",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_base_mem_of_forall_isFinite_morphismRestrict_le_of_stable (proof)"
+        },
+        {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_cocycle_forall_comp_eq_specMap_comp_of_forall_existsUnique_conv_eq.lean",
           "blob_sha": "7f9f8c24a4c5d5a98c6b3f79aae4b9ee36505a66",
           "role": "S5 proof of group-law cocycle"
@@ -4106,6 +4226,11 @@
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_extension_of_diagonal_difference_extension.lean",
           "blob_sha": "7b90f627ffa0872d6255a6f3f3ae66df82923e69",
           "role": "S5 proof of global diagonal-difference extension"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_fppf_quotient_isPullback_action_of_isClosedImmersion.lean",
+          "blob_sha": "76b4492d275446acb5f58419289750a8e38a832b",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_fppf_quotient_isPullback_action_of_isClosedImmersion (proof)"
         },
         {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_grpObj_eq.lean",
@@ -4138,6 +4263,11 @@
           "role": "S5 proof of translation isomorphism compatibility"
         },
         {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_iso_pullback_action_slice_swap.lean",
+          "blob_sha": "2241ff0098ca6f2c4cb9693ea3da066fdee7b478",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_iso_pullback_action_slice_swap (proof)"
+        },
+        {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_geometricallyConnected_range_eq_connectedComponent.lean",
           "blob_sha": "756bb8bfa529d7012499079df01c0430b89fd98b",
           "role": "S5 relative group-law overlap: construct the geometrically connected component subgroup as an open immersion (proof)"
@@ -4156,6 +4286,31 @@
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_opens_diagonal_difference_extension.lean",
           "blob_sha": "24e502dde556989c6e8407e70ba66c14a4f5063b",
           "role": "S5 proof of open diagonal-difference extension"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_opens_etale_preimage_snd_action_of_etale_nhds.lean",
+          "blob_sha": "905f578d3cd729ef8a8f82063a5dc902b6512721",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_opens_etale_preimage_snd_action_of_etale_nhds (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_opens_isFinite_morphismRestrict_action_slice_maximal_stable.lean",
+          "blob_sha": "8e565e8379db181b3ee62d12bea48578a2fb61d9",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_opens_isFinite_morphismRestrict_action_slice_maximal_stable (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_finiteLocallyFree_sliceRelation_of_etale.lean",
+          "blob_sha": "07542674ffec4af05ef5802e1a42c937c22cdb1e",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_finiteLocallyFree_sliceRelation_of_etale (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_fppf_quotient_of_isClosedImmersion_of_isAlgClosed.lean",
+          "blob_sha": "1951a94660e06717c60e22811176ceca7a4e0c5c",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_fppf_quotient_of_isClosedImmersion_of_isAlgClosed (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_fppf_quotient_of_sliceQuotient.lean",
+          "blob_sha": "75419556c372c455e5ca078bc6b206fdd3cf7d45",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_fppf_quotient_of_sliceQuotient (proof)"
         },
         {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_glued_charts_mul_eq.lean",
@@ -4178,6 +4333,16 @@
           "role": "S5 proof of component map, kernel and additivity"
         },
         {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_forall_exists_opens_saturated_fppf_quotient_of_isAlgClosed.lean",
+          "blob_sha": "adc1be5ff9fe4f932bc7ac7e4c9f0e951ec411f4",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_forall_exists_opens_saturated_fppf_quotient_of_isAlgClosed (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_germ_mul_sub_fst_sub_snd_mem_maximalIdeal_sq.lean",
+          "blob_sha": "e78a9a173aea986cbea165df9e336f9c57545185",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_germ_mul_sub_fst_sub_snd_mem_maximalIdeal_sq (proof)"
+        },
+        {
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isClosed_range_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean",
           "blob_sha": "c078855ccd2e1a3e108c6d6afff885eece078e0b",
           "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): proof of closedness of the range using the relative-group-law correction isomorphism"
@@ -4191,6 +4356,26 @@
           "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_of_mono_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean",
           "blob_sha": "0dea18c12775d33ba20128174bfe21976b880244",
           "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): proof reducing closed immersion to closed range, the induced image relative group law and a flat open preimage"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isFinite_flat_locallyOfFinitePresentation_pullback_action_slice_of_preimage_eq.lean",
+          "blob_sha": "77c01558893a7206175b592bc1090e1d1b0f050b",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_isFinite_flat_locallyOfFinitePresentation_pullback_action_slice_of_preimage_eq (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isSeparated_and_quasiCompact_of_isPullback_action_of_surjective.lean",
+          "blob_sha": "12664052384110e87a259ad72fd50aa951917a9c",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_isSeparated_and_quasiCompact_of_isPullback_action_of_surjective (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_preimage_eq_preimage_and_isFinite_pullback_snd_action_slice_of_stable.lean",
+          "blob_sha": "b0576e09f3f39a3f261d7ab136651059c0f04afe",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_preimage_eq_preimage_and_isFinite_pullback_snd_action_slice_of_stable (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_pullback_action_slice_mono_and_equivalence_of_preimage_eq.lean",
+          "blob_sha": "6820eaebfa8aebbc0db068702491b4cb66da683f",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_pullback_action_slice_mono_and_equivalence_of_preimage_eq (proof)"
         },
         {
           "path": "P2M/Sol/S_HahnSeries_isAlgClosed_rat.lean",
@@ -7088,6 +7273,11 @@
           "role": "S5 flat-localization dependency: flatness criterion from injectivity after residue-field tensoring (proof)"
         },
         {
+          "path": "P2M/Sol/S_Module_Flat_of_flat_of_faithfullyFlat_right.lean",
+          "blob_sha": "4c9ba9d5d2e9c21cac3c0a0ae1aa8186d3f5c2f2",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Module_Flat_of_flat_of_faithfullyFlat_right (proof)"
+        },
+        {
           "path": "P2M/Sol/S_Module_Invertible_of_projective_of_forall_finrank_eq_one.lean",
           "blob_sha": "98a82afbd54131cad701a2bc7844741c5af6247c",
           "role": "S5 solution module: Module_Invertible_of_projective_of_forall_finrank_eq_one"
@@ -7316,6 +7506,11 @@
           "path": "P2M/Sol/S_RingHom_finiteDimensional_adjoin_range_of_finite_of_forall_mem_range.lean",
           "blob_sha": "d9c41fa6e63fdc296a20ce1c1cec8862645aaa6c",
           "role": "S5 curve-model dependency: finite-dimensionality of the adjoin range of a finite family (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_RingHom_isPushout_eqLocus_of_finiteLocallyFree_equivalenceRelation.lean",
+          "blob_sha": "b7ea1fe1892c200a9b309444df9d9a15b5ca2a77",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): RingHom_isPushout_eqLocus_of_finiteLocallyFree_equivalenceRelation (proof)"
         },
         {
           "path": "P2M/Sol/S_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat.lean",
@@ -7853,6 +8048,11 @@
           "role": "Finite etale algebra map count wrapper"
         },
         {
+          "path": "Theorems/Thm_Algebra_Etale_of_formallyUnramified_of_isStandardSmoothOfRelativeDimension.lean",
+          "blob_sha": "75aa8228796677b8bfcb617f82acbb5e9668f17c",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Algebra_Etale_of_formallyUnramified_of_isStandardSmoothOfRelativeDimension (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_Algebra_Etale_of_isReduced_of_perfectField.lean",
           "blob_sha": "a888fdb02b36b3adffb5adeceb00666e3dff5172",
           "role": "Etale structure from reducedness over a perfect field theorem wrapper"
@@ -7873,6 +8073,11 @@
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_exists_monoidHom_algebraMap_eq_norm_of_isIntegrallyClosed (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_Algebra_FormallySmooth_etale_aeval_of_basis_kaehlerDifferential.lean",
+          "blob_sha": "0930a3409ad72d99e1a626e596fcf47c77c9193e",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Algebra_FormallySmooth_etale_aeval_of_basis_kaehlerDifferential (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_Algebra_IsStandardSmooth_exists_isStandardSmoothOfRelativeDimension_of_field.lean",
           "blob_sha": "852f84e64b128734937464d5d1459420339831c3",
           "role": "S5 standard-smooth dependency: standard smooth presentation over a field (wrapper)"
@@ -7891,6 +8096,11 @@
           "path": "Theorems/Thm_Algebra_norm_one_tmul_eq_algebraMap_norm.lean",
           "blob_sha": "86fcd98f288528f1632cc7c083b73d558e451dd0",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: Algebra_norm_one_tmul_eq_algebraMap_norm (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_Algebra_QuasiFinite_exists_not_mem_finite_awayMap_of_mem_minimalPrimes.lean",
+          "blob_sha": "84c45925c1769703eb34d8ed5908aa0128fb5210",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Algebra_QuasiFinite_exists_not_mem_finite_awayMap_of_mem_minimalPrimes (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isIntegrallyClosed_of_isLocalization_atPrime.lean",
@@ -9348,6 +9558,11 @@
           "role": "S5 relative group-law overlap: factor a morphism through the second pullback projection under properness (wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_etale_opensInclusion_comp_of_formallyUnramified_stalkMap_of_smoothOfRelativeDimension.lean",
+          "blob_sha": "d1cc76afaef474fc8ceab59e4d824ed61de290d0",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_exists_etale_opensInclusion_comp_of_formallyUnramified_stalkMap_of_smoothOfRelativeDimension (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_fg_subalgebra_hom_pullback_of_hom_pullback_of_locallyOfFinitePresentation.lean",
           "blob_sha": "e26167983417b0978fa0ec9effcd7df02f0098a1",
           "role": "S5 proper-flat dependency: lift a pullback map to a finite subalgebra stage (theorem wrapper)"
@@ -9381,6 +9596,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_exists_fg_subalgebra_pullback_fst_comp_eq_of_locallyOfFiniteType.lean",
           "blob_sha": "0a28808069c7b32f3333a03fbf50fc4e0c735f97",
           "role": "S5 proper-flat dependency: preserve the first pullback projection under a finite subalgebra stage (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_isAffineOpen_subset_of_finite_of_isAffine.lean",
+          "blob_sha": "d6a1db013e8949bc9d8226d93eabd9ea990b458e",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_exists_isAffineOpen_subset_of_finite_of_isAffine (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_isFinite_isOpenImmersion_disjoint_cover_of_locallyQuasiFinite_of_henselianLocalRing.lean",
@@ -9478,6 +9698,16 @@
           "role": "S5 generic-image/Hartogs recursive dependency: Finiteness of global sections for a proper scheme over a Noetherian ring (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Flat_of_comp_of_flat_of_surjective.lean",
+          "blob_sha": "9f511f0937021db30e79fcc951b653d193f4a052",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Flat_of_comp_of_flat_of_surjective (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Flat_of_comp_of_isAffineHom_of_flat_of_surjective.lean",
+          "blob_sha": "bd9de53f55d45539b8a822c5267d8785fc159b83",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Flat_of_comp_of_isAffineHom_of_flat_of_surjective (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_GeometricallyConnected_descendsAlong_surjective.lean",
           "blob_sha": "e044a6b33e275f4d6654e851ef2fd05594a3b7aa",
           "role": "S5 geometric connectedness descends along a surjective morphism (wrapper)"
@@ -9538,6 +9768,11 @@
           "role": "S5 theorem wrapper: an open immersion with the algebraically closed point-lifting property is an isomorphism"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_isLocallyNoetherian_of_flat_of_surjective_of_quasiCompact.lean",
+          "blob_sha": "ed9ffac838d6ceea1f71dc2f430437392df0f49e",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_isLocallyNoetherian_of_flat_of_surjective_of_quasiCompact (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_isOpen_irreducibleComponent_of_isDomain_stalk.lean",
           "blob_sha": "431b60525bc914863b418d51369585edcffa03fc",
           "role": "S5 openness of irreducible components from domain stalks"
@@ -9578,9 +9813,34 @@
           "role": "S5 separatedness from closed chart map-descent"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_locallyOfFinitePresentation_of_comp_eq_of_isLocallyNoetherian.lean",
+          "blob_sha": "e6c50b8341d62d757ae5ab0a3ce11236f6798d80",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_locallyOfFinitePresentation_of_comp_eq_of_isLocallyNoetherian (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_locallyOfFiniteType_and_quasiCompact_of_finite_openCover.lean",
           "blob_sha": "6ab9976ae33cd9b662543b2601499a2ae9c03e64",
           "role": "S5 local finite type and quasi-compactness from finite chart cover"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_LocallyQuasiFinite_exists_isFinite_morphismRestrict_of_irreducibleSpace.lean",
+          "blob_sha": "0c3f28cb748a2daf7b98f6ac22d0b64df6148256",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_LocallyQuasiFinite_exists_isFinite_morphismRestrict_of_irreducibleSpace (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_maximalIdeal_stalk_pullback_eq_map_stalkMap_fst_sup_map_stalkMap_snd_of_section.lean",
+          "blob_sha": "ebac026b9eea1e63302d7153e9abac11ea185986",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_maximalIdeal_stalk_pullback_eq_map_stalkMap_fst_sup_map_stalkMap_snd_of_section (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections_of_isAffine.lean",
+          "blob_sha": "28793c57604f48a659b9fc9d88f1e7678ab3c2ea",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections_of_isAffine (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections.lean",
+          "blob_sha": "4ba82d768e489b6ef9f5982d7198acb65ec5db96",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_maximalIdeal_stalk_pullback_le_of_sections (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_mem_image_of_mem_closure_image_of_forall_specializes.lean",
@@ -9828,9 +10088,24 @@
           "role": "S5 theorem wrapper: AlgebraicGeometry_RelPicard_RepresentsRelSubPic_nonempty_pullbackAlong_mul_iso"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_affine_quotient_of_finiteLocallyFree_equivalenceRelation.lean",
+          "blob_sha": "4aad967e839605ae336744e628071b1ae1a4d7f8",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Scheme_exists_affine_quotient_of_finiteLocallyFree_equivalenceRelation (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_fppf_quotient_of_forall_exists_quotient_restrict.lean",
+          "blob_sha": "8800759a911ecddc2f6466a5d184907d2955649e",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Scheme_exists_fppf_quotient_of_forall_exists_quotient_restrict (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_fromSpecStalk_specializes_and_mem_iff_residue_eq_zero_and_eq_genericPoint_iff.lean",
           "blob_sha": "90e8f354a337083dfc55772f4fbeaba91db7e144",
           "role": "S5 generic-image/Hartogs dependency: Specialization and residue characterization of points of a scheme stalk spectrum (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_invariant_isAffineOpen_of_finiteLocallyFree_equivalenceRelation.lean",
+          "blob_sha": "456505ee482e3336bd11d63c91ddc63ccb681861",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Scheme_exists_invariant_isAffineOpen_of_finiteLocallyFree_equivalenceRelation (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_isOpenImmersion_isPullback_of_glue_cocycle.lean",
@@ -9856,6 +10131,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_opens_extension_of_pointwise_extension_dense.lean",
           "blob_sha": "7d952ebae1c68f631036d2a84235c3499a54e04d",
           "role": "S5 local extension from pointwise extension on a dense set"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_quotient_of_finiteLocallyFree_equivalenceRelation.lean",
+          "blob_sha": "efc92375d645d76e3402c0bc13a31da1e6637354",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_Scheme_exists_quotient_of_finiteLocallyFree_equivalenceRelation (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_exists_section_comp_eq_of_exists_mem_closure_range.lean",
@@ -10368,6 +10648,11 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_SmoothOfRelativeDimension_isDiscreteValuationRing_stalk_of_isClosed (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_SmoothOfRelativeDimension_nonempty_basis_kaehlerDifferential_stalk.lean",
+          "blob_sha": "468dece1263f9ce418eb92f0838aedd174b6456c",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): AlgebraicGeometry_SmoothOfRelativeDimension_nonempty_basis_kaehlerDifferential_stalk (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed.lean",
           "blob_sha": "3444b84f62a87d93240af52c588d941f21580520",
           "role": "S5 Igusa chart/properness/smoothness dependency: Thm_AlgebraicGeometry_SmoothOfRelativeDimension_of_forall_isRegularLocalRing_of_isAlgClosed (theorem wrapper)"
@@ -10658,6 +10943,11 @@
           "role": "S5 relative group-law overlap: glue locally defined relative group laws with prescribed identity (wrapper)"
         },
         {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_action_shear_and_equivalence_of_isClosedImmersion.lean",
+          "blob_sha": "10e642d4da442d1c218cebc0ccb61e9d02b1a7f9",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_action_shear_and_equivalence_of_isClosedImmersion (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_comp_mul_eq_mul_comp_of_comp_one_eq_one_of_abelianSchemePropertyBundle.lean",
           "blob_sha": "c3ea6eac04bd2113129fcadd74694e729a80d39b",
           "role": "S5 relative group-law overlap: scheme-hom composition respects multiplication when it preserves the identity (wrapper)"
@@ -10683,6 +10973,26 @@
           "role": "Torsion point reduction criterion under a residue equality (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_etale_isSeparated_quasiCompact_pullback_snd_action_slice.lean",
+          "blob_sha": "04d315711f77f1813f2d4dafda26881f5914ec67",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_etale_isSeparated_quasiCompact_pullback_snd_action_slice (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_affine_etale_slice_of_isAlgClosed.lean",
+          "blob_sha": "6d1da9a6b63623b2dad718095fd897da878aadc4",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_affine_etale_slice_of_isAlgClosed (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_affine_formallyUnramified_stalkMap_action_one.lean",
+          "blob_sha": "9e5d51a5f241c14ca61c8cd8e846946cb3ca5ec7",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_affine_formallyUnramified_stalkMap_action_one (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_base_mem_of_forall_isFinite_morphismRestrict_le_of_stable.lean",
+          "blob_sha": "385a017d93546d5b963bd8ec175056dac9d7b2fd",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_base_mem_of_forall_isFinite_morphismRestrict_le_of_stable (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_cocycle_forall_comp_eq_specMap_comp_of_forall_existsUnique_conv_eq.lean",
           "blob_sha": "454c32ac80c9497bd4ee3d4dcc33b8c2764ba36f",
           "role": "S5 group-law cocycle theorem"
@@ -10701,6 +11011,11 @@
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_extension_of_diagonal_difference_extension.lean",
           "blob_sha": "2ad7b0032c5baea4496a123cb5cafe20a0d2cb39",
           "role": "S5 global extension from diagonal-difference data"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_fppf_quotient_isPullback_action_of_isClosedImmersion.lean",
+          "blob_sha": "77eb82a27813b9eaed700ce8e8af35d2a2c7c7b0",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_fppf_quotient_isPullback_action_of_isClosedImmersion (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_grpObj_eq.lean",
@@ -10733,6 +11048,11 @@
           "role": "S5 generic-fibre translation isomorphism compatibility"
         },
         {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_iso_pullback_action_slice_swap.lean",
+          "blob_sha": "f95eac1cfec45161cecd3d5c18936572600ee186",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_iso_pullback_action_slice_swap (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_geometricallyConnected_range_eq_connectedComponent.lean",
           "blob_sha": "f49c330c90aa4df31452c4b152e3efceb802cca9",
           "role": "S5 relative group-law overlap: construct the geometrically connected component subgroup as an open immersion (wrapper)"
@@ -10751,6 +11071,31 @@
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_opens_diagonal_difference_extension.lean",
           "blob_sha": "5d8bf4460d41dfe8796fe4b7f574946584340c82",
           "role": "S5 extending diagonal-difference data over open subsets"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_opens_etale_preimage_snd_action_of_etale_nhds.lean",
+          "blob_sha": "c9c2508a02c5e5e7cd7d8905a1a076146c7aa008",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_opens_etale_preimage_snd_action_of_etale_nhds (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_opens_isFinite_morphismRestrict_action_slice_maximal_stable.lean",
+          "blob_sha": "ef70bce801278ef5e1aad1f3b7eb8d5ee2e6294b",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_opens_isFinite_morphismRestrict_action_slice_maximal_stable (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_finiteLocallyFree_sliceRelation_of_etale.lean",
+          "blob_sha": "0c7223697b6ac000f6121b256ec163526b57293a",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_finiteLocallyFree_sliceRelation_of_etale (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_fppf_quotient_of_isClosedImmersion_of_isAlgClosed.lean",
+          "blob_sha": "f9c64f2150545354f0a2e2f00b2768dfd5a59381",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_fppf_quotient_of_isClosedImmersion_of_isAlgClosed (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_fppf_quotient_of_sliceQuotient.lean",
+          "blob_sha": "8dd15aceeddba1b2ed6c7842c658b5c79be4c339",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_exists_opens_saturated_fppf_quotient_of_sliceQuotient (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_exists_relativeGroupLaw_glued_charts_mul_eq.lean",
@@ -10773,6 +11118,16 @@
           "role": "S5 component-group map from glued chart indices"
         },
         {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_forall_exists_opens_saturated_fppf_quotient_of_isAlgClosed.lean",
+          "blob_sha": "9d097882eb1eb5367b7615dd1fd3988e37c15914",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_forall_exists_opens_saturated_fppf_quotient_of_isAlgClosed (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_germ_mul_sub_fst_sub_snd_mem_maximalIdeal_sq.lean",
+          "blob_sha": "23b9fb7190f88470102114ea7a31d41bd8648e32",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_germ_mul_sub_fst_sub_snd_mem_maximalIdeal_sq (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_isClosed_range_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean",
           "blob_sha": "d95b12ef850e04ed11ced6cc2a2bb2e3ac551b96",
           "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): closed range of a locally finite type quasi-compact homomorphism of relative group laws over an algebraically closed field"
@@ -10786,6 +11141,26 @@
           "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_isClosedImmersion_of_mono_of_forall_schemeHomOverComp_mul_eq_of_isAlgClosed.lean",
           "blob_sha": "5b69966bc03c77741e7d0f5611c06c2888cb6850",
           "role": "S5 relative-group-law image and closed-immersion dependency (§6.108): closed immersion for a monomorphism of relative group laws with reduced source"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_isFinite_flat_locallyOfFinitePresentation_pullback_action_slice_of_preimage_eq.lean",
+          "blob_sha": "6664347671610a26d35c6a7f81fc266b9f5280a2",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_isFinite_flat_locallyOfFinitePresentation_pullback_action_slice_of_preimage_eq (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_isSeparated_and_quasiCompact_of_isPullback_action_of_surjective.lean",
+          "blob_sha": "2caadd6c80c9db2a43425aa0c8e339017ba9d9d9",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_isSeparated_and_quasiCompact_of_isPullback_action_of_surjective (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_preimage_eq_preimage_and_isFinite_pullback_snd_action_slice_of_stable.lean",
+          "blob_sha": "9dffd1d674c8317eefa0a53034c89e72b40412b8",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_preimage_eq_preimage_and_isFinite_pullback_snd_action_slice_of_stable (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_GoodReductionJacobian_RelativeGroupLaw_pullback_action_slice_mono_and_equivalence_of_preimage_eq.lean",
+          "blob_sha": "6d7f6f7f139d0cf654dd6387336ebdfba3bcb643",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): GoodReductionJacobian_RelativeGroupLaw_pullback_action_slice_mono_and_equivalence_of_preimage_eq (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_HahnSeries_isAlgClosed_rat.lean",
@@ -13668,6 +14043,11 @@
           "role": "S5 flat-localization dependency: flatness criterion from injectivity after residue-field tensoring (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_Module_Flat_of_flat_of_faithfullyFlat_right.lean",
+          "blob_sha": "8c607706a3cbfa32dbde43f3f93d3cfb3449557f",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): Module_Flat_of_flat_of_faithfullyFlat_right (theorem wrapper)"
+        },
+        {
           "path": "Theorems/Thm_Module_Invertible_of_projective_of_forall_finrank_eq_one.lean",
           "blob_sha": "0693695bd0388d6fde1b045dfc5cee8081eccf2b",
           "role": "S5 theorem wrapper: Module_Invertible_of_projective_of_forall_finrank_eq_one"
@@ -13896,6 +14276,11 @@
           "path": "Theorems/Thm_RingHom_finiteDimensional_adjoin_range_of_finite_of_forall_mem_range.lean",
           "blob_sha": "24e1edc7278cf38e1f237969a7c63d72f1aacd89",
           "role": "S5 curve-model dependency: finite-dimensionality of the adjoin range of a finite family (wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_RingHom_isPushout_eqLocus_of_finiteLocallyFree_equivalenceRelation.lean",
+          "blob_sha": "d093a75932ea9b11d549dc9c183f632f804d3935",
+          "role": "S5 fppf kernel-pair quotient/action dependency (§6.110): RingHom_isPushout_eqLocus_of_finiteLocallyFree_equivalenceRelation (theorem wrapper)"
         },
         {
           "path": "Theorems/Thm_ringKrullDim_localization_eq_one_of_isPrincipalIdealRing_of_flat.lean",

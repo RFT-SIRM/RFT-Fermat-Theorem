@@ -272,3 +272,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Covered local dimension drop by a parameter outside all minimal primes, depth bounded by quotient dimension at an associated prime, depth decrement for a regular element, depth invariance over a local quotient, and prime-height decrement.
 - Confirmed the Cohen–Macaulay proof's direct custom imports resolve to these five pairs and the already-pinned Patching_SystemTypes / Patching_CohenMacaulayOfDim definitions. The selected direct import chain now closes.
 - Kept fppf kernel-pair descent, saturated quotient/action, sheaf comparison, broader Mathlib foundations and external Lean replay open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.110)
+
+- Added 38 theorem-wrapper/solution pairs (76 exact pins) and the `RelativeGroupLawAction` definition (one pin) for the selected fppf action/kernel-pair quotient graph.
+- Covered action-shear and equivalence relation, finite-locally-free étale slices, saturated quotient opens, affine and finite-equivalence-relation quotients, local-to-global fppf quotient gluing, and the global quotient map with pullback kernel pair/coequalizer property.
+- Recursively pinned flatness and finite-presentation transfer, affine/étale slice and stalk criteria, finite restrictions of locally quasi-finite maps, Kähler-differential bases, maximal-ideal pullback comparisons and the relative-group-law germ correction.
+- Kept general fppf sheaf descent for other actions, deeper Mathlib foundations, full group-law open-overlap/cocycle gluing and external Lean replay open.
