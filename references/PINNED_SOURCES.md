@@ -4611,7 +4611,7 @@ Fifty-one exact source files (24 theorem/solution pairs and three definitions) a
 | `Theorems/Thm_AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iota0_comap.lean` | `7bad91152a7b1d1af6133b50af9a6ac7f3c8c6b8` | §6.143 AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iota0_comap theorem wrapper |
 | `P2M/Sol/S_AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iota0_comap.lean` | `2510a1776bef27c1b76b725018d50d316d40192e` | §6.143 AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iota0_comap solution |
 | `Theorems/Thm_AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap.lean` | `a4671fd70f4c16fa138155ced96a4879894a6822` | §6.143 AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap theorem wrapper |
-| `P2M/Sol/S_AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap.lean` | `0f5312b26c3f42dd231fbcfc6f4e39427c21c77` | §6.143 AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap solution |
+| `P2M/Sol/S_AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap.lean` | `0f5312b26c3f42dd231fbcfc6f4e39427c21c77d` | §6.143 AlgebraicCurve_CurveModel_placeOfPoint_ofGenerator_iotaInf_comap solution |
 | `Definitions/Def_ModularCurve_SpecializationMap.lean` | `9350722e8a304f48b91bb4bcc8b642a093c44720` | §6.143 modular-curve specialization map definition |
 | `Definitions/Def_ModularCurve_FibreModelCuspChart.lean` | `18b2fb30cdab532953878e5a4f127600b203e8a8` | §6.143 fibre-model cusp-chart definition |
 | `Definitions/Def_ModularCurve_CharPReduction.lean` | `0f2b6e623e89a4a2dae0308de17dc21c96249acb` | §6.143 characteristic-p reduction definition |
