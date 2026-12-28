@@ -217,3 +217,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Verified the wrapper/solution exact upstream SHAs, and rechecked the selected associated-prime, normal-localization and DVR theorem/solution pairs.
 - The selected standard-smooth/Henselian lifting pairs also have exact source pins and no missing observed direct custom theorem imports.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; radical-colon/exact-colon, determinant trick, general polynomial lifting, broader DVR/Mathlib, literature comparison and external Lean replay remain open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.103)
+
+- Confirmed that the radical-colon-to-exact-colon conversion is already fully defined as a local helper in the pinned associated-prime/DVR proof solution; it is not a missing theorem file.
+- Pinned the two exact external Mathlib source files for the finite-submodule integrality criterion used as the determinant trick and for `IsDiscreteValuationRing.TFAE`, at Mathlib revision `db584cd6d46c92f209a44c0f1c829460d327499d`.
+- Rechecked the associated-prime and DVR-localization theorem/solution pairs; the selected localization solution's direct custom theorem import is already pinned.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; broader DVR/Mathlib transitive closure and the remaining proof, literature and replay gates remain open.

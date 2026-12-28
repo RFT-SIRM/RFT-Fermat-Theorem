@@ -14575,6 +14575,11 @@
           "role": "Direct import of Matrix.ToLin: finite scalar-tower basis extension"
         },
         {
+          "path": "Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean",
+          "blob_sha": "dc8da4b5591c2126eb7b18f4f9cfb7bd0a15ba64",
+          "role": "§6.103 external Mathlib source: `IsDiscreteValuationRing.TFAE`, used to infer the DVR property from principality of the maximal ideal."
+        },
+        {
           "path": "Mathlib/RingTheory/Finiteness/Basic.lean",
           "blob_sha": "3f21935a1d41da0598e44635bc1af8a167dc5017",
           "role": "Finite-generation basics for modules"
@@ -14618,6 +14623,11 @@
           "path": "Mathlib/RingTheory/Ideal/Span.lean",
           "blob_sha": "ab0d0df7f1a1c29ec6eb9588a3cc0cf2efdfde2a",
           "role": "Direct import of Matrix.ToLin: ideal span and principal-ideal support"
+        },
+        {
+          "path": "Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean",
+          "blob_sha": "18d7ea9e81a6550d1fce6cf7d1981be31ad60e99",
+          "role": "§6.103 external Mathlib source: invariant finite-submodule integrality criterion `isIntegral_of_smul_mem_submodule`, the determinant-trick step in the associated-prime-to-DVR argument."
         },
         {
           "path": "Mathlib/RingTheory/LocalRing/Basic.lean",

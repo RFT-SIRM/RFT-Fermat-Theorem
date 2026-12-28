@@ -22,7 +22,7 @@ An external MIT verification record reports successful checks of three equivalen
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant, c4 and semistability predicate inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | p=5 quadratic-field descent and p=7,11,13 regular-prime/PID proof bodies inspected; full p≥17 graph, p=2 transitive chain and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Trace predicates, restricted lifting interfaces and 3–5 switch inspected; transitive lifting imports and literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.102 cover Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field genus/Riemann–Roch, period-lattice torsion cardinality, Henselian finite-part decomposition and regular-local depth support. §6.102 adds one definition pin for Patching_SystemTypes. Radical-colon/exact-colon, determinant trick, broader DVR/regular-local dependencies, Hartogs/fppf, special-fibre, reduction/Frobenius/abq, literature and external Lean replay remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Selected slices 6.22–6.103 cover Hecke/Abel–Jacobi, Cech/Leray/Proj, constant-field genus/Riemann–Roch, period-lattice torsion cardinality, Henselian finite-part decomposition and regular-local depth support. §6.102 adds Patching_SystemTypes; §6.103 records the in-file radical-colon-to-exact-colon proof and pins the exact Mathlib determinant-trick and DVR-TFAE sources. Broader DVR/Mathlib transitive dependencies, Hartogs/fppf, special-fibre, reduction/Frobenius/abq, literature and external Lean replay remain open. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact theorem, index-three calculation, norm to weight six and Mathlib rank-zero input inspected. |
 
 Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_audit/STAGE_04_06_AUDIT.md), [pinned sources](references/PINNED_SOURCES.md), [machine-readable status](data/audit-status.json).
@@ -31,7 +31,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 - Local Lean 4.37.1 / Mathlib v4.37.1 checks the statement bridge only.
 - The local axiom audit for RFTFermat.positiveNat_iff_target reports [propext].
-- Last verified green baseline: `fde7dbeb8096a749e0cecedd08149030312e35cd`, Actions run [52237648970](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52237648970) completed successfully on that exact SHA. This validates the registry, repository tests and local statement bridge; it does not replay the external Lean 4.33.1 proof.
+- Last verified green baseline before §6.103: `47b2756e8840fcfd6f6ea362ae26a450d2c66696`, Actions run [52238424558](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52238424558) completed successfully on that exact SHA. This validates the registry, repository tests and local statement bridge; it does not replay the external Lean 4.33.1 proof.
 - Local CI does not download or rebuild the external FLT proof.
 
 ## Remaining acceptance gates
@@ -44,7 +44,7 @@ Detailed records: [S1–S3](proof_audit/STAGE_01_03_AUDIT.md), [S4–S6](proof_a
 
 The external source reports resource requirements well beyond an ordinary hosted runner. Those are upstream-reported observations, not measurements made here. No independent RFT-SIRM proof of FLT is claimed.
 
-- Current source inventory after §6.102: 2,815 external FLT source pins, 2,706 S5 paths and 106 Mathlib file pins.
+- Current source inventory after §6.102: 2,815 external FLT source pins, 2,706 S5 paths and 108 Mathlib file pins.
 - Historical CI records before earlier audit slices:
 - Last verified green baseline before §6.77: `5c1b146ba2d5d04fdb158be87e405b1303515911`, Actions run [52133708982](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52133708982) succeeded on that exact HEAD. The immediately preceding §6.76 HEAD `eea1dc56e5afb6bb181b755acb94dcea9284ad4a` had run [52134112995](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52134112995) still in progress at the latest check; neither run replays the external upstream Lean 4.33.1 project.
 

@@ -552,3 +552,8 @@ The Henselian-local finite/open-closed decomposition used by the finite-part Hop
 ## S5 regular-local depth and patching-system type dependency (§6.102)
 
 The direct definition import required by `IsRegularLocalRing.depth_self_eq_ringKrullDim` is now pinned: `Definitions.Def_Patching_SystemTypes` defines `Module.depth` and the local adic-topology/patching-system predicates. Its theorem wrapper and 2,707-line solution were already pinned. The selected associated-prime, normal-localization and DVR proof pairs were source-inspected and their observed direct custom imports were already pinned. This resolves the missing project-local definition edge, not the still-open radical-colon, determinant-trick, wider DVR or Mathlib-transitive proof obligations.
+
+
+## S5 associated-prime DVR radical-colon and determinant support (§6.103)
+
+The radical-to-exact colon conversion is a local lemma in the already-pinned associated-prime/DVR proof solution, derived from Noetherianity by choosing the least power of the maximal ideal contained in the colon ideal. The determinant-trick/integrality step is Mathlib `isIntegral_of_smul_mem_submodule` from `Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean`; the principal-maximal-ideal-to-DVR criterion is `IsDiscreteValuationRing.TFAE` from `Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean`. Both Mathlib files are pinned at the external FLT Mathlib revision. The selected DVR localization solution imports the already-pinned associated-prime DVR theorem wrapper; no additional direct custom theorem import was found. Broader DVR and Mathlib transitive closure remain open.

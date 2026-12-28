@@ -1,6 +1,6 @@
 # Pinned sources
 
-Snapshot date: 27 December 2026.
+Snapshot date: 28 December 2026.
 
 ## 1. Complete external Lean formalization
 
@@ -3494,3 +3494,13 @@ The solution's only direct custom theorem import is `HenselianLocalRing.existsUn
 | Definitions/Def_Patching_SystemTypes.lean | 013e3b7dfa5db55021deb21f3ea7108f0c0ed9aa | Defines `Module.depth`, `IsAdicTopology`, `Algebra.TopologicallyFG`, and uniformly-bounded-rank/patching-system predicates imported by the regular-local depth theorem and its solution. |
 
 The 59-line definition file imports only Mathlib modules. Both `Thm_IsRegularLocalRing_depth_self_eq_ringKrullDim` and its paired solution import this definition; the wrapper and 2,707-line solution are already pinned with exact upstream SHA matches. The selected associated-prime, normal-localization and DVR theorem/solution files were also checked; their direct custom theorem imports are already pinned. This closes the missing direct definition edge only. The radical-colon-to-exact-colon argument, determinant trick, broader DVR-localization closure and full Mathlib replay remain open.
+
+
+## 78. External Mathlib sources for DVR colon and determinant support (§6.103)
+
+Both files are pinned at the Mathlib revision used by the immutable external FLT project: `leanprover-community/mathlib4 @ db584cd6d46c92f209a44c0f1c829460d327499d`.
+
+| Mathlib source file | Blob SHA | Role |
+|---|---|---|
+| Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean | 18d7ea9e81a6550d1fce6cf7d1981be31ad60e99 | §6.103 external Mathlib source: invariant finite-submodule integrality criterion `isIntegral_of_smul_mem_submodule`, the determinant-trick step in the associated-prime-to-DVR argument. |
+| Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean | dc8da4b5591c2126eb7b18f4f9cfb7bd0a15ba64 | §6.103 external Mathlib source: `IsDiscreteValuationRing.TFAE`, used to infer the DVR property from principality of the maximal ideal. |
