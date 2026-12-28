@@ -21,13 +21,15 @@ Root theorem contracts and the 3–5 switch type distinctions are recorded in [S
 
 ## S5 — level lowering
 
-- Audit the exact `AtPNewLowering` theorem contract and the newform bad-prime coefficient path.
-- Verify the mathematical transition from the conductor-level trace representation through odd-prime removal and the separate residual-prime step to levels 1 or 2; preserve the proof body's contradiction-based use of the S6 vanishing theorem.
-- Compare the hypotheses with Ribet's level-lowering result and the Néron-model inputs actually used.
-- Keep the remaining Hecke divisor/norm, constant-field, Frobenius/decomposition, abq-fibre, Hartogs, fppf, Néron chart-model and deeper Mathlib branches explicitly classified.
-- The 47 theorem modules and one definition exposed by §6.144 are preserved as a deferred source frontier. Do not process them as a batch unless the theorem-to-evidence crosswalk shows that a specific item is proof-critical.
+- **Root routes already mapped:** the q ≡ 1 auxiliary-prime detour; q' removal with a contract-level Ribet Theorem 6.1 comparison; and the separate residual-characteristic p-step using a finite-flat cocommutative Hopf model of E[p] over ℤ_(p). The formal two-new helper is not equivalent to Ribet Theorem 5.3 as stated: `HasLowerLevelTorsion` is not the paper's dimension-two `J₀(N)[m]` conclusion, and the formal input does not include the non-modularity-at-the-lowered-level hypothesis.
+- **abq lower-torsion bridge already mapped:** the Néron-data constructor installs `fin_heckeTorsion_detectsLowerLevel`; its hS1 proof handles a nonzero degeneracy pushforward directly and the both-zero case by the `trivLocus = toricPts` cardinality argument, followed by the nonzero additive abq-fibre image. Do not list this as an unimplemented branch.
+- **Prime selection already implemented:** the q' selector uses Frobenius density and complex conjugation to produce a good q' outside the excluded finite set with `p | a_q'` and `p | q'+1`. The p-step good-prime witness uses residual irreducibility and the open-kernel/Frobenius-density selector to obtain ℓ outside the level with `p ∤ (a_ℓ−(ℓ+1))`. The constructed Néron data provide `Φ_eisenstein` for the component-group step. The selector is not an absent Chebotarev/Eisenstein proof branch.
+- **Remaining lower-source audit:** the degree-one Frobenius-density asymptotic and its analytic support (`summable_degOne_term`, `degOneSum_add_log_isBigO` and material imports); the relative-Picard/DR-model/Čech/Igusa/Néron construction; Raynaud finite-part and component-group fields; supersingular-node and toric-rank counts; Frobenius-square fixed-point finiteness; and finite kernel-coset/section cardinality estimates. Audit a lower declaration only when it is needed for a named root inference or an exact classical-hypothesis comparison.
+- Keep the two-level residual-modularity division routes' remaining toric/Hecke/CastEqOneDescent support explicitly bounded; do not treat their proof bodies as wholly unaudited merely because some lower dependencies remain.
+- The 47 theorem modules and one definition exposed by §6.144 remain a deferred frontier, not an automatic import batch.
 
 Detailed evidence: [S5 root evidence matrix](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md), [S4–S6 audit](proof_audit/STAGE_04_06_AUDIT.md), [S5 dependency map](proof_audit/S5_ATP_NEW_LOWERING_DEPENDENCY_MAP.md), and [machine status](data/audit-status.json).
+
 
 ## S7 — primary-literature comparison
 
