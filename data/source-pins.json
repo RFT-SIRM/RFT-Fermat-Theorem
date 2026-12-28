@@ -5359,7 +5359,7 @@
         },
         {
           "path": "P2M/Sol/S_ModularCurve_exists_injective_heckeEquivariant_addMonoidHom_pic0_complex_quotient_periodLattice.lean",
-          "blob_sha": "8412143544d43d868cf7d941bcbd1769540917a",
+          "blob_sha": "8412143544d43d868cf7d941bcbd1769540917a7",
           "role": "S5 period-lattice quotient/torsion-cardinality dependency (§6.100): Injective Hecke-equivariant hom from the complex Pic0 group to the dual cusp-form quotient by periods. (proof)"
         },
         {
