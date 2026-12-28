@@ -4223,3 +4223,17 @@ Fourteen exact source blobs (seven theorem/solution pairs) are pinned at `anthro
 | `P2M/Sol/S_Algebra_card_algHom_le_finrank_residueField_tensorProduct.lean` | `67dc55a1d2947e0b1ceec0f5173c482376491d09` | §6.133 algebra homomorphism cardinality versus tensor rank proof |
 | `Theorems/Thm_AlgebraicGeometry_exists_algEquiv_globalSections_pullback_spec_tensorProduct.lean` | `3ce4b3e0867ad5e5ce3b91c863b79e167aff6f42` | §6.133 global-sections algebra equivalence for a pullback spectrum/tensor product wrapper |
 | `P2M/Sol/S_AlgebraicGeometry_exists_algEquiv_globalSections_pullback_spec_tensorProduct.lean` | `e78a5bdc9f2567f85e6d496a85ac0525b78a31ec` | §6.133 global-sections pullback/tensor-product algebra equivalence proof |
+
+
+## 105. J-zero abelian-scheme model construction boundary (§6.134)
+
+Six exact source blobs (three theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. They are the direct theorem dependencies of the J-zero abelian-scheme property bundle: relative Jacobian existence from smooth relative-dimension-one finite-map data, the smooth proper model construction for the J-zero modular curve through the Igusa chart package, and the curve-over property for the full modular function field. All three wrapper/solution pairs match the immutable upstream snapshot. Their proofs expose fifteen next theorem imports, which remain open and are tracked in `data/audit-status.json`.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicGeometry_exists_relJacobian_of_smoothOfRelativeDimension_one_of_finiteMapData.lean` | `1641930f3764fdf34d9048eff1aa536ef26f75f0` | §6.134 relative Jacobian existence for a smooth relative-dimension-one curve wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_exists_relJacobian_of_smoothOfRelativeDimension_one_of_finiteMapData.lean` | `31d7c9c9d002f803e8a3e30edffb6d57f8de2808` | §6.134 relative Jacobian construction from finite-map data proof |
+| `Theorems/Thm_ModularCurve_exists_smoothProperModel_jZero_relCurve_finiteMapData_ratCurveModel.lean` | `f09c0d93cd1d7e6930e901fec3452353d77b714b` | §6.134 smooth proper model for the J-zero modular curve wrapper |
+| `P2M/Sol/S_ModularCurve_exists_smoothProperModel_jZero_relCurve_finiteMapData_ratCurveModel.lean` | `97b21dd19ee005ac3295742226a5eac345e286e8` | §6.134 Igusa-chart construction of the smooth proper J-zero model proof |
+| `Theorems/Thm_ModularCurve_isCurveOver_modularFunctionFieldFullC.lean` | `41173fb5673fba0c827f5677d0e852bf629673b6` | §6.134 curve-over property for the full modular function field wrapper |
+| `P2M/Sol/S_ModularCurve_isCurveOver_modularFunctionFieldFullC.lean` | `b07f980fc84035bd9f8e5ea78a777c2aba667c35` | §6.134 curve-over property for the full modular function field proof |

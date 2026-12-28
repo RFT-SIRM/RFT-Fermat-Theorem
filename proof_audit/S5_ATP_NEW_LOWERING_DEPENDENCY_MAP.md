@@ -1908,3 +1908,10 @@ The selected wrapper/solution blob SHAs match the immutable source tree. Their d
 Section 6.133 adds seven theorem/solution pairs (14 exact source blobs). The compact layer comprises the valuation-subring comap Krull-dimension inequality, finite rank of the split-torus scheme kernel, finite section-count bound by tensor rank, and equality of section rank under residue-field pullback. The direct helpers are the comap/transcendence-degree dimension inequality, algebra-hom cardinality bound by tensor rank, and global-sections pullback/tensor-product equivalence. All selected blobs match the fixed FLT source snapshot and the selected files contain no `sorry`, `admit`, `axiom` or `unsafe` token.
 
 This closes only the compact dimension/counting/rank subgraph. Twenty-one theorem imports remain below the model construction, finite-flat multiplication, modular-function-field, period-lattice/Abel-Jacobi and Hecke-action packages; see the machine status for the exact list. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 61. J-zero abelian-scheme model source boundary (§6.134)
+
+Section 6.134 adds three theorem/solution pairs (six source blobs) at the immutable FLT snapshot `6e837e75355538c7f80bab5b956861e86c4eacc2`: relative Jacobian existence from smooth relative-dimension-one finite-map data, the smooth proper model of the J-zero modular curve, and the curve-over property for the full modular function field. These are the immediate theorem dependencies of the J-zero abelian-scheme property bundle. All six SHAs match the immutable source tree.
+
+The first proof exposes seven missing theorem dependencies around relative-Picard representability, finite-etale chart sections, base-change, affine opens, finite-etale descent, reducedness and the relative Picard group law. The second proof exposes eight missing Igusa/chart/fibre-model declarations. The exact fifteen names are recorded in `data/audit-status.json`. This source boundary does not establish the model transitively. S5 remains **PARTIALLY_SOURCE_AUDITED**.

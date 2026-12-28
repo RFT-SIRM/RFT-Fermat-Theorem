@@ -463,3 +463,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added fourteen exact source pins for seven theorem/solution pairs: valuation-comap Krull dimension, finite scheme-kernel rank, finite section-count by tensor rank, residue-pullback section-rank equality, and their three direct helpers.
 - Checked exact wrapper/solution SHAs at the immutable upstream snapshot; selected files contain no `sorry`, `admit`, `axiom` or `unsafe` tokens.
 - The compact valuation/counting/rank subgraph is source-pinned through its direct helper layer. Twenty-one larger model, finite-flat, modular-function-field, period-lattice and Hecke dependencies remain open; external Lean 4.33.1 replay remains NOT_RUN.
+
+
+### S5 J-zero abelian-scheme model boundary — 28 December 2026 (§6.134)
+
+- Added six exact pins for three theorem/solution pairs directly imported by the J-zero abelian-scheme property bundle: relative Jacobian existence, smooth proper J-zero modular curve model, and the full modular-function-field curve-over property.
+- Verified source blob SHA against the immutable upstream snapshot and scanned selected proof bodies; no `sorry`, `admit`, `axiom` or `unsafe` token was found.
+- Fifteen lower theorem imports remain open, including relative-Picard representability/descent and Igusa chart/fibre-model dependencies. This is an immediate source boundary, not a transitive model closure.

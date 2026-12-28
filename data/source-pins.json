@@ -2963,6 +2963,11 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_exists_opens_flat_morphismRestrict_and_finrank_eq_and_mem_of_ringKrullDim_le_one_of_isFinite (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_exists_relJacobian_of_smoothOfRelativeDimension_one_of_finiteMapData.lean",
+          "blob_sha": "31d7c9c9d002f803e8a3e30edffb6d57f8de2808",
+          "role": "§6.134 relative Jacobian construction from finite-map data proof"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean",
           "blob_sha": "a83294b35bbef33ae7308ceec4e9e39860043971",
           "role": "S5 proof of valuative criterion"
@@ -6513,6 +6518,11 @@
           "role": "S5 Abel–Jacobi converse: bounds cusp-form order data by the q-parameter minimal polynomial and ramification slots"
         },
         {
+          "path": "P2M/Sol/S_ModularCurve_exists_smoothProperModel_jZero_relCurve_finiteMapData_ratCurveModel.lean",
+          "blob_sha": "97b21dd19ee005ac3295742226a5eac345e286e8",
+          "role": "§6.134 Igusa-chart construction of the smooth proper J-zero model proof"
+        },
+        {
           "path": "P2M/Sol/S_ModularCurve_exists_smul_eq_of_E4_cube_div_discriminant_eq.lean",
           "blob_sha": "0b3911b1b8e6a3d943d905317563bf685fe31287",
           "role": "S5 Abel–Jacobi j support: derives lattice equivalence from equality of Weierstrass invariants"
@@ -7006,6 +7016,11 @@
           "path": "P2M/Sol/S_ModularCurve_isCurveOver_modularFunctionFieldBar.lean",
           "blob_sha": "7022a588bec023206a613f2653d24be5fd212609",
           "role": "S5 Frobenius norm-pushforward dependency: Laurent-base-change and Kahler-differential argument (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_ModularCurve_isCurveOver_modularFunctionFieldFullC.lean",
+          "blob_sha": "b07f980fc84035bd9f8e5ea78a777c2aba667c35",
+          "role": "§6.134 curve-over property for the full modular function field proof"
         },
         {
           "path": "P2M/Sol/S_ModularCurve_isCusp_iff_ord_neg.lean",
@@ -10648,6 +10663,11 @@
           "role": "S5 supersingular-place/divisor/genus and finite-flat norm rank/DVR dependency: AlgebraicGeometry_exists_opens_flat_morphismRestrict_and_finrank_eq_and_mem_of_ringKrullDim_le_one_of_isFinite (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_exists_relJacobian_of_smoothOfRelativeDimension_one_of_finiteMapData.lean",
+          "blob_sha": "1641930f3764fdf34d9048eff1aa536ef26f75f0",
+          "role": "§6.134 relative Jacobian existence for a smooth relative-dimension-one curve wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_exists_section_comp_eq_iff_factors_of_universallyClosed_of_valuationRing.lean",
           "blob_sha": "e33099d0b7aa38f4227a9000733d8d652d906f5d",
           "role": "S5 valuative lifting through universally closed finite morphisms"
@@ -14148,6 +14168,11 @@
           "role": "S5 Abel–Jacobi converse: theorem wrapper producing a finite set of q-expansion slots for a cusp form"
         },
         {
+          "path": "Theorems/Thm_ModularCurve_exists_smoothProperModel_jZero_relCurve_finiteMapData_ratCurveModel.lean",
+          "blob_sha": "f09c0d93cd1d7e6930e901fec3452353d77b714b",
+          "role": "§6.134 smooth proper model for the J-zero modular curve wrapper"
+        },
+        {
           "path": "Theorems/Thm_ModularCurve_exists_smul_eq_of_E4_cube_div_discriminant_eq.lean",
           "blob_sha": "d9baefe3ac480d8436a61581524de9cb778cd819",
           "role": "S5 Abel–Jacobi j support: separates SL2Z orbits by the modular j-function"
@@ -14641,6 +14666,11 @@
           "path": "Theorems/Thm_ModularCurve_isCurveOver_modularFunctionFieldBar.lean",
           "blob_sha": "c30c5dc4878b97b41cb01d285588d9980d5b146d",
           "role": "S5 Frobenius norm-pushforward dependency: curve-over property of the algebraically closed modular function field (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_ModularCurve_isCurveOver_modularFunctionFieldFullC.lean",
+          "blob_sha": "41173fb5673fba0c827f5677d0e852bf629673b6",
+          "role": "§6.134 curve-over property for the full modular function field wrapper"
         },
         {
           "path": "Theorems/Thm_ModularCurve_isCusp_iff_ord_neg.lean",

@@ -81,3 +81,8 @@ The joint-zero abq-fibre/toric-kernel argument and both lower-level torsion rout
 ## Current S5 state after §6.133 — 28 December 2026
 
 §6.133 adds **seven theorem/solution pairs (14 files)**, including their three direct theorem helpers, to close the compact valuation/counting/rank subgraph beneath §6.132. Registry counts are now **3,316** external FLT source pins, **3,034** unique S5 source paths and **115** Mathlib file pins. Twenty-one deeper theorem imports remain open: the J-zero model/abelian-scheme foundation, finite-flat scheme-multiplication/fibre lemmas, modular-function-field and period-lattice/Abel-Jacobi branches, and Hecke commutation support. They are enumerated in `data/audit-status.json`. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.
+
+
+## Current S5 state after §6.134 — 28 December 2026
+
+§6.134 pins the three direct theorem/solution dependencies of the J-zero abelian-scheme property bundle: relative Jacobian existence, the smooth proper J-zero modular-curve model and the full modular-function-field curve-over theorem. This adds **three pairs (six files)**: **3,322** external FLT pins, **3,040** unique S5 paths and **115** Mathlib pins. The model-construction proofs still have fifteen unpinned theorem imports; these are listed in `data/audit-status.json`. The model branch is therefore not transitively closed. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.
