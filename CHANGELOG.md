@@ -492,3 +492,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added 18 exact source pins: fifteen definitions imported by the §6.136 relative-Picard support proofs, SymmetricPower, and the inverse-module invertibility theorem/solution pair.
 - Re-fetched and verified every blob SHA against the immutable upstream snapshot; no tactic placeholders or axiom markers were found in the selected definitions/proof.
 - The direct-import boundary of this definitions support branch is now resolved. The remaining theorem dependency graph is still open; external Lean 4.33.1 replay remains NOT_RUN.
+
+
+### S5 curve-model and divisor-class source layer — 28 December 2026 (§6.138)
+
+- Added 18 exact source pins for nine theorem/solution pairs in curve-model genus, divisor-class, function-field, stalk/closed-point range, affine-open and principal-divisor support.
+- Re-fetched upstream SHAs and scanned proof bodies; no `sorry`, `admit`, `axiom` or `unsafe` markers were found.
+- Twenty lower theorem imports remain open in this subgraph; external Lean 4.33.1 replay remains NOT_RUN.

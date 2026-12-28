@@ -1291,3 +1291,10 @@ The union of custom imports, after excluding the full §6.136 package and curren
 Section 6.137 pins fifteen definitions imported by the §6.136 relative-Picard support proofs, together with the SymmetricPower definition and the theorem/solution pair establishing invertibility of the inverse ideal-sheaf module. The definitions cover AffineLimit and FGSubalgebra, local representability, coherent base change and descent action, relative effective Cartier divisors, Picard chart/Theta/Abel-Jacobi data, the relative sub-Picard presheaf and smooth-proper curve finite-map data. All source blobs match the immutable upstream snapshot. Direct import checks found that all required paths are present after this package; the selected definitions and theorem solution contain no `sorry`, `admit`, `axiom` or `unsafe` token.
 
 This closes the definitions support branch only. The lower theorem modules imported by the §6.136 proof bodies remain to be pinned and audited. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 curve-model and divisor-class theorem layer (§6.138)
+
+Section 6.138 pins nine theorem/solution pairs (18 exact blobs) covering the curve-model genus identity, H0/ideal-kernel rank identity, divisor-class map, rational-function-field map, range/stalk equality, closed-point range, affine-open refinements and principal-divisor sum construction. Every selected wrapper and solution SHA matches the immutable upstream tree. The proof files contain no `sorry`, `admit`, `axiom` or `unsafe` markers.
+
+The selected solution imports still expose twenty unpinned theorem modules around genus/function-field compatibility, valuations/places, divisor class maps, invertible-module tensor identities, Cech sections and principal divisors. This is a source-import layer only; S5 remains **PARTIALLY_SOURCE_AUDITED**.

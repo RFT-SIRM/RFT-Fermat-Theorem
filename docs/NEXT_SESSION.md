@@ -399,3 +399,10 @@ The next import-depth scan identifies 103 unpinned custom imports (15 definition
 Pinned the 15 definition imports identified beneath §6.136, plus the SymmetricPower definition and the inverse-module invertibility theorem/solution pair (18 files). Their wrapper/definition SHAs match the immutable upstream source. The direct import scan of all 15 definitions showed only three absent paths before this batch: SymmetricPower, the inverse-module theorem wrapper and its solution; all other direct imports were already present. The inverse-module proof itself imports only already-pinned definitions and theorem helpers. This closes the definitions support branch at its direct-import boundary.
 
 Next work is the remaining theorem frontier: group the curve-model/genus/function-field results, relative Cartier-divisor support/invertibility, Picard/Abel-Jacobi/Poincare, and two-affine-open/Cech/square-zero module base-change proofs. Recheck the exact registry before each source batch. S5 remains PARTIALLY_SOURCE_AUDITED; external Lean 4.33.1 replay remains NOT_RUN.
+
+
+## §6.138 — Curve-model and divisor-class support
+
+Pinned nine theorem/solution pairs (18 blobs) at the immutable upstream FLT snapshot. All SHAs matched; selected solution bodies contain no `sorry`, `admit`, `axiom` or `unsafe` markers. The layer covers curve-model genus, section-rank/ideal-kernel identities, divisor-class map, function-field map, stalk/closed-point range, affine-open refinements and principal-divisor sums.
+
+Twenty direct theorem imports remain below this layer. They cover genus and function-field compatibility, maximal-ideal/place and divisor-class maps, invertible-module tensor/comap identities, two-affine Cech sections, and principal-divisor constructions. See the S5 machine status for exact names. Fetch and inspect wrapper/solution pairs, then recompute the lower import set against the live registry.

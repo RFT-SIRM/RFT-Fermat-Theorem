@@ -1936,3 +1936,10 @@ A union scan against the full package and current registry leaves 103 lower cust
 Section 6.137 adds 15 definitions directly imported by the §6.136 support package, plus the SymmetricPower definition and the inverse-module invertibility theorem/solution pair. The additions resolve the definition-level AffineLimit, Cartier-divisor, Picard, coherent-base-change, descent and smooth-proper curve support. All blobs match the immutable source snapshot; the selected definitions and theorem solution contain no placeholder or axiom markers.
 
 The direct import requirements of the added definition files are now present in the source registry. This does not close the 87 remaining theorem modules in the §6.136 lower frontier and does not constitute full S5 source closure. External Lean 4.33.1 replay remains NOT_RUN.
+
+
+## 66. Curve-model and divisor-class support layer (§6.138)
+
+Section 6.138 adds nine theorem/solution pairs (18 blobs) at the fixed FLT snapshot. They cover the curve-model genus identity, H0 section-rank/ideal-kernel tensor identity, divisor-class map construction, function-field polynomial map, stalk and closed-point range, affine-open refinements, and principal-divisor sums. All wrapper/solution SHAs match; proof scans found no placeholder or axiom tokens.
+
+Twenty lower theorem modules remain beneath these sources and are tracked in the S5 machine audit. This is not full transitive closure. S5 remains **PARTIALLY_SOURCE_AUDITED**.

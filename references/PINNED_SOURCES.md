@@ -4369,3 +4369,29 @@ Eighteen exact source files are pinned at the immutable upstream snapshot `anthr
 | `Definitions/Def_AlgebraicCurve_SymmetricPower.lean` | `2e73d33272e0b4621a0618c9a2ba93420859d8b9` | §6.137 symmetric-power definition imported by Cartier divisor sums |
 | `Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_invModule.lean` | `47b5815605ea9b505a4ce53a672d7778d9e76e1f` | §6.137 inverse-module invertibility theorem wrapper |
 | `P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_isInvertible_invModule.lean` | `5c0ce9e8c1f08902d7aaed9d047c8c73c7d9534b` | §6.137 inverse-module invertibility proof |
+
+
+## 109. Curve-model, divisor-class and affine-cover theorem pairs (§6.138)
+
+Eighteen exact source files (nine theorem/solution pairs) are pinned at `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The group covers the curve-model genus identity, the H0 section-rank/ideal-kernel tensor identity, divisor-class map construction, the rational-function-field polynomial map, stalk-range equality, closed-point range, affine-open refinement, affine-open cover supremum and a principal-divisor sum construction. Every wrapper and solution SHA was fetched from the immutable upstream snapshot; no selected solution contains `sorry`, `admit`, `axiom` or `unsafe` markers. The combined direct-import scan leaves twenty unpinned theorem modules, recorded in `data/audit-status.json`.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicCurve_CurveModel_eq_genusFF_of_forall_ell_sub_ell_eq.lean` | `a955e0da5342106d55e77bd14fce4a1ed3611d2b` | §6.138 AlgebraicCurve_CurveModel_eq_genusFF_of_forall_ell_sub_ell_eq wrapper |
+| `P2M/Sol/S_AlgebraicCurve_CurveModel_eq_genusFF_of_forall_ell_sub_ell_eq.lean` | `232b34d35b110b335a85bc2f1ce66bc29f67e30f` | §6.138 AlgebraicCurve_CurveModel_eq_genusFF_of_forall_ell_sub_ell_eq solution |
+| `Theorems/Thm_AlgebraicCurve_CurveModel_finrank_H0_sectionsOf_invModule_prod_ker_tensor_module_prod_ker_eq_ell.lean` | `2445a4590bbd7917a62637138c9b0fad0fbb258f` | §6.138 AlgebraicCurve_CurveModel_finrank_H0_sectionsOf_invModule_prod_ker_tensor_module_prod_ker_eq_ell wrapper |
+| `P2M/Sol/S_AlgebraicCurve_CurveModel_finrank_H0_sectionsOf_invModule_prod_ker_tensor_module_prod_ker_eq_ell.lean` | `afc2d13e8d3cc33524e2e0bdfd7984baf447207d` | §6.138 AlgebraicCurve_CurveModel_finrank_H0_sectionsOf_invModule_prod_ker_tensor_module_prod_ker_eq_ell solution |
+| `Theorems/Thm_AlgebraicCurve_CurveModel_exists_divisorClassMap.lean` | `ea0b729d453bc9a5d863d3032bce0ec710461645` | §6.138 AlgebraicCurve_CurveModel_exists_divisorClassMap wrapper |
+| `P2M/Sol/S_AlgebraicCurve_CurveModel_exists_divisorClassMap.lean` | `9831d6b1e9a4a79201f89ef4d10bff1b7ec81088` | §6.138 AlgebraicCurve_CurveModel_exists_divisorClassMap solution |
+| `Theorems/Thm_AlgebraicCurve_FunctionField_exists_ratFuncAlgHom_apply_X_eq.lean` | `8326f8aa420d79af6b85234c904ae93f5d3aa570` | §6.138 AlgebraicCurve_FunctionField_exists_ratFuncAlgHom_apply_X_eq wrapper |
+| `P2M/Sol/S_AlgebraicCurve_FunctionField_exists_ratFuncAlgHom_apply_X_eq.lean` | `8fad11018a30a23288331fb015e83929c8535839` | §6.138 AlgebraicCurve_FunctionField_exists_ratFuncAlgHom_apply_X_eq solution |
+| `Theorems/Thm_AlgebraicCurve_eq_of_range_stalk_eq.lean` | `09d93f8783a6f150f00551bb104ba28d943bdf7f` | §6.138 AlgebraicCurve_eq_of_range_stalk_eq wrapper |
+| `P2M/Sol/S_AlgebraicCurve_eq_of_range_stalk_eq.lean` | `90b3977db68c4e027a2d1268512c02e1c45e7faf` | §6.138 AlgebraicCurve_eq_of_range_stalk_eq solution |
+| `Theorems/Thm_AlgebraicCurve_exists_closedPoint_range_stalk_eq.lean` | `e1da87a4a59c176a61b730731d206bef7aa0f243` | §6.138 AlgebraicCurve_exists_closedPoint_range_stalk_eq wrapper |
+| `P2M/Sol/S_AlgebraicCurve_exists_closedPoint_range_stalk_eq.lean` | `dd3bdb2c45a92b1e9c7959daf09087fc218243ae` | §6.138 AlgebraicCurve_exists_closedPoint_range_stalk_eq solution |
+| `Theorems/Thm_AlgebraicCurve_exists_isAffineOpen_forall_mem_of_finset.lean` | `4f0ca37ebc9a705bc3eb2d103e4c854b7f9308e6` | §6.138 AlgebraicCurve_exists_isAffineOpen_forall_mem_of_finset wrapper |
+| `P2M/Sol/S_AlgebraicCurve_exists_isAffineOpen_forall_mem_of_finset.lean` | `2bed712b494805c7e6ac593846741ac0a56800a6` | §6.138 AlgebraicCurve_exists_isAffineOpen_forall_mem_of_finset solution |
+| `Theorems/Thm_AlgebraicCurve_exists_isAffineOpen_sup_eq_top.lean` | `44119bb65b97fd0b4edc00a34ba0d6510e9979d4` | §6.138 AlgebraicCurve_exists_isAffineOpen_sup_eq_top wrapper |
+| `P2M/Sol/S_AlgebraicCurve_exists_isAffineOpen_sup_eq_top.lean` | `ded970d3a94b1ed9ca7befd2417de36f765e55c0` | §6.138 AlgebraicCurve_exists_isAffineOpen_sup_eq_top solution |
+| `Theorems/Thm_AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single.lean` | `bd688a3fb5599cf51b50db5231e5bb60b2119cda` | §6.138 AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single wrapper |
+| `P2M/Sol/S_AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single.lean` | `dbdbd65108b2f3d609252b42d461ab2d2faf2a4b` | §6.138 AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single solution |

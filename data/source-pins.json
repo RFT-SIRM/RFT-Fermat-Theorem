@@ -1608,6 +1608,21 @@
           "role": "constant-field equality over an algebraically closed base (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_CurveModel_eq_genusFF_of_forall_ell_sub_ell_eq.lean",
+          "blob_sha": "232b34d35b110b335a85bc2f1ce66bc29f67e30f",
+          "role": "§6.138 AlgebraicCurve_CurveModel_eq_genusFF_of_forall_ell_sub_ell_eq solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_CurveModel_exists_divisorClassMap.lean",
+          "blob_sha": "9831d6b1e9a4a79201f89ef4d10bff1b7ec81088",
+          "role": "§6.138 AlgebraicCurve_CurveModel_exists_divisorClassMap solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_CurveModel_finrank_H0_sectionsOf_invModule_prod_ker_tensor_module_prod_ker_eq_ell.lean",
+          "blob_sha": "afc2d13e8d3cc33524e2e0bdfd7984baf447207d",
+          "role": "§6.138 AlgebraicCurve_CurveModel_finrank_H0_sectionsOf_invModule_prod_ker_tensor_module_prod_ker_eq_ell solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_CurveModel_isProper_smooth_places_affineCover_glued.lean",
           "blob_sha": "911e7ad078b9bc85ce912cbef1235de725fc5603",
           "role": "S5 curve-model dependency: proper smooth curve model from place affine cover gluing (proof)"
@@ -1718,6 +1733,11 @@
           "role": "Riemann–Roch dimension difference bounded by divisor degree difference (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_eq_of_range_stalk_eq.lean",
+          "blob_sha": "90b3977db68c4e027a2d1268512c02e1c45e7faf",
+          "role": "§6.138 AlgebraicCurve_eq_of_range_stalk_eq solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_essFiniteType_functionField.lean",
           "blob_sha": "36917f85ad3ed514769f710e7bc06b25ad1dcd21",
           "role": "§6.136 AlgebraicCurve_essFiniteType_functionField solution"
@@ -1736,6 +1756,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_exists_cellDissection.lean",
           "blob_sha": "3a425a9fe3af428fe670d581bfdeadb4f177b910",
           "role": "existence of a compatible finite cell dissection of the complex place surface (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_closedPoint_range_stalk_eq.lean",
+          "blob_sha": "dd3bdb2c45a92b1e9c7959daf09087fc218243ae",
+          "role": "§6.138 AlgebraicCurve_exists_closedPoint_range_stalk_eq solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_exists_constantFieldDescent_finset.lean",
@@ -1798,6 +1823,16 @@
           "role": "S5 proof of the zero-index single-place multiple using finite-dimensional omega-space support"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_isAffineOpen_forall_mem_of_finset.lean",
+          "blob_sha": "2bed712b494805c7e6ac593846741ac0a56800a6",
+          "role": "§6.138 AlgebraicCurve_exists_isAffineOpen_forall_mem_of_finset solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_isAffineOpen_sup_eq_top.lean",
+          "blob_sha": "ded970d3a94b1ed9ca7befd2417de36f765e55c0",
+          "role": "§6.138 AlgebraicCurve_exists_isAffineOpen_sup_eq_top solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_exists_isPrimitiveAlong_of_forall_ordDifferential_nonneg.lean",
           "blob_sha": "70e962376946330b3b8a5c958478ef47c1f6c5c5",
           "role": "path primitive existence from nonnegative differential order at every place (proof)"
@@ -1806,6 +1841,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_exists_isPrimitiveAlong_of_mem_regularDifferentials.lean",
           "blob_sha": "75ab49b2e6afca9bd27fa4aa5bcf2aff1fa22c60",
           "role": "existence of a primitive along a path for a regular differential (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single.lean",
+          "blob_sha": "dbdbd65108b2f3d609252b42d461ab2d2faf2a4b",
+          "role": "§6.138 AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_exists_localCoordinate_evalAt_eq_pow.lean",
@@ -1876,6 +1916,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_finsum_ramificationIndexAlong_sub_one_eq.lean",
           "blob_sha": "05584d447baff1290eeffd44b874448cba483125",
           "role": "S5 paired-cell-family: finite sum of ramification-index excess over a place fibre (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_FunctionField_exists_ratFuncAlgHom_apply_X_eq.lean",
+          "blob_sha": "8fad11018a30a23288331fb015e83929c8535839",
+          "role": "§6.138 AlgebraicCurve_FunctionField_exists_ratFuncAlgHom_apply_X_eq solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed_of_isCurveOver.lean",
@@ -9533,6 +9578,21 @@
           "role": "constant-field equality over an algebraically closed base (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_CurveModel_eq_genusFF_of_forall_ell_sub_ell_eq.lean",
+          "blob_sha": "a955e0da5342106d55e77bd14fce4a1ed3611d2b",
+          "role": "§6.138 AlgebraicCurve_CurveModel_eq_genusFF_of_forall_ell_sub_ell_eq wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_CurveModel_exists_divisorClassMap.lean",
+          "blob_sha": "ea0b729d453bc9a5d863d3032bce0ec710461645",
+          "role": "§6.138 AlgebraicCurve_CurveModel_exists_divisorClassMap wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_CurveModel_finrank_H0_sectionsOf_invModule_prod_ker_tensor_module_prod_ker_eq_ell.lean",
+          "blob_sha": "2445a4590bbd7917a62637138c9b0fad0fbb258f",
+          "role": "§6.138 AlgebraicCurve_CurveModel_finrank_H0_sectionsOf_invModule_prod_ker_tensor_module_prod_ker_eq_ell wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_CurveModel_isProper_smooth_places_affineCover_glued.lean",
           "blob_sha": "b8299d7e463706c99f54f0ed7ad8db765da7f941",
           "role": "S5 curve-model dependency: proper smooth curve model from place affine cover gluing (wrapper)"
@@ -9643,6 +9703,11 @@
           "role": "Riemann–Roch dimension difference bounded by divisor degree difference (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_eq_of_range_stalk_eq.lean",
+          "blob_sha": "09d93f8783a6f150f00551bb104ba28d943bdf7f",
+          "role": "§6.138 AlgebraicCurve_eq_of_range_stalk_eq wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_essFiniteType_functionField.lean",
           "blob_sha": "f5c788601296e96869694e59dce970807cb3b711",
           "role": "§6.136 AlgebraicCurve_essFiniteType_functionField wrapper"
@@ -9661,6 +9726,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_exists_cellDissection.lean",
           "blob_sha": "5f407ab3db4423b18a37bdb391a81d02c0ed5477",
           "role": "existence of a compatible finite cell dissection of the complex place surface (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_closedPoint_range_stalk_eq.lean",
+          "blob_sha": "e1da87a4a59c176a61b730731d206bef7aa0f243",
+          "role": "§6.138 AlgebraicCurve_exists_closedPoint_range_stalk_eq wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_exists_constantFieldDescent_finset.lean",
@@ -9723,6 +9793,16 @@
           "role": "S5 constant-field genus support: finds a multiple of a single place with zero index of speciality from a genus-reached divisor"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_isAffineOpen_forall_mem_of_finset.lean",
+          "blob_sha": "4f0ca37ebc9a705bc3eb2d103e4c854b7f9308e6",
+          "role": "§6.138 AlgebraicCurve_exists_isAffineOpen_forall_mem_of_finset wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_isAffineOpen_sup_eq_top.lean",
+          "blob_sha": "44119bb65b97fd0b4edc00a34ba0d6510e9979d4",
+          "role": "§6.138 AlgebraicCurve_exists_isAffineOpen_sup_eq_top wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_exists_isPrimitiveAlong_of_forall_ordDifferential_nonneg.lean",
           "blob_sha": "7b7043728e403833550f32caba5c1a9a0fffde6a",
           "role": "path primitive existence from nonnegative differential order at every place (theorem wrapper)"
@@ -9731,6 +9811,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_exists_isPrimitiveAlong_of_mem_regularDifferentials.lean",
           "blob_sha": "6b0813715bcb3e678c3961f5f23e38e8d8cf18d5",
           "role": "existence of a primitive along a path for a regular differential (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single.lean",
+          "blob_sha": "bd688a3fb5599cf51b50db5231e5bb60b2119cda",
+          "role": "§6.138 AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_exists_localCoordinate_evalAt_eq_pow.lean",
@@ -9801,6 +9886,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_finsum_ramificationIndexAlong_sub_one_eq.lean",
           "blob_sha": "f393e25216b804db12db523a4aadf4f60d433abe",
           "role": "S5 paired-cell-family: finite sum of ramification-index excess over a place fibre (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_FunctionField_exists_ratFuncAlgHom_apply_X_eq.lean",
+          "blob_sha": "8326f8aa420d79af6b85234c904ae93f5d3aa570",
+          "role": "§6.138 AlgebraicCurve_FunctionField_exists_ratFuncAlgHom_apply_X_eq wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_functionFieldRiemannRoch_of_isAlgClosed_of_isCurveOver.lean",
