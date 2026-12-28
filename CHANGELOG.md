@@ -614,3 +614,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Confirmed that the constructed Néron package supplies `Φ_eisenstein`; the selected Hecke operator is used to remove the corresponding maximal-ideal torsion on the component group.
 - Corrected `OPEN_PROBLEMS.md`, the S5 acceptance boundary, the machine stage and claims registries, roadmap and next-session handoff: prime selection and the abq root transition are implemented; remaining work is lower analytic/geometric support. S5 remains PARTIALLY_SOURCE_AUDITED.
 - Updated the documented latest green main checkpoint to `ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`, run `52338187854` (all three jobs passed).
+### Degree-one Frobenius-density analytic boundary — 28 December 2026
+
+- Traced the FLT proof bodies for `summable_degOne_term` and `degOneSum_add_log_isBigO`; they are implemented source proofs, not missing analytic branches.
+- Recorded the reduction through the ideal-norm Dirichlet series, the prime-ideal degree-one/cut/tail decomposition, and the Dedekind-zeta residue limit.
+- Inspected the exact Mathlib pin from the external FLT manifest: the trust boundary is the Dirichlet class-number formula, geometry-of-numbers ideal-count asymptotic, and the generic Abelian theorem for L-series. Exact blob hashes are in S5 matrix §10.6 and `references/PINNED_SOURCES.md` §119.
+- Reframed the remaining S5 analytic boundary as an explicit pinned-library trust boundary; the open source work remains the lower geometric Néron/DR/Čech/Igusa/Raynaud and component-group support.
+- Preserved all S3/S4/S5 stage statuses and the 47-module §6.144 deferred frontier.
