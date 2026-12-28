@@ -406,3 +406,10 @@ Next work is the remaining theorem frontier: group the curve-model/genus/functio
 Pinned nine theorem/solution pairs (18 blobs) at the immutable upstream FLT snapshot. All SHAs matched; selected solution bodies contain no `sorry`, `admit`, `axiom` or `unsafe` markers. The layer covers curve-model genus, section-rank/ideal-kernel identities, divisor-class map, function-field map, stalk/closed-point range, affine-open refinements and principal-divisor sums.
 
 Twenty direct theorem imports remain below this layer. They cover genus and function-field compatibility, maximal-ideal/place and divisor-class maps, invertible-module tensor/comap identities, two-affine Cech sections, and principal-divisor constructions. See the S5 machine status for exact names. Fetch and inspect wrapper/solution pairs, then recompute the lower import set against the live registry.
+
+
+## §6.139 — Curve-model valuation and Cech dependencies
+
+Pinned nineteen theorem/solution pairs and two supporting definitions (40 exact blobs) at the immutable upstream snapshot. The group covers genus/function-field compatibility, curve-over criteria, constants/place maps, Cech section ranks, invertible-module tensor identities, valuation/stalk lemmas, affine-open complements and principal divisor sums. All SHA checks passed and no placeholder/axiom tokens were found in selected proof bodies.
+
+Seventeen theorem imports remain open below this group. They are listed in the S5 machine status and comprise the separability/Kähler differential bridge, function-field range iInf, Cech Riemann-Roch, places-of union, valuation-ring stalk, invertible ideal divisor-range identities and polynomial-spectrum affine-open results. Continue with exact wrapper/solution pairs, re-check the live registry and inspect imports before pinning.

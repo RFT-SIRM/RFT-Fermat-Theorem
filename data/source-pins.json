@@ -43,6 +43,11 @@
           "role": "S5 Abel–Jacobi converse recursive definition: Version-two canonical local residue instance"
         },
         {
+          "path": "Definitions/Def_AlgebraicCurve_CechSectionsOfDivisor.lean",
+          "blob_sha": "88b798142018c2dfebbe528864809a18c11715ee",
+          "role": "§6.139 Cech sections for divisor definition"
+        },
+        {
           "path": "Definitions/Def_AlgebraicCurve_CellDissection.lean",
           "blob_sha": "79b8432d0f662a9c8c5faea5b537283b49ce585d",
           "role": "finite cell decomposition, radial regions, oriented edges and path-integral boundary data"
@@ -126,6 +131,11 @@
           "path": "Definitions/Def_AlgebraicCurve_PlaceEvaluationAlgebra.lean",
           "blob_sha": "aa44f6203a900f27a98f30a6962615d289b3f61a",
           "role": "S5 recursive Picard/norm-module supporting definition: Def_AlgebraicCurve_PlaceEvaluationAlgebra"
+        },
+        {
+          "path": "Definitions/Def_AlgebraicCurve_PlacesOf.lean",
+          "blob_sha": "25b347cd8ac902947e15443bb698bcb1aa5854ea",
+          "role": "§6.139 places-of divisor support definition"
         },
         {
           "path": "Definitions/Def_AlgebraicCurve_PlacesOverDVR.lean",
@@ -1598,6 +1608,11 @@
           "role": "local differential coefficient calculus in a cell dissection (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_constantsAreBase_of_deg_eq_one.lean",
+          "blob_sha": "b7a8a4abe14b0dded8040428e6d379a543f39621",
+          "role": "§6.139 AlgebraicCurve_constantsAreBase_of_deg_eq_one solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_constantsAreBase_of_exists_isRational.lean",
           "blob_sha": "563581125502e3fa84885909fc3bf048e85a02f6",
           "role": "S5 Abel–Jacobi converse recursive dependency: Descent of constants from existence of a rational place (proof)"
@@ -1708,6 +1723,11 @@
           "role": "divisor pushforward norm formula (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_ell_add_of_forall_eq_ord.lean",
+          "blob_sha": "180bbd8da6812ee9bb0a34f042c70efe8f7f1d9d",
+          "role": "§6.139 AlgebraicCurve_ell_add_of_forall_eq_ord solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_ell_canonicalDivisor_eq_genus_of_riemannRoch.lean",
           "blob_sha": "33b6ceee290807bbdd9891ce677db39b40fd2b7b",
           "role": "canonical-divisor Riemann–Roch dimension equals genus (proof)"
@@ -1731,6 +1751,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_ell_sub_ell_le_degree_sub_degree.lean",
           "blob_sha": "4fba50415e5e5ec19cd779ce742b17bc6608ed70",
           "role": "Riemann–Roch dimension difference bounded by divisor degree difference (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_eq_genusFF_of_forall_ell_sub_ell_eq.lean",
+          "blob_sha": "1d25350c3efaaca291ccc6b91884b446b74e6183",
+          "role": "§6.139 AlgebraicCurve_eq_genusFF_of_forall_ell_sub_ell_eq solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_eq_of_range_stalk_eq.lean",
@@ -1878,6 +1903,11 @@
           "role": "existence of a paired finite cell family with compatible edges, coverage and Euler count (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_placeEquiv_ord_eq_and_ell_mapDomain_eq.lean",
+          "blob_sha": "4e75ec37b20976de6216e67aeffbb67b78fe36c9",
+          "role": "§6.139 AlgebraicCurve_exists_placeEquiv_ord_eq_and_ell_mapDomain_eq solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_exists_placeMap_mapDomain_eq_ord_of_good_constantReduction.lean",
           "blob_sha": "f52d0b1ca864f370a8f8443cf01ae43ff702a2c9",
           "role": "place-map divisor identity from a good constant reduction (proof)"
@@ -1898,9 +1928,19 @@
           "role": "S5 Abel–Jacobi converse recursive dependency: Separating transcendence over a perfect field (proof)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_exists_transcendental_mem_range_stalk_iff_ne.lean",
+          "blob_sha": "7a11de42a35e935053cbdbdd30098b5a8ff1de55",
+          "role": "§6.139 AlgebraicCurve_exists_transcendental_mem_range_stalk_iff_ne solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_finite_and_finrank_regularDifferentials_eq_genus.lean",
           "blob_sha": "4e37e1505ba9baeebc19dc960d852324a84bbb48",
           "role": "S5 Abel–Jacobi converse recursive dependency: Finite-dimensional regular differentials and genus formula (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_finite_compl_of_isOpen.lean",
+          "blob_sha": "bc3630bc68dd6adbbf353e34366c11f574aca7ff",
+          "role": "§6.139 AlgebraicCurve_finite_compl_of_isOpen solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_finiteDimensional_adjoin_of_transcendental.lean",
@@ -1911,6 +1951,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_finiteDimensional_lSpace.lean",
           "blob_sha": "7394318da82786bf2388bc7303eda4c25a4f45c8",
           "role": "S5 proof of finite-dimensional Riemann–Roch spaces via bounded adeles and the global function subspace"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_finrank_H0_H1_sectionsOf_of_range_eq_lSpaceOn.lean",
+          "blob_sha": "4a094141796703c6419bd1d33264f8b75ff7b182",
+          "role": "§6.139 AlgebraicCurve_finrank_H0_H1_sectionsOf_of_range_eq_lSpaceOn solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_finsum_ramificationIndexAlong_sub_one_eq.lean",
@@ -2048,9 +2093,19 @@
           "role": "S5 rational-function-field curve-over dependency: classifies places as finite polynomial places or infinity, computes infinity degree and proves principal-divisor degree zero (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicCurve_isAffineOpen_of_maximal_domain.lean",
+          "blob_sha": "deafbac2f20af26458f990c2495962bc4cf87bb2",
+          "role": "§6.139 AlgebraicCurve_isAffineOpen_of_maximal_domain solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicCurve_isAlgebraic_adjoin_of_transcendental.lean",
           "blob_sha": "703f81b8feb8f4fda3cdf95c802f5d738a33466e",
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve isAlgebraic adjoin of transcendental (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_isClosed_singleton_of_ne_genericPoint.lean",
+          "blob_sha": "7e259b78cd1fd178851f352a3f0b3575af990599",
+          "role": "§6.139 AlgebraicCurve_isClosed_singleton_of_ne_genericPoint solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_isCoveringMapOn_evalAt.lean",
@@ -2066,6 +2121,16 @@
           "path": "P2M/Sol/S_AlgebraicCurve_isCurveOver_iff_exists_transcendental_finiteDimensional.lean",
           "blob_sha": "f634998af6ab16060e3007a2b4d5aa9a6198d840",
           "role": "S5 rational-function-field curve-over dependency: combines the separating-transcendental existence theorem with the converse construction (proof module)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_isCurveOver_of_isIntegral_of_smoothOfRelativeDimension_one.lean",
+          "blob_sha": "8227867887c779a852296ab81c4e9530e38055c2",
+          "role": "§6.139 AlgebraicCurve_isCurveOver_of_isIntegral_of_smoothOfRelativeDimension_one solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_isCurveOver_of_ringEquiv_functionField_of_isIntegral_of_smoothOfRelativeDimension_one.lean",
+          "blob_sha": "5f6f9c397f24e2761b9272a4b9b4c907481c204c",
+          "role": "§6.139 AlgebraicCurve_isCurveOver_of_ringEquiv_functionField_of_isIntegral_of_smoothOfRelativeDimension_one solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_isCurveOver_of_transcendental_of_isSeparable.lean",
@@ -2856,6 +2921,11 @@
           "path": "P2M/Sol/S_AlgebraicCurve_residueTraceCompletionCommute.lean",
           "blob_sha": "1c4798e56086f7e233b634a472687c44fa84f850",
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve residueTraceCompletionCommute (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicCurve_RROpens_exists_effective_sub_add_smul_single_mem_principal.lean",
+          "blob_sha": "8ecae5746779854471c7d0e1f1b917c9306ee161",
+          "role": "§6.139 AlgebraicCurve_RROpens_exists_effective_sub_add_smul_single_mem_principal solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicCurve_RROpens_exists_injective_ell_sub_sum_single_eq_one_of_le_card.lean",
@@ -4128,6 +4198,16 @@
           "role": "S5 Poincare/ideal-sheaf pullback subtree: locally surjective comparison plus invertibility implies isomorphism (proof module)"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_invModule_iso_tensor.lean",
+          "blob_sha": "57a3e06256950f8cf3a1e3c075f530827a29dab6",
+          "role": "§6.139 AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_invModule_iso_tensor solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_module_iso_tensor.lean",
+          "blob_sha": "e12cf2cbabfcb93ca1e3db768abc5a69e3b0ea69",
+          "role": "§6.139 AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_module_iso_tensor solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_pullback_invModule_iso.lean",
           "blob_sha": "680ec6283044c96c37f12f51430f7dce3a39afc1",
           "role": "S5 Poincare/ideal-sheaf pullback subtree: uses duality and tensor-unit rigidity after the pullback comparison isomorphism (proof module)"
@@ -4248,6 +4328,11 @@
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_exists_normModule_frameKit_of_isClosedImmersion"
         },
         {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_unit_range_eq_lSpaceOn_zero.lean",
+          "blob_sha": "20068794afa3a8340d2bc792174c6b9c728d6956",
+          "role": "§6.139 AlgebraicGeometry_Scheme_Modules_exists_unit_range_eq_lSpaceOn_zero solution"
+        },
+        {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exteriorPower_map_app_unit_iotaMulti_eq_det_smul.lean",
           "blob_sha": "3de4bfe7cf34594d23b4ef22da61350f4cf53408",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exteriorPower_map_app_unit_iotaMulti_eq_det_smul (proof module)"
@@ -4351,6 +4436,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean",
           "blob_sha": "7a8788942f99b77b18f9a00fc48547eac6d3563b",
           "role": "§6.119 S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_divisor_range_eq_lSpaceOn.lean",
+          "blob_sha": "775d60e0b4925e94f80a4b383d044dc5159c5c3e",
+          "role": "§6.139 AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_divisor_range_eq_lSpaceOn solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean",
@@ -4521,6 +4611,16 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_tilde.lean",
           "blob_sha": "e01e22a8522a29fea51eb09e797f6558dbfd1bbf",
           "role": "S5 solution module: AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_tilde"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_single_of_presentation_ker_pow.lean",
+          "blob_sha": "7442da2cabd6b9ee950c85c783adc46bfd4ba93a",
+          "role": "§6.139 AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_single_of_presentation_ker_pow solution"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_sub_of_presentations_tensor.lean",
+          "blob_sha": "7b5ebf8e927a380f656574cc20643c882c02d0b8",
+          "role": "§6.139 AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_sub_of_presentations_tensor solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isStackFor_openCover.lean",
@@ -4696,6 +4796,11 @@
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_unit_app_comp_pullbackComp_inv.lean",
           "blob_sha": "54bff5de3cf8ff2989a91c8576062cae5dfe0754",
           "role": "§6.123 unit-section adjunction compatibility under composed pullback (proof)"
+        },
+        {
+          "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Opens_range_algebraMap_functionField_eq_iInf.lean",
+          "blob_sha": "5ab1e04c740d38fabc5341c94367b4cab54e41b3",
+          "role": "§6.139 AlgebraicGeometry_Scheme_Opens_range_algebraMap_functionField_eq_iInf solution"
         },
         {
           "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_aug_injective.lean",
@@ -9568,6 +9673,11 @@
           "role": "local differential coefficient calculus in a cell dissection (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_constantsAreBase_of_deg_eq_one.lean",
+          "blob_sha": "28ddfc882297edf7b2c2f2e259627a59df61624d",
+          "role": "§6.139 AlgebraicCurve_constantsAreBase_of_deg_eq_one wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_constantsAreBase_of_exists_isRational.lean",
           "blob_sha": "a13cc1b398982d8c53dde9889f1e280c11bba896",
           "role": "S5 Abel–Jacobi converse recursive dependency: Descent of constants from existence of a rational place (theorem wrapper)"
@@ -9678,6 +9788,11 @@
           "role": "divisor pushforward norm formula (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_ell_add_of_forall_eq_ord.lean",
+          "blob_sha": "c4d13562580f70da98d8318f5047eb1062220552",
+          "role": "§6.139 AlgebraicCurve_ell_add_of_forall_eq_ord wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_ell_canonicalDivisor_eq_genus_of_riemannRoch.lean",
           "blob_sha": "f3ee5384369888f3dc329f94499bdbf0fadc5a13",
           "role": "canonical-divisor Riemann–Roch dimension equals genus (theorem wrapper)"
@@ -9701,6 +9816,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_ell_sub_ell_le_degree_sub_degree.lean",
           "blob_sha": "e005be858a43870d29369a4c26eabf3f1ec6bf9b",
           "role": "Riemann–Roch dimension difference bounded by divisor degree difference (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_eq_genusFF_of_forall_ell_sub_ell_eq.lean",
+          "blob_sha": "9cdfa9f78f4f9138f60c61bb926096cd46af0e71",
+          "role": "§6.139 AlgebraicCurve_eq_genusFF_of_forall_ell_sub_ell_eq wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_eq_of_range_stalk_eq.lean",
@@ -9848,6 +9968,11 @@
           "role": "existence of a paired finite cell family with compatible edges, coverage and Euler count (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_placeEquiv_ord_eq_and_ell_mapDomain_eq.lean",
+          "blob_sha": "ebabe1ef40d6fcdab4b8dbfb39729f5ab040a094",
+          "role": "§6.139 AlgebraicCurve_exists_placeEquiv_ord_eq_and_ell_mapDomain_eq wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_exists_placeMap_mapDomain_eq_ord_of_good_constantReduction.lean",
           "blob_sha": "7b97802d5a6f51abd463d94601f9c0ebde1aaaea",
           "role": "place-map divisor identity from a good constant reduction (theorem wrapper)"
@@ -9868,9 +9993,19 @@
           "role": "S5 Abel–Jacobi converse recursive dependency: Separating transcendence over a perfect field (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_exists_transcendental_mem_range_stalk_iff_ne.lean",
+          "blob_sha": "2fb90f97a3509707eeaf921f6928a785f5db79e9",
+          "role": "§6.139 AlgebraicCurve_exists_transcendental_mem_range_stalk_iff_ne wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_finite_and_finrank_regularDifferentials_eq_genus.lean",
           "blob_sha": "ea13333b392b1dc94fc59a51015707111c46ed9e",
           "role": "S5 Abel–Jacobi converse recursive dependency: Finite-dimensional regular differentials and genus formula (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_finite_compl_of_isOpen.lean",
+          "blob_sha": "e628747e922bcbe26b581b7bdadd85ecdd6f0e23",
+          "role": "§6.139 AlgebraicCurve_finite_compl_of_isOpen wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_finiteDimensional_adjoin_of_transcendental.lean",
@@ -9881,6 +10016,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_finiteDimensional_lSpace.lean",
           "blob_sha": "ac1d65646ef4048bc38dee9d2f9dff211a9adeb9",
           "role": "S5 theorem propagating finite dimensionality from the zero-divisor L-space to every divisor L-space"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_finrank_H0_H1_sectionsOf_of_range_eq_lSpaceOn.lean",
+          "blob_sha": "c333964e2e28657200cebc6b0136d8309aead18f",
+          "role": "§6.139 AlgebraicCurve_finrank_H0_H1_sectionsOf_of_range_eq_lSpaceOn wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_finsum_ramificationIndexAlong_sub_one_eq.lean",
@@ -10018,9 +10158,19 @@
           "role": "S5 rational-function-field curve-over dependency: establishes the curve-over structure for a rational function field (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicCurve_isAffineOpen_of_maximal_domain.lean",
+          "blob_sha": "e0a5b90cc9c007efd5530c94095d8334e7bb5659",
+          "role": "§6.139 AlgebraicCurve_isAffineOpen_of_maximal_domain wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicCurve_isAlgebraic_adjoin_of_transcendental.lean",
           "blob_sha": "c053b2178eb78dc871a1b22841a74a17dabb13b9",
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve isAlgebraic adjoin of transcendental (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_isClosed_singleton_of_ne_genericPoint.lean",
+          "blob_sha": "79a3d2b53b5c750f6ace242000ba731894849f56",
+          "role": "§6.139 AlgebraicCurve_isClosed_singleton_of_ne_genericPoint wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_isCoveringMapOn_evalAt.lean",
@@ -10036,6 +10186,16 @@
           "path": "Theorems/Thm_AlgebraicCurve_isCurveOver_iff_exists_transcendental_finiteDimensional.lean",
           "blob_sha": "966251a95718c0ca8abacfd3e98e577fcadd7d07",
           "role": "S5 rational-function-field curve-over dependency: curve-over criterion equivalent to a transcendental finite-dimensional generator (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_isCurveOver_of_isIntegral_of_smoothOfRelativeDimension_one.lean",
+          "blob_sha": "0993c64c7a284b2f1409c90228ac66577ce1cea3",
+          "role": "§6.139 AlgebraicCurve_isCurveOver_of_isIntegral_of_smoothOfRelativeDimension_one wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_isCurveOver_of_ringEquiv_functionField_of_isIntegral_of_smoothOfRelativeDimension_one.lean",
+          "blob_sha": "fb0dc25e08195ef219245e782b93c145fa3567da",
+          "role": "§6.139 AlgebraicCurve_isCurveOver_of_ringEquiv_functionField_of_isIntegral_of_smoothOfRelativeDimension_one wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_isCurveOver_of_transcendental_of_isSeparable.lean",
@@ -10826,6 +10986,11 @@
           "path": "Theorems/Thm_AlgebraicCurve_residueTraceCompletionCommute.lean",
           "blob_sha": "ad57f4cfd57e23ef09e74b57e4d430fc10773f9f",
           "role": "S5 Abel–Jacobi recursive dependency: AlgebraicCurve residueTraceCompletionCommute (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicCurve_RROpens_exists_effective_sub_add_smul_single_mem_principal.lean",
+          "blob_sha": "aced83fb171c11ff52a408807780f878c9e21072",
+          "role": "§6.139 AlgebraicCurve_RROpens_exists_effective_sub_add_smul_single_mem_principal wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicCurve_RROpens_exists_injective_ell_sub_sum_single_eq_one_of_le_card.lean",
@@ -12098,6 +12263,16 @@
           "role": "S5 Poincare/ideal-sheaf pullback subtree: pullback module comparison is an isomorphism for invertible ideal sheaves (theorem wrapper)"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_invModule_iso_tensor.lean",
+          "blob_sha": "bdd35a099d1d0a37ad482aac3703fada9c48e6fe",
+          "role": "§6.139 AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_invModule_iso_tensor wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_module_iso_tensor.lean",
+          "blob_sha": "a68cf374f0279df4fde1af9897643b73ce2d3401",
+          "role": "§6.139 AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_module_iso_tensor wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_pullback_invModule_iso.lean",
           "blob_sha": "0034de221c8a71c08e50b4e727773255226e22ff",
           "role": "S5 Poincare/ideal-sheaf pullback subtree: pullback inverse-module isomorphism for invertible ideal sheaves (theorem wrapper)"
@@ -12218,6 +12393,11 @@
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_exists_normModule_frameKit_of_isClosedImmersion"
         },
         {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_unit_range_eq_lSpaceOn_zero.lean",
+          "blob_sha": "7bd771cf400c50d54844adbe719bc8dc3af631eb",
+          "role": "§6.139 AlgebraicGeometry_Scheme_Modules_exists_unit_range_eq_lSpaceOn_zero wrapper"
+        },
+        {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exteriorPower_map_app_unit_iotaMulti_eq_det_smul.lean",
           "blob_sha": "0409b3230372bac612799d3cb8937cbccd71f946",
           "role": "S5 sheaf/frame/norm/Cech/K0 dependency: AlgebraicGeometry_Scheme_Modules_exteriorPower_map_app_unit_iotaMulti_eq_det_smul (theorem wrapper)"
@@ -12321,6 +12501,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean",
           "blob_sha": "3673107fcb5a0aa291e7d8edd07ffb176374486d",
           "role": "§6.119 Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_baseChange_sections_linearEquiv_pullback.lean"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_divisor_range_eq_lSpaceOn.lean",
+          "blob_sha": "33dabb46fe3bd6b41e9708454c920a6cf8aed89f",
+          "role": "§6.139 AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_divisor_range_eq_lSpaceOn wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn_monoidalV2.lean",
@@ -12491,6 +12676,16 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_tilde.lean",
           "blob_sha": "226fcaf8e67f863f9b299eaca97fe0f25b1b07d4",
           "role": "S5 theorem wrapper: AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_tilde"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_single_of_presentation_ker_pow.lean",
+          "blob_sha": "373780f99ffdc2014571e30dc7064098d1002665",
+          "role": "§6.139 AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_single_of_presentation_ker_pow wrapper"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_sub_of_presentations_tensor.lean",
+          "blob_sha": "57a7b2f2ceec22bf3da898d7f9d2a43cb3e549cd",
+          "role": "§6.139 AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_sub_of_presentations_tensor wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isStackFor_openCover.lean",
@@ -12666,6 +12861,11 @@
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Modules_unit_app_comp_pullbackComp_inv.lean",
           "blob_sha": "779359d250d23dfdeb55d3880ba3a8c6953211a1",
           "role": "§6.123 unit-section adjunction compatibility under composed pullback (theorem wrapper)"
+        },
+        {
+          "path": "Theorems/Thm_AlgebraicGeometry_Scheme_Opens_range_algebraMap_functionField_eq_iInf.lean",
+          "blob_sha": "d3943bd0cd140bcfbec12f5405c5e02667be5b7f",
+          "role": "§6.139 AlgebraicGeometry_Scheme_Opens_range_algebraMap_functionField_eq_iInf wrapper"
         },
         {
           "path": "Theorems/Thm_AlgebraicGeometry_Scheme_OrderedAffineCoverOf_aug_injective.lean",

@@ -499,3 +499,10 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Added 18 exact source pins for nine theorem/solution pairs in curve-model genus, divisor-class, function-field, stalk/closed-point range, affine-open and principal-divisor support.
 - Re-fetched upstream SHAs and scanned proof bodies; no `sorry`, `admit`, `axiom` or `unsafe` markers were found.
 - Twenty lower theorem imports remain open in this subgraph; external Lean 4.33.1 replay remains NOT_RUN.
+
+
+### S5 curve-model valuation/Cech support — 28 December 2026 (§6.139)
+
+- Added 40 exact source pins: nineteen theorem/solution pairs and two definitions in the curve-model, valuation, Cech, invertible-module and principal-divisor support graph.
+- Re-fetched source blobs at the immutable upstream snapshot; all SHA values matched and no `sorry`, `admit`, `axiom` or `unsafe` markers were found in the selected proof/definition files.
+- Seventeen lower theorem imports remain open; external Lean 4.33.1 replay remains NOT_RUN.

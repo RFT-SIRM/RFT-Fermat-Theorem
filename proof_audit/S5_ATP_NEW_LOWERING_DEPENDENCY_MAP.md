@@ -1943,3 +1943,10 @@ The direct import requirements of the added definition files are now present in 
 Section 6.138 adds nine theorem/solution pairs (18 blobs) at the fixed FLT snapshot. They cover the curve-model genus identity, H0 section-rank/ideal-kernel tensor identity, divisor-class map construction, function-field polynomial map, stalk and closed-point range, affine-open refinements, and principal-divisor sums. All wrapper/solution SHAs match; proof scans found no placeholder or axiom tokens.
 
 Twenty lower theorem modules remain beneath these sources and are tracked in the S5 machine audit. This is not full transitive closure. S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## 67. Curve-model valuation and Cech support layer (§6.139)
+
+Section 6.139 pins nineteen theorem/solution pairs and two definitions (40 blobs) at the immutable FLT snapshot. The sources cover genus/function-field, divisor-class and curve-over compatibility, Cech H0/H1 ranks, invertible-module tensor identities, place/valuation behavior, affine-open refinements and principal-divisor sums. SHA checks matched upstream; selected source scans found no placeholders or axiom markers.
+
+Seventeen lower theorem imports remain unresolved beneath this support layer; see the current S5 machine next_action. This source boundary does not imply transitive closure or a Lean 4.33.1 replay.

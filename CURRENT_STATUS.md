@@ -106,3 +106,8 @@ The joint-zero abq-fibre/toric-kernel argument and both lower-level torsion rout
 ## Current S5 state after §6.138 — 28 December 2026
 
 §6.138 adds **nine theorem/solution pairs (18 files)** in the curve-model/divisor-class branch. Registry counts are now **3,446** external FLT source pins, **3,164** unique S5 paths and **115** Mathlib pins. A direct-import comparison for the nine newly pinned solutions leaves **20** theorem modules open in this subgraph; the exact names are recorded in `data/audit-status.json`. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.
+
+
+## Current S5 state after §6.139 — 28 December 2026
+
+§6.139 adds **19 theorem/solution pairs plus two definitions (40 files)** in the curve-model, valuation, Cech, invertible-module and principal-divisor support graph. Registry counts are now **3,486** external FLT source pins, **3,204** unique S5 paths and **115** Mathlib pins. A registry-aware import scan leaves **17** theorem modules open beneath this tranche. S5 remains `PARTIALLY_SOURCE_AUDITED`; external Lean 4.33.1 replay remains outstanding.

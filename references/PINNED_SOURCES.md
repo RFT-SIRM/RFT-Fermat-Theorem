@@ -4395,3 +4395,51 @@ Eighteen exact source files (nine theorem/solution pairs) are pinned at `anthrop
 | `P2M/Sol/S_AlgebraicCurve_exists_isAffineOpen_sup_eq_top.lean` | `ded970d3a94b1ed9ca7befd2417de36f765e55c0` | §6.138 AlgebraicCurve_exists_isAffineOpen_sup_eq_top solution |
 | `Theorems/Thm_AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single.lean` | `bd688a3fb5599cf51b50db5231e5bb60b2119cda` | §6.138 AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single wrapper |
 | `P2M/Sol/S_AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single.lean` | `dbdbd65108b2f3d609252b42d461ab2d2faf2a4b` | §6.138 AlgebraicCurve_exists_list_isPrincipal_sub_sum_single_sub_smul_single solution |
+
+
+## 110. Curve-model valuation, Cech and invertible-module dependencies (§6.139)
+
+Forty exact source files (nineteen theorem/solution pairs and two definitions) are pinned at the immutable upstream snapshot `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`. The theorem layer covers genus/function-field compatibility, curve-over criteria, constants and place maps, Cech section ranks, invertible-module tensor identities, stalk/valuation arguments, affine-open complements and effective principal-divisor sums. The two added definitions provide divisor Cech sections and the places-of construction. All selected wrapper/solution/definition SHAs match upstream; no selected proof/definition contains `sorry`, `admit`, `axiom` or `unsafe` markers. Direct imports were compared against the full 20-pair package and current registry; seventeen theorem modules remain open.
+
+| External FLT source file | Blob SHA | Audited role |
+|---|---|---|
+| `Theorems/Thm_AlgebraicCurve_eq_genusFF_of_forall_ell_sub_ell_eq.lean` | `9cdfa9f78f4f9138f60c61bb926096cd46af0e71` | §6.139 AlgebraicCurve_eq_genusFF_of_forall_ell_sub_ell_eq wrapper |
+| `P2M/Sol/S_AlgebraicCurve_eq_genusFF_of_forall_ell_sub_ell_eq.lean` | `1d25350c3efaaca291ccc6b91884b446b74e6183` | §6.139 AlgebraicCurve_eq_genusFF_of_forall_ell_sub_ell_eq solution |
+| `Theorems/Thm_AlgebraicCurve_isCurveOver_of_isIntegral_of_smoothOfRelativeDimension_one.lean` | `0993c64c7a284b2f1409c90228ac66577ce1cea3` | §6.139 AlgebraicCurve_isCurveOver_of_isIntegral_of_smoothOfRelativeDimension_one wrapper |
+| `P2M/Sol/S_AlgebraicCurve_isCurveOver_of_isIntegral_of_smoothOfRelativeDimension_one.lean` | `8227867887c779a852296ab81c4e9530e38055c2` | §6.139 AlgebraicCurve_isCurveOver_of_isIntegral_of_smoothOfRelativeDimension_one solution |
+| `Theorems/Thm_AlgebraicCurve_constantsAreBase_of_deg_eq_one.lean` | `28ddfc882297edf7b2c2f2e259627a59df61624d` | §6.139 AlgebraicCurve_constantsAreBase_of_deg_eq_one wrapper |
+| `P2M/Sol/S_AlgebraicCurve_constantsAreBase_of_deg_eq_one.lean` | `b7a8a4abe14b0dded8040428e6d379a543f39621` | §6.139 AlgebraicCurve_constantsAreBase_of_deg_eq_one solution |
+| `Theorems/Thm_AlgebraicCurve_isCurveOver_of_ringEquiv_functionField_of_isIntegral_of_smoothOfRelativeDimension_one.lean` | `fb0dc25e08195ef219245e782b93c145fa3567da` | §6.139 AlgebraicCurve_isCurveOver_of_ringEquiv_functionField_of_isIntegral_of_smoothOfRelativeDimension_one wrapper |
+| `P2M/Sol/S_AlgebraicCurve_isCurveOver_of_ringEquiv_functionField_of_isIntegral_of_smoothOfRelativeDimension_one.lean` | `5f6f9c397f24e2761b9272a4b9b4c907481c204c` | §6.139 AlgebraicCurve_isCurveOver_of_ringEquiv_functionField_of_isIntegral_of_smoothOfRelativeDimension_one solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_invModule_iso_tensor.lean` | `bdd35a099d1d0a37ad482aac3703fada9c48e6fe` | §6.139 AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_invModule_iso_tensor wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_invModule_iso_tensor.lean` | `57a3e06256950f8cf3a1e3c075f530827a29dab6` | §6.139 AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_invModule_iso_tensor solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_module_iso_tensor.lean` | `a68cf374f0279df4fde1af9897643b73ce2d3401` | §6.139 AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_module_iso_tensor wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_module_iso_tensor.lean` | `e12cf2cbabfcb93ca1e3db768abc5a69e3b0ea69` | §6.139 AlgebraicGeometry_Scheme_IdealSheafData_IsInvertible_nonempty_mul_module_iso_tensor solution |
+| `Theorems/Thm_AlgebraicCurve_exists_placeEquiv_ord_eq_and_ell_mapDomain_eq.lean` | `ebabe1ef40d6fcdab4b8dbfb39729f5ab040a094` | §6.139 AlgebraicCurve_exists_placeEquiv_ord_eq_and_ell_mapDomain_eq wrapper |
+| `P2M/Sol/S_AlgebraicCurve_exists_placeEquiv_ord_eq_and_ell_mapDomain_eq.lean` | `4e75ec37b20976de6216e67aeffbb67b78fe36c9` | §6.139 AlgebraicCurve_exists_placeEquiv_ord_eq_and_ell_mapDomain_eq solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_divisor_range_eq_lSpaceOn.lean` | `33dabb46fe3bd6b41e9708454c920a6cf8aed89f` | §6.139 AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_divisor_range_eq_lSpaceOn wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_divisor_range_eq_lSpaceOn.lean` | `775d60e0b4925e94f80a4b383d044dc5159c5c3e` | §6.139 AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_divisor_range_eq_lSpaceOn solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_exists_unit_range_eq_lSpaceOn_zero.lean` | `7bd771cf400c50d54844adbe719bc8dc3af631eb` | §6.139 AlgebraicGeometry_Scheme_Modules_exists_unit_range_eq_lSpaceOn_zero wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_exists_unit_range_eq_lSpaceOn_zero.lean` | `20068794afa3a8340d2bc792174c6b9c728d6956` | §6.139 AlgebraicGeometry_Scheme_Modules_exists_unit_range_eq_lSpaceOn_zero solution |
+| `Theorems/Thm_AlgebraicCurve_finrank_H0_H1_sectionsOf_of_range_eq_lSpaceOn.lean` | `c333964e2e28657200cebc6b0136d8309aead18f` | §6.139 AlgebraicCurve_finrank_H0_H1_sectionsOf_of_range_eq_lSpaceOn wrapper |
+| `P2M/Sol/S_AlgebraicCurve_finrank_H0_H1_sectionsOf_of_range_eq_lSpaceOn.lean` | `4a094141796703c6419bd1d33264f8b75ff7b182` | §6.139 AlgebraicCurve_finrank_H0_H1_sectionsOf_of_range_eq_lSpaceOn solution |
+| `Theorems/Thm_AlgebraicCurve_ell_add_of_forall_eq_ord.lean` | `c4d13562580f70da98d8318f5047eb1062220552` | §6.139 AlgebraicCurve_ell_add_of_forall_eq_ord wrapper |
+| `P2M/Sol/S_AlgebraicCurve_ell_add_of_forall_eq_ord.lean` | `180bbd8da6812ee9bb0a34f042c70efe8f7f1d9d` | §6.139 AlgebraicCurve_ell_add_of_forall_eq_ord solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_sub_of_presentations_tensor.lean` | `57a7b2f2ceec22bf3da898d7f9d2a43cb3e549cd` | §6.139 AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_sub_of_presentations_tensor wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_sub_of_presentations_tensor.lean` | `7b5ebf8e927a380f656574cc20643c882c02d0b8` | §6.139 AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_sub_of_presentations_tensor solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_single_of_presentation_ker_pow.lean` | `373780f99ffdc2014571e30dc7064098d1002665` | §6.139 AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_single_of_presentation_ker_pow wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_single_of_presentation_ker_pow.lean` | `7442da2cabd6b9ee950c85c783adc46bfd4ba93a` | §6.139 AlgebraicGeometry_Scheme_Modules_isPrincipal_sub_single_of_presentation_ker_pow solution |
+| `Theorems/Thm_AlgebraicCurve_isClosed_singleton_of_ne_genericPoint.lean` | `79a3d2b53b5c750f6ace242000ba731894849f56` | §6.139 AlgebraicCurve_isClosed_singleton_of_ne_genericPoint wrapper |
+| `P2M/Sol/S_AlgebraicCurve_isClosed_singleton_of_ne_genericPoint.lean` | `7e259b78cd1fd178851f352a3f0b3575af990599` | §6.139 AlgebraicCurve_isClosed_singleton_of_ne_genericPoint solution |
+| `Theorems/Thm_AlgebraicCurve_isAffineOpen_of_maximal_domain.lean` | `e0a5b90cc9c007efd5530c94095d8334e7bb5659` | §6.139 AlgebraicCurve_isAffineOpen_of_maximal_domain wrapper |
+| `P2M/Sol/S_AlgebraicCurve_isAffineOpen_of_maximal_domain.lean` | `deafbac2f20af26458f990c2495962bc4cf87bb2` | §6.139 AlgebraicCurve_isAffineOpen_of_maximal_domain solution |
+| `Theorems/Thm_AlgebraicCurve_exists_transcendental_mem_range_stalk_iff_ne.lean` | `2fb90f97a3509707eeaf921f6928a785f5db79e9` | §6.139 AlgebraicCurve_exists_transcendental_mem_range_stalk_iff_ne wrapper |
+| `P2M/Sol/S_AlgebraicCurve_exists_transcendental_mem_range_stalk_iff_ne.lean` | `7a11de42a35e935053cbdbdd30098b5a8ff1de55` | §6.139 AlgebraicCurve_exists_transcendental_mem_range_stalk_iff_ne solution |
+| `Theorems/Thm_AlgebraicGeometry_Scheme_Opens_range_algebraMap_functionField_eq_iInf.lean` | `d3943bd0cd140bcfbec12f5405c5e02667be5b7f` | §6.139 AlgebraicGeometry_Scheme_Opens_range_algebraMap_functionField_eq_iInf wrapper |
+| `P2M/Sol/S_AlgebraicGeometry_Scheme_Opens_range_algebraMap_functionField_eq_iInf.lean` | `5ab1e04c740d38fabc5341c94367b4cab54e41b3` | §6.139 AlgebraicGeometry_Scheme_Opens_range_algebraMap_functionField_eq_iInf solution |
+| `Theorems/Thm_AlgebraicCurve_finite_compl_of_isOpen.lean` | `e628747e922bcbe26b581b7bdadd85ecdd6f0e23` | §6.139 AlgebraicCurve_finite_compl_of_isOpen wrapper |
+| `P2M/Sol/S_AlgebraicCurve_finite_compl_of_isOpen.lean` | `bc3630bc68dd6adbbf353e34366c11f574aca7ff` | §6.139 AlgebraicCurve_finite_compl_of_isOpen solution |
+| `Theorems/Thm_AlgebraicCurve_RROpens_exists_effective_sub_add_smul_single_mem_principal.lean` | `aced83fb171c11ff52a408807780f878c9e21072` | §6.139 AlgebraicCurve_RROpens_exists_effective_sub_add_smul_single_mem_principal wrapper |
+| `P2M/Sol/S_AlgebraicCurve_RROpens_exists_effective_sub_add_smul_single_mem_principal.lean` | `8ecae5746779854471c7d0e1f1b917c9306ee161` | §6.139 AlgebraicCurve_RROpens_exists_effective_sub_add_smul_single_mem_principal solution |
+| `Definitions/Def_AlgebraicCurve_CechSectionsOfDivisor.lean` | `88b798142018c2dfebbe528864809a18c11715ee` | §6.139 Cech sections for divisor definition |
+| `Definitions/Def_AlgebraicCurve_PlacesOf.lean` | `25b347cd8ac902947e15443bb698bcb1aa5854ea` | §6.139 places-of divisor support definition |

@@ -1298,3 +1298,10 @@ This closes the definitions support branch only. The lower theorem modules impor
 Section 6.138 pins nine theorem/solution pairs (18 exact blobs) covering the curve-model genus identity, H0/ideal-kernel rank identity, divisor-class map, rational-function-field map, range/stalk equality, closed-point range, affine-open refinements and principal-divisor sum construction. Every selected wrapper and solution SHA matches the immutable upstream tree. The proof files contain no `sorry`, `admit`, `axiom` or `unsafe` markers.
 
 The selected solution imports still expose twenty unpinned theorem modules around genus/function-field compatibility, valuations/places, divisor class maps, invertible-module tensor identities, Cech sections and principal divisors. This is a source-import layer only; S5 remains **PARTIALLY_SOURCE_AUDITED**.
+
+
+## S5 curve-model valuation and Cech support layer (§6.139)
+
+Section 6.139 adds nineteen theorem/solution pairs and two definitions (40 exact blobs) to the curve-model/divisor-class graph. The group includes genus and function-field compatibility, curve-over conditions, constants and place maps, Cech section-rank estimates, invertible-module tensor/comap identities, stalk/valuation arguments, affine-open complements and principal-divisor sums. All selected source blobs match the immutable upstream snapshot and proof scans found no `sorry`, `admit`, `axiom` or `unsafe` tokens.
+
+A registry-aware union scan leaves seventeen direct theorem imports open below this layer; these are explicit in the S5 machine audit. S5 remains **PARTIALLY_SOURCE_AUDITED**.
