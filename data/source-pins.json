@@ -1058,6 +1058,11 @@
           "role": "S5 Cohen-Macaulay dimension and height patching interfaces"
         },
         {
+          "path": "Definitions/Def_Patching_SystemTypes.lean",
+          "blob_sha": "013e3b7dfa5db55021deb21f3ea7108f0c0ed9aa",
+          "role": "S5 regular-local/Cohen–Macaulay dependency (§6.102): defines Module.depth, IsAdicTopology, Algebra.TopologicallyFG and uniformly-bounded-rank/patching-system predicates imported by the depth-equals-Krull-dimension theorem."
+        },
+        {
           "path": "Definitions/Def_PeriodPair_Uniformization.lean",
           "blob_sha": "3c14209c84bdc720664ec75f4edbfba7b3309827",
           "role": "S5 Abel–Jacobi uniformization support: period-pair invariants, Weierstrass uniformization and lattice scaling"

@@ -547,3 +547,8 @@ Fifteen theorem/solution pairs (30 exact pins) plus `PoleDivisorPackage` (one de
 ## S5 Henselian finite-part idempotent decomposition (§6.101)
 
 The Henselian-local finite/open-closed decomposition used by the finite-part Hopf algebra required one further theorem/solution pair: an idempotent whose quotient is finite for a finite-type quasi-finite algebra. The pair (254 source lines) is now pinned. Its unique idempotent-lift theorem dependency and that theorem's étale-lifting input were already pinned. Related Hopf algebra and scheme-kernel interfaces were source-inspected and their direct custom imports were already registered. This closes the selected direct custom-import edge; deeper Henselian/smooth lifting and special-fibre finite-flat geometry remain open.
+
+
+## S5 regular-local depth and patching-system type dependency (§6.102)
+
+The direct definition import required by `IsRegularLocalRing.depth_self_eq_ringKrullDim` is now pinned: `Definitions.Def_Patching_SystemTypes` defines `Module.depth` and the local adic-topology/patching-system predicates. Its theorem wrapper and 2,707-line solution were already pinned. The selected associated-prime, normal-localization and DVR proof pairs were source-inspected and their observed direct custom imports were already pinned. This resolves the missing project-local definition edge, not the still-open radical-colon, determinant-trick, wider DVR or Mathlib-transitive proof obligations.

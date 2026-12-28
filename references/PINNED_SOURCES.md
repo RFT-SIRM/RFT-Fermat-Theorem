@@ -3485,3 +3485,12 @@ Both theorem/solution source blobs are from `anthropics/fermats-last-theorem @ 6
 | P2M/Sol/S_HenselianLocalRing_exists_isIdempotentElem_moduleFinite_quotient_of_quasiFinite.lean | 8f2f98839970fae39c9f927ad64c5aca5a2c8b78 | Uses the unique idempotent lift from a finite quotient to construct the finite summand (proof). |
 
 The solution's only direct custom theorem import is `HenselianLocalRing.existsUnique_isIdempotentElem_mk_eq_of_moduleFinite`, whose theorem/solution pair was already pinned. That solution's direct étale-lifting theorem input was also already pinned. The new 241-line solution contains no `sorry`, `admit` or local `axiom` declaration. This closes the selected direct-import edge only; deeper Henselian polynomial lifting and standard-smooth presentation remain open.
+
+
+## 77. Regular-local depth and patching-system types (§6.102)
+
+| External source file | Blob SHA | Role |
+|---|---|---|
+| Definitions/Def_Patching_SystemTypes.lean | 013e3b7dfa5db55021deb21f3ea7108f0c0ed9aa | Defines `Module.depth`, `IsAdicTopology`, `Algebra.TopologicallyFG`, and uniformly-bounded-rank/patching-system predicates imported by the regular-local depth theorem and its solution. |
+
+The 59-line definition file imports only Mathlib modules. Both `Thm_IsRegularLocalRing_depth_self_eq_ringKrullDim` and its paired solution import this definition; the wrapper and 2,707-line solution are already pinned with exact upstream SHA matches. The selected associated-prime, normal-localization and DVR theorem/solution files were also checked; their direct custom theorem imports are already pinned. This closes the missing direct definition edge only. The radical-colon-to-exact-colon argument, determinant trick, broader DVR-localization closure and full Mathlib replay remain open.

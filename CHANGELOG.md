@@ -209,3 +209,11 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - The solution uses the previously pinned unique idempotent-lift theorem; its étale-lifting input is also already pinned.
 - Rechecked the finite-part Hopf-algebra, global-sections, relative-group-law scheme-kernel and closed-point uniqueness interfaces; their direct theorem/definition imports were already pinned and were not duplicated.
 - Kept S5 PARTIALLY_SOURCE_AUDITED; deeper Henselian lifting, finite scheme-kernel/special-fibre geometry, reduction/Frobenius/abq, literature and external Lean replay remain open.
+
+
+### S5 source-audit update — 28 December 2026 (§6.102)
+
+- Added the 59-line `Definitions/Def_Patching_SystemTypes.lean` definition pin used by both the `depth_self_eq_ringKrullDim` theorem wrapper and its solution.
+- Verified the wrapper/solution exact upstream SHAs, and rechecked the selected associated-prime, normal-localization and DVR theorem/solution pairs.
+- The selected standard-smooth/Henselian lifting pairs also have exact source pins and no missing observed direct custom theorem imports.
+- Kept S5 PARTIALLY_SOURCE_AUDITED; radical-colon/exact-colon, determinant trick, general polynomial lifting, broader DVR/Mathlib, literature comparison and external Lean replay remain open.
