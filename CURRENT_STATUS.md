@@ -6,13 +6,13 @@
 
 Fermat's Last Theorem is established in the literature. This repository audits the published proof and maintains a separate local statement-verification record; it does not claim a new proof.
 
-## Last fully verified main-branch checkpoint before this documentation update
+## Latest verified main-branch checkpoint
 
-- Exact checkpoint: `51cc1883d983a44eb65786515197b4b6d71f8dac` (`Record the finite-flat residual-prime descent`).
-- GitHub Actions: [run 52336450508](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52336450508), completed `success` on that exact SHA.
+- Exact `main` HEAD: [`ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb).
+- GitHub Actions: [run 52338187854](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52338187854), completed `success` on that exact SHA.
 - All three jobs passed: local Lean statement bridge/axiom audit, Python 3.11 and Python 3.13 project-integrity checks.
 
-At the next session entry, inspect the actual live `main` HEAD and the run attached to that exact SHA; this checkpoint deliberately does not predict the result of the documentation commit now being prepared. The workflow does not rebuild the external FLT Lean 4.33.1 project.
+The CI validates this repository's statement bridge and integrity checks; it does not rebuild or replay the external FLT Lean 4.33.1 project.
 
 ## Source inventory
 
@@ -46,7 +46,7 @@ The external build, Comparator and independent-kernel sequence have not been rer
 | S2 — Frey package | SOURCE_AUDITED | Normalization, integral model, discriminant, c₄ and semistability predicate. | Do not extend this to conductor or modularity-lifting claims. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Root-contract matrix records the Mazur_Frey case split, reducible-to-cofixed bridge, p ≥ 17 wrapper, specialised Mazur/Eisenstein contract, and local p = 2 inertia/branch-swap composition. | Still partial: deeper specialised Mazur/Eisenstein inputs, p = 2 valuation/critical-centre chain, and hypothesis-by-hypothesis literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Root matrix records the exact trace-based predicates, mod-3/mod-5 split, both restricted lifting contracts, public switch theorem and conductor-level output. | Direct weight-one/weight-two and deformation/Hecke/patching support bodies still need content audit; primary-paper comparison remains open. The abstract switch-predicate naming boundary is mapped. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Conductor representation, odd-prime lowering, the auxiliary q ≡ 1 route, the characteristic-p step and the S5/S6 interface are recorded in [the S5 root matrix](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md), alongside selected Hecke/Cech/Proj/Néron/Frobenius/J-zero source slices through §6.144. | Forty-one machine-recorded obligations remain in the source inventory; they are not a mandate to pin every transitive import. The q'-removal and p-step have finite-local-condition comparisons with Ribet 6.1; the two-new helper is explicitly not a Ribet 5.3 restatement. The deeper Néron/Raynaud support graph, abq-fibre/reduction-surjectivity branch and complete proof-critical classification remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Conductor representation, q ≡ 1 route, q'-removal, characteristic-p finite-flat model and abq-to-lower-torsion bridge are recorded. Both prime selectors and the degree-one analytic wrappers are source-traced. The Frobenius² fixed-point theorem, finite coset representatives, scheme-kernel/section bound and factorial scalar step are also implemented (§10.7). | Remaining proof-critical support is lower DR/Čech/Igusa/Picard/Néron/Raynaud and component-group construction, supersingular-node/toric-rank foundations and material classical comparisons. The 47 theorem-module §6.144 frontier remains deferred. |
 | S6 — level-two contradiction | SOURCE_AUDITED | Exact weight-two vanishing result, index-three calculation and weight-six norm argument. | Preserve the exact output type at the S5/S6 interface. |
 
 The S3 root matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_ROOT_EVIDENCE_MATRIX.md); the S4 root matrix is [proof_audit/S4_ROOT_EVIDENCE_MATRIX.md](proof_audit/S4_ROOT_EVIDENCE_MATRIX.md). The six-stage status and obligations are maintained in [data/audit-status.json](data/audit-status.json). Source-audit detail is in [STAGE_01_03_AUDIT.md](proof_audit/STAGE_01_03_AUDIT.md) and [STAGE_04_06_AUDIT.md](proof_audit/STAGE_04_06_AUDIT.md).
@@ -62,8 +62,10 @@ The S3 root matrix is [proof_audit/S3_ROOT_EVIDENCE_MATRIX.md](proof_audit/S3_RO
 
 ## Next bounded action
 
-Do **not** start another recursive import-pin batch. The q'-removal and the residual-characteristic p-step now have explicit finite-local-condition comparisons with Ribet 6.1; the p-step constructs the finite-flat p-torsion model rather than inferring finiteness from unramifiedness. The two-new helper's mismatch with Ribet 5.3 is recorded; do not pursue a theorem equivalence unless a named root inference requires it. The next bounded task is to classify the abq-fibre/reduction-surjectivity and Chebotarev/Eisenstein branches as proof-critical or deferred, then close the still-open S3/S4 primary-source comparisons and reconcile the six-stage crosswalk under [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md).
+Do **not** start another recursive import-pin batch. The q' selector and p-step non-Eisenstein good-prime selector are implemented through FrobeniusDensity; the abq hS1 bridge is mapped through both degeneracy cases into `fin_heckeTorsion_detectsLowerLevel`.
 
-The 47 theorem modules and one definition exposed by §6.144 are retained as a deferred inventory in [data/audit-status.json](data/audit-status.json). They are not the default next operation.
+The degree-one analytic wrappers are source-traced and their pinned Mathlib trust boundary is recorded in S5 matrix §10.6. The Frobenius² fixed-point finiteness, finite kernel-coset representatives, scheme-kernel/section estimate and factorial scalar step are also implemented and source-traced in §10.7. Do not list those root-level mechanisms as missing.
+
+The remaining geometric audit is below the Néron package: relative-Picard/DR/Čech/Igusa and Néron/Raynaud/component-group construction, together with supersingular-node and toric-rank inputs. Reopen a lower declaration only when it supports a named root inference or resolves an exact classical-hypothesis comparison. Finish the S3/S4 primary-source comparisons and material support gates under [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md).
 
 Historical section-by-section changes remain in [CHANGELOG.md](CHANGELOG.md); this file is the concise current snapshot.

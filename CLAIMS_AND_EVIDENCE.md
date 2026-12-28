@@ -36,7 +36,7 @@ The machine-readable claim registry is [data/claims.json](data/claims.json). The
 
 ## Latest fully green integrity baseline
 
-GitHub Actions run [52334370838](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52334370838) passed on commit [`d9b657bc8cde6c8b9c89deef4fc48a7b89973936`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/d9b657bc8cde6c8b9c89deef4fc48a7b89973936). It completed three jobs:
+GitHub Actions run [52338187854](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52338187854) passed on commit [`ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb). It completed three jobs:
 
 - Lean 4.37.1 / Mathlib v4.37.1 built the local target and completed the local statement-bridge axiom audit.
 - Python 3.11 validated the registry, source pins, documentation and tests.
@@ -52,7 +52,7 @@ The bridge axiom report is `[propext]`. This does not replay the external Lean 4
 | S2 — Frey package | SOURCE_AUDITED | Package normalization, integral model, discriminant and semistability criterion inspected. |
 | S3 — residual irreducibility | PARTIALLY_SOURCE_AUDITED | Selected p = 5 and p = 7/11/13 proof bodies, specialised large-prime inputs and local branch inspected; deeper dependencies and literature comparison remain open. |
 | S4 — modularity | PARTIALLY_SOURCE_AUDITED | Root contracts, both restricted lifting inputs, the public 3–5 switch and S4-to-S5 output are recorded in S4_ROOT_EVIDENCE_MATRIX.md. Direct deformation/Hecke/patching support bodies and primary-literature comparison remain open. |
-| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Root contracts, q ≡ 1 route, q'-removal, characteristic-p finite-flat E[p] model, and the abq-fibre-to-`fin_heckeTorsion_detectsLowerLevel` transition are recorded in [S5_ROOT_EVIDENCE_MATRIX.md](proof_audit/S5_ROOT_EVIDENCE_MATRIX.md). The two-new helper is not a Ribet 5.3 restatement. Deeper Néron/DR-model/Čech/Igusa support and Chebotarev/Eisenstein classification remain open. |
+| S5 — level lowering | PARTIALLY_SOURCE_AUDITED | Root routes, q' ↔ Ribet 6.1 comparison, finite-flat p-step, abq-to-lower-torsion bridge and both FrobeniusDensity prime selectors are mapped. Degree-one analytic proof bodies are source-traced to pinned Mathlib. Frobenius² fixed-point, finite kernel-coset representatives, scheme-kernel/section bound and factorial scalar steps are implemented and source-traced (§10.7). Remaining material support is lower DR/Čech/Igusa/Picard/Néron/Raynaud and component-group construction, supersingular-node/toric-rank inputs and exact classical comparisons. The two-new helper is not a Ribet 5.3 restatement. |
 | S6 — final contradiction | SOURCE_AUDITED | Exact level-two vanishing proof and output type inspected. |
 
 ## Evidence boundary

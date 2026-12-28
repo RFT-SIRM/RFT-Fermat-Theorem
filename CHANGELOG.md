@@ -606,3 +606,26 @@ This is a pre-release research foundation. The full external FLT proof is not lo
 - Traced the zero-abq contradiction through `trivLocus = toricPts`, obtained from the finite/cardinality upper bound for the zero locus and the matching lower bound for the toric subgroup.
 - Traced the nonzero abq map through Hecke compatibility, reduction at good primes and finiteness of the lower-level p-torsion to a nonzero `HasLowerLevelTorsion` witness.
 - This closes the previously unspecified abq root transition at static source level. It does not complete the deeper DR-model, Čech/Igusa or Néron/Raynaud support graph, does not run the external Lean build, and does not promote S5 beyond PARTIALLY_SOURCE_AUDITED.
+
+### S5 Frobenius-density selector reconciliation — 28 December 2026
+
+- Inspected the exact q' and p-step good-prime proof bodies: both selectors use the FrobeniusDensity chain, with complex conjugation trace/determinant for q' and residual irreducibility/open-kernel contradiction for the non-Eisenstein p-step prime.
+- Traced `FrobeniusDensity.Statement` to the degree-one asymptotic wrapper (`summable_degOne_term` and `degOneSum_add_log_isBigO`) and recorded the analytic lower-source boundary.
+- Confirmed that the constructed Néron package supplies `Φ_eisenstein`; the selected Hecke operator is used to remove the corresponding maximal-ideal torsion on the component group.
+- Corrected `OPEN_PROBLEMS.md`, the S5 acceptance boundary, the machine stage and claims registries, roadmap and next-session handoff: prime selection and the abq root transition are implemented; remaining work is lower analytic/geometric support. S5 remains PARTIALLY_SOURCE_AUDITED.
+- Updated the documented latest green main checkpoint to `ac6de3cc95f7fd3fe0d9a244e05e372a5b1f3ceb`, run `52338187854` (all three jobs passed).
+### Degree-one Frobenius-density analytic boundary — 28 December 2026
+
+- Traced the FLT proof bodies for `summable_degOne_term` and `degOneSum_add_log_isBigO`; they are implemented source proofs, not missing analytic branches.
+- Recorded the reduction through the ideal-norm Dirichlet series, the prime-ideal degree-one/cut/tail decomposition, and the Dedekind-zeta residue limit.
+- Inspected the exact Mathlib pin from the external FLT manifest: the trust boundary is the Dirichlet class-number formula, geometry-of-numbers ideal-count asymptotic, and the generic Abelian theorem for L-series. Exact blob hashes are in S5 matrix §10.6 and `references/PINNED_SOURCES.md` §119.
+- Reframed the remaining S5 analytic boundary as an explicit pinned-library trust boundary; the open source work remains the lower geometric Néron/DR/Čech/Igusa/Raynaud and component-group support.
+- Preserved all S3/S4/S5 stage statuses and the 47-module §6.144 deferred frontier.
+
+### Frobenius² and finite-to-toric cardinality chain — 28 December 2026
+
+- Inspected the exact FLT proof bodies for Frobenius² fixed-point finiteness, finite kernel-coset representatives, the special-fibre scheme-kernel/rank estimate, Henselian section counting and the factorial scalar step.
+- Traced the finite fixed-point result through the modular function field over the finite residue field to the generic Pic0 characteristic-polynomial/resultant theorem.
+- Traced the common degeneracy kernel into Frobenius² fixed points using `ribet_coords'`, then to a finite union of torus cosets via the abq-fibre equality criterion.
+- Recorded the torus open-and-closed subgroup, the `S.card * m^toricRank` special-fibre rank bound, the Henselian lift to characteristic-zero sections and the factorial annihilator.
+- Removed these already-implemented root mechanisms from the open-work list; retained the lower DR/relative-Picard/Igusa/Néron/Raynaud/component-group and supersingular-node/toric-rank boundary.

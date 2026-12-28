@@ -214,19 +214,19 @@ For q≠P.p, unramifiedness is the local finite condition at q in the usual resi
 
 ## 9. Remaining acceptance boundary
 
-This matrix closes the root theorem contracts and the inspected transition logic. It does **not** close:
+This matrix records the root theorem contracts and the directly inspected proof mechanisms. It does **not** close the complete transitive S5 support graph. The status at the root level is:
 
-- the deeper Tate/Kummer and Néron/Raynaud proof graph below the inspected finite-flat Hopf prolongation and JZero lower-torsion transfer;
-- the full proof arguments in the q≡1 and q≠1 residual-modularity division branches, including toric/Hecke and CastEqOneDescent support;
-- the both-degeneracy-pushforwards-zero abq-fibre/reduction-surjectivity branch;
-- the complete Chebotarev/Eisenstein prime-selection and Ribet/Néron-model hypothesis comparison;
-- all lower S3/S4 dependency and literature gates;
-- the external Lean 4.33.1 replay or an independent local FLT proof.
+- The q ≡ 1 auxiliary-prime detour and q' removal are mapped; q' removal has a contract-level Ribet 6.1 comparison. The two-new torsion helper is not equivalent to Ribet 5.3 as currently encoded.
+- The residual-characteristic p-step constructs a finite-flat E[p] Hopf model over ℤ_(p) and transfers lower-level Hecke torsion through the finite-flat/rank-two theorem.
+- The abq hS1 bridge, including the both-degeneracy-zero case, is traced to the Néron-data field `fin_heckeTorsion_detectsLowerLevel` in §10.4.
+- The q' auxiliary-prime selector and the p-step non-Eisenstein good-prime selector are implemented through the FrobeniusDensity chain; §10.5 records their exact use. The `Φ_eisenstein` property is supplied by the constructed Néron data. Prime selection is not an absent root branch.
+- Still partial below the root mechanisms: lower relative-Picard/DR-model/Čech/Igusa/Néron/Raynaud construction; component-group and finite-part foundations; and supersingular-node/toric-rank support. The FLT-side degree-one analytic wrappers are present and reduce to the pinned Mathlib trust boundary in §10.6. The Frobenius² fixed-point, finite kernel-coset representative, scheme-kernel/section-bound and factorial-annihilator root mechanisms are source-traced in §10.7; their deeper dependencies are not claimed transitively audited.
+- The lower support of the q ≡ 1 and q ≠ 1 division proof bodies (including toric/Hecke/CastEqOneDescent) remains bounded but not transitively closed. S3/S4 material-dependency and primary-literature gates are also open.
+- The external Lean 4.33.1 replay and an independent local FLT proof are separate workstreams and are not claimed.
 
-The 47 theorem modules and one definition exposed by §6.144 remain a deferred inventory, not a mandatory continuation batch. A dependency may be reopened only when the finite proof-spine matrix identifies it as necessary for a named inference or a concrete hypothesis mismatch is found.
+The 47 theorem modules and one definition exposed by §6.144 remain a deferred inventory, not a mandatory continuation batch. Reopen a lower dependency only when the finite proof-spine matrix identifies it as necessary for a named inference or a concrete hypothesis mismatch.
 
-**Status: S5 remains PARTIALLY_SOURCE_AUDITED.** This matrix records exact source contracts and proof mechanics; it does not promote S5 to complete.
-
+**Status: S5 remains PARTIALLY_SOURCE_AUDITED.** Direct root routes and prime-selection mechanisms are recorded; the deeper source graph is not transitively closed.
 
 ## 10. Detailed q ≡ 1 (mod p) auxiliary-prime proof route
 
@@ -325,6 +325,92 @@ The abq package itself is part of the Néron-data contract: its kernel is exactl
 | `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_jZeroNeronAtPDataOrdV22_of_children_of_neronExtension.lean` | `221bd92ba62c91b123580e872d51cccd7b6a561d` |
 
 These are immutable blob identifiers at external source revision `6e837e75355538c7f80bab5b956861e86c4eacc2`. This is static source inspection, not an external Lean replay.
+
+### 10.5 FrobeniusDensity supplies the q' and p-step good-prime selectors
+
+The two prime selectors used on the S5 root route are implemented, not open theorem-name placeholders.
+
+**Density statement.** `FrobeniusDensity.Statement L` states that for every `σ : L ≃ₐ[ℚ] L` and every finite excluded set S, there is a rational prime ℓ outside S such that every prime of `𝓞 L` above ℓ with finite residue field realises a conjugate of a power `σ^k` (with k coprime to the order of σ) as arithmetic Frobenius. The source derives this statement from `FrobeniusDensity.DegOneAsymptotic`: the solution of `FrobeniusDensity.statement` invokes `statement_of_degOneAsymptotic`, whose solution supplies the summability and logarithmic asymptotic using `summable_degOne_term` and `degOneSum_add_log_isBigO`.
+
+**Auxiliary q' selector.** `WeierstrassCurve.exists_prime_isGoodPrimeFor_dvd_apOfModel_dvd_add_one` constructs the finite-level residual Galois representation and its open kernel, applies the Frobenius-density selector to complex conjugation, and uses trace(complex conjugation)=0 and determinant(complex conjugation)=−1. Frobenius trace/determinant compatibility then yields a good prime q' outside the excluded level, p and discriminant factors (and outside {2,3}) with `p | a_q'(W)` and `p | q'+1`. This is the q' required for the q ≡ 1 detour.
+
+**p-step non-Eisenstein selector.** `WeierstrassCurve.exists_isGoodPrimeFor_not_dvd_apOfModel_sub_of_galoisRepIsIrreducible` argues by contradiction: if every good prime outside M had `a_ℓ(W) ≡ ℓ+1 (mod p)`, the open-kernel/Frobenius-density selector would produce an element whose trace and determinant force a nonzero fixed vector. Applying this across the residual Galois group gives a stable line, contradicting irreducibility. It returns a good ℓ outside M with `p ∤ (a_ℓ(W)−(ℓ+1))`.
+
+**Use on the component group.** The constructed Néron data include `Φ_eisenstein`, which says the relevant Hecke operators `T_ℓ−(ℓ+1)` annihilate the component group Φ. The selected ℓ makes this operator nonzero modulo the maximal Hecke ideal, so Φ has no corresponding maximal-ideal torsion. Combined with the Raynaud finite-part inclusion and the toric/inertia exclusion, this feeds the `fin_heckeTorsion_detectsLowerLevel` step. Thus the good-prime/Eisenstein mechanism is implemented in the proof spine; the lower construction and analytic foundations still require bounded audit.
+
+**Remaining lower-source boundary.** The two FLT-side analytic wrappers are present and their proof bodies have been inspected; they are not missing source obligations. The external trust boundary sits below them in the pinned Mathlib revision: the Dirichlet class-number formula, geometry-of-numbers asymptotics for ideal counts, and the general Abelian theorem for L-series. The exact proof chain is detailed in §10.6. The Néron `Φ_eisenstein`, specialization, Raynaud and finite-part fields are outputs of a constructed data package, whose relative-Picard/DR/Čech/Igusa/Néron support graph remains partial.
+
+| Inspected external source | Upstream blob SHA |
+|---|---|
+| `Definitions/Def_TaylorWiles_Primes.lean` | `450dd6e896c8cb43c23b4bd93b04f4e77204deba` |
+| `Definitions/Def_FrobeniusDensity_DegOneAsymptotic.lean` | `a43b42173f51ab8fc573798c7a43f3684395c900` |
+| `P2M/Sol/S_FrobeniusDensity_degOneAsymptotic.lean` | `ed9529c6ca54e3f5b2fa5daa8ed1a9d14d2b2c3e` |
+| `P2M/Sol/S_FrobeniusDensity_statement.lean` | `544b5cbac650d2433aaba8eda1f5d1e14123582b` |
+| `P2M/Sol/S_FrobeniusDensity_frobeniusPowerDense_of_le_ker.lean` | `3bd603b02e1e54f64b2fe8e96eb5a6a7908e0a77` |
+| `P2M/Sol/S_Subgroup_exists_prime_isFrobeniusAt_conj_pow_mem_of_isOpen.lean` | `59315ced5ac728e4656a3ebf50b6b4cf91c1633b` |
+| `P2M/Sol/S_WeierstrassCurve_exists_prime_isGoodPrimeFor_dvd_apOfModel_dvd_add_one.lean` | `9f7757afb750a7fa2d3ca4c8775ef6233387fc9e` |
+| `P2M/Sol/S_WeierstrassCurve_exists_isGoodPrimeFor_not_dvd_apOfModel_sub_of_galoisRepIsIrreducible.lean` | `bd6731ecd53093beb25bab5b956861e86c4eacc2` |
+
+
+### 10.6 Degree-one Frobenius density: FLT proof bodies and pinned Mathlib trust boundary
+
+**The FLT-side statements are implemented.** `FrobeniusDensity.DegOneAsymptotic L` is a conjunction, for every subgroup `H ≤ Gal(L/ℚ)` and finite excluded set `S₀`, of (i) summability of the degree-one prime-counting Dirichlet series for every `s > 1`, and (ii) boundedness of that series plus `log(s−1)` as `s → 1⁺`. The proof of `FrobeniusDensity.degOneAsymptotic` supplies these two components from `summable_degOne_term` and `degOneSum_add_log_isBigO` applied to the fixed field `Lᴴ`.
+
+**Summability route.** `summable_degOne_term` proves `degOneSum_ne_top` and converts the nonnegative `ℝ≥0∞` series to an `ℝ` summable series. `idealSum` is reindexed by ideal norm into the series with coefficients `idealCount(K,n)` and terms `n^(−s)`. The ideal-norm series is finite for `s > 1` via the L-series summability argument from the linear growth bound on partial ideal counts. This is a source proof, not an axiom or an absent FLT dependency.
+
+**Logarithmic asymptotic route.** `degOneSum_add_log_isBigO` starts from the full prime-ideal sum and uses the exact decomposition `primeSum = degOneSum + cutSum + tailSum`: the finite `cutSum` accounts for excluded primes and `tailSum` for prime ideals of residue degree at least two. The full `primeSum + log(s−1)` is bounded by comparing `primeSum` with `log(idealSum)` using the Euler-factor inequalities and bounding `log(idealSum)+log(s−1)` from the finite nonzero limit of `(s−1)·idealSum(s)`. The latter is obtained by reindexing the ideal sum as the Dedekind zeta L-series.
+
+**Pinned Mathlib trust boundary.** The external FLT `lake-manifest.json` pins Mathlib to `db584cd6d46c92f209a44c0f1c829460d327499d`. At that exact revision:
+
+- `NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT` is documented in Mathlib as the **Dirichlet class-number formula**. Its proof uses the generic `LSeries_tendsto_sub_mul_nhds_one_of_tendsto_sum_div_and_nonneg` together with `Ideal.tendsto_norm_le_div_atTop₀` and the ideal-counting identity. The Mathlib docstring cites D. Marcus, *Number Fields*, Chapter 7.
+- `Ideal.tendsto_norm_le_div_atTop₀` sums the per-class asymptotics for ideals with bounded norm. Each class asymptotic is reduced to a lattice-point count for the ideal lattice under the Minkowski embedding, with the fundamental cone, covolume, regulator, discriminant and torsion factors.
+- `ZLattice.covolume.tendsto_card_le_div'` supplies the relevant geometry-of-numbers lattice-counting limit; `LSeries_tendsto_sub_mul_nhds_one_of_tendsto_sum_div_and_nonneg` supplies the general Abelian passage from linear partial-sum asymptotics to the L-series residue.
+
+**Boundary.** The FLT proof bodies for both degree-one analytic inputs are source-traced; this does not independently replay Mathlib or re-prove the geometry-of-numbers and analytic-number-theory library theorems. For this audit, those results are an explicit, commit-pinned Mathlib trust boundary. S5 remains `PARTIALLY_SOURCE_AUDITED` because its geometric Néron/DR/Čech/Igusa/Raynaud/component-group and finite-point support remains partial.
+
+| Source at its pinned revision | Blob SHA | Role in the chain |
+|---|---|---|
+| FLT `Theorems/Thm_FrobeniusDensity_summable_degOne_term.lean` | `20a2416157fe0e40f4b80378bf55e7f0578397df` | Summability wrapper |
+| FLT `P2M/Sol/S_FrobeniusDensity_summable_degOne_term.lean` | `76b55e6372d32c8f51873c5ec47c8aba8d859bcd` | Summability proof |
+| FLT `Theorems/Thm_FrobeniusDensity_degOneSum_add_log_isBigO.lean` | `c35f346ba923755d7eb3f33e773de8de926d30bb` | Logarithmic asymptotic wrapper |
+| FLT `P2M/Sol/S_FrobeniusDensity_degOneSum_add_log_isBigO.lean` | `dc1d172fc51b3a77391e82d2f963c0a77053edc3` | Prime-sum decomposition and asymptotic proof |
+| FLT `P2M/Sol/S_FrobeniusDensity_tendsto_sub_one_mul_idealSum_test.lean` | `697e2e9b6ca7d868609e7740b05c28890c9b7adc` | Reindexes ideal sum to Dedekind zeta and transfers its pole residue |
+| Mathlib `Mathlib/NumberTheory/NumberField/DedekindZeta.lean` | `21e3ce4065fab4d988590783bff7c43a0b8cc968` | Dirichlet class-number formula |
+| Mathlib `Mathlib/NumberTheory/NumberField/Ideal/Asymptotics.lean` | `ae19ab8ba5f47e77df8f2aeaf31d248960f13bc8` | Ideal-count asymptotic by norm and ideal class |
+| Mathlib `Mathlib/NumberTheory/LSeries/SumCoeff.lean` | `7a380fec0c884850fe133966d253cf9f1b89a369` | Abelian theorem for L-series |
+| Mathlib `Mathlib/Algebra/Module/ZLattice/Covolume.lean` | `dcdd7b8ea7fba5b14a100d8c77d7110b1e3cc65e` | Geometry-of-numbers lattice-counting limit |
+
+
+### 10.7 Frobenius² fixed points, kernel cosets and the finite-to-toric scalar
+
+**Finite fixed points are implemented.** The theorem `JZeroNeronObjectAtP.finite_fixedPoints_frobSp_comp_self` rewrites the special-fibre Frobenius operator using `frobSp_eq_frobeniusPushforwardModL`, then applies `ModularCurve.finite_fixedPoints_frobeniusPushforwardModL_comp_self`. The latter constructs the modular function field over `ZMod p`, embeds it into the algebraically closed residue-field version, identifies Frobenius on constants, and applies the generic function-field/Pic0 theorem `AlgebraicCurve.Pic0.exists_monic_natCard_fixedPoints_iterate_eq_resultant_of_pushforwardAlong_frobenius`. That theorem supplies a polynomial of degree `2g`, fixed-point finiteness and the resultant/characteristic-polynomial count. The finite-field constant-field and curve hypotheses are built in the proof; this is a source trace, not a claim that the external FLT project was independently rebuilt here.
+
+**Finite kernel-coset representatives.** In `exists_finset_kernel_coset_representatives`, the set `K` consists of special-fibre points whose two degeneracy pushforwards are both zero. The map `a` sends such a point to the second abq-fibre coordinate, transported through `ptsSp.symm`. `ribet_coords'` places `a '' K` inside the finite fixed-point set of `frobSp ∘ frobSp`; a finite set of representatives is then chosen. If two points have the same second coordinate, `ribet_coords'` also identifies their first coordinate, and `exists_torus_mul_of_abqFibre_eq` shows that they differ by multiplication by a torus point. Thus the common degeneracy kernel is covered by finitely many torus cosets.
+
+**Special-fibre scheme-kernel bound.** `isFinite_schemeKerStr_kerPairLaw_special_and_finrank_le` embeds the torus into the special-fibre common-kernel group scheme. The finite coset decomposition makes that map an open immersion; the proof also proves it is a closed immersion. The generic torus rank is `O.toricRank`, and its `m`-torsion has coordinate-algebra dimension `m^toricRank`. The generic algebraic-geometric lemma therefore gives a finite scheme kernel and a special-fibre global-section rank bound `S.card * m^toricRank`.
+
+**Lift from special fibre and kill the finite quotient.** `finite_and_card_le_of_kernel_coset_representatives` injects the characteristic-zero extending torsion points into sections of the relative kernel. Its Henselian-local-ring argument splits the locally quasi-finite scheme into a finite part and an open part, factors sections through the generic fibre, and uses the pullback square plus the special-fibre rank bound to bound their number by `S.card * m^toricRank`. Finally, `exists_nsmul_mem_toricPts_of_mem_finPts` applies the finite-subgroup factorial lemma to the quotient of the common degeneracy kernel by the toric subgroup; `pow_toricRank_le_card_toricPts` supplies the lower bound for the toric `m`-torsion. The factorial multiple therefore lands in the toric subgroup.
+
+**Classification.** These root-level finite-fixed-point, coset-representative, scheme-kernel/section-count and factorial-annihilator proof bodies are present and source-traced. Do not list them as missing S5 branches. The remaining material geometric boundary is lower: construction and comparison of the relative-Picard/DR/Čech/Igusa/Néron/Raynaud package and its component-group/finite-part fields, together with the supersingular-node and toric-rank inputs. A fully transitive lower-support audit has not been claimed.
+
+| Pinned FLT source | Blob SHA | Role |
+|---|---|---|
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_finite_fixedPoints_frobSp_comp_self.lean` | `facde2d179a06e515db218d3e94ae05b686fbdbb` | Néron Frobenius² fixed-point contract |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_fixedPoints_frobSp_comp_self.lean` | `db5a69d50ae485120f528d65b7e66e6389d54e33` | Reduction to modular-function-field Frobenius |
+| `Theorems/Thm_ModularCurve_finite_fixedPoints_frobeniusPushforwardModL_comp_self.lean` | `58c9e8f3eb8c5b602f35c278cd0d3948cb530379` | Modular-function-field fixed-point contract |
+| `P2M/Sol/S_ModularCurve_finite_fixedPoints_frobeniusPushforwardModL_comp_self.lean` | `69230148e0e4c2e80974ba7d21800178d7740779` | Finite-field embedding and Pic0/resultant argument |
+| `Theorems/Thm_AlgebraicCurve_Pic0_exists_monic_natCard_fixedPoints_iterate_eq_resultant_of_pushforwardAlong_frobenius.lean` | `616bfdeee1eb2a6bb43ef7de5f4de36f84e570c5` | General function-field/Pic0 fixed-point contract |
+| `P2M/Sol/S_AlgebraicCurve_Pic0_exists_monic_natCard_fixedPoints_iterate_eq_resultant_of_pushforwardAlong_frobenius.lean` | `99c8ec3c71f64ad1ca8ec60cfe28d11026001b44` | Characteristic polynomial, resultant and fixed-point proof body |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_exists_nsmul_mem_toricPts_of_mem_finPts.lean` | `bb71723d560d3a8f6f04cf0b350d8850eec91c51` | Kernel cosets, torus quotient and factorial scalar |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_finite_and_card_le_of_kernel_coset_representatives.lean` | `6ddab6d8d0743f6dfd1f400ba2f66c928d9da2a7` | Néron kernel finite/cardinality contract |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_finite_and_card_le_of_kernel_coset_representatives.lean` | `772b63cbeeb924e743c5ce2aeb3dce95fb2d24cb` | Scheme-kernel and Henselian section count |
+| `Theorems/Thm_ModularCurve_JZeroNeronObjectAtP_isFinite_schemeKerStr_kerPairLaw_special_and_finrank_le.lean` | `d77b21e57fd1f5a10d131b3d1beb3472f3243581` | Special-fibre kernel finite/rank contract |
+| `P2M/Sol/S_ModularCurve_JZeroNeronObjectAtP_isFinite_schemeKerStr_kerPairLaw_special_and_finrank_le.lean` | `100b7520bb7dbed659ba277bd269b8a4d86afb5e` | Torus open-and-closed immersion and rank bound |
+| `Theorems/Thm_AlgebraicGeometry_isFinite_schemeKerStr_and_finrank_le_of_isOpenImmersion_torus.lean` | `fd0e1d89cccbdfcc3edb085ce37d697f19974b58` | General torus/kernel scheme lemma |
+| `P2M/Sol/S_AlgebraicGeometry_isFinite_schemeKerStr_and_finrank_le_of_isOpenImmersion_torus.lean` | `c0591c35a94b4555732a8d40f8aff522fec1f820` | Laurent/additive-monoid algebra kernel calculation |
+| `Theorems/Thm_AlgebraicGeometry_finite_and_natCard_sections_le_of_finrank_specialFibre_le.lean` | `c1cd6a0da83a3aac584e631f26ead07bf9352f31` | Henselian section-count contract |
+| `P2M/Sol/S_AlgebraicGeometry_finite_and_natCard_sections_le_of_finrank_specialFibre_le.lean` | `aa91ea06f94d4c090186bc89b68b6d29b5e6a8a7` | Generic-to-special fibre injection and cardinality bound |
+
 
 ### Direct source set
 

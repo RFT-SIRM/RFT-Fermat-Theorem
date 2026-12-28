@@ -120,7 +120,7 @@
         "The p=5 Z[φ] descent and p=7,11,13 regular-prime/PID proof bodies have been inspected, including the main descent and Minkowski certificates. Complete a hypothesis-by-hypothesis comparison against Ribenboim's quintic exposition and the published regular-prime formalization; do not treat source inspection as a completed classical reconstruction.",
         "Compare the restricted formal residual-irreducibility statement and all prime-range/local hypotheses with the relevant primary literature."
       ],
-      "next_action": "The S3 root-contract matrix is recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md. Proceed to the S4 row of the bounded proof-spine matrix. Keep S3 PARTIALLY_SOURCE_AUDITED: deeper specialised Mazur/Eisenstein and p = 2 valuation/critical-centre dependencies, together with hypothesis-by-hypothesis primary-source comparisons, remain open. Reopen a lower dependency only when needed for a named mathematical transition.",
+      "next_action": "The S3 root-contract matrix is recorded in proof_audit/S3_ROOT_EVIDENCE_MATRIX.md. Keep S3 PARTIALLY_SOURCE_AUDITED. The remaining bounded work is to classify the direct Mazur/Eisenstein and p = 2 valuation/critical-centre dependencies by proof role, and compare the p = 5 and p = 7/11/13 formal hypotheses with the cited literature. Do not start recursive import-pin batches; reopen a dependency only for a named mathematical hinge.",
       "dependency_map": "proof_audit/S3_MAZUR_EISENSTEIN_DEPENDENCY_MAP.md",
       "root_evidence_matrix": "proof_audit/S3_ROOT_EVIDENCE_MATRIX.md"
     },
@@ -130,7 +130,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "The S4 root-contract matrix is recorded in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md. Proceed to the S5 root-contract matrix and S5/S6 output interface. Keep S4 PARTIALLY_SOURCE_AUDITED: the direct weight-one/weight-two and deformation/Hecke/patching support bodies and the primary-literature hypothesis comparison remain open.",
+      "next_action": "The S4 root-contract matrix is recorded in proof_audit/S4_ROOT_EVIDENCE_MATRIX.md. Keep S4 PARTIALLY_SOURCE_AUDITED. Audit the direct weight-one/weight-two and deformation/Hecke/patching support bodies identified by the matrix, then compare the restricted p = 3 and p ∈ {3,5} lifting hypotheses with Wiles and Taylor–Wiles. Do not infer equivalence from theorem names or expand routine imports.",
       "source_paths": [
         "Definitions/Def_FLTPrelim_Modularity.lean",
         "Definitions/Def_FLTPrelim_ModularRep.lean",
@@ -159,7 +159,7 @@
       "status": "PARTIALLY_SOURCE_AUDITED",
       "document": "proof_audit/STAGE_04_06_AUDIT.md",
       "declaration_snapshot": "proof_audit/STAGE_04_06_DECLARATION_SNAPSHOT.md",
-      "next_action": "The q ≡ 1 auxiliary-prime route and q'-removal are mapped; the latter has a contract-level comparison with Ribet 6.1. The characteristic-p step constructs a finite-flat E[p] Hopf model over ℤ_(p). The abq-fibre lower-torsion bridge is now traced through both degeneracy cases: the zero case uses trivLocus = toricPts via a cardinality bound; the nonzero case gives an additive abq map and a nonzero lower-level Hecke-torsion witness. This hS1 result fills fin_heckeTorsion_detectsLowerLevel in the Néron data constructor and is consumed by the finite-flat/rank-two theorem. Do not repeat this source pass. Next classify the Chebotarev/Eisenstein branch and only reopen deeper DR-model/Néron/Čech/Igusa support for named root-critical obligations. Keep S5 PARTIALLY_SOURCE_AUDITED; do not process the 47-module §6.144 frontier as a batch.",
+      "next_action": "Keep S5 PARTIALLY_SOURCE_AUDITED. Direct root mechanisms already mapped: q ≡ 1 auxiliary-prime detour; q' selection via FrobeniusDensity; q'-removal ↔ Ribet 6.1 at contract level; distinct characteristic-p finite-flat E[p] Hopf model; abq hS1 transition into fin_heckeTorsion_detectsLowerLevel; p-step non-Eisenstein good-prime selection; and the FLT-side degree-one analytic wrappers with their exact pinned Mathlib trust boundary. The Frobenius² fixed-point theorem, finite kernel-coset representatives, scheme-kernel/section bound and factorial scalar step are implemented and source-traced (S5 matrix §10.7); do not list them as missing. Remaining bounded geometric support work: lower relative-Picard/DR/Čech/Igusa/Néron/Raynaud and component-group/finite-part construction, plus supersingular-node/toric-rank foundations and material classical comparisons. The two-new helper is not equivalent to Ribet 5.3 as encoded. Keep the 47-module §6.144 frontier deferred. Do not launch recursive import-pin batches.",
       "source_paths": [
         "Definitions/Def_Algebra_DescentCofaces.lean",
         "Definitions/Def_AlgebraicCurve_AdelicIndex.lean",
