@@ -4,7 +4,7 @@
 **Repository:** https://github.com/RFT-SIRM/RFT-Fermat-Theorem  
 **Branch:** `main`  
 **Verified bounded-snapshot main commit:** `f028a10fd3b8b29ad8129d57dd58e7538923b506`  
-**Exact-SHA snapshot integrity CI:** [run 52361660967 — success on the snapshot SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132)
+**Exact-SHA snapshot integrity CI:** [run 52361660967 — success on the snapshot SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52361660967)
 **Snapshot report:** [BOUNDED_SOURCE_AUDIT_SNAPSHOT.md](../proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md)  
 The bounded-snapshot commit passed its own exact-SHA Project integrity run; do not reuse that result for later release-preparation commits.
 **External source:** `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`  
