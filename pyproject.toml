@@ -1,7 +1,7 @@
 [project]
 name = "rft-fermat-theorem"
-version = "0.1.0a0"
-description = "Source-pinned audit and local verification record for Fermat's Last Theorem"
+version = "0.1.0"
+description = "Source-pinned audit of the published Lean formalization of Fermat's Last Theorem"
 requires-python = ">=3.11"
 license = { text = "Apache-2.0" }
 authors = [{ name = "Evgeny Zaprudnov" }]

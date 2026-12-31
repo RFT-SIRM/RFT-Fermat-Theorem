@@ -11,7 +11,7 @@ This document closes the **bounded evidence-report scope** of R1-B. It records t
 
 It does **not** complete the S3, S4 or S5 proof-support graphs. Their stage statuses remain `PARTIALLY_SOURCE_AUDITED`. S1, S2 and S6 remain `SOURCE_AUDITED`. No independent RFT-SIRM proof of Fermat's Last Theorem is claimed, and the external Lean 4.33.1 project has not been replayed by this repository.
 
-The source registry at this snapshot contains **3,786 external FLT source pins**, **3,418 unique S5 source paths**, and **115 Mathlib file pins**. These are provenance counts, not measures of proof completion. The immediately preceding main-branch baseline was `e16bcb142822e61b1b783c4b013aded583c3ffb6`; its [Project integrity run 52359014132](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132) passed all three jobs. The commit containing this snapshot must itself be checked by its own exact-SHA workflow run; the preceding run is not substituted for that final gate.
+The source registry at this snapshot contains **3,786 external FLT source pins**, **3,418 unique S5 source paths**, and **115 Mathlib file pins**. These are provenance counts, not measures of proof completion. The bounded-snapshot `main` commit is `f028a10fd3b8b29ad8129d57dd58e7538923b506`; its [Project integrity run 52361660967](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52361660967) passed all three jobs on that exact SHA. This satisfies the bounded snapshot's exact-SHA CI acceptance gate. The workflow does not rebuild or replay the external FLT Lean 4.33.1 project.
 
 ## 2. Root-transition matrix
 

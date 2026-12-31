@@ -31,15 +31,42 @@ class ProjectIntegrityTests(unittest.TestCase):
         self.assertNotIn("fermat_last_theorem", source)
 
 
-    def test_pre_release_metadata_versions_and_licenses_match(self) -> None:
+    def test_release_metadata_versions_and_licenses_match(self) -> None:
         project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
         zenodo = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
         citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-        self.assertIn('version: "0.1.0-pre"', citation)
-        self.assertEqual(project["project"]["version"], "0.1.0a0")
-        self.assertEqual(zenodo["version"], "0.1.0-pre")
+        lakefile = (ROOT / "lakefile.lean").read_text(encoding="utf-8")
+        self.assertIn('version: "0.1.0"', citation)
+        self.assertIn("affiliation: RFT-SIRM", citation)
+        self.assertEqual(project["project"]["version"], "0.1.0")
+        self.assertEqual(zenodo["version"], "0.1.0")
+        self.assertIn('version := v!"0.1.0"', lakefile)
         self.assertEqual(project["project"]["license"]["text"], "Apache-2.0")
         self.assertEqual(zenodo["license"], "Apache-2.0")
+        self.assertEqual(zenodo["access_right"], "open")
+        self.assertEqual(zenodo["upload_type"], "software")
+
+    def test_zenodo_creator_and_github_related_identifier(self) -> None:
+        zenodo = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+        self.assertIn({
+            "name": "Zaprudnov, Evgeny",
+            "affiliation": "RFT-SIRM",
+            "orcid": "0009-0007-8052-390X",
+        }, zenodo["creators"])
+        self.assertIn({
+            "identifier": "https://github.com/RFT-SIRM/RFT-Fermat-Theorem",
+            "relation": "isSupplementTo",
+            "resource_type": "software",
+        }, zenodo["related_identifiers"])
+
+    def test_documented_external_source_pin_count_matches_registry(self) -> None:
+        pins = json.loads((ROOT / "data/source-pins.json").read_text(encoding="utf-8"))
+        external = next(item for item in pins["sources"] if item["id"] == "anthropic-flt-lean")
+        count = len(external["files"])
+        self.assertEqual(count, 3786)
+        self.assertIn(f"**{count:,} external FLT source pins**", (ROOT / "README.md").read_text(encoding="utf-8"))
+        self.assertIn(f"| External FLT source blobs | {count:,} |", (ROOT / "CURRENT_STATUS.md").read_text(encoding="utf-8"))
+        self.assertIn(f"**{count:,} external FLT source pins**", (ROOT / "proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md").read_text(encoding="utf-8"))
 
 
     def test_source_audit_claim_is_scoped(self) -> None:

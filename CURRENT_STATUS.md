@@ -6,13 +6,15 @@
 
 Fermat's Last Theorem is established in the literature. This repository audits the published proof and maintains a separate local statement-verification record; it does not claim a new proof.
 
-## Last verified main baseline before the bounded snapshot commit
+## Latest verified bounded-snapshot checkpoint
 
-- Exact baseline SHA: [`e16bcb142822e61b1b783c4b013aded583c3ffb6`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/e16bcb142822e61b1b783c4b013aded583c3ffb6).
-- GitHub Actions: [run 52359014132](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132), completed `success` on that exact SHA.
-- All three jobs passed: local Lean statement bridge/axiom audit, Python 3.11 and Python 3.13 project-integrity checks.
+- Exact `main` SHA: [`f028a10fd3b8b29ad8129d57dd58e7538923b506`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/f028a10fd3b8b29ad8129d57dd58e7538923b506).
+- GitHub Actions: [run 52361660967](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52361660967), completed successfully on that exact SHA.
+- All three jobs passed: local Lean 4.37.1 statement bridge/axiom audit, Python 3.11 and Python 3.13 project-integrity checks.
+- The bounded R1-B snapshot acceptance gate is therefore satisfied.
 
-This is the pre-closeout baseline only. The commit containing [the bounded snapshot](proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md) must be checked against the workflow run attached to that exact commit; the baseline above is not used as a substitute. Project CI does not rebuild or replay the external FLT Lean 4.33.1 project.
+This workflow verifies the local statement bridge, registry, documentation and tests. It does not rebuild or replay the external FLT Lean 4.33.1 project. The subsequent version 0.1.0 release-preparation changes are maintained on a separate branch and require their own CI run.
+
 
 ## Source inventory
 

@@ -51,5 +51,5 @@ The project follows the evidence-first discipline used across RFT-SIRM research:
 
 ## Authors and scope
 
-Research author: **Evgeny Zaprudnov** · RFT-SIRM Research  
+Research author: **Evgeny Zaprudnov** · RFT-SIRM  
 ORCID: https://orcid.org/0009-0007-8052-390X

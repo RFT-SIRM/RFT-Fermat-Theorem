@@ -1,6 +1,6 @@
 <h1 align="center">RFT-Fermat-Theorem</h1>
 
-<p align="center"><sub>EXACT STATEMENT / SOURCE-PINNED AUDIT / CLASSICAL RECONSTRUCTION / LEAN VERIFICATION</sub></p>
+<p align="center"><sub>EXACT STATEMENT / SOURCE-PINNED AUDIT / RECONSTRUCTION ROADMAP / LEAN VERIFICATION</sub></p>
 
 <p align="center">
   <a href="FLT_STATEMENT.md"><img src="docs/badges/flt-target.svg?v=20261228-light" width="151" height="31" alt="FLT target: statement and conventions fixed"></a>&nbsp;&nbsp;
@@ -49,9 +49,9 @@ The machine-readable stage register is [data/audit-status.json](data/audit-statu
 
 ## Verified checkpoint and source inventory
 
-The immediately preceding verified `main` baseline was [`e16bcb1`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/e16bcb142822e61b1b783c4b013aded583c3ffb6). GitHub Actions run [52359014132](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132) passed on that exact SHA, with all three jobs successful: the local Lean target/statement bridge and axiom audit, Python 3.11 project checks, and Python 3.13 project checks. This is the pre-closeout baseline; the commit containing this bounded snapshot must pass its own workflow on its exact SHA. Neither workflow rebuilds or replays the external FLT Lean 4.33.1 project.
+The bounded source-audit snapshot is committed on `main` at [`f028a10`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/f028a10fd3b8b29ad8129d57dd58e7538923b506). Its exact-SHA Project integrity run [52361660967](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52361660967) passed all three jobs: the local Lean 4.37.1 statement bridge and axiom audit, Python 3.11 project checks, and Python 3.13 project checks. This closes the bounded-snapshot CI gate. The workflow does not rebuild or replay the external FLT Lean 4.33.1 project. Release-preparation changes are kept separately and must pass their own workflow before a version tag is created.
 
-The current registry snapshot contains **3,706 external FLT source pins**, **3,418 unique S5 source paths**, and **115 Mathlib file pins**. These counts describe source provenance and inventory; they are not a measure of mathematical completion or a claim that every transitive dependency has been audited.
+The current registry snapshot contains **3,786 external FLT source pins**, **3,418 unique S5 source paths**, and **115 Mathlib file pins**. These counts describe source provenance and inventory; they are not a measure of mathematical completion or a claim that every transitive dependency has been audited.
 
 ## Project finish policy
 
@@ -104,7 +104,7 @@ The local Lean project checks the statement bridge only. It does not rebuild the
 
 ## Research authorship
 
-**Evgeny Zaprudnov** · RFT-SIRM Research  
+**Evgeny Zaprudnov** · RFT-SIRM  
 ORCID: [0009-0007-8052-390X](https://orcid.org/0009-0007-8052-390X)
 
 Original repository material is licensed under Apache-2.0. External papers, formalizations, libraries and repositories retain their own authorship and licensing. See [NOTICE](NOTICE) and [LICENSE](LICENSE).

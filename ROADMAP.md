@@ -32,7 +32,7 @@ The exact evidence and the remaining machine-recorded obligations are in [the st
 
 ### R1-B — Bounded source-audit snapshot
 
-**RECORDED — bounded evidence snapshot assembled; S3, S4 and S5 remain partial**
+**RECORDED — bounded evidence snapshot and exact-SHA CI gate passed; S3, S4 and S5 remain partial**
 
 This is a bounded evidence report, not a declaration that S3, S4 or S5 is complete. Its acceptance criteria are:
 
@@ -47,7 +47,7 @@ The consolidated report is [proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md](proof_
 
 The S5 matrix records q′ and residual-characteristic p routes, the finite-flat model over ℤ_(p), and the abq-to-lower-torsion bridge. Both prime-selection mechanisms are implemented. The FLT-side degree-one analytic wrappers are source-traced; their exact pinned Mathlib trust boundary is detailed in S5 matrix §10.6. The Frobenius² fixed-point, finite kernel-coset representative, scheme-kernel/section-bound and factorial scalar steps are source-traced in §10.7 and are not open root branches. The remaining S5 material boundary is lower Néron/DR/Čech/Igusa/Picard/Raynaud and component-group construction, supersingular-node/toric-rank support, and exact classical-hypothesis comparisons. The two-new helper remains non-equivalent to Ribet 5.3 as stated. The 47 theorem modules and one definition exposed by §6.144 remain deferred, not an automatic batch.
 
-The stopping rule is in [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md). R1-B is closed at the bounded evidence-report scope only after the workflow for the commit containing the snapshot passes on its exact SHA; S3/S4/S5 remain partial where their deeper dependencies remain unaudited.
+The stopping rule is in [docs/FINISH_CRITERIA.md](docs/FINISH_CRITERIA.md). R1-B is closed at the bounded evidence-report scope: the snapshot commit `f028a10fd3b8b29ad8129d57dd58e7538923b506` passed exact-SHA Project integrity run [52361660967](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52361660967). S3/S4/S5 remain partial where their deeper dependencies remain unaudited.
 
 ## R2 — Classical reconstruction
 
@@ -87,6 +87,6 @@ Any new mathematical contribution must begin with a precise proposition, a compa
 
 ## Verified source-audit checkpoint — 28 December 2026
 
-The pre-closeout main baseline is `e16bcb142822e61b1b783c4b013aded583c3ffb6`; [GitHub Actions run 52359014132](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132) passed on that exact SHA with all three jobs successful. The workflow built the local statement bridge and passed the Python 3.11/3.13 registry, source-pin, documentation and test checks; it did not rebuild the external FLT project. The commit containing this bounded snapshot is accepted only on the result of its own exact-SHA workflow run.
+The bounded-snapshot `main` commit is `f028a10fd3b8b29ad8129d57dd58e7538923b506`; [GitHub Actions run 52361660967](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52361660967) passed on that exact SHA with all three jobs successful. The workflow built the local statement bridge and passed the Python 3.11/3.13 registry, source-pin, documentation and test checks; it did not rebuild the external FLT project.
 
-The current source inventory is 3,706 external FLT source pins, 3,418 unique S5 source paths and 115 Mathlib file pins. Counts are provenance inventory, not mathematical completion. At the next session entry, verify the live `main` SHA and its own Actions result rather than assuming this pre-update checkpoint remains HEAD.
+The current source inventory is 3,786 external FLT source pins, 3,418 unique S5 source paths and 115 Mathlib file pins. Counts are provenance inventory, not mathematical completion. At the next session entry, verify the live `main` SHA and its own Actions result rather than assuming this pre-update checkpoint remains HEAD.

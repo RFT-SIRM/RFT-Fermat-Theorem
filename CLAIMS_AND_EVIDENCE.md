@@ -29,14 +29,14 @@ The machine-readable claim registry is [data/claims.json](data/claims.json). The
 | FLT-DEF-001 | The classical FLT target and conventions are fixed. | ESTABLISHED_DEFINITION | Statement and domain conventions only. |
 | FLT-EXT-001 | A complete Lean 4 FLT formalization is published at the pinned external commit. | EXTERNAL_FORMALIZATION | External source only; not a locally reproduced build. |
 | FLT-EXT-002 | A separate MIT verification record reports successful independent checks of the pinned formalization in three equivalent statement forms. | EXTERNAL_VERIFICATION | External report only; its sequence has not been rerun here. |
-| FLT-LOCAL-001 | The positive-natural target is equivalent to Mathlib's nonzero-natural FLT statement. | LEAN_CHECKED_LOCAL | Local Lean 4.37.1 / Mathlib v4.37.1 statement bridge; current main integrity run 52334370838 passed on commit d9b657bc8cde6c8b9c89deef4fc48a7b89973936. |
+| FLT-LOCAL-001 | The positive-natural target is equivalent to Mathlib's nonzero-natural FLT statement. | LEAN_CHECKED_LOCAL | Local Lean 4.37.1 / Mathlib v4.37.1 statement bridge; bounded-snapshot main integrity run 52361660967 passed on exact commit f028a10fd3b8b29ad8129d57dd58e7538923b506. |
 | FLT-RECON-001 | A complete independent classical reconstruction is present. | OPEN | The current proof map is an outline, not a complete reconstruction. |
 | FLT-RFT-001 | This repository has independently proved Fermat's Last Theorem. | NOT_ESTABLISHED | No such claim is made. |
 | FLT-SOURCE-001 | The six-stage source crosswalk is recorded against immutable external source files. | SOURCE_AUDITED | S1/S2/S6 source-audited; S3/S4/S5 partial. All statuses describe static source inspection, not a local external rebuild. |
 
-## Last verified main baseline before the bounded snapshot commit
+## Latest verified bounded-snapshot checkpoint
 
-The pre-closeout main commit [`e16bcb142822e61b1b783c4b013aded583c3ffb6`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/e16bcb142822e61b1b783c4b013aded583c3ffb6) passed [GitHub Actions run 52359014132](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132) with all three jobs successful:
+The bounded-snapshot main commit [`f028a10fd3b8b29ad8129d57dd58e7538923b506`](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/commit/f028a10fd3b8b29ad8129d57dd58e7538923b506) passed [GitHub Actions run 52361660967](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52361660967) with all three jobs successful:
 
 - Lean 4.37.1 / Mathlib v4.37.1 built the local target and completed the local statement-bridge axiom audit.
 - Python 3.11 validated the registry, source pins, documentation and tests.

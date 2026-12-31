@@ -75,53 +75,93 @@ def load_json(path: Path) -> dict:
 
 
 def validate_release_metadata(root: Path, errors: list[str]) -> None:
-    """Keep pre-release version and license aligned across release metadata."""
+    """Keep package, citation and Zenodo release metadata in sync."""
     try:
         project_doc = tomllib.loads(
             (root / "pyproject.toml").read_text(encoding="utf-8")
         )
         zenodo_doc = load_json(root / ".zenodo.json")
-        citation_lines = (root / "CITATION.cff").read_text(encoding="utf-8").splitlines()
+        citation_text = (root / "CITATION.cff").read_text(encoding="utf-8")
+        citation_lines = citation_text.splitlines()
 
         citation_version = None
         citation_license = None
+        citation_title = None
         for line in citation_lines:
             if line.startswith("version:"):
                 citation_version = line.split(":", 1)[1].strip().strip('"').strip("'")
             elif line.startswith("license:"):
                 citation_license = line.split(":", 1)[1].strip().strip('"').strip("'")
+            elif line.startswith("title:"):
+                citation_title = line.split(":", 1)[1].strip().strip('"').strip("'")
 
         if citation_version is None:
             errors.append("CITATION.cff must define a version.")
             return
-
-        python_version = project_doc["project"]["version"]
-        # PEP 440 equivalent of the SemVer-style 0.1.0-pre archive version.
-        expected_python_version = {"0.1.0-pre": "0.1.0a0"}.get(citation_version)
-        if expected_python_version is None or python_version != expected_python_version:
+        version_parts = citation_version.split(".")
+        if len(version_parts) != 3 or not all(part.isdigit() for part in version_parts):
             errors.append(
-                "Pre-release version mismatch between CITATION.cff and pyproject.toml: "
-                f"{citation_version!r} vs {python_version!r}"
-            )
-        if zenodo_doc.get("version") != citation_version:
-            errors.append(
-                "Pre-release version mismatch between CITATION.cff and .zenodo.json: "
-                f"{citation_version!r} vs {zenodo_doc.get('version')!r}"
+                "CITATION.cff version must be a stable semantic version (MAJOR.MINOR.PATCH)."
             )
 
-        python_license = project_doc["project"].get("license", {}).get("text")
+        project = project_doc["project"]
+        python_version = project["version"]
+        zenodo_version = zenodo_doc.get("version")
+        if python_version != citation_version or zenodo_version != citation_version:
+            errors.append(
+                "Release version mismatch: "
+                f"CITATION.cff={citation_version!r}, "
+                f"pyproject.toml={python_version!r}, .zenodo.json={zenodo_version!r}"
+            )
+
+        lakefile = (root / "lakefile.lean").read_text(encoding="utf-8")
+        expected_lake_version = f'version := v!"{citation_version}"'
+        if expected_lake_version not in lakefile:
+            errors.append(
+                "Version mismatch between CITATION.cff and lakefile.lean; "
+                f"expected {expected_lake_version!r}."
+            )
+
+        if zenodo_doc.get("title") != citation_title or not citation_title:
+            errors.append("CITATION.cff and .zenodo.json titles must be present and identical.")
+        if "affiliation: RFT-SIRM" not in citation_text:
+            errors.append("CITATION.cff affiliation must use the public label RFT-SIRM.")
+
+        python_license = project.get("license", {}).get("text")
         if citation_license != "Apache-2.0":
             errors.append("CITATION.cff license must be Apache-2.0.")
         if python_license != "Apache-2.0" or zenodo_doc.get("license") != "Apache-2.0":
             errors.append("pyproject.toml and .zenodo.json licenses must both be Apache-2.0.")
+
         if zenodo_doc.get("upload_type") != "software":
             errors.append(".zenodo.json upload_type must be 'software'.")
+        if zenodo_doc.get("access_right") != "open":
+            errors.append(".zenodo.json access_right must be 'open'.")
+        if zenodo_doc.get("language") != "eng":
+            errors.append(".zenodo.json language must be 'eng'.")
         if not zenodo_doc.get("creators"):
             errors.append(".zenodo.json must define at least one creator.")
+        else:
+            expected_creator = {
+                "name": "Zaprudnov, Evgeny",
+                "affiliation": "RFT-SIRM",
+                "orcid": "0009-0007-8052-390X",
+            }
+            if expected_creator not in zenodo_doc["creators"]:
+                errors.append(".zenodo.json creator identity must match the public RFT-SIRM author metadata.")
+
+        related = zenodo_doc.get("related_identifiers", [])
+        if not any(
+            item.get("identifier") == "https://github.com/RFT-SIRM/RFT-Fermat-Theorem"
+            and item.get("relation") == "isSupplementTo"
+            and item.get("resource_type") == "software"
+            for item in related
+        ):
+            errors.append(".zenodo.json must identify the GitHub software repository as a related work.")
+        if not zenodo_doc.get("keywords"):
+            errors.append(".zenodo.json must define at least one keyword.")
     except (OSError, KeyError, TypeError, ValueError, json.JSONDecodeError) as exc:
         errors.append(f"Release metadata validation failed: {exc}")
-
-
 
 def validate_audit_status(root: Path, errors: list[str]) -> None:
     """Keep the published six-stage status aligned with its source-audit record."""

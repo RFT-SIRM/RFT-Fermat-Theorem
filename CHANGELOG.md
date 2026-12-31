@@ -1,6 +1,15 @@
 # Changelog
 
-## 0.1.0-pre — 27 December 2026
+## 0.1.0 — release preparation — 31 December 2026
+
+- Prepare the first versioned research archive without changing the mathematical scope or promoting any audit stage.
+- Align Zenodo, Citation File Format, Python project and Lean package versions at `0.1.0`; standardize the public author affiliation as `RFT-SIRM`.
+- Add the GitHub repository as a Zenodo related work and record the software language, open-access status and Apache-2.0 license.
+- Strengthen project validation to check version consistency across all four metadata surfaces, the Zenodo creator and related identifier, and the published external source-pin count.
+- Reconcile the bounded-snapshot checkpoint with exact-SHA CI run `52361660967`; retain the external Lean replay and the incomplete S3/S4/S5 and classical-reconstruction work as explicit limitations.
+- This entry records release preparation only. No GitHub tag, GitHub Release or Zenodo record is created by this commit.
+
+## Pre-release development baseline — 27 December 2026
 
 - Establish the exact FLT target and statement conventions.
 - Pin the external Lean formalization, source provenance and independent verification record.
@@ -9,7 +18,7 @@
 - Add claims registry, documentation-link validation, Python tests and Lean CI.
 - Add citation and Zenodo pre-release metadata.
 
-This is a pre-release research foundation. The full external FLT proof is not locally reproduced, and this repository does not claim a new proof.
+This was an internal pre-release development snapshot, not a published GitHub or Zenodo release. The full external FLT proof is not locally reproduced, and this repository does not claim a new proof.
 
 
 ### Source-audit update — 27 December 2026

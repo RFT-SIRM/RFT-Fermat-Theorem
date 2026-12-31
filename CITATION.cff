@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite it as a mathematical research and verification project."
 type: software
-title: "RFT-Fermat-Theorem"
+title: "RFT-Fermat-Theorem: Source-Pinned Audit of the Published FLT Lean Formalization"
 abstract: >-
   A source-pinned research and verification project for Fermat's Last Theorem.
   It audits a published Lean 4 formalization of the Frey-Serre-Ribet-Wiles-
@@ -13,9 +13,9 @@ abstract: >-
 authors:
   - family-names: Zaprudnov
     given-names: Evgeny
-    affiliation: RFT-SIRM Research
+    affiliation: RFT-SIRM
     orcid: "https://orcid.org/0009-0007-8052-390X"
-version: "0.1.0-pre"
+version: "0.1.0"
 keywords:
   - Fermat's Last Theorem
   - number theory

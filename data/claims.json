@@ -54,12 +54,12 @@
       "remaining_obligations": [],
       "next_step": "Keep the statement bridge and its toolchain pins stable; rerun local CI after changes.",
       "verification": {
-        "workflow_run": 52328762936,
-        "commit": "ee5fce6ae6a1cf489abbca8191446d43a153da78",
+        "workflow_run": 52361660967,
+        "commit": "f028a10fd3b8b29ad8129d57dd58e7538923b506",
         "lean_toolchain": "leanprover/lean4:v4.37.1",
         "mathlib_commit": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
         "jobs": [
-          "Lean target and statement bridge build; local axiom audit completed",
+          "Lean 4.37.1 / Mathlib v4.37.1 local target and statement bridge built; local axiom audit completed",
           "Python 3.11 registry, source-pin, documentation and test checks passed",
           "Python 3.13 registry, source-pin, documentation and test checks passed"
         ],

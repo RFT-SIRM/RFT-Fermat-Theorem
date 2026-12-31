@@ -3,10 +3,10 @@
 **Snapshot:** 28 December 2026  
 **Repository:** https://github.com/RFT-SIRM/RFT-Fermat-Theorem  
 **Branch:** `main`  
-**Last verified main baseline before the bounded snapshot commit:** `e16bcb142822e61b1b783c4b013aded583c3ffb6`  
-**Baseline integrity CI:** [run 52359014132 — success on the exact baseline SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132)
+**Verified bounded-snapshot main commit:** `f028a10fd3b8b29ad8129d57dd58e7538923b506`  
+**Exact-SHA snapshot integrity CI:** [run 52361660967 — success on the snapshot SHA](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132)
 **Snapshot report:** [BOUNDED_SOURCE_AUDIT_SNAPSHOT.md](../proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md)  
-The commit containing the snapshot must be validated by its own exact-SHA Project integrity run.
+The bounded-snapshot commit passed its own exact-SHA Project integrity run; do not reuse that result for later release-preparation commits.
 **External source:** `anthropics/fermats-last-theorem @ 6e837e75355538c7f80bab5b956861e86c4eacc2`  
 **External Mathlib:** `db584cd6d46c92f209a44c0f1c829460d327499d`
 
@@ -14,7 +14,7 @@ This is the operational handoff. Historical section notes remain in [CHANGELOG.m
 
 ## 1. Verify the live state first
 
-At session entry, inspect the live `main` HEAD and the Project integrity run attached to that exact SHA. The last verified baseline before the snapshot was `e16bcb142822e61b1b783c4b013aded583c3ffb6`; run [52359014132](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52359014132) passed all three jobs on that commit. Do not reuse that baseline result as evidence for a later commit.
+At session entry, inspect the live `main` HEAD and the Project integrity run attached to that exact SHA. The bounded-snapshot commit `f028a10fd3b8b29ad8129d57dd58e7538923b506`; run [52361660967](https://github.com/RFT-SIRM/RFT-Fermat-Theorem/actions/runs/52361660967) passed all three jobs on that commit. This verifies the bounded snapshot only, not subsequent release-preparation commits.
 
 The workflow checks the local Lean statement bridge and runs Python 3.11/3.13 registry, source-pin, documentation and test checks. It does not replay the external FLT Lean 4.33.1 development.
 
@@ -56,7 +56,7 @@ Compare the restricted S3/S4/S5 statements with the relevant primary sources alr
 
 ## 6. Closeout conditions
 
-The bounded snapshot is now recorded in [BOUNDED_SOURCE_AUDIT_SNAPSHOT.md](../proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md), using the stopping rules in [FINISH_CRITERIA.md](FINISH_CRITERIA.md). Its evidence scope is complete only as a bounded report; the commit containing it must pass the Project integrity workflow on its exact SHA. The report explicitly labels unresolved literature clauses, lower proof-critical support and the §6.144 deferred frontier.
+The bounded snapshot is recorded in [BOUNDED_SOURCE_AUDIT_SNAPSHOT.md](../proof_audit/BOUNDED_SOURCE_AUDIT_SNAPSHOT.md), using the stopping rules in [FINISH_CRITERIA.md](FINISH_CRITERIA.md). Its exact-SHA Project integrity workflow passed on commit `f028a10fd3b8b29ad8129d57dd58e7538923b506` (run 52361660967). The report explicitly labels unresolved literature clauses, lower proof-critical support and the §6.144 deferred frontier.
 
 After that exact-SHA CI gate passes, do not reopen R1-B by default. Keep deeper transitive closure, full classical reconstruction and external Lean replay as separate open workstreams. Do not label them complete.
 
